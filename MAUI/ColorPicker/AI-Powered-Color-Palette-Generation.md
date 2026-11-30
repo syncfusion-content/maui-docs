@@ -1,6 +1,6 @@
 ---
 layout: post
-title: AI-Powered Color Palette Generation in .NET MAUI Color Picker | Syncfusion®
+title: Color Palette Generation in .NET MAUI Color Picker | Syncfusion®
 description: Learn how to generate color palettes from a text description with Azure OpenAI and display them in the Syncfusion® .NET MAUI Color Picker control.
 platform: maui
 control: SfColorPicker
