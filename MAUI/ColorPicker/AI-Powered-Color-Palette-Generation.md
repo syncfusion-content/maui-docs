@@ -21,7 +21,7 @@ The AI analyzes the following inputs for each request:
 - Visual accessibility
 - Relevance of each palette to the prompt
 
-Each palette recommendation contains a theme name, a match percentage, five hex colors, and a rationale. Palettes are sorted from the highest to the lowest match percentage. For example, the description `A calm healthcare dashboard` returns the best match as palette 1 and two alternative combinations as palettes 2 and 3.
+Each palette recommendation contains a theme name, a match percentage, five hex colors, and a rationale. Palettes are sorted from the highest to the lowest match percentage. For example, the description `A calm health care dashboard` returns the best match as palette 1 and two alternative combinations as palettes 2 and 3.
 
 ## Integrating Azure OpenAI with the .NET MAUI app
 
