@@ -398,13 +398,4 @@ this.Content = chart;
 {% endtabs %}
 
 ![Scale break customization in the .NET MAUI Cartesian Chart](Axis_Images/maui_chart_scalebreaks_customization.png)
-
-## Limitations
-
-The chart skips the scale breaks and draws a regular axis in the following cases:
-
-* The axis is a horizontal axis. Scale breaks work only on the vertical axis.
-* The axis is not a `NumericalAxis`.
-* The axis has no series, or it has a stacking series such as `StackingColumnSeries`. A stacking series cannot be split across a break.
-* The axis is zoomed or panned. The breaks return when the chart is back at the default zoom.
-* The axis labels are customized, for example by overriding the `OnCreateLabels` method. A break changes the label sequence, so custom labels cannot follow it.
+N> Scale break supports only the numerical axis, and only on the vertical (Y) axis.
