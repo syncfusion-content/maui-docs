@@ -398,4 +398,5 @@ this.Content = chart;
 {% endtabs %}
 
 ![Scale break customization in the .NET MAUI Cartesian Chart](Axis_Images/maui_chart_scalebreaks_customization.png)
+
 N> Scale break supports only the numerical axis, and only on the vertical (Y) axis.
