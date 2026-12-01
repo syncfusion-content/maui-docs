@@ -1,0 +1,101 @@
+---
+layout: post
+title: Axis Title in .NET MAUI Surface Chart | Syncfusion®
+description: Axis Title in .NET MAUI Surface Chart provides descriptive text for chart axes, helping clarify data context and improve chart understanding.
+platform: maui
+control: SfSurfaceChart
+documentation: ug
+keywords: .net maui surface chart axis title, sfSurfaceChart axis title, surface chart axis labeling, syncfusion surface chart maui.
+appliesto: UI Component Suite, Chart SDK
+---
+
+# Axis Title in .NET MAUI Surface Chart
+
+The [Title]() property of an axis sets the title of the axis. The property accepts a [SurfaceAxisTitle]() object. The axis does not display a title by default.
+
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<chart:SfSurfaceChart>
+    <chart:SfSurfaceChart.XAxis>
+        <chart:SurfaceAxis>
+            <chart:SurfaceAxis.Title>
+                <chart:SurfaceAxisTitle Text="East-West (km)" />
+            </chart:SurfaceAxis.Title>
+        </chart:SurfaceAxis>
+    </chart:SfSurfaceChart.XAxis>
+</chart:SfSurfaceChart>
+
+{% endhighlight %}
+
+{% highlight c# %}
+
+SfSurfaceChart surfaceChart = new SfSurfaceChart();
+surfaceChart.XAxis = new SurfaceAxis
+{
+    Title = new SurfaceAxisTitle { Text = "East-West (km)" }
+};
+
+this.Content = surfaceChart;
+
+{% endhighlight %}
+
+{% endtabs %}
+
+![Axis title in .NET MAUI Surface Chart.]()
+
+## Title customization
+
+Use the following properties of `SurfaceAxisTitle` to customize the title.
+
+* [TextColor](): Sets the color of the title text.
+* [FontSize](): Sets the size of the title text.
+* [FontFamily](): Sets the font family of the title text.
+* [FontAttributes](): Sets the font attributes, such as bold or italic.
+* [Margin](): Sets the space around the title.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<chart:SfSurfaceChart>
+    <chart:SfSurfaceChart.YAxis>
+        <chart:SurfaceAxis>
+            <chart:SurfaceAxis.Title>
+                <chart:SurfaceAxisTitle Text="Elevation (m)"
+                                        TextColor="Red"
+                                        FontSize="16"
+                                        FontAttributes="Bold"
+                                        Margin="5" />
+            </chart:SurfaceAxis.Title>
+        </chart:SurfaceAxis>
+    </chart:SfSurfaceChart.YAxis>
+</chart:SfSurfaceChart>
+
+{% endhighlight %}
+
+{% highlight c# %}
+
+SfSurfaceChart surfaceChart = new SfSurfaceChart();
+surfaceChart.YAxis = new SurfaceAxis
+{
+    Title = new SurfaceAxisTitle
+    {
+        Text = "Elevation (m)",
+        TextColor = Colors.Red,
+        FontSize = 16,
+        FontAttributes = FontAttributes.Bold,
+        Margin = new Thickness(5)
+    }
+};
+
+this.Content = surfaceChart;
+
+{% endhighlight %}
+
+{% endtabs %}
+
+![Axis title customization in .NET MAUI Surface Chart.]()
