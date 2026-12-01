@@ -185,11 +185,11 @@ this.Content = chart;
 
 The skipped ranges split the axis into segments. The [BreakPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html#Syncfusion_Maui_Charts_NumericalAxis_BreakPosition) property of the axis decides how much of the axis length each segment gets. The [ScaleBreakPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ScaleBreakPosition.html) enum provides the following values:
 
-| Value | Space for each segment depends on | Use when |
-|---|---|---|
-| `DataCount` (default) | The number of data points in the segment | Data points are spread unevenly across the segments |
-| `Scale` | The size of the value range of the segment | You want the axis to stay proportional to the values |
-| `Percent` | The `BreakPercent` value of the break | You want to set the space yourself |
+| Value | Space for each segment depends on |
+|---|---|
+| `DataCount` (default) | The number of data points in the segment |
+| `Scale` | The size of the value range of the segment |
+| `Percent` | The `BreakPercent` value of the break |
 
 ### Data count
 
