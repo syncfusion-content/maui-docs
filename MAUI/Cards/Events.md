@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Events in .NET MAUI Cards | Syncfusion®
-description: Learn about available events in Syncfusion® .NET MAUI Cards (SfCards) control. Explore event handling and interactive features.
+description: Learn about available events in Syncfusion® .NET MAUI Cards control. Explore event handling and interactive features.
 platform: MAUI
 control: Cards
 documentation: ug
@@ -145,7 +145,7 @@ private void SfCardView_Dismissing(object sender, CardDismissingEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-N> This event will not work when adding the `SfCardView` as a child of `SfCardLayout`.
+N> This event will not work when adding the Card View as a child of Card Layout.
 
 ## Dismissed event
 
@@ -179,4 +179,4 @@ private void SfCardView_Dismissed(object sender, CardDismissedEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-N> This event will not work when adding the `SfCardView` as a child of `SfCardLayout`.
+N> This event will not work when adding the Card View as a child of Card Layout.

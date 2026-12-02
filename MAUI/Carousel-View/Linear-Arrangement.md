@@ -1,7 +1,7 @@
 ---
 layout : post
 title: Linear Arrangement in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about linear arrangement support in Syncfusion® .NET MAUI Carousel (SfCarousel) control and more.
+description: Learn here all about linear arrangement support in Syncfusion® .NET MAUI Carousel control and more.
 platform : maui
 control : Carousel
 documentation : ug
@@ -11,7 +11,7 @@ documentation : ug
 
 ## Prerequisites
 
-Before using the [SfCarousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Carousel`
 
@@ -21,7 +21,7 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 
 Set [ViewMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_ViewMode) to [Linear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Carousel.ViewMode.html#Syncfusion_Maui_Core_Carousel_ViewMode_Linear) to display the carousel items in a stacked linear layout. When not set, the default value is [Default](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Carousel.ViewMode.html#Syncfusion_Maui_Core_Carousel_ViewMode_Default), which places a single item in the center of the view.
 
-The following example shows how to configure `SfCarousel` in `Linear` view mode with a custom item template.
+The following example shows how to configure Carousel in `Linear` view mode with a custom item template.
 
 {% tabs %}
 {% highlight xaml %}

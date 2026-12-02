@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Localization in .NET MAUI Chat control | Syncfusion®
-description: Learn how to localize the Syncfusion® .NET MAUI Chat (SfChat) control, its elements and more by adding resource files for different cultures.
+description: Learn how to localize the Syncfusion® .NET MAUI Chat control, its elements and more by adding resource files for different cultures.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Localization in .NET MAUI Chat
 
-`Localization` is the process of translating the application resources into different languages for specific cultures. The [SfChat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html) can be localized by adding a `resource` file.
+`Localization` is the process of translating the application resources into different languages for specific cultures. The [Chat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html) can be localized by adding a `resource` file.
 
 ## Setting the application's CurrentUICulture
 
@@ -67,6 +67,6 @@ To localize the `Chat` based on the `CurrentUICulture` using the `resource` file
 
 ## Samples
 
-The following sample demonstrates how to localize SfChat strings into the French (fr-FR) culture by adding a resource file and setting `CurrentUICulture` at application startup:
+The following sample demonstrates how to localize Chat strings into the French (fr-FR) culture by adding a resource file and setting `CurrentUICulture` at application startup:
 
-* [Localization for .NET MAUI Chat (SfChat) - GitHub sample](https://github.com/SyncfusionExamples/localization-for-.net-maui-chat)
+* [Localization for .NET MAUI Chat - GitHub sample](https://github.com/SyncfusionExamples/localization-for-.net-maui-chat)

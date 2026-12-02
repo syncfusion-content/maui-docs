@@ -11,7 +11,7 @@ documentation: ug
 
 To make the migration from the [Xamarin Cards](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.html) to [.NET MAUI Cards](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.html) easier, most of the APIs from the Xamarin Cards were kept in the .NET MAUI Cards. However, to maintain the consistency of API naming in the .NET MAUI Cards, some of the APIs have been renamed. Please find the difference in the following topics.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -24,12 +24,12 @@ To make the migration from the [Xamarin Cards](https://help.syncfusion.com/cr/xa
 
 ## Initialize control
 
-To initialize the control, import the calendar namespace and initialize `SfCalendar` as shown in the following code sample.
+To initialize the control, import the calendar namespace and initialize Calendar as shown in the following code sample.
 
 <table>
 <tr>
-<th>Xamarin SfCards</th>
-<th>.NET MAUI SfCards</th></tr>
+<th>Xamarin Cards</th>
+<th>.NET MAUI Cards</th></tr>
 <tr>
 <td>
 {% tabs %}
@@ -96,9 +96,9 @@ this.Content = cardView;
 </table>
 
 
-## Properties 
+## Properties
 
-### SfCards
+### Cards
 
 The following code example, explains how to initialize the properties of the `Xamarin Cards` and `.NET MAUI Cards` class.
 
@@ -111,12 +111,12 @@ The following code example, explains how to initialize the properties of the `Xa
 <tr>
 <td>Nil</td>
 <td>{{'[BorderWidth]()'| markdownify }}</td>
-<td>Gets or sets the stroke size in SfCardView</td>
+<td>Gets or sets the stroke size in Card View</td>
 </tr>
 <tr>
 <td>Nil</td>
 <td>{{'[BorderColor]()'| markdownify }}</td>
-<td>Gets or sets the stroke in SfCardView.</td>
+<td>Gets or sets the stroke in Card View.</td>
 </tr>
 <tr>
 <td>{{'[IsDismissed](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_IsDismissed)'| markdownify }}</td>
@@ -126,57 +126,57 @@ The following code example, explains how to initialize the properties of the `Xa
 <tr>
 <td>{{'[CornerRadius](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_CornerRadius)'| markdownify }}</td>
 <td>{{'[CornerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_CornerRadius)'| markdownify }}</td>
-<td>Gets or sets the corner radius value in SfCardView.</td>
+<td>Gets or sets the corner radius value in Card View.</td>
 </tr>
 <tr>
 <td>{{'[IndicatorColor](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_IndicatorColor)'| markdownify }}</td>
 <td>{{'[IndicatorColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_IndicatorColor)'| markdownify }}</td>
-<td>Gets or sets the indicator color in SfCardView.</td>
+<td>Gets or sets the indicator color in Card View.</td>
 </tr>
 <tr>
 <td>{{'[IndicatorThickenss](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_IndicatorThickness)'| markdownify }}</td>
 <td>{{'[IndicatorThickenss](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_IndicatorThickness)'| markdownify }}</td>
-<td>Gets or sets the indicator thickness in SfCardView.</td>
+<td>Gets or sets the indicator thickness in Card View.</td>
 </tr>
 <tr>
 <td>{{'[IndicatorPosition](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_IndicatorPosition)'| markdownify }}</td>
 <td>{{'[IndicatorPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_IndicatorPosition)'| markdownify }}</td>
-<td>Gets or sets the indicator position in SfCardView.</td>
+<td>Gets or sets the indicator position in Card View.</td>
 </tr>
 <tr>
 <td>{{'[SwipeToDismiss](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_SwipeToDismiss)'| markdownify }}</td>
 <td>{{'[SwipeToDismiss](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_SwipeToDismiss)'| markdownify }}</td>
-<td>Gets or sets the swipe to dismiss value in SfCardView.</td>
+<td>Gets or sets the swipe to dismiss value in Card View.</td>
 </tr>
 <tr>
 <td>{{'[FadeOutOnSwiping](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_FadeOutOnSwiping)'| markdownify }}</td>
 <td>{{'[FadeOutOnSwiping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_FadeOutOnSwiping)'| markdownify }}</td>
-<td>Gets or sets the Fade out value in SfCardView.</td>
+<td>Gets or sets the Fade out value in Card View.</td>
 </tr>
 <tr>
 <td>{{'[SwipeDirection](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardLayout.html#Syncfusion_XForms_Cards_SfCardLayout_SwipeDirection)'| markdownify }}</td>
 <td>{{'[SwipeDirection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html#Syncfusion_Maui_Cards_SfCardLayout_SwipeDirection)'| markdownify }}</td>
-<td>Gets or sets the swipe direction value in SfCardLayout.</td>
+<td>Gets or sets the swipe direction value in Card Layout.</td>
 </tr>
 <tr>
 <td>{{'[ShowSwipedCard](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardLayout.html#Syncfusion_XForms_Cards_SfCardLayout_ShowSwipedCard)'| markdownify }}</td>
 <td>{{'[ShowSwipedCard](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html#Syncfusion_Maui_Cards_SfCardLayout_ShowSwipedCard)'| markdownify }}</td>
-<td>Gets or sets the swiped card value in SfCardLayout.</td>
+<td>Gets or sets the swiped card value in Card Layout.</td>
 </tr>
 <tr>
 <td>{{'[VisibleCardIndex](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardLayout.html#Syncfusion_XForms_Cards_SfCardLayout_VisibleCardIndex)'| markdownify }}</td>
 <td>{{'[VisibleIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html#Syncfusion_Maui_Cards_SfCardLayout_VisibleIndex)'| markdownify }}</td>
-<td>Gets or sets the visible index value in SfCardLayout.</td>
+<td>Gets or sets the visible index value in Card Layout.</td>
 </tr>
 <tr>
 <td>Nil</td>
 <td>{{'[VerticalCardSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html#Syncfusion_Maui_Cards_SfCardLayout_VerticalCardSpacing)'| markdownify }}</td>
-<td>Gets or sets the vertical space value in SfCardLayout.</td>
+<td>Gets or sets the vertical space value in Card Layout.</td>
 </tr>
 <tr>
 <td>Nil</td>
 <td>{{'[HorizontalCardSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html#Syncfusion_Maui_Cards_SfCardLayout_HorizontalCardSpacing)'| markdownify }}</td>
-<td>Gets or sets the horizontal space value in SfCardLayout.</td>
+<td>Gets or sets the horizontal space value in Card Layout.</td>
 </tr>
 </table>
 
@@ -191,27 +191,27 @@ The following code example, explains how to initialize the properties of the `Xa
 <tr>
 <td>{{'[CardTapped](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardLayout.html#Syncfusion_XForms_Cards_SfCardLayout_CardTapped)'| markdownify }}</td>
 <td>{{'[Tapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html#Syncfusion_Maui_Cards_SfCardLayout_Tapped)'| markdownify }}</td>
-<td>Occurs whenever the card tapped on SfCardLayout. </td>
+<td>Occurs whenever the card tapped on Card Layout. </td>
 </tr>
 <tr>
 <td>{{'[VisibleCardIndexChanged](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardLayout.html#Syncfusion_XForms_Cards_SfCardLayout_VisibleCardIndexChanged)'| markdownify }}</td>
 <td>{{'[VisibleIndexChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html#Syncfusion_Maui_Cards_SfCardLayout_VisibleIndexChanged)'| markdownify }}</td>
-<td>Occurs whenever the card visible index changed on SfCardLayout. </td>
+<td>Occurs whenever the card visible index changed on Card Layout. </td>
 </tr>
 <tr>
 <td>{{'[VisibleCardIndexChanging](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardLayout.html#Syncfusion_XForms_Cards_SfCardLayout_VisibleCardIndexChanging)'| markdownify }}</td>
 <td>{{'[VisibleIndexChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html#Syncfusion_Maui_Cards_SfCardLayout_VisibleIndexChanging)'| markdownify }}</td>
-<td>Occurs whenever the card visible index changing on SfCardLayout. </td>
+<td>Occurs whenever the card visible index changing on Card Layout. </td>
 </tr>
 <tr>
 <td>{{'[Dismissed](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_Dismissed)'| markdownify }}</td>
 <td>{{'[Dismissed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_Dismissed)'| markdownify }}</td>
-<td>Occurs whenever the card dismissed on SfCardView. </td>
+<td>Occurs whenever the card dismissed on Card View. </td>
 </tr>
 <tr>
 <td>{{'[Dismissing](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Cards.SfCardView.html#Syncfusion_XForms_Cards_SfCardView_Dismissing)'| markdownify }}</td>
 <td>{{'[Dismissing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_Dismissing)'| markdownify }}</td>
-<td>Occurs whenever the card dismissing on SfCardView. </td>
+<td>Occurs whenever the card dismissing on Card View. </td>
 </tr>
 </table>
 
@@ -235,6 +235,6 @@ The following code example, explains how to initialize the properties of the `Xa
 </tr>
 </table>
 
-## Upcoming Features
+## Upcoming features
 
 * Shadow effect support.

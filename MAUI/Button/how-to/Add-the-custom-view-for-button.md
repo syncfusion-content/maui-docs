@@ -78,9 +78,9 @@ Content = new VerticalStackLayout
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with custom view](images/button-content.png)
+![Button with custom view](images/button-content.png)
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/button/getting-started)
 - [Customization](https://help.syncfusion.com/maui/button/customization)

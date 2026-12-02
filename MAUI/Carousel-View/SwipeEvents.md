@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Swipe Events in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about swipe event support in Syncfusion® .NET MAUI Carousel (SfCarousel) control and more.
+description: Learn here all about swipe event support in Syncfusion® .NET MAUI Carousel control and more.
 platform: maui
 control: Carousel
 documentation: ug
@@ -20,13 +20,13 @@ The [.NET MAUI Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Car
 
 ## Prerequisites
 
-Before using the [SfCarousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Carousel`
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/carousel-view/getting-started) documentation.
 
-## SwipeStarted Event
+## SwipeStarted event
 
 The [SwipeStarted](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_SwipeStarted) event occurs when the swipe gesture starts on a Carousel item.
 
@@ -36,11 +36,11 @@ The [SwipeStartedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.
 | --- | --- | --- |
 | [IsSwipedLeft](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Carousel.SwipeStartedEventArgs.html#Syncfusion_Maui_Core_Carousel_SwipeStartedEventArgs_IsSwipedLeft) | `bool` | Indicates whether the swipe direction is from left to right. |
 
-## SwipeEnded Event
+## SwipeEnded event
 
 The [SwipeEnded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_SwipeEnded) event occurs after the swiping is completed on a Carousel item.
 
-## Wiring Up the Swipe Events
+## Wiring up the swipe events
 
 The following example shows how to wire the `SwipeStarted` and `SwipeEnded` events to the Carousel.
 
@@ -150,7 +150,7 @@ private void carousel_SwipeEnded(object sender, EventArgs e)
 
 ![Carousel Swiping events](images/CarouselSwiping_GIF.gif)
 
-## See Also
+## See also
 
 - [Populating Data in .NET MAUI Carousel](https://help.syncfusion.com/maui/carousel-view/populating-data)
 - [Transformation in .NET MAUI Carousel](https://help.syncfusion.com/maui/carousel-view/transformation)

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Liquid Glass Effect for .NET MAUI Chat Control | Syncfusion®
-description: Learn here all about how to apply and customize the Liquid Glass Effect in the Syncfusion® .NET MAUI Chat (SfChat) control, its elements and more.
+description: Learn here all about how to apply and customize the Liquid Glass Effect in the Syncfusion® .NET MAUI Chat control, its elements and more.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Liquid Glass Effect in .NET MAUI Chat
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Chat (SfChat) control.
+The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Chat control.
 
 ## Apply liquid glass effect
 
@@ -17,19 +17,19 @@ Follow these steps to enable and configure the Liquid Glass Effect in the Chat c
 
 ### Step 1: Wrap the control inside glass effect view
 
-To apply the Liquid Glass Effect to the Syncfusion® .NET MAUI Chat control, wrap it inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
+To apply the Liquid Glass Effect to the Syncfusion® .NET MAUI Chat control, wrap it inside the [glass effect view](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
 
 For more details, refer to the [Liquid Glass Getting Started documentation](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
 ### Step 2: Enable the liquid glass effect on Chat
 
-Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_EnableLiquidGlassEffect) property to `true` in the `SfChat` control to apply the Liquid Glass Effect. When enabled, the effect is also applied to the chat's internal message items (such as the message bubbles, input editor, and toolbar), providing responsive interaction for a smooth and engaging user experience.
+Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_EnableLiquidGlassEffect) property to `true` in the Chat control to apply the Liquid Glass Effect. When enabled, the effect is also applied to the chat's internal message items (such as the message bubbles, input editor, and toolbar), providing responsive interaction for a smooth and engaging user experience.
 
 ### Step 3: Customize the background
 
 To maintain the desired translucent appearance, set the `Background` property to `Transparent`. The background will then be treated as a tinted color, ensuring a consistent glass effect across the controls.
 
-The following code snippet demonstrates how to apply the Liquid Glass Effect to the `SfChat` control:
+The following code snippet demonstrates how to apply the Liquid Glass Effect to the Chat control:
 
 {% tabs %}
 {% highlight xaml hl_lines="9 10" %}

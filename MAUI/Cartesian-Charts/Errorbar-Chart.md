@@ -11,13 +11,13 @@ appliesto: UI Component Suite, Chart SDK
 
 # Error Bar in .NET MAUI Cartesian Chart
 
-## Error Bar Chart
+## Error bar chart
 
 [ErrorBarSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html) indicates the errors or uncertainty in reported values. This will find the possible variations in measurements, and in the chart control, these values are displayed as data points. The [HorizontalErrorValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_HorizontalErrorValue) and the [VerticalErrorValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_VerticalErrorValue) are used to set the error value (variation) in the series.
 
 N> The Error Bar is not an individual chart; it associates with a main chart. Here, we use `Scatter Series Chart` as the main chart with the Error Bar Series chart support.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
 
 The following code examples illustrate how to create an error bar series:
 
@@ -89,7 +89,7 @@ this.Content = chart;
 
 ![Error Bar Series in .NET MAUI Cartesian Chart](Chart-types-images/maui_errorbar_BasicRendering.png)
 
-## Mode 
+## Mode
 The error bar mode specifies whether the error bar should be drawn horizontally, vertically, or both. The [Mode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_Mode) property is used to switch the error bar mode. By default, the Mode value is [Both](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarMode.html#Syncfusion_Maui_Charts_ErrorBarMode_Both), which will display both horizontal and vertical error values.
 
 ### Both
@@ -207,7 +207,7 @@ chart.Series.Add(errorBar);
 ![Vertical Mode Support in Error Bar Series](Chart-types-images/maui_errorbar_ModeVertical.png)
 
 
-## Direction 
+## Direction
 
 The [HorizontalDirection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_HorizontalDirection) and [VerticalDirection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_VerticalDirection) specify whether to show positive, negative, or both directions of error values.
 
@@ -329,7 +329,7 @@ chart.Series.Add(errorBar);
 
 ![Percentage Type in Error Bar Series](Chart-types-images/maui_errorbar_TypePercentage.png)
 
-### Standard Error
+### Standard error
 
 {% tabs %}
 
@@ -365,7 +365,7 @@ chart.Series.Add(errorBar);
 
 ![Standard Error Type in Error Bar Series](Chart-types-images/maui_errorbar_TypeStandardError.png)
 
-### Standard Deviation
+### Standard deviation
 
 {% tabs %}
 
@@ -445,7 +445,7 @@ chart.Series.Add(errorBar);
 
 ## Customization
 
-### Line Style
+### Line style
 
 You can define the LineStyle for the error bar lines using the [HorizontalLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_HorizontalLineStyle) and the [VerticalLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_VerticalLineStyle) properties as in the following code examples.
 
@@ -499,7 +499,7 @@ errorBar.VerticalLineStyle = new ErrorBarLineStyle()
 
 ![Horizontal Line Style in Error Bar Series](Chart-types-images/maui_errorbar_LineStyle.png)
 
-### Cap Line Style
+### Cap line style
 
 You can define the CapLineStyle for the error bar lines using the [HorizontalCapLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_HorizontalCapLineStyle) and the [VerticalCapLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ErrorBarSeries.html#Syncfusion_Maui_Charts_ErrorBarSeries_VerticalCapLineStyle) properties as in the following code examples.
 

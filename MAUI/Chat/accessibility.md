@@ -9,7 +9,7 @@ documentation: ug
 
 # Accessibility in .NET MAUI Chat
 
-[SfChat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html) provides built-in accessibility support, exposing its UI elements to assistive technologies such as screen readers. The following tables list each element along with the value announced by the screen reader.
+[Chat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html) provides built-in accessibility support, exposing its UI elements to assistive technologies such as screen readers. The following tables list each element along with the value announced by the screen reader.
 
 ## Avatar
 
@@ -24,7 +24,7 @@ documentation: ug
 </tr>
 </table>
 
-## LoadMore Button
+## Load more button
 
 <table>
 <tr>
@@ -37,7 +37,7 @@ documentation: ug
 </tr>
 </table>
 
-## Attachment Button
+## Attachment button
 
 <table>
 <tr>
@@ -50,7 +50,7 @@ documentation: ug
 </tr>
 </table>
 
-## Send Icon
+## Send icon
 
 <table>
 <tr>
@@ -65,7 +65,7 @@ documentation: ug
 
 ![Syncfusion .NET MAUI Chat Accessibility for load more button](images/accessibility/maui-chat-accessibility-loadmore.png)
 
-## Calendar Message
+## Calendar message
 
 <table>
 <tr>
@@ -80,7 +80,7 @@ documentation: ug
 
 ![Syncfusion .NET MAUI Chat Accessibility for calendar message](images/accessibility/maui-chat-accessibility-calendar.png)
 
-## Card Message
+## Card message
 
 <table>
 <tr>
@@ -95,7 +95,7 @@ documentation: ug
 
 ![Syncfusion .NET MAUI Chat Accessibility for card message](images/accessibility/maui-chat-accessibility-cards.png)
 
-## Suggestion Message
+## Suggestion message
 
 <table>
 <tr>

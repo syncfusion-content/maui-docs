@@ -19,9 +19,9 @@ Cartesian chart supports the following types of chart axis:
 * [DateTimeCategoryAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeCategoryAxis.html)
 * [LogarithmicAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.LogarithmicAxis.html)
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
 
-## Numerical Axis
+## Numerical axis
 
 [NumericalAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html) is used to plot numerical values on the chart. [NumericalAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html) can be defined for both [XAxes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html#Syncfusion_Maui_Charts_SfCartesianChart_XAxes) and [YAxes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html#Syncfusion_Maui_Charts_SfCartesianChart_YAxes).
 
@@ -150,7 +150,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Category Axis
+## Category axis
 
 The [CategoryAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.CategoryAxis.html) is an index-based axis that plots values based on the index of the data point collection. Data points are equally spaced.
 
@@ -334,7 +334,7 @@ this.Content = chart;
 
 ![CategoryAxis ArrangeByIndex support in .NET MAUI Cartesian Chart](Axis_images/ArrangeByIndex.png)
 
-## DateTime Axis
+## DateTime axis
 
 [DateTimeAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeAxis.html) is used to plot `DateTime` values. The [DateTimeAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeAxis.html) is widely used in financial charts such as stock market charts, where data is plotted daily.
 
@@ -454,7 +454,7 @@ this.Content = chart;
 
 ![DateTimeAxis range customization support in .NET MAUI Cartesian Chart](Axis_images/maui_chart_datetime_axis_range.jpg)
 
-## DateTimeCategory Axis
+## DateTimeCategory axis
 
 The [DateTimeCategoryAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeCategoryAxis.html) is a specialized type of axis primarily used with financial series. Similar to the [CategoryAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.CategoryAxis.html), all data points are plotted with equal spacing, eliminating visual gaps for missing dates. The intervals and ranges for this axis are calculated similarly to the [DateTimeAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeAxis.html), even if the difference between two points exceeds a year.
 
@@ -531,7 +531,7 @@ this.Content = chart;
 
 ![DateTimeCategoryAxis interval support in .NET MAUI Cartesian Chart](Axis_images/maui_dateTimeCategory_interval.png)
 
-## Logarithmic Axis
+## Logarithmic axis
 
 The [LogarithmicAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.LogarithmicAxis.html) uses a logarithmic scale, and it is useful for visualizing data when the data range spans several orders of magnitude. It can be used either on the X-axis or the Y-axis.
 

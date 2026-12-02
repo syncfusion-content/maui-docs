@@ -15,7 +15,7 @@ Raw datasets often contain missing values, outliers, or noise that can distort v
 
 This guide shows how to use Azure OpenAI to clean and preprocessing e-commerce website traffic data, then visualize the results using [Syncfusion .NET MAUI Cartesian Chart](https://help.syncfusion.com/maui/cartesian-charts/getting-started).
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
 
 ## Integrating Azure OpenAI for cleaning and preprocessing the data
 
@@ -108,7 +108,7 @@ public class ViewModel : INotifyPropertyChanged
 
 {% endtabs %}
 
-### 2. Display Data Using Syncfusion Cartesian Chart
+### 2. Display data using Syncfusion Cartesian Chart
 
 Bind your ViewModel to the chart and display raw data and cleaned data. 
 
@@ -152,7 +152,7 @@ To visualize website traffic data, use two line series to show data for before a
 
 {% endtabs %}
 
-### 3. Trigger the AI Service for Data Cleaning
+### 3. Trigger the AI service for data cleaning
 
 After your application loads, call the Azure OpenAI service to clean the raw data and update your chart with the results.
 
