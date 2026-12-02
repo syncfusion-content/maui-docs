@@ -1,21 +1,21 @@
 ---
 layout: post
-title: Appearance customization in .NET MAUI Accordion | Syncfusion®
+title: Appearance Customization in .NET MAUI Accordion | Syncfusion®
 description: Learn here all about customizing the appearance of Syncfusion® MAUI Accordion control and more details.
 platform: MAUI
 control: SfAccordion
 documentation: ug   
 ---
 
-# Appearance customization in .NET MAUI Accordion
+# Appearance Customization in .NET MAUI Accordion
 
-The .NET MAUI SfAccordion comes with built-in support for customizing the appearance of the header.
+The .NET MAUI Accordion comes with built-in support for customizing the appearance of the header.
 
 The appearance customization samples use the custom `AccordionFontIcons` font for the header icon glyph. If you have not already registered this font in your application, see the [Getting Started](https://help.syncfusion.com/maui/accordion/getting-started) topic for the steps to add the font file and register it in `MauiProgram.cs`.
 
 ## Header icon position
  
-The [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) allows you to customize the position of the header icon in each accordion item using the [HeaderIconPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_HeaderIconPosition) property. This property accepts any value from the [ExpanderIconPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.ExpanderIconPosition.html) enumeration, whose members are listed below.
+The [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) allows you to customize the position of the header icon in each accordion item using the [HeaderIconPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_HeaderIconPosition) property. This property accepts any value from the [ExpanderIconPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.ExpanderIconPosition.html) enumeration, whose members are listed below.
 
 | Members | Description |
 |---|---|
@@ -231,7 +231,7 @@ public partial class MainPage : ContentPage
 
 ## Header background color customization
 
-The [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) allows you to customize the background color of the accordion header by using the [HeaderBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.AccordionItem.html#Syncfusion_Maui_Accordion_AccordionItem_HeaderBackground) property of the [AccordionItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.AccordionItem.html).
+The [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) allows you to customize the background color of the accordion header by using the [HeaderBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.AccordionItem.html#Syncfusion_Maui_Accordion_AccordionItem_HeaderBackground) property of the [AccordionItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.AccordionItem.html).
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -434,7 +434,7 @@ public partial class MainPage : ContentPage
 
 ## Icon color customization
 
-The [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) allows you to customize the color of the expander icon by using the [HeaderIconColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.AccordionItem.html#Syncfusion_Maui_Accordion_AccordionItem_HeaderIconColor) property.
+The [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) allows you to customize the color of the expander icon by using the [HeaderIconColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.AccordionItem.html#Syncfusion_Maui_Accordion_AccordionItem_HeaderIconColor) property.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -638,7 +638,7 @@ public partial class MainPage : ContentPage
 
 ## Visual state manager
 
-The appearance of the [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) can be customized using the following `VisualStates`:
+The appearance of the [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) can be customized using the following `VisualStates`:
 
 | VisualState | Description |
 |---|---|
