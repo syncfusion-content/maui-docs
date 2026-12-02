@@ -1,25 +1,25 @@
 ---
 layout: post
-title: Migrate SfBarcode to .NET MAUI SfBarcodeGenerator | Syncfusion®
-description: Migrate from Xamarin.Forms SfBarcode to .NET MAUI SfBarcodeGenerator with updated APIs, improved performance, and modern barcode generation features.
+title: Migrate Barcode to .NET MAUI Barcode Generator | Syncfusion®
+description: Migrate from Xamarin.Forms Barcode to .NET MAUI Barcode Generator with updated APIs, improved performance, and modern barcode generation features.
 platform: MAUI
 control: SfBarcodeGenerator
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---  
 
-# Migrate from Xamarin.Forms SfBarcode to .NET MAUI SfBarcodeGenerator
+# Migrate from Xamarin.Forms Barcode to .NET MAUI Barcode Generator
 
-To make the migration from the [Xamarin SfBarcode](https://www.syncfusion.com/xamarin-ui-controls/xamarin-barcode) to [.NET MAUI SfBarcodeGenerator](https://www.syncfusion.com/maui-controls/maui-barcodes) easier, most of the APIs from the Xamarin SfBarcode were kept in the .NET MAUI SfBarcodeGenerator. However, to maintain the consistency of API naming in the .NET MAUI SfBarcodeGenerator, some of the APIs have been renamed. Please find the difference in the following topics.
+To make the migration from the [Xamarin Barcode](https://www.syncfusion.com/xamarin-ui-controls/xamarin-barcode) to [.NET MAUI Barcode Generator](https://www.syncfusion.com/maui-controls/maui-barcodes) easier, most of the APIs from the Xamarin Barcode were kept in the .NET MAUI Barcode Generator. However, to maintain the consistency of API naming in the .NET MAUI Barcode Generator, some of the APIs have been renamed. Please find the difference in the following topics.
 
 ## Initialize control
 
-To initialize the control, import the Barcode namespace and initialize SfBarcodeGenerator as shown in the following code sample.
+To initialize the control, import the Barcode namespace and initialize Barcode Generator as shown in the following code sample.
 
 <table>
 <tr>
-<th>Xamarin SfBarcode</th>
-<th>.NET MAUI SfBarcodeGenerator</th></tr>
+<th>Xamarin Barcode</th>
+<th>.NET MAUI Barcode Generator</th></tr>
 <tr>
 <td>
 {% tabs %}
@@ -68,12 +68,12 @@ SfBarcodeGenerator barcode = new SfBarcodeGenerator();
 </td></tr>
 </table>
 
-## Initialize Symbology
+## Initialize symbology
 
 <table>
 <tr>
-<th>Xamarin SfBarcode</th>
-<th>.NET MAUI SfBarcodeGenerator</th>
+<th>Xamarin Barcode</th>
+<th>.NET MAUI Barcode Generator</th>
 <th>Description</th></tr>
 <tr>
 <td>{{'[CodaBarSettings](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfBarcode.XForms.CodaBarSettings.html)'| markdownify }}</td>
@@ -113,12 +113,12 @@ SfBarcodeGenerator barcode = new SfBarcodeGenerator();
 <td>It is used to configure the DataMatrix barcode.</td></tr>
 </table>
 
-The following code example explains how to initialize symbology and customize symbology settings in Xamarin SfBarcode and .NET MAUI SfBarcodeGenerator.
+The following code example explains how to initialize symbology and customize symbology settings in Xamarin Barcode and .NET MAUI Barcode Generator.
 
 <table>
 <tr>
-<th>Xamarin SfBarcode</th>
-<th>.NET MAUI SfBarcodeGenerator</th></tr>
+<th>Xamarin Barcode</th>
+<th>.NET MAUI Barcode Generator</th></tr>
 <tr>
 <td>
 {% tabs %}
@@ -199,13 +199,13 @@ this.Content = barcode;
 
 <table>
 <tr>
-<th>Xamarin SfBarcode</th>
-<th>.NET MAUI SfBarcodeGenerator</th>
+<th>Xamarin Barcode</th>
+<th>.NET MAUI Barcode Generator</th>
 <th>Description</th></tr>
 <tr>
 <td>{{'[Text](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfBarcode.XForms.SfBarcode.html#Syncfusion_SfBarcode_XForms_SfBarcode_Text)'| markdownify }}</td>
 <td>{{'[Value](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SfBarcodeGenerator.html#Syncfusion_Maui_Barcode_SfBarcodeGenerator_Value)'| markdownify }}</td>
-<td>Gets or sets the value of the SfBarcodeGenerator to be rendered, which is displayed below the Barcode element when the ShowText property is enabled.</td></tr>
+<td>Gets or sets the value of the Barcode Generator to be rendered, which is displayed below the Barcode element when the ShowText property is enabled.</td></tr>
 <tr>
 <td>{{'[TextGapHeight](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfBarcode.XForms.SfBarcode.html#Syncfusion_SfBarcode_XForms_SfBarcode_TextGapHeight)'| markdownify }}</td>
 <td>{{'[TextSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SfBarcodeGenerator.html#Syncfusion_Maui_Barcode_SfBarcodeGenerator_TextSpacing)'| markdownify }}</td>
@@ -226,14 +226,14 @@ this.Content = barcode;
 
 ## Barcode customization
 
-The following code example explains how to customize barcode and text in Xamarin SfBarcode and .NET MAUI SfBarcodeGenerator.
+The following code example explains how to customize barcode and text in Xamarin Barcode and .NET MAUI Barcode Generator.
 
-In .NET MAUI SfBarcodeGenerator, text customization is achieved by using the [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SfBarcodeGenerator.html#Syncfusion_Maui_Barcode_SfBarcodeGenerator_TextStyle) property of the barcode generator as follows.
+In .NET MAUI Barcode Generator, text customization is achieved by using the [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SfBarcodeGenerator.html#Syncfusion_Maui_Barcode_SfBarcodeGenerator_TextStyle) property of the barcode generator as follows.
 
 <table>
 <tr>
-<th>Xamarin SfBarcode</th>
-<th>.NET MAUI SfBarcodeGenerator</th></tr>
+<th>Xamarin Barcode</th>
+<th>.NET MAUI Barcode Generator</th></tr>
 <tr>
 <td>
 {% tabs %} 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties in .NET MAUI Avatar View | Syncfusion®
-description: Learn about properties, events, and methods available in Syncfusion® .NET MAUI Avatar View (SfAvatarView) API reference documentation.
+description: Learn about properties, events, and methods available in Syncfusion® .NET MAUI Avatar View API reference documentation.
 platform: maui
 control: SfAvatarView
 documentation: ug

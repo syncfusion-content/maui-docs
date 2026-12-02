@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Position Customization in .NET MAUI Badge View | Syncfusion®
-description: Learn how to customize badge position in Syncfusion® .NET MAUI Badge View (SfBadgeView) with multiple placement options.
+description: Learn how to customize badge position in Syncfusion® .NET MAUI Badge View with multiple placement options.
 platform: maui
 control: SfBadgeView
 documentation: ug
@@ -52,7 +52,7 @@ Content = sfBadgeView;
 
 ![Badge position](badge-position_images/net_maui_badge_view_position.png)
 
-## Setting a Badge Offset
+## Setting a badge offset
 
 The x,y position of the Badge View can be adjusted using the [Offset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.BadgeSettings.html#Syncfusion_Maui_Core_BadgeSettings_Offset) property to achieve precise placement.
 

@@ -10,7 +10,7 @@ documentation: UG
 
 # About Syncfusion® .NET MAUI Badge View Control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Badge View](https://www.syncfusion.com/maui-controls/maui-badge-view) (SfBadgeView) is used to notify users of new or unread messages, notifications, or the status of various events within your application.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Badge View](https://www.syncfusion.com/maui-controls/maui-badge-view) is used to notify users of new or unread messages, notifications, or the status of various events within your application.
 
 ![.NET MAUI Badge View](overview_images/net_maui_badge_view_overview.png)
 
@@ -78,7 +78,7 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for presenting notification items in a structured format.  
 - [Chat](https://help.syncfusion.com/maui/chat/overview) for building messaging interfaces with unread message Badge Views.  
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/badge-view/getting-started) shows how to begin using the Badge View step by step.  
 - [Badge Customization](https://help.syncfusion.com/maui/badge-view/badge-customization) shows how to modify Badge View appearance and styles.  

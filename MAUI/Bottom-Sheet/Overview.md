@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About Syncfusion® .NET MAUI Bottom Sheet Control | Syncfusion®
-description: Learn about the introduction of the Syncfusion® .NET MAUI Bottom Sheet (SfBottomSheet) control and its features.
+description: Learn about the introduction of the Syncfusion® .NET MAUI Bottom Sheet control and its features.
 platform: maui
 control: SfBottomSheet
 documentation: UG
@@ -9,7 +9,7 @@ documentation: UG
 
 # About Syncfusion® .NET MAUI Bottom Sheet Control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Bottom Sheet](https://www.syncfusion.com/maui-controls/maui-bottomsheet) (SfBottomSheet) control is used to present additional content or actions in a sliding panel from the bottom of the screen. It provides an interactive and space-efficient way to display contextual information without navigating away from the current view, making it suitable for modern mobile and desktop applications.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Bottom Sheet](https://www.syncfusion.com/maui-controls/maui-bottomsheet) control is used to present additional content or actions in a sliding panel from the bottom of the screen. It provides an interactive and space-efficient way to display contextual information without navigating away from the current view, making it suitable for modern mobile and desktop applications.
 
 ![.NET MAUI Bottom Sheet.](images/overview.png)
 
@@ -81,7 +81,7 @@ The following table summarizes the globalization support available in this contr
 - [NavigationDrawer](https://help.syncfusion.com/maui/navigationdrawer/overview) for presenting content in sliding side panels.  
 - [TabView](https://help.syncfusion.com/maui/tabview/overview) for organizing content into tabbed views with easy navigation.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/bottom-sheet/getting-started) shows a step‑by‑step guide to begin using the Bottom Sheet control.  
 - [Setting Bottom Sheet Content](https://help.syncfusion.com/maui/bottom-sheet/bottomsheet-content) describes how to define and manage the content inside the sheet.

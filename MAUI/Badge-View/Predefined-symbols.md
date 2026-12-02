@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Predefined Symbols in .NET MAUI Badge View | Syncfusion®
-description: Learn how to use predefined symbols and badge icons in Syncfusion® .NET MAUI Badge View (SfBadgeView) for enhanced visual indicators.
+description: Learn how to use predefined symbols and badge icons in Syncfusion® .NET MAUI Badge View for enhanced visual indicators.
 platform: maui
 control: SfBadgeView
 documentation: ug

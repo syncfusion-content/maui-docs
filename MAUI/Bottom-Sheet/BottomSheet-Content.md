@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Set Bottom Sheet Content in .NET MAUI Bottom Sheet | Syncfusion®
-description: Learn about setting main content and Bottom Sheet content in Syncfusion® .NET MAUI Bottom Sheet (SfBottomSheet) control and more.
+description: Learn about setting main content and Bottom Sheet content in Syncfusion® .NET MAUI Bottom Sheet control and more.
 platform: maui
 control: SfBottomSheet
 documentation: UG

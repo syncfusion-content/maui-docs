@@ -1,15 +1,15 @@
 ---
 layout: post
 title: Visual Styles in .NET MAUI Avatar View | Syncfusion®
-description: Learn about visual style types and shape customization options in Syncfusion® .NET MAUI Avatar View (SfAvatarView) control.
+description: Learn about visual style types and shape customization options in Syncfusion® .NET MAUI Avatar View control.
 platform: maui
 control: SfAvatarView
 documentation: ug
 ---
 
-# Visual Styles in .NET MAUI Avatar View 
+# Visual Styles in .NET MAUI Avatar View
 
-The [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) control supports customization using the following built-in visual styles:
+The [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) control supports customization using the following built-in visual styles:
 
 * Custom
 * Circle
@@ -17,13 +17,13 @@ The [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAv
 
 ## Custom
 
-The Custom style allows you to customize the control by adjusting size, colors, images, etc. For detailed customization options, refer to the Customization documentation in [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1).
+The Custom style allows you to customize the control by adjusting size, colors, images, etc. For detailed customization options, refer to the Customization documentation in [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1).
 
 N> The default visual type is `Custom`.
 
 ## Circle
 
-You can directly apply circular styling to the [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) using the following styles:
+You can directly apply circular styling to the [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) using the following styles:
 
 * ExtraLargeCircle
 * LargeCircle
@@ -244,7 +244,7 @@ this.Content = stack;
 
 ## Square
 
-You can directly apply square styling to the [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) using the following styles:
+You can directly apply square styling to the [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) using the following styles:
 
 * ExtraLargeSquare
 * LargeSquare
