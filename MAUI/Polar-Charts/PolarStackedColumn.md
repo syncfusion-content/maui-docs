@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Polar Stacked Column Chart in .NET MAUI Polar Chart | Syncfusion®
-description: Polar Stacked Column Chart in .NET MAUI Polar Chart displays stacked radial columns, enabling comparison of multiple values across categories.
+description: Polar Stacked Column Chart in .NET MAUI Polar Chart displays stacked radial columns in a polar coordinate system, enabling comparison of cumulative values.
 platform: maui
 control: SfPolarChart
 documentation: ug
@@ -16,7 +16,7 @@ To display a stacked column series in a polar chart, instantiate the [PolarStack
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfPolarChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/polar-charts/getting-started)** guide.
 
-The following code example demonstrates how to display a Polar stacked column series in an SfPolarChart.
+The following code example demonstrates how to display a polar stacked column series in an SfPolarChart.
 
 {% tabs %}
 
@@ -29,21 +29,21 @@ The following code example demonstrates how to display a Polar stacked column se
 
     <chart:SfPolarChart.SecondaryAxis>
         <chart:NumericalAxis/>
-    </chart:SfPolarChart.SecondaryAxis>   
+    </chart:SfPolarChart.SecondaryAxis>
 
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data1}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataOne}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"/>
 
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data2}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataTwo}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"/>
 
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data3}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataThree}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"/>
     
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data4}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataFour}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"/>
 
@@ -61,38 +61,39 @@ chart.PrimaryAxis = primaryAxis;
 NumericalAxis secondaryAxis = new NumericalAxis();
 chart.SecondaryAxis = secondaryAxis;
 
-PolarStackingColumnSeries series1 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesOne = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data1,
+    ItemsSource = new ViewModel().DataOne,
     XBindingPath = "Name",
     YBindingPath = "Value",
 };
 
-PolarStackingColumnSeries series2 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesTwo = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data2,
+    ItemsSource = new ViewModel().DataTwo,
     XBindingPath = "Name",
     YBindingPath = "Value",
 };
 
-PolarStackingColumnSeries series3 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesThree = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data3,
+    ItemsSource = new ViewModel().DataThree,
     XBindingPath = "Name",
     YBindingPath = "Value",
 };
 
-PolarStackingColumnSeries series4 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesFour = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data4,
+    ItemsSource = new ViewModel().DataFour,
     XBindingPath = "Name",
     YBindingPath = "Value",
 };
 
-chart.Series.Add(series1);
-chart.Series.Add(series2);
-chart.Series.Add(series3);
-chart.Series.Add(series4);
+chart.Series.Add(seriesOne);
+chart.Series.Add(seriesTwo);
+chart.Series.Add(seriesThree);
+chart.Series.Add(seriesFour);
+
 this.Content = chart;
 
 {% endhighlight %}
@@ -107,7 +108,7 @@ The [Spacing]() property is used to change the spacing between two segments. The
 
 The [Width]() property is used to change the width of the rectangle. The default value of the width is `0.8`, and the value ranges from 0 to 1.
 
-The following code example demonstrates how to apply the `Spacing` and `Width` properties in a Polar stacking column series.
+The following code example demonstrates how to apply the `Spacing` and `Width` properties in a polar stacking column series.
 
 {% tabs %}
 
@@ -115,25 +116,25 @@ The following code example demonstrates how to apply the `Spacing` and `Width` p
 
 <chart:SfPolarChart> 
     <!-- code omitted for brevity -->
-        <chart:PolarStackingColumnSeries ItemsSource="{Binding Data1}"
+        <chart:PolarStackingColumnSeries ItemsSource="{Binding DataOne}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"
                                 Spacing = "0.3"
                                 Width = "0.7"/>
 
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data2}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataTwo}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"
                                 Spacing = "0.3"
                                 Width = "0.7"/>
 
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data3}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataThree}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"
                                 Spacing = "0.3"
                                 Width = "0.7"/>
     
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data4}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataFour}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"
                                 Spacing = "0.3"
@@ -148,46 +149,47 @@ The following code example demonstrates how to apply the `Spacing` and `Width` p
 SfPolarChart chart = new SfPolarChart();
 // code omitted for brevity
 
-PolarStackingColumnSeries series1 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesOne = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data1,
+    ItemsSource = new ViewModel().DataOne,
     XBindingPath = "Name",
     YBindingPath = "Value",
     Spacing = 0.3,
     Width = 0.7,
 };
 
-PolarStackingColumnSeries series2 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesTwo = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data2,
+    ItemsSource = new ViewModel().DataTwo,
     XBindingPath = "Name",
     YBindingPath = "Value",
     Spacing = 0.3,
     Width = 0.7,
 };
 
-PolarStackingColumnSeries series3 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesThree = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data3,
+    ItemsSource = new ViewModel().DataThree,
     XBindingPath = "Name",
     YBindingPath = "Value",
     Spacing = 0.3,
     Width = 0.7,
 };
 
-PolarStackingColumnSeries series4 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesFour = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data4,
+    ItemsSource = new ViewModel().DataFour,
     XBindingPath = "Name",
     YBindingPath = "Value",
     Spacing = 0.3,
     Width = 0.7,
 };
 
-chart.Series.Add(series1);
-chart.Series.Add(series2);
-chart.Series.Add(series3);
-chart.Series.Add(series4);
+chart.Series.Add(seriesOne);
+chart.Series.Add(seriesTwo);
+chart.Series.Add(seriesThree);
+chart.Series.Add(seriesFour);
+
 this.Content = chart;
 
 {% endhighlight %}
@@ -199,9 +201,10 @@ this.Content = chart;
 ## Grouping Series
 
 Each series in a polar stacked chart with several series may be difficult to compare. To solve that problem, grouping is used.
+
 The [GroupingLabel]() property is used to group the series, which allows users to assign a label to each polar stacked column series. This label identifies the specific group to which the polar stacked column series belongs and can be used to group similar series.
 
-N> If the [GroupingLabel]() is not provided, the stacked column will consider all series as a single group.
+N> If the [GroupingLabel]() is not provided, the polar stacked column will consider all series as a single group.
 
 {% tabs %}
 
@@ -209,22 +212,22 @@ N> If the [GroupingLabel]() is not provided, the stacked column will consider al
 
 <chart:SfPolarChart>
     <!-- code omitted for brevity -->
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data1}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataOne}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"
                                 GroupingLabel="GroupOne"/>
 
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data2}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataTwo}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"
                                 GroupingLabel="GroupTwo"/>
 
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data3}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataThree}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"
                                 GroupingLabel="GroupOne"/>
     
-    <chart:PolarStackingColumnSeries ItemsSource="{Binding Data4}"
+    <chart:PolarStackingColumnSeries ItemsSource="{Binding DataFour}"
                                 XBindingPath="Name"
                                 YBindingPath="Value"
                                 GroupingLabel="GroupTwo"/>
@@ -243,42 +246,43 @@ chart.XAxes.Add(primaryAxis);
 NumericalAxis secondaryAxis = new NumericalAxis();
 chart.YAxes.Add(secondaryAxis);
 
-PolarStackingColumnSeries series1 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesOne = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data1,
+    ItemsSource = new ViewModel().DataOne,
     XBindingPath = "Name",
     YBindingPath = "Value",
     GroupingLabel = "GroupOne"
 };
 
-PolarStackingColumnSeries series2 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesTwo = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data2,
+    ItemsSource = new ViewModel().DataTwo,
     XBindingPath = "Name",
     YBindingPath = "Value",
     GroupingLabel = "GroupTwo"
 };
 
-PolarStackingColumnSeries series3 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesThree = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data3,
+    ItemsSource = new ViewModel().DataThree,
     XBindingPath = "Name",
     YBindingPath = "Value",
     GroupingLabel = "GroupOne"
 };
 
-PolarStackingColumnSeries series4 = new PolarStackingColumnSeries()
+PolarStackingColumnSeries seriesFour = new PolarStackingColumnSeries()
 {
-    ItemsSource = new ViewModel().Data4,
+    ItemsSource = new ViewModel().DataFour,
     XBindingPath = "Name",
     YBindingPath = "Value",
     GroupingLabel = "GroupTwo"
 };
 
-chart.Series.Add(series1);
-chart.Series.Add(series2);
-chart.Series.Add(series3);
-chart.Series.Add(series4);
+chart.Series.Add(seriesOne);
+chart.Series.Add(seriesTwo);
+chart.Series.Add(seriesThree);
+chart.Series.Add(seriesFour);
+
 this.Content = chart;
 
 {% endhighlight %}
