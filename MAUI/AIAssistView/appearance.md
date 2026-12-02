@@ -9,7 +9,7 @@ documentation: ug
 
 # Appearance customization in .NET MAUI AI AssistView
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control provides flexible options to customize the appearance of chat interfaces. You can modify layout, styling, and visual structure to match your application's design and user experience requirements.
+The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control provides flexible options to customize the appearance of chat interfaces. You can modify layout, styling, and visual structure to match your application's design and user experience requirements.
 
 ## Customizing AI AssistView with ControlTemplate
 
@@ -92,7 +92,7 @@ N> [View sample in GitHub](https://github.com/SyncfusionExamples/custom-control-
 
 N>
 * `EmptyView` and `EmptyViewTemplate` are displayed only when using `CustomAssistView`.
-* By default, `SfAIAssistView` shows its built-in temporary banner view when no messages are available.
+* By default, AI AssistView shows its built-in temporary banner view when no messages are available.
 
 ## Display empty view when AI AssistView has no items
 
@@ -124,7 +124,7 @@ public partial class MainPage : ContentPage
 
 ## Empty view customization
 
-The `SfAIAssistView` control allows you to fully customize the empty view appearance by using the [EmptyViewTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EmptyViewTemplate) property. This property lets you define a custom layout and style for the `EmptyView`.
+The AI AssistView control allows you to fully customize the empty view appearance by using the [EmptyViewTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EmptyViewTemplate) property. This property lets you define a custom layout and style for the `EmptyView`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
@@ -256,13 +256,13 @@ N> [View Sample in GitHub](https://github.com/SyncfusionExamples/how-to-display-
 
 ## Customizing Request and Response item templates
 
-The `SfAIAssistView` facilitates the customization of both request and response item templates according to specific requirements. This feature enhances flexibility and provides a higher degree of control over the display of items.
+The AI AssistView facilitates the customization of both request and response item templates according to specific requirements. This feature enhances flexibility and provides a higher degree of control over the display of items.
 
 By utilizing the template selector, distinct templates can be assigned to all [AssistItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html) or to a particular item, allowing for the independent customization of both request and response items. This capability is particularly beneficial when custom item types require different visual representations, offering precise control over the layout and presentation within the assist view.
 
 ### Defining the request item template
 
-A template can be used to present the data in a way that makes sense for the application by using different controls. `SfAIAssistView` allows customizing the appearance of the Request view by setting the [RequestItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestItemTemplate) property.
+A template can be used to present the data in a way that makes sense for the application by using different controls. AI AssistView allows customizing the appearance of the Request view by setting the [RequestItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestItemTemplate) property.
 
 #### Defining a custom AssistItem model
 
@@ -379,7 +379,7 @@ public class GettingStartedViewModel : INotifyPropertyChanged
 
 #### Implementing a custom request template selector
 
-Create a custom class that inherits from [RequestItemTemplateSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.RequestItemTemplateSelector.html), and override the [OnSelectTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.RequestItemTemplateSelector.html#Syncfusion_Maui_AIAssistView_RequestItemTemplateSelector_OnSelectTemplate_System_Object_Microsoft_Maui_Controls_BindableObject_) method to return the `DataTemplate` for that item. At runtime, the `SfAIAssistView` invokes the `OnSelectTemplate` method for each item and passes the data object as parameter.
+Create a custom class that inherits from [RequestItemTemplateSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.RequestItemTemplateSelector.html), and override the [OnSelectTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.RequestItemTemplateSelector.html#Syncfusion_Maui_AIAssistView_RequestItemTemplateSelector_OnSelectTemplate_System_Object_Microsoft_Maui_Controls_BindableObject_) method to return the `DataTemplate` for that item. At runtime, the AI AssistView invokes the `OnSelectTemplate` method for each item and passes the data object as parameter.
 
 {% tabs %}
 {% highlight c# tabtitle="TemplateSelector.cs" %}
@@ -457,11 +457,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView request item template customization](Images/appearance/maui-aiassistview-RequestTemplate.png)
+![Syncfusion .NET MAUI AI AssistView request item template customization](Images/appearance/maui-aiassistview-RequestTemplate.png)
 
 ### Defining the response item template
 
-A template can be used to present the data in a way that makes sense for the application by using different controls. `SfAIAssistView` allows customizing the appearance of the Response view by setting the [ResponseItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseItemTemplate) property.
+A template can be used to present the data in a way that makes sense for the application by using different controls. AI AssistView allows customizing the appearance of the Response view by setting the [ResponseItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseItemTemplate) property.
 
 #### Defining the View Model
 
@@ -554,7 +554,7 @@ public class GettingStartedViewModel : INotifyPropertyChanged
 
 #### Implementing a custom response template selector
 
-Create a custom class that inherits from [ResponseItemTemplateSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseItemTemplateSelector.html), and override the [OnSelectTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseItemTemplateSelector.html#Syncfusion_Maui_AIAssistView_ResponseItemTemplateSelector_OnSelectTemplate_System_Object_Microsoft_Maui_Controls_BindableObject_) method to return the `DataTemplate` for that item. At runtime, the `SfAIAssistView` invokes the `OnSelectTemplate` method for each item and passes the data object as parameter.
+Create a custom class that inherits from [ResponseItemTemplateSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseItemTemplateSelector.html), and override the [OnSelectTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseItemTemplateSelector.html#Syncfusion_Maui_AIAssistView_ResponseItemTemplateSelector_OnSelectTemplate_System_Object_Microsoft_Maui_Controls_BindableObject_) method to return the `DataTemplate` for that item. At runtime, the AI AssistView invokes the `OnSelectTemplate` method for each item and passes the data object as parameter.
 
 {% tabs %}
 {% highlight c# tabtitle="TemplateSelector.cs" %}
@@ -634,11 +634,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView response item template customization](Images/appearance/maui-aiassistview-ResponseTemplate.gif)
+![Syncfusion .NET MAUI AI AssistView response item template customization](Images/appearance/maui-aiassistview-ResponseTemplate.gif)
 
-## Customizing request and response views in SfAIAssistView
+## Customizing request and response views in AI AssistView
 
-The `SfAIAssistView` allows you to customize specific parts of request and response items without changing the entire UI. You can apply styles, templates, or subclass these views to create custom visuals and behavior.
+The AI AssistView allows you to customize specific parts of request and response items without changing the entire UI. You can apply styles, templates, or subclass these views to create custom visuals and behavior.
 
 The following views can be customized individually:
 
@@ -896,11 +896,11 @@ public partial class MainPage : ContentPage
 
 ## Edit option for request item
 
-The `SfAIAssistView` allows you to edit a previously sent request. This feature lets users review and refine the prompt and resubmit from the editor to get more accurate responses. Each request shows an Edit icon; when tapped, the request text is placed in the editor (InputView) to redefine.
+The AI AssistView allows you to edit a previously sent request. This feature lets users review and refine the prompt and resubmit from the editor to get more accurate responses. Each request shows an Edit icon; when tapped, the request text is placed in the editor (InputView) to redefine.
 
 N> **Interaction**: On desktop (Windows, macOS), hover over a request to reveal the Edit icon. On mobile (Android, iOS), tap the request to show the Edit option.
 
-![Syncfusion .NET MAUI SfAIAssistView edit option appearance](Images/appearance/maui-aiassistview-editoption.gif)
+![Syncfusion .NET MAUI AI AssistView edit option appearance](Images/appearance/maui-aiassistview-editoption.gif)
 
 ## Display Response Processing Indicator
 
@@ -932,7 +932,7 @@ public partial class MainPage : ContentPage
 
 ## Text Selection in Request and Response messages
 
-The `SfAIAssistView` allows for selecting specific phrases or the entire response or request text. It enables the platform specific selection functionalities.
+The AI AssistView allows for selecting specific phrases or the entire response or request text. It enables the platform specific selection functionalities.
 By default, text selection is disabled. To enable it, set the [AllowTextSelection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AllowTextSelection) property to `true`.
 
 {% tabs %}
@@ -959,11 +959,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView text selection in request and response messages](Images/appearance/maui-aiassistview-textselection.gif)
+![Syncfusion .NET MAUI AI AssistView text selection in request and response messages](Images/appearance/maui-aiassistview-textselection.gif)
 
 ## Request Context menu
 
-The `SfAIAssistView` control supports customizable Request context menu for both request. Use the following properties to configure context menus and their templates:
+The AI AssistView control supports customizable Request context menu for both request. Use the following properties to configure context menus and their templates:
 
 - [RequestContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestContextMenu): `ObservableCollection<AssistContextMenuItem>` — collection of menu items shown for request items.
 - [RequestContextMenuItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestContextMenuItemTemplate): `DataTemplate` — template for individual menu items.
@@ -1060,7 +1060,7 @@ The [RequestContextMenuPanelTemplate](https://help.syncfusion.com/cr/maui/Syncfu
 
 ## Response Context menu
 
-The `SfAIAssistView` control supports customizable Response context menu for both response. Use the following properties to configure Response context menu and its template:
+The AI AssistView control supports customizable Response context menu for both response. Use the following properties to configure Response context menu and its template:
 
 - [ResponseContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseContextMenu): `IList<AssistContextMenuItem>` — collection of menu items shown for response items.
 - [ResponseContextMenuItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseContextMenuItemTemplate): `DataTemplate` — template for individual menu items.
@@ -1122,7 +1122,7 @@ N> The customization of [ResponseContextMenuItemTemplate](https://help.syncfusio
 
 ## Enable time break in view
 
-The `SfAIAssistView` control allows for organizing the `AssistItems` by their creation date and time, enabling users to identify request and responses chronologically. Set the [ShowTimeBreak](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ShowTimeBreak) property to `true` to display the time break view.
+The AI AssistView control allows for organizing the `AssistItems` by their creation date and time, enabling users to identify request and responses chronologically. Set the [ShowTimeBreak](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ShowTimeBreak) property to `true` to display the time break view.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -1152,7 +1152,7 @@ public partial class MainPage : ContentPage
 
 ### Time break customization
 
-The `SfAIAssistView` control allows you to fully customize the time break appearance using the [TimeBreakTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_TimeBreakTemplate) property. This property lets you define a custom layout and style for the time break UI.
+The AI AssistView control allows you to fully customize the time break appearance using the [TimeBreakTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_TimeBreakTemplate) property. This property lets you define a custom layout and style for the time break UI.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="11" %}
@@ -1200,11 +1200,11 @@ public partial class MainPage : ContentPage
 
 ## Show Toast notification in view
 
-The `SfAIAssistView` control supports displaying toast notifications. These notifications appear as pop-up windows providing information during user interactions with the `SfAIAssistView`.
+The AI AssistView control supports displaying toast notifications. These notifications appear as pop-up windows providing information during user interactions with the AI AssistView.
 
 ### Toast notification types
 
-The `SfAIAssistView` supports the following types of toast notifications:
+The AI AssistView supports the following types of toast notifications:
 
 * [Default](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToastType.html#Syncfusion_Maui_AIAssistView_ToastType_Default) : Displays the default toast notification.
 * [Success](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToastType.html#Syncfusion_Maui_AIAssistView_ToastType_Success) : Indicates that an operation has been completed successfully.
@@ -1248,7 +1248,7 @@ public partial class MainPage : ContentPage
 
 ## Display a disclaimer message
 
-The `SfAIAssistView` control supports displaying a note or suggestion text below the editor. To display this text, assign a value to the [DisclaimerText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_DisclaimerText) property.
+The AI AssistView control supports displaying a note or suggestion text below the editor. To display this text, assign a value to the [DisclaimerText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_DisclaimerText) property.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -1276,9 +1276,9 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI AI AssistView Disclaimer Text](Images/appearance/maui-aiassistview-disclaimer-text.png)
 
-## Image preview support in SfAIAssistView
+## Image preview support in AI AssistView
 
-The `SfAIAssistView` control provides built-in image preview support. When an image is associated with an `AssistImageItem` or an `AssistAttachmentItem`, tapping the image displays it in a preview view.
+The AI AssistView control provides built-in image preview support. When an image is associated with an `AssistImageItem` or an `AssistAttachmentItem`, tapping the image displays it in a preview view.
 This behavior is enabled by default and does not require additional configuration.
 
 To disable image preview support, set `AllowImagePreview` property to `false`.

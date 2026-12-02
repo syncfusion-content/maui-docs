@@ -9,7 +9,7 @@ documentation: ug
 
 # Suggestions in .NET MAUI AI AssistView
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) enables the use of suggestions to provide quick responses, enhance user input efficiency, and improve overall interaction within chat interfaces.
+The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) enables the use of suggestions to provide quick responses, enhance user input efficiency, and improve overall interaction within chat interfaces.
 
 To get started quickly with suggestions in .NET MAUI AI AssistView, you can check on this video:
 
@@ -17,7 +17,7 @@ To get started quickly with suggestions in .NET MAUI AI AssistView, you can chec
 
 ## Common suggestions
 
-The `SfAIAssistView` control provides a collection of common suggestions that users can quickly select. These suggestions offer recommended prompts, tips, and guidance for various tasks.
+The AI AssistView control provides a collection of common suggestions that users can quickly select. These suggestions offer recommended prompts, tips, and guidance for various tasks.
 This feature helps improve user interaction by providing quick access to useful inputs and encouraging efficient usage of the assist view.
 
 ### Displaying common suggestions
@@ -77,7 +77,7 @@ public class GettingStartedViewModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-#### Binding Suggestions to SfAIAssistView
+#### Binding Suggestions to AI AssistView
 
 To populate the Suggestions, bind the item collection from its BindingContext to `SfAIAssistView.Suggestions` property. First, set the page's `BindingContext` to an instance of the view model defined in the previous step, then bind the `Suggestions` collection.
 
@@ -121,7 +121,7 @@ N> To view [Suggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIA
 
 ### Suggestion customization
 
-The `SfAIAssistView` control allows you to fully customize the appearance of the suggestions by using the [SuggestionTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_SuggestionTemplate) property. This property lets you define a custom layout and style for the suggestion items.
+The AI AssistView control allows you to fully customize the appearance of the suggestions by using the [SuggestionTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_SuggestionTemplate) property. This property lets you define a custom layout and style for the suggestion items.
 
 {% tabs %}
 {% highlight xaml hl_lines="38" %}
@@ -202,7 +202,7 @@ public partial class MainPage : ContentPage
 
 ## ResponseItem suggestions
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) control allows displaying a list of suggestions for users to choose from. These suggestions are supported across all response item types in `SfAIAssistView`.
+The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) control allows displaying a list of suggestions for users to choose from. These suggestions are supported across all response item types in AI AssistView.
 
 ### Displaying ResponseItem suggestions
 
@@ -441,7 +441,7 @@ public class SuggestionsViewModel : INotifyPropertyChanged
 
 ### Response item suggestion header message
 
-The `SfAIAssistView` control allows you to define the header text for each response suggestion by setting a custom string to the [AssistItem.SuggestionHeaderText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html#Syncfusion_Maui_AIAssistView_AssistItem_SuggestionHeaderText) property. This ensures clear identification and context for each suggestion group displayed to users.
+The AI AssistView control allows you to define the header text for each response suggestion by setting a custom string to the [AssistItem.SuggestionHeaderText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html#Syncfusion_Maui_AIAssistView_AssistItem_SuggestionHeaderText) property. This ensures clear identification and context for each suggestion group displayed to users.
 
 {% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="27" %}
@@ -487,7 +487,7 @@ public class SuggestionsViewModel : INotifyPropertyChanged
 
 ### Response item suggestion customization
 
-The `SfAIAssistView` control allows you to fully customize the appearance of the response suggestion items by using the [ResponseSuggestionTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseSuggestionTemplate) property. This property lets you define a custom layout and style for the suggestion item UI.
+The AI AssistView control allows you to fully customize the appearance of the response suggestion items by using the [ResponseSuggestionTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseSuggestionTemplate) property. This property lets you define a custom layout and style for the suggestion item UI.
 
 {% tabs %}
 {% highlight xaml hl_lines="10" %}
@@ -537,7 +537,7 @@ public partial class MainPage : ContentPage
 
 ## Footer suggestions
 
-`SfAIAssistView` supports a dedicated set of suggestions that appear above the input area. These footer suggestions are intended to help users compose messages quickly and are configured separately from the header or response suggestions.
+AI AssistView supports a dedicated set of suggestions that appear above the input area. These footer suggestions are intended to help users compose messages quickly and are configured separately from the header or response suggestions.
 
 - **[FooterSuggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_FooterSuggestions)**: Bind an `IList<ISuggestion>` to this property to populate the footer suggestion list.
 - **[FooterSuggestionTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_FooterSuggestionTemplate)**: Provide a `DataTemplate` to customize each footer suggestion item UI.

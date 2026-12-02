@@ -9,7 +9,7 @@ documentation: ug
 
 # Localization in .NET MAUI AI AssistView
 
-`Localization` is the process of translating application resources into different languages for specific cultures. The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) can be localized by adding `resx` resource files. The `SfAIAssistView` allows you to localize the following built-in strings to suit your application’s language and culture:
+`Localization` is the process of translating application resources into different languages for specific cultures. The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) can be localized by adding `resx` resource files. The AI AssistView allows you to localize the following built-in strings to suit your application’s language and culture:
 
 <table>
 <tr>
@@ -254,7 +254,7 @@ namespace MauiAssistView
 {% endhighlight %}
 {% endtabs %}
 
-N> The required `resx` files (a default `SfAIAssistView.resx` and one or more culture-specific `SfAIAssistView.<culture code>.resx` files) must be added with `Build Action` set to `EmbeddedResource` to the `Resources` folder. The file name of culture-specific resx files must include the culture code (for example, `SfAIAssistView.es.resx` for Spanish).
+N> The required `resx` files (a default AI AssistView.resx` and one or more culture-specific AI AssistView.<culture code>.resx` files) must be added with `Build Action` set to `EmbeddedResource` to the `Resources` folder. The file name of culture-specific resx files must include the culture code (for example, AI AssistView.es.resx` for Spanish).
 
 ## Localize application level
 
@@ -266,9 +266,9 @@ To localize `AI AssistView` based on `CurrentUICulture` using `resource`  files,
 
    2. Right-click on the `Resources` folder, select `Add`, then click on `NewItem`.
 
-   3. In the Add New Item wizard, select the Resource File option and name the file as `SfAIAssistView.<culture code>.resx`.
+   3. In the Add New Item wizard, select the Resource File option and name the file as AI AssistView.<culture code>.resx`.
 
-      For example, use `SfAIAssistView.es.resx` for Spanish culture.
+      For example, use AI AssistView.es.resx` for Spanish culture.
 
    4. The culture code identifies the language (and optionally the country/region).
 
@@ -280,10 +280,10 @@ To localize `AI AssistView` based on `CurrentUICulture` using `resource`  files,
 
    6. Set Build Action to EmbeddedResource for the culture-specific resx file.
 
-   7. Add the Name/Value pairs in the Resource Designer of `SfAIAssistView.es.resx` and update each value for the target culture.
+   7. Add the Name/Value pairs in the Resource Designer of AI AssistView.es.resx` and update each value for the target culture.
 
   ![Syncfusion .NET MAUI AI AssistView Shows the added resource file name value pair in the resource designer](images/localization/maui-aiassistview-shows-the-added-resource-file-name-value-pair-in-the-resource-designer.png)
 
 ### Activation and behavior
 
-After configuration, the `AIAssistView` uses the localized strings when the application starts. Localization is applied based on the `CurrentUICulture` set in the App constructor. If a translated string is unavailable for a specific culture, `AIAssistView` falls back to the neutral resource file (SfAIAssistView.resx) or uses the hard coded English default. Changing the culture at runtime requires reassigning the ResourceManager and may require an application restart for the changes to take effect in all UI elements.
+After configuration, the `AIAssistView` uses the localized strings when the application starts. Localization is applied based on the `CurrentUICulture` set in the App constructor. If a translated string is unavailable for a specific culture, `AIAssistView` falls back to the neutral resource file (AI AssistView.resx) or uses the hard coded English default. Changing the culture at runtime requires reassigning the ResourceManager and may require an application restart for the changes to take effect in all UI elements.

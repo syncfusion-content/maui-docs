@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Styles customization in .NET MAUI AI AssistView control | Syncfusion®
+title: Style Customization in .NET MAUI AI AssistView control | Syncfusion®
 description: Learn about styles customization support in the Syncfusion® .NET MAUI AI AssistView control, its elements and more.
 platform: MAUI
 control: SfAIAssistView
 documentation: ug
 ---
 
-# Style customization in NET MAUI AI AssistView
+# Style Customization in .NET MAUI AI AssistView
 
-You can style the elements of the [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control by creating resource dictionaries and assigning values to the built-in keys for each individual element.
+You can style the elements of the [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control by creating resource dictionaries and assigning values to the built-in keys for each individual element.
 
 ## AI AssistView background
 
-To set a solid color as the background for the [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control, assign a color to the `SfAIAssistView.Background` property. For the solid color to be visible, also set the background to transparent, as shown in the code sample below.
+To set a solid color as the background for the [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control, assign a color to the `SfAIAssistView.Background` property. For the solid color to be visible, also set the background to transparent, as shown in the code sample below.
 
 {% tabs %}
 {% highlight xaml hl_lines="6 13" %}
@@ -51,7 +51,7 @@ public partial class MainPage : ContentPage
 
 ### Set background image
 
-To set an image as the background for the `SfAIAssistView`, set the `SfAIAssistView.Background` to `Colors.Transparent` and place the image below the `SfAIAssistView` control.
+To set an image as the background for the AI AssistView, set the `SfAIAssistView.Background` to `Colors.Transparent` and place the image below the AI AssistView control.
 
 {% tabs %}
 {% highlight xaml hl_lines="6 13" %}
@@ -996,7 +996,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView stop responding style customization](images/styles/maui-aiassistview-styles-stopresponding.png)
+![Syncfusion .NET MAUI AI AssistView stop responding style customization](images/styles/maui-aiassistview-styles-stopresponding.png)
 
 ## Text selection styling
 

@@ -9,11 +9,11 @@ documentation: ug
 
 # Prompt Library in .NET MAUI AI AssistView
 
-The [SfPromptLibrary](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptLibrary.html) displays a collection of predefined prompts organized by section and topic, allowing users to quickly find and select prompts.
+The [PromptLibrary](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptLibrary.html) displays a collection of predefined prompts organized by section and topic, allowing users to quickly find and select prompts.
 
 ## Populate prompts in PromptLibrary
 
-Set the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptLibrary.html#Syncfusion_Maui_AIAssistView_SfPromptLibrary_ItemsSource) property of `SfPromptLibrary` to a collection of PromptItem objects to display the available prompts.
+Set the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptLibrary.html#Syncfusion_Maui_AIAssistView_SfPromptLibrary_ItemsSource) property of `PromptLibrary` to a collection of PromptItem objects to display the available prompts.
 
 Each item in the collection is a [PromptItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptItem.html). The prompt library uses the following members to group and display prompts:
 
@@ -77,7 +77,7 @@ public class PromptLibraryViewModel
 
 ### Bind to data source
 
-Bind the view model collection to the `SfPromptLibrary.ItemsSource` property to display the items in the `PromptLibrary`.
+Bind the view model collection to the `PromptLibrary.ItemsSource` property to display the items in the `PromptLibrary`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}
@@ -114,9 +114,9 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Add PromptLibrary to SfAIAssistView
+## Add PromptLibrary to AI AssistView
 
-To display `SfPromptLibrary` within `SfAIAssistView`, assign an `SfPromptLibrary` instance to the `PromptLibrary` property. When suggestions are configured, a `More` icon appears in the suggestions area. Tapping the icon opens the `PromptLibrary` overlay.
+To display `PromptLibrary` within AI AssistView, assign an `PromptLibrary` instance to the `PromptLibrary` property. When suggestions are configured, a `More` icon appears in the suggestions area. Tapping the icon opens the `PromptLibrary` overlay.
 
 {% tabs %}
 {% highlight xaml hl_lines="8" %}
@@ -167,9 +167,9 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView PromptLibrary](Images/maui-aiassistview-prompt-library.gif)
+![Syncfusion .NET MAUI AI AssistView PromptLibrary](Images/maui-aiassistview-prompt-library.gif)
 
-N> Configure suggestions in `SfAIAssistView` to display the `PromptLibrary` overlay. For more information, refer to the [Common suggestions](https://help.syncfusion.com/maui/aiassistview/suggestions#displaying-common-suggestions) section.
+N> Configure suggestions in AI AssistView to display the `PromptLibrary` overlay. For more information, refer to the [Common suggestions](https://help.syncfusion.com/maui/aiassistview/suggestions#displaying-common-suggestions) section.
 
 ## Event and Command
 

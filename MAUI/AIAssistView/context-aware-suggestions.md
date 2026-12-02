@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Context-Aware AI Suggestions in SfAIAssistView | Syncfusion®
-description: Learn how to implement AI-powered context aware suggestions using Syncfusion® .NET MAUI AI AssistView (SfAIAssistView) control.
+title: Context-Aware AI Suggestions in .NET MAUI AI AssistView | Syncfusion®
+description: Learn how to implement AI-powered context aware suggestions using Syncfusion® .NET MAUI AI AssistView control.
 platform: maui
 control: SfAIAssistView
 documentation: UG

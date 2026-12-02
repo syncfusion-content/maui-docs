@@ -147,7 +147,7 @@ documentation: ug
 <tr valign="top">
 <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_EnableLiquidGlassEffect" aria-label="View EnableLiquidGlassEffect property in API reference">EnableLiquidGlassEffect</a></td>
 <td><a href="https://learn.microsoft.com/en-us/dotnet/api/system.boolean?view=net-10.0" aria-label="View Boolean type in API reference">bool</a></td>
-<td>Applies the <code>Liquid Glass</code> effect to the suggestion dropdown when the Autocomplete is hosted inside an <code>SfGlassEffectView</code>. Supported on <code>iOS 26</code> or later and <code>macOS 26</code> or later with <code>.NET 10</code> or later; unsupported configurations use the standard background.</td>
+<td>Applies the <code>Liquid Glass</code> effect to the suggestion dropdown when the Autocomplete is hosted inside an <code>glass effect view</code>. Supported on <code>iOS 26</code> or later and <code>macOS 26</code> or later with <code>.NET 10</code> or later; unsupported configurations use the standard background.</td>
 </tr>
 
 <tr valign="top">

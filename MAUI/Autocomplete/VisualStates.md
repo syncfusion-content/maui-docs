@@ -20,7 +20,7 @@ Visual states let you change the appearance of [.NET MAUI Autocomplete](https://
 
 ## Prerequisites
 
-Before using the  [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the  [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Inputs`
 
@@ -28,7 +28,7 @@ For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion
 
 ## Defining visual states
 
-`SfAutocomplete` exposes its states through a single `VisualStateGroup` named `CommonStates`. Each `VisualState` contains a list of `Setter` objects that target bindable properties on the Autocomplete. Common target properties are `Background`, `Stroke`, `TextColor`, `PlaceholderColor`, `ClearButtonIconColor`, and `DropDownIconColor`.
+Autocomplete exposes its states through a single `VisualStateGroup` named `CommonStates`. Each `VisualState` contains a list of `Setter` objects that target bindable properties on the Autocomplete. Common target properties are `Background`, `Stroke`, `TextColor`, `PlaceholderColor`, `ClearButtonIconColor`, and `DropDownIconColor`.
 
 The dropdown appearance can be customized independently using properties such as `DropDownBackground`, `DropDownStroke`, `DropDownStrokeThickness`, `DropDownItemTextColor`, `DropDownItemFontSize`, `SelectedDropDownItemBackground`, and `SelectedDropDownItemTextStyle`.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties of .NET MAUI AI AssistView control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI AI AssistView (SfAIAssistView) control.
+description: This section explains the properties, events, and methods with Syncfusion® MAUI AI AssistView control.
 platform: MAUI
 control: SfAIAssistView
 documentation: ug
@@ -274,7 +274,7 @@ documentation: ug
 </tr>
 <tr valign="top">
 <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_PromptLibrary" aria-label="View PromptLibrary property in API reference">PromptLibrary</a></td>
-<td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptLibrary.html" aria-label="View SfPromptLibrary type in API reference">SfPromptLibrary</a></td>
+<td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptLibrary.html" aria-label="View PromptLibrary type in API reference">PromptLibrary</a></td>
 <td>Provides a collection of <code>predefined prompts</code> that users can choose from in the assist view.</td>
 
 </tr>

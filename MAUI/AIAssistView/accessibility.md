@@ -9,7 +9,7 @@ documentation: ug
 
 # Accessibility in .NET MAUI AI AssistView
 
-The .NET MAUI AI AssistView (`SfAIAssistView`) provides accessibility information for its request and response content, input controls, suggestions, and several actions. It includes semantic descriptions, interaction hints on selected elements, platform-specific keyboard handling, and `AutomationId` values for UI test automation.
+The .NET MAUI AI AssistView provides accessibility information for its request and response content, input controls, suggestions, and several actions. It includes semantic descriptions, interaction hints on selected elements, platform-specific keyboard handling, and `AutomationId` values for UI test automation.
 
 The following tables list the accessibility values assigned to each supported element and describe its interaction behavior.
 
@@ -88,7 +88,7 @@ AI AssistView assigns fixed or content-derived identifiers to the following buil
 
 <table>
 <tr><th>Element</th><th>AutomationId Support / Value</th><th>Purpose / Usage</th></tr>
-<tr><td>SfAIAssistView</td><td>Yes — application-assigned</td><td>Locate a specific control instance; the example above uses SupportAssistant.</td></tr>
+<tr><td>AI AssistView</td><td>Yes — application-assigned</td><td>Locate a specific control instance; the example above uses SupportAssistant.</td></tr>
 <tr><td>Request editor</td><td>Yes — RequestEditor</td><td>Locate prompt text input.</td></tr>
 <tr><td>Send view</td><td>Yes — SendRequest</td><td>Locate the send action.</td></tr>
 <tr><td>Attachment action view</td><td>Yes — ActionButton</td><td>Locate the attachment/action chooser.</td></tr>
@@ -130,4 +130,4 @@ AI AssistView assigns fixed or content-derived identifiers to the following buil
 
 ### Right-to-Left (RTL) Content
 
-The `SfAIAssistView` supports Right-to-Left (RTL) layouts when `FlowDirection="RightToLeft"` is enabled. Keyboard navigation behavior is automatically adapted for RTL environments, ensuring navigation keys operate according to RTL user expectations.
+The AI AssistView supports Right-to-Left (RTL) layouts when `FlowDirection="RightToLeft"` is enabled. Keyboard navigation behavior is automatically adapted for RTL environments, ensuring navigation keys operate according to RTL user expectations.

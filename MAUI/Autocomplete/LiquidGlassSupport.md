@@ -11,7 +11,7 @@ documentation: ug
 
 ## Prerequisites
 
-Before using the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), Install the [Syncfusion.Maui.Inputs](https://www.nuget.org/packages/Syncfusion.Maui.Inputs) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
+Before using the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), Install the [Syncfusion.Maui.Inputs](https://www.nuget.org/packages/Syncfusion.Maui.Inputs) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [glass effect view](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/autocomplete/getting-started) documentation.
 
@@ -21,23 +21,23 @@ N>
 
 ## Overview
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains readable on top of any background. This section explains how to enable and customize the effect in the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) control.
+The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains readable on top of any background. This section explains how to enable and customize the effect in the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) control.
 
 ## Apply the liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in the SfAutocomplete control:
+Follow these steps to enable and configure the Liquid Glass Effect in the Autocomplete control:
 
 ### Step 1: Wrap the control inside the glass effect view
 
-To apply the Liquid Glass Effect to the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) control, wrap it inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
+To apply the Liquid Glass Effect to the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) control, wrap it inside the [glass effect view](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
 
-### Step 2: Enable the liquid glass effect on the SfAutocomplete
+### Step 2: Enable the liquid glass effect on the Autocomplete
 
 Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_EnableLiquidGlassEffect) property to `true`. The default value is `false`. When enabled, the effect is also applied to the drop-down and suggestion list.
 
 ### Step 3: Customize the background
 
-To achieve a glass-like background in the SfAutocomplete, set the `Background` and `DropDownBackground` properties to `Transparent`. The background is then treated as a tinted color, ensuring a consistent glass effect across the input and the drop-down. Make sure the parent layout's background is also transparent or a tinted color so the effect is visible.
+To achieve a glass-like background in the Autocomplete, set the `Background` and `DropDownBackground` properties to `Transparent`. The background is then treated as a tinted color, ensuring a consistent glass effect across the input and the drop-down. Make sure the parent layout's background is also transparent or a tinted color so the effect is visible.
 
 **Properties**
 
@@ -48,7 +48,7 @@ To achieve a glass-like background in the SfAutocomplete, set the `Background` a
 | `SfGlassEffectView.EffectType` | `LiquidGlassEffectType` | `Regular` | The thickness of the glass effect. Values: `Clear`, `Regular`. |
 | `SfGlassEffectView.CornerRadius` | `double` | `8.0` | The corner radius of the glass container. |
 
-The following code snippet demonstrates how to apply the Liquid Glass Effect to the SfAutocomplete control:
+The following code snippet demonstrates how to apply the Liquid Glass Effect to the Autocomplete control:
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="11" %}
@@ -106,17 +106,17 @@ this.Content = grid;
 
 N> The `Wallpaper.png` image must be added to the project's `Resources/Images` folder and have its build action set to **MauiImage**. Register the namespace in `MauiProgram.cs` if required.
 
-The following screenshot illustrates the SfAutocomplete with the Liquid Glass Effect applied to the input and the drop-down:
+The following screenshot illustrates the Autocomplete with the Liquid Glass Effect applied to the input and the drop-down:
 
-![SfAutocomplete with the Liquid Glass Effect applied to the input and drop-down](Images/UICustomization/Autocomplete_liquidglass.png)
+![Autocomplete with the Liquid Glass Effect applied to the input and drop-down](Images/UICustomization/Autocomplete_liquidglass.png)
 
 ## Customize the effect
 
-You can change the appearance of the glass effect by adjusting the `EffectType` and `CornerRadius` of the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html):
+You can change the appearance of the glass effect by adjusting the `EffectType` and `CornerRadius` of the [glass effect view](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html):
 
 - `EffectType` - choose `Clear`, `Regular` (default) to control the glass thickness.
 - `CornerRadius` - set a value in device-independent units to round the corners of the glass container.
-- The `Background` and `DropDownBackground` of the SfAutocomplete can be set to any translucent `Color` (for example, `Colors.Transparent` or `Color.FromArgb("#80FFFFFF")`) to fine-tune the tint.
+- The `Background` and `DropDownBackground` of the Autocomplete can be set to any translucent `Color` (for example, `Colors.Transparent` or `Color.FromArgb("#80FFFFFF")`) to fine-tune the tint.
 
 ## See also
 

@@ -11,7 +11,7 @@ documentation: ug
 
 ## Prerequisites
 
-Before using the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Inputs`
 
@@ -19,7 +19,7 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 
 ## Overview
 
-The [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) supports text searching and filtering of the items in its drop-down. You can choose the property used to display and search, the matching mode, the minimum number of characters to start filtering, and provide custom filter and search logic.
+The [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) supports text searching and filtering of the items in its drop-down. You can choose the property used to display and search, the matching mode, the minimum number of characters to start filtering, and provide custom filter and search logic.
 
 ### Properties
 
@@ -34,10 +34,10 @@ The [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.
 
 ## Searching based on member path
 
-The [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DisplayMemberPath) and [TextMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_TextMemberPath) properties of the SfAutocomplete control specify the property path used to search when a custom data source is bound to the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ItemsSource) property.
+The [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DisplayMemberPath) and [TextMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_TextMemberPath) properties of the Autocomplete control specify the property path used to search when a custom data source is bound to the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ItemsSource) property.
 
 - `DisplayMemberPath` – the property path whose value is displayed as text in the drop-down. The default value is `string.Empty`.
-- `TextMemberPath` – the property path whose value is used to perform searching based on user input received in the input area of the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) control. The default value is `string.Empty`. When `TextMemberPath` is `null` or `string.Empty`, the search is performed against `DisplayMemberPath`.
+- `TextMemberPath` – the property path whose value is used to perform searching based on user input received in the input area of the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) control. The default value is `string.Empty`. When `TextMemberPath` is `null` or `string.Empty`, the search is performed against `DisplayMemberPath`.
 
 N> `DisplayMemberPath` and `TextMemberPath` are effective when the bound item type has two or more properties.
 
@@ -45,7 +45,7 @@ N> When both `DisplayMemberPath` and `TextMemberPath` are `null` or `string.Empt
 
 ### Searching based on DisplayMemberPath
 
-The SfAutocomplete searches by the [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DisplayMemberPath) property as you type in the input area when [TextMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_TextMemberPath) is `null` or `string.Empty`.
+The Autocomplete searches by the [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DisplayMemberPath) property as you type in the input area when [TextMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_TextMemberPath) is `null` or `string.Empty`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -101,11 +101,11 @@ For example, after typing `T` in the input area, the social media items whose na
 
 The following image illustrates the result of the above code:
 
-![Search by DisplayMemberPath in the SfAutocomplete](Images/Searching_Filtering/SearchBasedDisplayMemberPath.png)
+![Search by DisplayMemberPath in the Autocomplete](Images/Searching_Filtering/SearchBasedDisplayMemberPath.png)
 
 ### Searching based on TextMemberPath
 
-The SfAutocomplete searches by the [TextMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_TextMemberPath) property as you type in the input area. If `TextMemberPath` is `null` or `string.Empty`, the search falls back to [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DisplayMemberPath).
+The Autocomplete searches by the [TextMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_TextMemberPath) property as you type in the input area. If `TextMemberPath` is `null` or `string.Empty`, the search falls back to [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DisplayMemberPath).
 
 {% tabs %}
 {% highlight xaml %}
@@ -161,11 +161,11 @@ public class SocialMedia
 
 The following image illustrates the result of the above code:
 
-![Search by TextMemberPath in the SfAutocomplete](Images/Searching_Filtering/SearchBasedTextMemberPath.png)
+![Search by TextMemberPath in the Autocomplete](Images/Searching_Filtering/SearchBasedTextMemberPath.png)
 
 ## Filtering mode
 
-The [TextSearchMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_TextSearchMode) property of the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) controls how the input is matched against the items. The default value is [StartsWith](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteTextSearchMode.html#Syncfusion_Maui_Inputs_AutocompleteTextSearchMode_StartsWith), which is case- and accent-insensitive. The supported values are:
+The [TextSearchMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_TextSearchMode) property of the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) controls how the input is matched against the items. The default value is [StartsWith](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteTextSearchMode.html#Syncfusion_Maui_Inputs_AutocompleteTextSearchMode_StartsWith), which is case- and accent-insensitive. The supported values are:
 
 - `StartsWith`
 - `Contains`
@@ -232,7 +232,7 @@ public class SocialMedia
 
 The following image illustrates the result of the above code:
 
-![StartsWith filtering in the SfAutocomplete](Images/Searching_Filtering/SearchModeStartsWith.gif)
+![StartsWith filtering in the Autocomplete](Images/Searching_Filtering/SearchModeStartsWith.gif)
 
 ### Filter with contains text
 
@@ -294,7 +294,7 @@ public class SocialMedia
 
 The following image illustrates the result of the above code.
 
-![Contains filtering in the SfAutocomplete](Images/Searching_Filtering/SearchModeContains.gif)
+![Contains filtering in the Autocomplete](Images/Searching_Filtering/SearchModeContains.gif)
 
 ### Prefix characters constraint
 
@@ -358,11 +358,11 @@ public class SocialMedia
 
 The following image illustrates the result of the above code.
 
-![MinimumPrefixCharacters in the SfAutocomplete](Images/Searching_Filtering/MinimumPrefixCharacters.png)
+![MinimumPrefixCharacters in the Autocomplete](Images/Searching_Filtering/MinimumPrefixCharacters.png)
 
 ## Custom filtering
 
-The SfAutocomplete supports custom filter and search logic via the `FilterBehavior` and `SearchBehavior` properties. The default value of both is `null`.
+The Autocomplete supports custom filter and search logic via the `FilterBehavior` and `SearchBehavior` properties. The default value of both is `null`.
 
 First, define the model and view model used by the following examples:
 
@@ -414,10 +414,10 @@ public class CityFilteringBehavior : IAutocompleteFilterBehavior
 
 #### Step 2: Implement GetMatchingItemsAsync
 
-Implement the `GetMatchingItemsAsync` method to return the items that match the text entered in the SfAutocomplete. The method receives the following arguments:
+Implement the `GetMatchingItemsAsync` method to return the items that match the text entered in the Autocomplete. The method receives the following arguments:
 
-- `source` - the SfAutocomplete instance, which exposes the `ItemsSource` and other contextual information.
-- `filterInfo` - an [AutocompleteFilterInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteFilterInfo.html) instance that contains the text entered in the SfAutocomplete (`filterInfo.Text`).
+- `source` - the Autocomplete instance, which exposes the `ItemsSource` and other contextual information.
+- `filterInfo` - an [AutocompleteFilterInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteFilterInfo.html) instance that contains the text entered in the Autocomplete (`filterInfo.Text`).
 
 {% tabs %}
 {% highlight C# %}
@@ -441,7 +441,7 @@ public class CityFilteringBehavior : IAutocompleteFilterBehavior
 
 #### Step 3: Apply the custom filter
 
-Apply the custom filter to the SfAutocomplete by setting the `FilterBehavior` property.
+Apply the custom filter to the Autocomplete by setting the `FilterBehavior` property.
 
 {% tabs %}
 {% highlight xaml %}
@@ -459,9 +459,9 @@ Apply the custom filter to the SfAutocomplete by setting the `FilterBehavior` pr
 {% endhighlight %}
 {% endtabs %}
 
-The following image demonstrates how to display cities in the drop-down based on the country name entered in the SfAutocomplete.
+The following image demonstrates how to display cities in the drop-down based on the country name entered in the Autocomplete.
 
-![Custom filter behavior in the SfAutocomplete](Images/Searching_Filtering/Custom_filtering.png)
+![Custom filter behavior in the Autocomplete](Images/Searching_Filtering/Custom_filtering.png)
 
 ### Custom search behavior (default highlighted item)
 
@@ -486,7 +486,7 @@ public class CapitalCitySearchingBehavior : IAutocompleteSearchBehavior
 
 Implement the `GetHighlightIndex` method to return the index of the item that should be highlighted by default. The method receives the following arguments:
 
-- `source` - the SfAutocomplete instance.
+- `source` - the Autocomplete instance.
 - `searchInfo` - an [AutocompleteSearchInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteSearchInfo.html) instance that exposes the filtered items (`searchInfo.FilteredItems`).
 
 The following example highlights the capital city of the country the user enters.
@@ -516,7 +516,7 @@ public class CapitalCitySearchingBehavior : IAutocompleteSearchBehavior
 
 #### Step 3: Apply the custom search
 
-Apply the custom search behavior to the SfAutocomplete by setting the `SearchBehavior` property.
+Apply the custom search behavior to the Autocomplete by setting the `SearchBehavior` property.
 
 {% tabs %}
 {% highlight xaml %}
@@ -535,9 +535,9 @@ Apply the custom search behavior to the SfAutocomplete by setting the `SearchBeh
 {% endhighlight %}
 {% endtabs %}
 
-The following image demonstrates how to select the capital city from the drop-down based on the country name entered in the SfAutocomplete.
+The following image demonstrates how to select the capital city from the drop-down based on the country name entered in the Autocomplete.
 
-![Custom filter and search behavior in the SfAutocomplete](Images/Searching_Filtering/Custom_filtering_searching.gif)
+![Custom filter and search behavior in the Autocomplete](Images/Searching_Filtering/Custom_filtering_searching.gif)
 
 ## Load asynchronous items
 
@@ -583,7 +583,7 @@ public class CustomAsyncFilter : IAutocompleteFilterBehavior
 
 #### Step 2: Apply the asynchronous filter
 
-Apply the `CustomAsyncFilter` to the SfAutocomplete by setting the `FilterBehavior` property.
+Apply the `CustomAsyncFilter` to the Autocomplete by setting the `FilterBehavior` property.
 
 {% tabs %}
 {% highlight xaml %}
@@ -599,7 +599,7 @@ Apply the `CustomAsyncFilter` to the SfAutocomplete by setting the `FilterBehavi
 
 The following image shows 100,000 items being loaded asynchronously in the drop-down at runtime based on the typed input.
 
-![Asynchronous loading in the SfAutocomplete using a custom filter](Images/Searching_Filtering/Asynchronous_items.png)
+![Asynchronous loading in the Autocomplete using a custom filter](Images/Searching_Filtering/Asynchronous_items.png)
 
 ## See also
 
