@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Suggestions in .NET MAUI Chat control | Syncfusion®
-description: Learn here all about Suggestions support in Syncfusion® .NET MAUI Chat (SfChat) control, its elements and more.
+description: Learn here all about Suggestions support in Syncfusion® .NET MAUI Chat control, its elements and more.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Suggestions in .NET MAUI Chat
 
-The `SfChat` control allows displaying a list of options, as suggestions, either below the current message or at the bottom of the chat control. These suggestions can be presented for all the supported message types in `SfChat`. When a user selects a suggestion item, the [SuggestionItemSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SuggestionItemSelected) event and [SuggestionItemSelectedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SuggestionItemSelectedCommand) will be triggered. Both the event and the command provide the [SuggestionItemSelectedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SuggestionItemSelectedEventArgs.html) as arguments. These arguments expose the following information about the selected suggestion item.
+The Chat control allows displaying a list of options, as suggestions, either below the current message or at the bottom of the chat control. These suggestions can be presented for all the supported message types in Chat. When a user selects a suggestion item, the [SuggestionItemSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SuggestionItemSelected) event and [SuggestionItemSelectedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SuggestionItemSelectedCommand) will be triggered. Both the event and the command provide the [SuggestionItemSelectedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SuggestionItemSelectedEventArgs.html) as arguments. These arguments expose the following information about the selected suggestion item.
 
 * [HideAfterSelection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SuggestionItemSelectedEventArgs.html#Syncfusion_Maui_Chat_SuggestionItemSelectedEventArgs_HideAfterSelection): Gets or sets a value indicating whether the suggestions control should be shown or collapsed after an item is selected from the list of suggestions. The default value is `true`.
 * [Message](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SuggestionItemSelectedEventArgs.html#Syncfusion_Maui_Chat_SuggestionItemSelectedEventArgs_Message): Gets the instance of the current message for which suggestions was shown.
@@ -133,7 +133,7 @@ Before using images in suggestion items, add the required image files (for examp
 
 ### Add an image in suggestion item
 
-In the SfChat control, you can include an image in the suggestion list by assigning an image source to the [Syncfusion .NET MAUI Chat Suggestion.Image](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.Suggestion.html#Syncfusion_Maui_Chat_Suggestion_Image) property.
+In the Chat control, you can include an image in the suggestion list by assigning an image source to the [Syncfusion .NET MAUI Chat Suggestion.Image](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.Suggestion.html#Syncfusion_Maui_Chat_Suggestion_Image) property.
 
 {% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="21 22 23 24 25 26" %}
@@ -192,7 +192,7 @@ public class SuggestionsViewModel : INotifyPropertyChanged
 
 ![Syncfusion .NET MAUI Chat Suggestions with image](images/suggestions/maui-chat-suggestion-image.png)
 
-N> To display the configured ChatSuggestions in the SfChat control, bind the ViewModel's ChatSuggestions property to the `SfChat.Suggestions` property.
+N> To display the configured ChatSuggestions in the Chat control, bind the ViewModel's ChatSuggestions property to the `SfChat.Suggestions` property.
 
 ### Change the orientation of suggestions
 
@@ -225,7 +225,7 @@ public SuggestionsViewModel()
 
 ## Showing suggestions at the bottom of the chat control
 
-`SfChat` allows you to show a list of options as suggestions at the bottom of the chat control by creating a [ChatSuggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ChatSuggestions.html) instance and setting it to the [Suggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_Suggestions) property.
+Chat allows you to show a list of options as suggestions at the bottom of the chat control by creating a [ChatSuggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ChatSuggestions.html) instance and setting it to the [Suggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_Suggestions) property.
 
 {% tabs %}
 {% highlight xaml hl_lines="11" %}   
@@ -337,7 +337,7 @@ public class SuggestionsViewModel : INotifyPropertyChanged
 
 ## Cancel the suggestions from closing
 
-By default, the suggestions list in `SfChat` closes automatically after the user selects an option from the list. If you wish to prevent this behavior and keep the suggestions list open even after selection, you can set the [SuggestionItemSelectedEventArgs.HideAfterSelection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SuggestionItemSelectedEventArgs.html#Syncfusion_Maui_Chat_SuggestionItemSelectedEventArgs_HideAfterSelection) to `false` within the [SuggestionItemSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SuggestionItemSelected) event handler or the [SuggestionItemSelectedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SuggestionItemSelectedCommand) command's execution. This ensures that the suggestions list remains visible for further interaction after an option is chosen by the user.
+By default, the suggestions list in Chat closes automatically after the user selects an option from the list. If you wish to prevent this behavior and keep the suggestions list open even after selection, you can set the [SuggestionItemSelectedEventArgs.HideAfterSelection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SuggestionItemSelectedEventArgs.html#Syncfusion_Maui_Chat_SuggestionItemSelectedEventArgs_HideAfterSelection) to `false` within the [SuggestionItemSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SuggestionItemSelected) event handler or the [SuggestionItemSelectedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SuggestionItemSelectedCommand) command's execution. This ensures that the suggestions list remains visible for further interaction after an option is chosen by the user.
 
 **SuggestionItemSelected event**
 

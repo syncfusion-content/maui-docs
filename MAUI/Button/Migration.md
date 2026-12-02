@@ -11,7 +11,7 @@ documentation: ug
 
 To migrate easier from Xamarin Button to [.NET MAUI Button](https://www.syncfusion.com/maui-controls/maui-button), we kept most of the APIs from Xamarin Button in .NET MAUI Button. However, to maintain the consistency of the API naming in .NET MAUI Button, we renamed some of the APIs. The APIs changed in .NET MAUI Button from Xamarin Button are detailed as follows:
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -47,6 +47,6 @@ To migrate easier from Xamarin Button to [.NET MAUI Button](https://www.syncfusi
 <td>Gets or sets the image size in Button.</td></tr>
 </table> 
 
-## Known Issues
+## Known issues
 
 The gradient colors used as a background are not functioning as expected because of a framework-level issue. This issue is specifically related to the incorrect rendering of gradient color on iOS and macOS when clipping a view. Refer to this [link](https://github.com/dotnet/maui/issues/18671) for more details.

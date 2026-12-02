@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Avatar View | Syncfusion®
-description: Learn how to customize appearance, colors, sizes, and shapes in Syncfusion® .NET MAUI Avatar View (SfAvatarView) to match your design needs.
+description: Learn how to customize appearance, colors, sizes, and shapes in Syncfusion® .NET MAUI Avatar View to match your design needs.
 platform: maui
 control: SfAvatarView
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Customization in .NET MAUI Avatar View
 
-The [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) control provides options to customize its appearance, including color and size attributes. 
+The [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) control provides options to customize its appearance, including color and size attributes. 
 
 To learn how to customize the .NET MAUI Avatar View quickly, you can check the below video.
 
@@ -19,7 +19,7 @@ The control can be customized using the following properties:
 
 ## Aspect
 
-The [Aspect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_Aspect) property defines how the image fits the display in [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1). By default, it is set to `AspectFill`.
+The [Aspect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_Aspect) property defines how the image fits the display in [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1). By default, it is set to `AspectFill`.
 
 * **AspectFit:** Ensures the entire image fits, adding space if necessary.
 * **AspectFill:** Clips the image to fill the display while preserving its shape.
@@ -69,11 +69,11 @@ this.Content = mainGrid;
 
 ## Colors
 
-The [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) control provides options to customize colors, including the stroke, default background color, and automatic background color.
+The [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) control provides options to customize colors, including the stroke, default background color, and automatic background color.
 
 ### Stroke
 
-The [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_Stroke) property is used to set the stroke color of the [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1).
+The [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_Stroke) property is used to set the stroke color of the [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1).
 
 {% tabs %}
 
@@ -116,7 +116,7 @@ this.Content = mainGrid;
 
 ### Default background color
 
-The background color of the SfAvatarView control can be specified using the [AvatarColorMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_AvatarColorMode) property. When the [AvatarColorMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_AvatarColorMode) property is set to default, it displays the background color specified in the [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_Background) property.
+The background color of the Avatar View control can be specified using the [AvatarColorMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_AvatarColorMode) property. When the [AvatarColorMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_AvatarColorMode) property is set to default, it displays the background color specified in the [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_Background) property.
 
 {% tabs %}
 
@@ -166,7 +166,7 @@ this.Content = mainGrid;
 
 ### Automatic background color
 
-The [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html) control supports automatic background colors through the following properties:
+The [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html) control supports automatic background colors through the following properties:
 
 * `DarkBackground`: Applies a dark tone to the initials and background color.
 * `LightBackground`: Applies a light tone to the initials and background color.
@@ -331,7 +331,7 @@ this.Content = mainGrid;
 
 ## Sizing
 
-The [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html) control allows you to control the view size using properties for width, height, stroke thickness, and corner radius.
+The [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html) control allows you to control the view size using properties for width, height, stroke thickness, and corner radius.
 
 ### Width
 
@@ -470,7 +470,7 @@ this.Content = mainGrid;
 
 ![ContentPadding](Customization_Images/ContentPadding_AvatarView.png)
 
-### Font Customization
+### Font customization
 
 Customize the font of the Avatar View using the [FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_FontSize), [FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_FontAttributes), and [FontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_FontFamily) properties.
 

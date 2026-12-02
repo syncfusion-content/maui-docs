@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Typing indicator in .NET MAUI Chat control | Syncfusion®
-description: Learn here all about Typing indicator support in Syncfusion® .NET MAUI Chat (SfChat) control, its elements, and more.
+description: Learn here all about Typing indicator support in Syncfusion® .NET MAUI Chat control, its elements, and more.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Typing Indicator in .NET MAUI Chat
 
-In `SfChat`, typing indicator indicates with an animation that a user (or users) is currently typing, thereby providing an enhanced user experience. To show or hide the typing indicator, set the [ShowTypingIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ShowTypingIndicator) property to `true` or `false`, respectively. To show the user image and text in the typing indicator, create a new instance of [ChatTypingIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_TypingIndicator), set the [TypingIndicator.Authors](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ChatTypingIndicator.html#Syncfusion_Maui_Chat_ChatTypingIndicator_Authors) and [TypingIndicator.Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ChatTypingIndicator.html#Syncfusion_Maui_Chat_ChatTypingIndicator_Text) properties, and assign the typing indicator instance to the `TypingIndicator` property.
+In Chat, typing indicator indicates with an animation that a user (or users) is currently typing, thereby providing an enhanced user experience. To show or hide the typing indicator, set the [ShowTypingIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ShowTypingIndicator) property to `true` or `false`, respectively. To show the user image and text in the typing indicator, create a new instance of [ChatTypingIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_TypingIndicator), set the [TypingIndicator.Authors](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ChatTypingIndicator.html#Syncfusion_Maui_Chat_ChatTypingIndicator_Authors) and [TypingIndicator.Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ChatTypingIndicator.html#Syncfusion_Maui_Chat_ChatTypingIndicator_Text) properties, and assign the typing indicator instance to the `TypingIndicator` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="15 16" %}
@@ -205,7 +205,7 @@ namespace TypingIndicator
 
 ![Syncfusion .NET MAUI Chat Typing indicator with image](images/typing-indicator/maui-chat-typing-indicator.png)
 
-N> The `SfChat` allows you to customize the height of the typing indicator by using the [TypingIndicatorViewHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_TypingIndicatorViewHeight) property.
+N> The Chat allows you to customize the height of the typing indicator by using the [TypingIndicatorViewHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_TypingIndicatorViewHeight) property.
 
 ## Customize avatar view of typing indicator
 
@@ -234,7 +234,7 @@ public partial class TypingIndicatorViewModel
 
 ## Notifications when the user starts/stops typing
 
-In `SfChat`, you can access the typing area using the [Editor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_Editor) property, listen to its focus change, text change, and completed events to identify when the user starts or ends typing.
+In Chat, you can access the typing area using the [Editor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_Editor) property, listen to its focus change, text change, and completed events to identify when the user starts or ends typing.
 
 {% tabs %}
 {% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 11" %}

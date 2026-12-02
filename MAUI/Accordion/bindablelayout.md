@@ -9,11 +9,11 @@ documentation: ug
 
 # BindableLayout in .NET MAUI Accordion
 
-The [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) control allows the use of [.NET MAUI BindableLayout](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/layouts/bindablelayout) to bind a data collection using `BindableLayout.ItemsSource` and `BindableLayout.ItemTemplate` properties.
+The [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) control allows the use of [.NET MAUI BindableLayout](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/layouts/bindablelayout) to bind a data collection using `BindableLayout.ItemsSource` and `BindableLayout.ItemTemplate` properties.
 
 ## Creating the data model
 
-Create a simple data model to bind to `SfAccordion` as shown in the following code example in a new class file, and save it as `EmployeeInfo.cs`:
+Create a simple data model to bind to `Accordion` as shown in the following code example in a new class file, and save it as `EmployeeInfo.cs`:
 
 {% tabs %}
 {% highlight c# %}
@@ -213,7 +213,7 @@ public class EmployeeDetails
 
 ### Setting the BindingContext
 
-Set the ViewModel instance as the `BindingContext` of your page to bind the ViewModel properties to `SfAccordion`.
+Set the ViewModel instance as the `BindingContext` of your page to bind the ViewModel properties to the Accordion.
 
 {% tabs %} 
 {% highlight xaml %}
@@ -226,9 +226,9 @@ this.BindingContext = new EmployeeDetails();
 {% endhighlight %}
 {% endtabs %}
 
-## Binding data to SfAccordion
+## Binding data to Accordion
 
-`SfAccordion` can be bound with data by setting the `ItemsSource` property of `BindableLayout`.
+Accordion can be bound with data by setting the `ItemsSource` property of `BindableLayout`.
 
 The following code example binds the collection created in the previous step to the `BindableLayout.ItemsSource` property.
 
@@ -252,7 +252,7 @@ BindableLayout.SetItemsSource(Accordion, viewModel.Employees ?? new ObservableCo
 
 ## Defining the AccordionItem
 
-The [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) accepts the [AccordionItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.AccordionItem.html) as its child element. The appearance of each `AccordionItem` can be defined by setting the `BindableLayout.ItemTemplate` property.
+The [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) accepts the [AccordionItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.AccordionItem.html) as its child element. The appearance of each `AccordionItem` can be defined by setting the `BindableLayout.ItemTemplate` property.
 
 In the following template, an image file name is bound to the `Image.Source` property through an `ImageConverter` that converts the file name into an `ImageSource`. Define the converter in C# and expose it as a page resource with the key `image converter`, as shown below.
 

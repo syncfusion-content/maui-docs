@@ -17,17 +17,17 @@ The following property is used to enable UI virtualization:
 
 ## Prerequisites
 
-Before using the [SfCarousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Carousel`
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/carousel-view/getting-started) documentation.
 
-## Enable UI Virtualization
+## Enable UI virtualization
 
 The UI virtualization concept is implemented by enabling the [EnableVirtualization](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_EnableVirtualization) property of `Carousel` control. The property applies to both the `Default` and `Linear` [ViewMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Carousel.ViewMode.html) values. The default value of the `EnableVirtualization` property is `false`.
 
-### Default Mode
+### Default mode
 
 {% tabs %}
 
@@ -114,7 +114,7 @@ public class CarouselViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Linear Mode
+## Linear mode
 
 {% tabs %}
 
@@ -206,7 +206,7 @@ public class CarouselViewModel
 
 Find the complete UIVirtualization sample from this [link](https://github.com/SyncfusionExamples/maui-carousel-samples/tree/master/UIVirtualization/VirtualizationSample).
 
-## See Also
+## See also
 
 - [Getting Started with .NET MAUI Carousel](https://help.syncfusion.com/maui/carousel-view/getting-started)
 - [Populating Items in .NET MAUI Carousel](https://help.syncfusion.com/maui/carousel-view/populating-data)

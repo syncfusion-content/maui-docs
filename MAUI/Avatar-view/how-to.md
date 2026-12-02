@@ -11,7 +11,7 @@ documentation: UG
 
 ## Set Badge View to Avatar View
 
-The .NET MAUI [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html) control supports integrating a [BadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) to notify users of new or unread messages, notifications, or any updates. Below is a demonstration of how to accomplish this setup within your application.
+The .NET MAUI [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html) control supports integrating a [BadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) to notify users of new or unread messages, notifications, or any updates. Below is a demonstration of how to accomplish this setup within your application.
 
 {% tabs %}
 
@@ -81,4 +81,4 @@ this.Content = mainGrid;
 
 ![Badge View support](HowTo_Images/BadgeView_AvatarView.jpg)
 
-To learn more about the [SfBadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1), refer to this [documentation](https://help.syncfusion.com/maui/badge-view/getting-started).
+To learn more about the [Badge View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1), refer to this [documentation](https://help.syncfusion.com/maui/badge-view/getting-started).

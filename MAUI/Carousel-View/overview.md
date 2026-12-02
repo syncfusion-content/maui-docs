@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About Syncfusion® .NET MAUI Carousel Control | Syncfusion®
-description: Learn here all about introduction of Syncfusion® Essential Studio .NET MAUI Carousel (SfCarousel) control, its elements and more.
+description: Learn here all about introduction of Syncfusion® Essential Studio .NET MAUI Carousel control, its elements and more.
 platform: maui
 control: Carousel
 documentation: ug
@@ -77,7 +77,7 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for displaying items in a structured list format.
 - [Rotator](https://help.syncfusion.com/maui/rotator/overview) for cycle through items one at a time with navigation options.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/carousel-view/getting-started) shows how to begin using the Carousel control step by step.
 - [Populating Data](https://help.syncfusion.com/maui/carousel-view/populating-data) explains how to bind collections for dynamic item display.  

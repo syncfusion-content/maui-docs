@@ -9,14 +9,14 @@ documentation: ug
 
 # Migrating from Xamarin Autocomplete to .NET MAUI Autocomplete
 
-To migrate easier from Xamarin SfAutoComplete to [.NET MAUI SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), we kept most of the APIs from Xamarin SfAutoComplete in MAUI SfAutocomplete. However, to maintain the consistency of API naming in MAUI SfAutocomplete, we renamed some of the APIs. The APIs changed in MAUI SfAutocomplete from Xamarin SfAutoComplete are detailed as follows:
+To migrate easier from Xamarin Autocomplete to [.NET MAUI Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), we kept most of the APIs from Xamarin Autocomplete in MAUI Autocomplete. However, to maintain the consistency of API naming in MAUI Autocomplete, we renamed some of the APIs. The APIs changed in MAUI Autocomplete from Xamarin Autocomplete are detailed as follows:
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
-<th>Xamarin SfAutoComplete</th>
-<th>.NET MAUI SfAutocomplete</th></tr>
+<th>Xamarin Autocomplete</th>
+<th>.NET MAUI Autocomplete</th></tr>
 <tr>
 <td>Syncfusion.SfAutoComplete.XForms</td>
 <td>Syncfusion.Maui.Inputs</td></tr>
@@ -26,8 +26,8 @@ To migrate easier from Xamarin SfAutoComplete to [.NET MAUI SfAutocomplete](http
 
 <table> 
 <tr>
-<th>Xamarin SfAutoComplete</th>
-<th>.NET MAUI SfAutocomplete</th>
+<th>Xamarin Autocomplete</th>
+<th>.NET MAUI Autocomplete</th>
 <th>Description</th></tr>
 <tr>
 <td> {{'[Watermark](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfAutoComplete.XForms.SfAutoComplete.html#Syncfusion_SfAutoComplete_XForms_SfAutoComplete_Watermark)'| markdownify }}</td>
@@ -91,8 +91,8 @@ To migrate easier from Xamarin SfAutoComplete to [.NET MAUI SfAutocomplete](http
 <table>
 <tr>
 <th>Enum</th>
-<th>Xamarin SfAutoComplete</th>
-<th>.NET MAUI SfAutocomplete</th>
+<th>Xamarin Autocomplete</th>
+<th>.NET MAUI Autocomplete</th>
 <th>Description</th></tr>
 <tr>
 <td>Xamarin - {{'[SuggestionMode](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfAutoComplete.XForms.SfAutoComplete.html#Syncfusion_SfAutoComplete_XForms_SfAutoComplete_SuggestionMode)'| markdownify }} <br/> .NET MAUI - {{'[TextSearchMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_TextSearchMode)'| markdownify }}</td>
@@ -147,7 +147,7 @@ Xamarin - {{'[MultiSelectMode](https://help.syncfusion.com/cr/xamarin/Syncfusion
 <br/>
 {{'[Token](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteMultiSelectionDisplayMode.html#Syncfusion_Maui_Inputs_AutocompleteMultiSelectionDisplayMode_Token)'| markdownify }}
 </td>
-<td>Gets or sets the multi selection mode for the SfAutocomplete control.</td>
+<td>Gets or sets the multi selection mode for the Autocomplete control.</td>
 </tr>
 
 </table>
@@ -157,8 +157,8 @@ Xamarin - {{'[MultiSelectMode](https://help.syncfusion.com/cr/xamarin/Syncfusion
 <table> 
 <tr>
 <th>Event Name</th>
-<th>Xamarin SfAutoComplete</th>
-<th>.NET MAUI SfAutocomplete</th>
+<th>Xamarin Autocomplete</th>
+<th>.NET MAUI Autocomplete</th>
 <th>Description</th></tr>
 <tr>
 <td>{{'[SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_SelectionChanged)'| markdownify }}</td>

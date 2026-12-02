@@ -11,7 +11,7 @@ documentation: ug
 
 ## Prerequisites
 
-Before using the [SfButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), Install the [Syncfusion.Maui.Buttons](https://www.nuget.org/packages/Syncfusion.Maui.Buttons) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
+Before using the [Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), Install the [Syncfusion.Maui.Buttons](https://www.nuget.org/packages/Syncfusion.Maui.Buttons) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [glass effect view](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/button/getting-started) documentation.
 
@@ -21,27 +21,27 @@ N>
 
 ## Overview
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This page explains how to enable and customize the effect in the Syncfusion® .NET MAUI Button (SfButton) control.
+The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This page explains how to enable and customize the effect in the Syncfusion® .NET MAUI Button control.
 
-## Apply Liquid Glass Effect
+## Apply liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in `SfButton`:
+Follow these steps to enable and configure the Liquid Glass Effect in Button:
 
 ### Step 1: Provide a background image
 
 Place a background image behind the button so the Liquid Glass Effect has something to refract and tint. In the example below, the image and the button are both children of a `Grid`.
 
-### Step 2: Enable the Liquid Glass Effect on the button
+### Step 2: Enable the liquid glass effect on the button
 
-Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html#Syncfusion_Maui_Buttons_SfButton_EnableLiquidGlassEffect) property to `true` on `SfButton` to apply the effect. When enabled, the button renders as a translucent surface and provides responsive interaction for a smooth and engaging user experience.
+Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html#Syncfusion_Maui_Buttons_SfButton_EnableLiquidGlassEffect) property to `true` on Button to apply the effect. When enabled, the button renders as a translucent surface and provides responsive interaction for a smooth and engaging user experience.
 
 ### Step 3: Customize the background
 
 To achieve a glass-like background, set the [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html#Syncfusion_Maui_Buttons_SfButton_Background) property to `Transparent`. The background is then treated as a tinted color, ensuring a consistent Liquid Glass effect across the controls.
 
-## Code Example
+## Code example
 
-The following code snippet demonstrates how to apply the Liquid Glass Effect to the `SfButton` control.
+The following code snippet demonstrates how to apply the Liquid Glass Effect to the Button control.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -84,11 +84,11 @@ Content = grid;
 {% endhighlight %}
 {% endtabs %}
 
-The following screenshot illustrates `SfButton` with the Liquid Glass effect enabled.
+The following screenshot illustrates Button with the Liquid Glass effect enabled.
 
-![SfButton with the Liquid Glass effect enabled](Images/customization-images/Button_liquidglass.png)
+![Button with the Liquid Glass effect enabled](Images/customization-images/Button_liquidglass.png)
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/button/customization)
 - [Right-to-Left](https://help.syncfusion.com/maui/button/right-to-left)

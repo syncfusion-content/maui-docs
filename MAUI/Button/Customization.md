@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Button | Syncfusion®
-description: Learn here all about customization support in Syncfusion® .NET MAUI Button (SfButton) control and more.
+description: Learn here all about customization support in Syncfusion® .NET MAUI Button control and more.
 platform: maui
 control: SfButton
 documentation: ug
@@ -13,17 +13,17 @@ The [.NET MAUI Button](https://www.syncfusion.com/maui-controls/maui-button) con
 
 ## Prerequisites
 
-Before using the [SfButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Buttons`
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/button/getting-started) documentation.
 
-## Text Customization
+## Text customization
 
 The text inside the Button can be customized by its text color, font size, font attributes, font family, text alignment, and text transform.
 
-### Text Color
+### Text color
 
 The [TextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_TextColor) property is used to customize the color of text in [Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html).
 
@@ -49,9 +49,9 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with text color](images/customization-images/Button_textcolor.png)
+![Button with text color](images/customization-images/Button_textcolor.png)
 
-### Font Size
+### Font size
 
 The [FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_FontSize) property is used to customize the size of text in `Button`.
 
@@ -77,9 +77,9 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with font size](images/customization-images/Button_fontsize.png)
+![Button with font size](images/customization-images/Button_fontsize.png)
 
-### Font Attributes
+### Font attributes
 
 The [FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_FontAttributes) property is used to customize the font style of text in `Button`.
 
@@ -105,9 +105,9 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with fontattributes](images/customization-images/Button_fontattributes.png)
+![Button with fontattributes](images/customization-images/Button_fontattributes.png)
 
-### Font Family
+### Font family
 
 The [`FontFamily`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_FontFamily) property is used to customize the font family of text in `Button`.
 
@@ -133,9 +133,9 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with fontfamily](images/customization-images/Button_fontfamily.jpg)
+![Button with fontfamily](images/customization-images/Button_fontfamily.jpg)
 
-### Text Alignment
+### Text alignment
 
 The [HorizontalTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_HorizontalTextAlignment) and [VerticalTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_VerticalTextAlignment) properties are used to customize the alignment of text in `Button`.
 
@@ -163,7 +163,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-### Text Transform
+### Text transform
 
 You can customize the `Button` text casing using the [TextTransform](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html#Syncfusion_Maui_Buttons_SfButton_TextTransform) property to switch between uppercase, lowercase, none, or default casing.
 
@@ -230,13 +230,13 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with LineBreakMode](images/customization-images/Button_linebreakmode.png)
+![Button with LineBreakMode](images/customization-images/Button_linebreakmode.png)
 
-## Background Customization
+## Background customization
 
 The background of the Button can be customized by its background color, border color, border width and corner radius.
 
-### Background Color
+### Background color
 
 The [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html#Syncfusion_Maui_Buttons_SfButton_Background) property is used to customize the background color of `Button`.
 
@@ -260,11 +260,11 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-N> When defining the background colors of the SfButton control, always use the `Background` property instead of the `BackgroundColor` property.
+N> When defining the background colors of the Button control, always use the `Background` property instead of the `BackgroundColor` property.
 
-![SfButton with background color](images/customization-images/Button_backgroundcolor.png)
+![Button with background color](images/customization-images/Button_backgroundcolor.png)
 
-### Background Image
+### Background image
 
 The button background image can be set using the [BackgroundImageSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_BackgroundImageSource) property of `Button`.
 
@@ -324,7 +324,7 @@ this.Content = button;
 
 N> To display the `Stroke` color, you must also define the `StrokeThickness` property (default value is `0`).
 
-![SfButton with stroke](images/customization-images/Button_border.png)
+![Button with stroke](images/customization-images/Button_border.png)
 
 ### StrokeThickness
 
@@ -352,7 +352,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with strokethickness](images/customization-images/Button_borderthickness.png)
+![Button with strokethickness](images/customization-images/Button_borderthickness.png)
 
 ### CornerRadius
 
@@ -378,9 +378,9 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with cornerradius](images/customization-images/Button_cornerradius.png)
+![Button with cornerradius](images/customization-images/Button_cornerradius.png)
 
-## Image Customization
+## Image customization
 
 The Image can be customized by its ShowIcon, ImageSource, ImageSize and ImageAlignment.
 
@@ -412,7 +412,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image](images/customization-images/Button_icon.png)
+![Button with image](images/customization-images/Button_icon.png)
 
 ### ShowIcon
 
@@ -474,8 +474,8 @@ this.Content = button;
 
 The [ImageAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_ImageAlignment) property is used to customize the alignment of icon image in `Button`. The following options are available in `ImageAlignment`:
 
-* [`Start`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_Start) - Places the image at the left most of `SfButton`.
-* [`End`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_End) - Places the image at the right most of`SfButton`.
+* [`Start`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_Start) - Places the image at the left most of Button.
+* [`End`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_End) - Places the image at the right most ofButton.
 * [`Top`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_Top) - Places the image at the top of the text.
 * [`Bottom`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_Bottom) - Places the image at the bottom of the text.
 * [`Default`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_Default) - By default, the image is placed at the center of the text.
@@ -524,7 +524,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with end alignment](images/customization-images/Button_imagealignment_end.png)
+![Button with image with icon image with end alignment](images/customization-images/Button_imagealignment_end.png)
 
 **Start image alignment in `Button`**
 
@@ -567,7 +567,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with start alignment](images/customization-images/Button_imagealignment_start.png)
+![Button with image with icon image with start alignment](images/customization-images/Button_imagealignment_start.png)
 
 **Top image alignment in `Button`**
 
@@ -610,7 +610,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with top alignment](images/customization-images/Button_imagealignment_top.png)
+![Button with image with icon image with top alignment](images/customization-images/Button_imagealignment_top.png)
 
 **Bottom image alignment in `Button`**
 
@@ -653,7 +653,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image at the bottom of the text](images/customization-images/Button_imagealignment_bottom.png)
+![Button with image at the bottom of the text](images/customization-images/Button_imagealignment_bottom.png)
 
 **Default image alignment in `Button`**
 
@@ -696,7 +696,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with default alignment](images/customization-images/Button_imagealignment_default.png)
+![Button with image with icon image with default alignment](images/customization-images/Button_imagealignment_default.png)
 
 **Left image alignment in `Button`**
 
@@ -741,7 +741,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with left alignment](images/customization-images/Button_imagealignment_left.png)
+![Button with image with icon image with left alignment](images/customization-images/Button_imagealignment_left.png)
 
 **Right image alignment in `Button`**
 
@@ -785,7 +785,7 @@ this.Content = button;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with right alignment](images/customization-images/Button_imagealignment_right.png)
+![Button with image with icon image with right alignment](images/customization-images/Button_imagealignment_right.png)
 
 ## EnableRippleEffect
 
@@ -813,7 +813,7 @@ this.Content = button;
 
 ![.NET MAUI RippleEffect support](images/customization-images/Button_EnableRippleEffect.gif)
 
-## Gradient Background
+## Gradient background
 
 You can set a gradient as the background of `Button` using the [`Background`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html#Syncfusion_Maui_Buttons_SfButton_Background) property. The following gradient types are supported:
 

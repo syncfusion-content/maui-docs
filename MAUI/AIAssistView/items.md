@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Assist Items in .NET MAUI AI AssistView  | Syncfusion®
+title: Assist Items in .NET MAUI AI AssistView | Syncfusion®
 description: Learn here all about assist items available in Syncfusion® .NET MAUI AI AssistView control and configuring the request and response items.
 platform: MAUI
 control: SfAIAssistView
@@ -9,7 +9,7 @@ documentation: ug
 
 # Assist items in .NET MAUI AI AssistView
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) enables working with various item types such as text, image, card, hyperlink, and attachments to represent and manage chat interactions effectively.
+The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) enables working with various item types such as text, image, card, hyperlink, and attachments to represent and manage chat interactions effectively.
 
 ## Configuring common settings for the AssistItem
 
@@ -459,11 +459,11 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView markdown viewer](Images/maui-aiassistview-markdown.gif)
+![Syncfusion .NET MAUI AI AssistView markdown viewer](Images/maui-aiassistview-markdown.gif)
 
 ## Show error response
 
-The `SfAIAssistView` allows to display error responses by setting the error text to the [AssistItem.ErrorMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html#Syncfusion_Maui_AIAssistView_AssistItem_ErrorMessage) property, ensuring clear notification when an error occurs during AI interactions.
+The AI AssistView allows to display error responses by setting the error text to the [AssistItem.ErrorMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html#Syncfusion_Maui_AIAssistView_AssistItem_ErrorMessage) property, ensuring clear notification when an error occurs during AI interactions.
 
 {% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="38" %}
@@ -520,7 +520,7 @@ public class ViewModel : INotifyPropertyChanged
 
 ## Show source chip in response
 
-The `SfAIAssistView` allows displaying source references in a response using the [AssistItem.Sources](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html#Syncfusion_Maui_AIAssistView_AssistItem_Sources) collection. These sources will be shown as source chip below the response message.
+The AI AssistView allows displaying source references in a response using the [AssistItem.Sources](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html#Syncfusion_Maui_AIAssistView_AssistItem_Sources) collection. These sources will be shown as source chip below the response message.
 
 {% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="32,33,34" %}

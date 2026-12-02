@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Right-to-Left in .NET MAUI Button | Syncfusion®
-description: Learn about right-to-left (RTL) directionality support in the Syncfusion® .NET MAUI Button (SfButton) control.
+description: Learn about right-to-left (RTL) directionality support in the Syncfusion® .NET MAUI Button control.
 platform: maui
 control: SfButton
 documentation: ug
@@ -13,7 +13,7 @@ The [.NET MAUI Button`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Butt
 
 ## Prerequisites
 
-Before using the [SfButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Buttons`
 
@@ -53,7 +53,7 @@ The following image shows the result of the code above:
 
 ![.NET MAUI Button with right-to-left layout](images/right-to-left/RTL.png)
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/button/customization)
 - [Right-to-Left](https://help.syncfusion.com/maui/button/right-to-left)

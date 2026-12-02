@@ -36,27 +36,27 @@ Before installing MAUI UI Builder, ensure the following:
 
 ## Key Benefits
 
-### **AI-Driven UI Generation**
+### **AI-driven UI generation**
 - Converts prompts into complete MAUI components, not just snippets.
 - Automatically selects appropriate Syncfusion® MAUI components and features.
 - Produces structured, maintainable C# code.
 
-### **Component Usage & API Accuracy**
+### **Component usage & API accuracy**
 - Uses correct Syncfusion® MAUI component APIs.
 - Injects required attached behaviors and controls.
 - Avoids unsupported or deprecated patterns.
 
-### **Patterns & Best Practices**
+### **Patterns & best practices**
 - Recommended MVVM architecture and data binding patterns.
 - Command handling aligned with MAUI standards.
 - Secure and scalable coding patterns for cross-platform development.
 
-### **Accessibility & Responsiveness**
+### **Accessibility & responsiveness**
 - WCAG 2.1 AA–aligned output.
 - Semantic UI with accessibility automation support.
 - Responsive layouts that adapt across device sizes and orientations.
 
-### **Design-System Integration**
+### **Design-system integration**
 - Supports Material Design 3, Fluent Design, and custom themes.
 - Ensures consistent Syncfusion® theming across iOS, Android, macOS, and Windows.
 - Platform-specific styling and adaptive layouts.

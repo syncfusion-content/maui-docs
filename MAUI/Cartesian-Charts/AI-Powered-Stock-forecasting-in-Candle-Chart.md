@@ -13,9 +13,9 @@ appliesto: UI Component Suite, Chart SDK
 
 This guide demonstrates how to build an AI-powered [.NET MAUI Cartesian Chart Candle series](https://help.syncfusion.com/maui/cartesian-charts/candle) that forecasts stock prices for the next 45 days, helping traders make informed decisions using Syncfusion controls and Azure OpenAI.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
 
-## Integrating Azure OpenAI for Stock Forecasting
+## Integrating Azure OpenAI for stock forecasting
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
 
@@ -113,7 +113,7 @@ public class ViewModel : INotifyPropertyChanged
 
 {% endtabs %}
 
-### 2. Display Data Using Syncfusion Cartesian Chart
+### 2. Display data using Syncfusion Cartesian Chart
 
 Bind your ViewModel to the chart and display both historical and forecasted data:
 
@@ -154,7 +154,7 @@ Bind your ViewModel to the chart and display both historical and forecasted data
 
 {% endtabs %}
 
-### 3. Trigger AI Forecasting
+### 3. Trigger AI forecasting
 
 Invoke the AI service when the user clicks a button:
 

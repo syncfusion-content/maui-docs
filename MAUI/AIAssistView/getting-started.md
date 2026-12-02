@@ -10,7 +10,7 @@ documentation: ug
 
 # Getting Started with .NET MAUI AI AssistView
 
-This section guides you through setting up and configuring AI AssistView (SfAIAssistView) in your .NET MAUI application. Follow the steps below to add a basic AI AssistView to your project.
+This section guides you through setting up and configuring AI AssistView in your .NET MAUI application. Follow the steps below to add a basic AI AssistView to your project.
 
 To quickly get started with the .NET MAUI AI AssistView, watch this video:
 
@@ -198,7 +198,7 @@ using Syncfusion.Maui.AIAssistView;
 ## Step 6: Add the AI AssistView component
 
 Set the `ViewModel` as the BindingContext for the AI AssistView or the parent ContentPage. This allows data binding between the UI and the ViewModel properties.
-Create an instance of the `SfAIAssistView` control. To populate AI AssistView, bind the assist items in ViewModel to [AssistItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AssistItems) property of AI AssistView.
+Create an instance of the AI AssistView control. To populate AI AssistView, bind the assist items in ViewModel to [AssistItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AssistItems) property of AI AssistView.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

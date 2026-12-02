@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Migrate from Xamarin to .NET MAUI SfAccordion | Syncfusion® 
+title: Migrate from Xamarin to .NET MAUI Accordion | Syncfusion® 
 description: Learn here all about Migrating from Syncfusion® Xamarin Accordion to Syncfusion® .NET MAUI Accordion control and more.
 platform: MAUI
 control: SfAccordion
@@ -9,14 +9,14 @@ documentation: ug
 
 # Migrate from Xamarin.Forms Accordion to .NET MAUI Accordion
 
-To make migration easier from Xamarin.Forms SfAccordion to .NET MAUI SfAccordion, we kept most of the APIs from Xamarin SfAccordion in MAUI SfAccordion. However, to maintain the consistency of API naming in MAUI SfAccordion, we renamed some of the APIs. This guide applies to migrating from Xamarin SfAccordion v5.0+ to MAUI SfAccordion v1.0+. The APIs that have been changed in MAUI SfAccordion from Xamarin SfAccordion are detailed as follows.
+To make migration easier from Xamarin.Forms Accordion to .NET MAUI Accordion, we kept most of the APIs from Xamarin Accordion in MAUI Accordion. However, to maintain the consistency of API naming in MAUI Accordion, we renamed some of the APIs. This guide applies to migrating from Xamarin Accordion v5.0+ to MAUI Accordion v1.0+. The APIs that have been changed in MAUI Accordion from Xamarin Accordion are detailed as follows.
 
 ## Namespaces
 
 <table>
 <tr>
-<th>Xamarin SfAccordion </th>
-<th>.NET MAUI SfAccordion</th></tr>
+<th>Xamarin Accordion </th>
+<th>.NET MAUI Accordion</th></tr>
 <tr>
 <td>Syncfusion.XForms.Accordion</td>
 <td>Syncfusion.Maui.Accordion</td></tr>
@@ -24,12 +24,12 @@ To make migration easier from Xamarin.Forms SfAccordion to .NET MAUI SfAccordion
 
 ## Properties
 
-N> `DynamicSizeMode` property from the Xamarin SfAccordion is not moved to the MAUI SfAccordion.
+N> `DynamicSizeMode` property from the Xamarin Accordion is not moved to the MAUI Accordion.
 
 <table> 
 <tr>
-<th>Xamarin SfAccordion</th>
-<th>.NET MAUI SfAccordion</th>
+<th>Xamarin Accordion</th>
+<th>.NET MAUI Accordion</th>
 <th>Description</th>
 </tr>
 
@@ -50,8 +50,8 @@ N> `DynamicSizeMode` property from the Xamarin SfAccordion is not moved to the M
 
 <table>
 <tr>
-<th>Xamarin SfAccordion</th>
-<th>.NET MAUI SfAccordion</th>
+<th>Xamarin Accordion</th>
+<th>.NET MAUI Accordion</th>
 <th>Description</th>
 </tr>
 

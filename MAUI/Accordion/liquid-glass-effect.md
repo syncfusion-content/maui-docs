@@ -9,26 +9,26 @@ documentation: ug
 
 # Liquid Glass Effect in .NET MAUI Accordion
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Accordion (SfAccordion) control.
+The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Accordion control.
 
 ## Apply liquid glass effect
 
 Follow these steps to enable and configure the Liquid Glass Effect in the Accordion control:
 ### Step 1: Wrap the control inside glass effect view
 
-To apply the Liquid Glass Effect to Syncfusion® .NET MAUI [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html), wrap it inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html).
+To apply the Liquid Glass Effect to Syncfusion® .NET MAUI [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html), wrap it inside the [glass effect view](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html).
 
 For more details, refer to the [Liquid Glass Getting Started documentation](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
 ### Step 2: Enable the liquid glass effect on Accordion
 
-Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_EnableLiquidGlassEffect) property to `true` in the [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) control. When enabled, the effect is applied to all accordion items and provides responsive interaction for a smooth and engaging user experience. 
+Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_EnableLiquidGlassEffect) property to `true` in the [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) control. When enabled, the effect is applied to all accordion items and provides responsive interaction for a smooth and engaging user experience. 
 
 ### Step 3: Customize the background
 
 To achieve a glass-like background, set the `Background` property to `Transparent`. The background will then be treated as a tinted color, ensuring a consistent glass effect across the controls.
 
-The following code snippet demonstrates how to apply the Liquid Glass Effect to the [SfAccordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) control:
+The following code snippet demonstrates how to apply the Liquid Glass Effect to the [Accordion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html) control:
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="10 11 13 74" %}
@@ -348,7 +348,7 @@ this.Content = grid;
 {% endhighlight %}
 {% endtabs %}
 
-The following screenshot illustrates SfAccordion within SfGlassEffectView.
+The following screenshot illustrates the Accordion within the glass effect view.
 
 ![Syncfusion .NET Maui Accordion with liquid glass support](Images/liquid-glass-effect/maui-accordion-liquid-glass-effect.png)  
 
@@ -356,7 +356,7 @@ N>
 * Supported on `macOS 10.15 or higher` and `iOS 13.0 or higher`.
 * This feature is available only in `.NET 8.0` and later versions.
 
-## Customization Options
+## Customization options
 
 The Liquid Glass Effect can be customized using the following properties:
 

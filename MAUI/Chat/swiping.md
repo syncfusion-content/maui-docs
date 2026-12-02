@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Swiping in .NET MAUI Chat control | Syncfusion®
-description: Learn here all about Swiping support in Syncfusion® .NET MAUI Chat (SfChat) control, its elements, and more.
+description: Learn here all about Swiping support in Syncfusion® .NET MAUI Chat control, its elements, and more.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Swiping in .NET MAUI Chat
 
-In `SfChat`, you can enable swiping by setting the [AllowSwiping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AllowSwiping) property to `true`. When you swipe a message left or right, a customizable swipe view is revealed on that side. You can also limit how far you can swipe on a message by setting the [MaxSwipeOffset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MaxSwipeOffset) property.
+In Chat, you can enable swiping by setting the [AllowSwiping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AllowSwiping) property to `true`. When you swipe a message left or right, a customizable swipe view is revealed on that side. You can also limit how far you can swipe on a message by setting the [MaxSwipeOffset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MaxSwipeOffset) property.
 
 ## Swipe templates
 
@@ -304,7 +304,7 @@ private void sfChat_SwipeEnded(object sender, MessageSwipeEndedEventArgs e)
 
 ## Reset swipe view programmatically
 
-The `SfChat` allows you to cancel the swipe programmatically by calling the [ResetSwipeOffset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ResetSwipeOffset) method in the [SwipeEnded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SwipeEnded) event.
+The Chat allows you to cancel the swipe programmatically by calling the [ResetSwipeOffset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ResetSwipeOffset) method in the [SwipeEnded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SwipeEnded) event.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}

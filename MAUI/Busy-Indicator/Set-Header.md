@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Set Header in .NET MAUI Busy Indicator | Syncfusion®
-description: Learn here all about set header support in Syncfusion® .NET MAUI Busy Indicator (SfBusyIndicator) control and more.
+description: Learn here all about set header support in Syncfusion® .NET MAUI Busy Indicator control and more.
 platform: MAUI
 control: SfBusyIndicator
 documentation: UG
@@ -14,7 +14,7 @@ The Syncfusion<sup>®</sup> [.NET MAUI Busy Indicator](https://help.syncfusion.c
 
 ## Prerequisites
 
-Before using the [SfBusyIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBusyIndicator.html), ensure the following NuGet package is installed in your .NET MAUI project:	
+Before using the [Busy Indicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBusyIndicator.html), ensure the following NuGet package is installed in your .NET MAUI project:	
 
 - `Syncfusion.Maui.Core`
 
@@ -231,7 +231,7 @@ SfBusyIndicator busyIndicator = new SfBusyIndicator()
 
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Sizing in .NET MAUI Busy Indicator](https://help.syncfusion.com/maui/busy-indicator/sizing)
 - [Animation duration in .NET MAUI Busy Indicator](https://help.syncfusion.com/maui/busy-indicator/duration)

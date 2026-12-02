@@ -13,13 +13,13 @@ The [AnimationType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfB
 
 ## Prerequisites
 
-Before using the [SfBusyIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBusyIndicator.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Busy Indicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBusyIndicator.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Core`
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/busy-indicator/getting-started) documentation.
 
-### CircularMaterial 
+### CircularMaterial
 
 The CircularMaterial animation is one of the built-in animations in the [.NET MAUI Busy Indicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBusyIndicator.html?tabs=tabid-1). It displays a circular material-style progress animation. Refer to the following code example where we set the animation type as [CircularMaterial](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.AnimationType.html#Syncfusion_Maui_Core_AnimationType_CircularMaterial).
 
@@ -229,7 +229,7 @@ The following gif image illustrates the result of the above code.
 
 ![HorizontalPulsingBox](Images/AnimationType/HorizontalPulsingBox.gif)
 
-## See Also
+## See also
 
 - [Sizing in .NET MAUI Busy Indicator](https://help.syncfusion.com/maui/busy-indicator/sizing)
 - [Animation duration in .NET MAUI Busy Indicator](https://help.syncfusion.com/maui/busy-indicator/duration)

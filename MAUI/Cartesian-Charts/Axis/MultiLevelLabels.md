@@ -11,11 +11,11 @@ appliesto: UI Component Suite, Chart SDK
 
 # Multi-Level Labels in .NET MAUI Cartesian Chart
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
 
 Multi-level labels allow you to display multiple hierarchy levels of labels on the chart axes. This feature is particularly useful for categorizing data at different levels of detail, providing better organization and readability of large datasets. Multi-level labels can be applied to any [ChartAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxis.html) in the Cartesian chart.
 
-## Creating Multi-Level Labels
+## Creating multi-level labels
 
 Multi-level labels can be added to any axis in the .NET MAUI Cartesian Chart, such as [NumericalAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html), [CategoryAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.CategoryAxis.html), [DateTimeAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeAxis.html), [DateTimeCategoryAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeCategoryAxis.html), or [LogarithmicAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.LogarithmicAxis.html).
 
@@ -150,7 +150,7 @@ this.Content = chart;
 
 ![Multi-level labels on NumericalAxis in .NET MAUI Cartesian Chart.](axis_images/multi_level_labels_numerical_axis.png)
 
-## Customizing Label Appearance
+## Customizing label appearance
 
 The appearance of multi-level labels can be customized using the [MultiLevelLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxis.html#Syncfusion_Maui_Charts_ChartAxis_MultiLevelLabelStyle) property. The [MultiLevelLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.MultiLevelLabelStyle.html) provides the following customization properties:
 
@@ -159,7 +159,7 @@ The appearance of multi-level labels can be customized using the [MultiLevelLabe
 * [StrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.MultiLevelLabelStyle.html#Syncfusion_Maui_Charts_MultiLevelLabelStyle_StrokeThickness), of type `double`, sets the border width.
 * [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.MultiLevelLabelStyle.html#Syncfusion_Maui_Charts_MultiLevelLabelStyle_LabelStyle), of type `ChartAxisLabelStyle`, sets the text styling for the multi-level label.
 
-### Label Style
+### Label style
 
 The [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.MultiLevelLabelStyle.html#Syncfusion_Maui_Charts_MultiLevelLabelStyle_LabelStyle) property supports the following [ChartAxisLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisLabelStyle.html) customization options:
 
@@ -170,7 +170,7 @@ The [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.Mult
 * [TextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisLabelStyle.html#Syncfusion_Maui_Charts_ChartAxisLabelStyle_TextColor), of type `Color`, sets the color of the label text.
 * [LabelAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisLabelStyle.html#Syncfusion_Maui_Charts_ChartAxisLabelStyle_LabelAlignment), of type `ChartAxisLabelAlignment`, sets the alignment of the label text within the label area.
 
-### Border Type
+### Border type
 
 The [BorderType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.MultiLevelLabelStyle.html#Syncfusion_Maui_Charts_MultiLevelLabelStyle_BorderType) property supports the following [ChartMultiLevelBorderType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartMultiLevelBorderType.html) values:
 

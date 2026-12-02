@@ -9,7 +9,7 @@ documentation: UG
 
 # Getting Started with .NET MAUI Avatar View
 
-This section guides you through setting up and configuring a [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) in your .NET MAUI application. Follow the steps below to add a basic Avatar View to your project.
+This section guides you through setting up and configuring a [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) in your .NET MAUI application. Follow the steps below to add a basic Avatar View to your project.
 
 To quickly get started with the .NET MAUI Avatar View, watch this video.
 

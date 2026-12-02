@@ -11,7 +11,7 @@ documentation: ug
 
 ## Prerequisites
 
-Before using the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Inputs`
 
@@ -19,7 +19,7 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 
 ## Overview
 
-The [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) allows users to select a single item or multiple items from the drop-down. The selection mode is set by using the [SelectionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_SelectionMode) property. The supported values are [Single](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteSelectionMode.html#Syncfusion_Maui_Inputs_AutocompleteSelectionMode_Single) and [Multiple](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteSelectionMode.html#Syncfusion_Maui_Inputs_AutocompleteSelectionMode_Multiple).
+The [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) allows users to select a single item or multiple items from the drop-down. The selection mode is set by using the [SelectionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_SelectionMode) property. The supported values are [Single](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteSelectionMode.html#Syncfusion_Maui_Inputs_AutocompleteSelectionMode_Single) and [Multiple](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteSelectionMode.html#Syncfusion_Maui_Inputs_AutocompleteSelectionMode_Multiple).
 
 ### Properties
 
@@ -45,7 +45,7 @@ The [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.
 
 ## Single selection
 
-The SfAutocomplete allows the user to type a value and then select an item from the drop-down. The selected item is exposed by the [SelectedItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_SelectedItem) property.
+The Autocomplete allows the user to type a value and then select an item from the drop-down. The selected item is exposed by the [SelectedItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_SelectedItem) property.
 
 {% tabs %}
 {% highlight xaml %}
@@ -100,13 +100,13 @@ public class SocialMedia
 {% endhighlight %}
 {% endtabs %}
 
-The following image illustrates single selection in the SfAutocomplete:
+The following image illustrates single selection in the Autocomplete:
 
-![Single selection in the SfAutocomplete](Images/Selection/net-maui-autocomplete-single-selection.png)
+![Single selection in the Autocomplete](Images/Selection/net-maui-autocomplete-single-selection.png)
 
 ## Multiple selection
 
-The SfAutocomplete allows users to select multiple values from the drop-down by setting the [SelectionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_SelectionMode) property to [Multiple](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteSelectionMode.html#Syncfusion_Maui_Inputs_AutocompleteSelectionMode_Multiple).
+The Autocomplete allows users to select multiple values from the drop-down by setting the [SelectionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_SelectionMode) property to [Multiple](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteSelectionMode.html#Syncfusion_Maui_Inputs_AutocompleteSelectionMode_Multiple).
 
 The selected items can be retrieved or set programmatically by using the [SelectedItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_SelectedItems) property.
 
@@ -246,7 +246,7 @@ public class SocialMedia
 {% endhighlight %}
 {% endtabs %}
 
-![Multi-selection with Delimiter display mode in the SfAutocomplete](Images/Selection/net-maui-autocomplete-delimiter.jpg)
+![Multi-selection with Delimiter display mode in the Autocomplete](Images/Selection/net-maui-autocomplete-delimiter.jpg)
 
 ### Token mode
 
@@ -257,7 +257,7 @@ When [MultiSelectionDisplayMode](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 #### Wrap mode
 
-When [TokensWrapMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_TokensWrapMode) is set to [Wrap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteTokensWrapMode.html#Syncfusion_Maui_Inputs_AutocompleteTokensWrapMode_Wrap), the selected tokens wrap to the next line of the SfAutocomplete.
+When [TokensWrapMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html#Syncfusion_Maui_Inputs_SfAutocomplete_TokensWrapMode) is set to [Wrap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.AutocompleteTokensWrapMode.html#Syncfusion_Maui_Inputs_AutocompleteTokensWrapMode_Wrap), the selected tokens wrap to the next line of the Autocomplete.
 
 {% tabs %}
 {% highlight xaml %}
@@ -319,7 +319,7 @@ public class SocialMedia
 {% endhighlight %}
 {% endtabs %}
 
-![Multi-selection with Wrap tokens in the SfAutocomplete](Images/Selection/net-maui-autocomplete-wrapmode.png)
+![Multi-selection with Wrap tokens in the Autocomplete](Images/Selection/net-maui-autocomplete-wrapmode.png)
 
 #### None mode
 
@@ -385,7 +385,7 @@ public class SocialMedia
 {% endhighlight %}
 {% endtabs %}
 
-![Multi-selection with None tokens in the SfAutocomplete](Images/Selection/net-maui-autocomplete-nonemode.png)
+![Multi-selection with None tokens in the Autocomplete](Images/Selection/net-maui-autocomplete-nonemode.png)
 
 ## Selection changing notification
 
@@ -464,7 +464,7 @@ private async void OnSelectionChanging(object sender, SelectionChangingEventArgs
 
 The following image illustrates the result of the above code:
 
-![Selection changing notification in the SfAutocomplete](Images/Selection/net-maui-autocomplete-selection-changing-notification.gif)
+![Selection changing notification in the Autocomplete](Images/Selection/net-maui-autocomplete-selection-changing-notification.gif)
 
 ## Selection changed notification
 
@@ -542,7 +542,7 @@ private async void OnSelectionChanged(object sender, SelectionChangedEventArgs e
 
 The following image illustrates the result of the above code:
 
-![Selection changed notification in the SfAutocomplete](Images/Selection/net-maui-autocomplete-selection-changed-notification.gif)
+![Selection changed notification in the Autocomplete](Images/Selection/net-maui-autocomplete-selection-changed-notification.gif)
 
 N> The `CurrentSelection` and `PreviousSelection` members of the legacy `SelectionChangedEventArgs` are obsolete. Use the `AddedItems` and `RemovedItems` collections instead.
 
@@ -644,7 +644,7 @@ private void OnSelectionChanged(object sender, SelectionChangedEventArgs e)
 
 The following image illustrates the result of the above code:
 
-![Single selected value in the SfAutocomplete](Images/Selection/net-maui-autocomplete-single-selected-value.png)
+![Single selected value in the Autocomplete](Images/Selection/net-maui-autocomplete-single-selected-value.png)
 
 ### Multiple selection
 
@@ -734,13 +734,13 @@ private void OnSelectionChanged(object sender, SelectionChangedEventArgs e)
 
 The following image illustrates the result of the above code:
 
-![Multiple selected values in the SfAutocomplete](Images/Selection/net-maui-autocomplete-multiple-selected-value.png)
+![Multiple selected values in the Autocomplete](Images/Selection/net-maui-autocomplete-multiple-selected-value.png)
 
 N> If `SelectedValuePath` is not specified, `SelectedValue` is the same as `SelectedItem` (single mode) or `SelectedItems` (multiple mode).
 
 ## Hide the clear button
 
-By default, the clear button (`X`) is displayed in the input area of the SfAutocomplete. Hide it by setting the [IsClearButtonVisible](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDropdownEntry.html#Syncfusion_Maui_Core_SfDropdownEntry_IsClearButtonVisibleProperty) property to `false`. The default value is `true`.
+By default, the clear button (`X`) is displayed in the input area of the Autocomplete. Hide it by setting the [IsClearButtonVisible](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDropdownEntry.html#Syncfusion_Maui_Core_SfDropdownEntry_IsClearButtonVisibleProperty) property to `false`. The default value is `true`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -798,7 +798,7 @@ public class SocialMedia
 
 The following image illustrates the result of the above code:
 
-![Clear button hidden in the SfAutocomplete](Images/Selection/net-maui-autocompete-is-clear-button-visible.png)
+![Clear button hidden in the Autocomplete](Images/Selection/net-maui-autocompete-is-clear-button-visible.png)
 
 ## Programmatically open or close the drop-down
 
@@ -861,7 +861,7 @@ public class SocialMedia
 
 ## Clear selected items
 
-You can remove the selected items and the input text programmatically by calling the [Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_Clear) method on the SfAutocomplete.
+You can remove the selected items and the input text programmatically by calling the [Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_Clear) method on the Autocomplete.
 
 {% tabs %}
 {% highlight C# %}

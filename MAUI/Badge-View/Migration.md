@@ -7,11 +7,11 @@ control: SfBadgeView
 documentation: ug
 ---
 
-# Migration from Xamarin Badge View to .NET MAUI Badge View 
+# Migration from Xamarin Badge View to .NET MAUI Badge View
 
 To migrate easier from Xamarin Badge View to .NET MAUI Badge View, we kept most of the APIs from Xamarin Badge View in .NET MAUI Badge View. However, some APIs have been renamed to ensure consistency with MAUI naming conventions. Below are the details of the changes from Xamarin Badge View to .NET MAUI Badge View.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -70,7 +70,7 @@ To migrate easier from Xamarin Badge View to .NET MAUI Badge View, we kept most 
 <td>Defines the position of the badge over the Badge View control.</td></tr>
 </table>
 
-## Classes 
+## Classes
 
 <table>
 <tr>

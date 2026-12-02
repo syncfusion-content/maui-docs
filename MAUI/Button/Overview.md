@@ -11,7 +11,7 @@ documentation: ug
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Button](https://www.syncfusion.com/maui-controls/maui-button) is a custom button control with UI customization. Set icons, background images, and corner edge radii and customize the appearance for different visual states using the visual state manager.
 
-   ![Overview image of SfButton](Images/overview/Overview.png)
+   ![Overview image of Button](Images/overview/Overview.png)
 
 ## Business use cases
 
@@ -78,7 +78,7 @@ The following table summarizes the globalization support available in this contr
 - [Radio Button](https://help.syncfusion.com/maui/radio-button/overview) for choosing a single option from a group of mutually exclusive choices.  
 - [CheckBox](https://help.syncfusion.com/maui/checkbox/overview) for enabling multi-selection from a list of options.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/button/getting-started) shows how to begin using the Button control step by step.  
 - [Customization](https://help.syncfusion.com/maui/button/customization) shows how to customize button appearance and styles.  

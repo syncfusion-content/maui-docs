@@ -151,7 +151,7 @@ using Syncfusion.Maui.Barcode;
 
 ## Step 5: Initialize the Barcode Generator
 
-Initialize the [SfBarcodeGenerator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SfBarcodeGenerator.html) and set a `Value` to display the barcode. The following XAML snippet shows how to add a barcode generator in a `ContentPage`:
+Initialize the [Barcode Generator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SfBarcodeGenerator.html) and set a `Value` to display the barcode. The following XAML snippet shows how to add a barcode generator in a `ContentPage`:
 
 {% tabs %}
 

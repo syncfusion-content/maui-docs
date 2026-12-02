@@ -2,7 +2,7 @@
 layout: post
 title: Getting Started with .NET MAUI Chat Control | Syncfusion®
 canonical_url: "https://www.syncfusion.com/maui-controls/maui-chat"
-description: Learn here about how to get started with the Syncfusion® .NET MAUI Chat (SfChat) control, its elements and more.
+description: Learn here about how to get started with the Syncfusion® .NET MAUI Chat control, its elements and more.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -89,7 +89,7 @@ Before proceeding, ensure the following are set up:
 {% endtabcontent %}
 {% endtabcontents %}
 
-## Step 3: Register Syncfusion Core Handler
+## Step 3: Register Syncfusion Core handler
  
 Make sure to add the namespace.
  
@@ -107,9 +107,9 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Define Model and View Model
+## Step 4: Define model and view model
 
-The `SfChat` control is data-bound and displays a collection of messages exchanged between users. Hence, messages should be created and bound to the control.
+The Chat control is data-bound and displays a collection of messages exchanged between users. Hence, messages should be created and bound to the control.
 
 Create a simple message collection as shown in the following code example in a new class file. Save it as `ViewModel.cs` file.
 
@@ -219,7 +219,7 @@ using Syncfusion.Maui.Chat;
 
 Create a `ViewModel` instance and set it as the Chat's `BindingContext`. This enables property binding from `ViewModel` class.
 
-To load the messages to SfChat, bind the message collection to the [Messages](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_Messages) property of Chat and bind the [CurrentUser](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_CurrentUser) to differentiate the incoming and outgoing messages.
+To load the messages to Chat, bind the message collection to the [Messages](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_Messages) property of Chat and bind the [CurrentUser](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_CurrentUser) to differentiate the incoming and outgoing messages.
 
 {% tabs %} 
 {% highlight xaml %}

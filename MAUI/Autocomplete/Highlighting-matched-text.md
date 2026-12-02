@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Highlighting Matched Text in .NET MAUI Autocomplete | Syncfusion®
-description: Learn how to highlight matched text in the Syncfusion® .NET MAUI Autocomplete (SfAutocomplete) drop-down.
+description: Learn how to highlight matched text in the Syncfusion® .NET MAUI Autocomplete drop-down.
 platform: maui
 control: SfAutocomplete
 documentation: ug
@@ -11,7 +11,7 @@ documentation: ug
 
 ## Prerequisites
 
-Before using the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Inputs`
 
@@ -19,7 +19,7 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 
 ## Overview
 
-You can highlight the matching characters in each suggestion of the `SfAutocomplete` drop-down to help users identify the matching suggestion. There are two highlight modes:
+You can highlight the matching characters in each suggestion of the Autocomplete drop-down to help users identify the matching suggestion. There are two highlight modes:
 
 - `FirstOccurrence` - highlights the first match in each suggestion.
 - `MultipleOccurrence` - highlights every match in each suggestion.
@@ -108,9 +108,9 @@ public class SocialMedia
 
 {% endtabs %}
 
-The following image illustrates first-occurrence highlighting in the SfAutocomplete drop-down:
+The following image illustrates first-occurrence highlighting in the Autocomplete drop-down:
 
-![First occurrence highlighting in the SfAutocomplete drop-down](Images/HighlightingText/firstoccurrence.png)
+![First occurrence highlighting in the Autocomplete drop-down](Images/HighlightingText/firstoccurrence.png)
 
 ## Multiple Occurrence
 
@@ -179,9 +179,9 @@ public class SocialMedia
 
 {% endtabs %}
 
-The following image illustrates multiple-occurrence highlighting in the SfAutocomplete drop-down:
+The following image illustrates multiple-occurrence highlighting in the Autocomplete drop-down:
 
-![Multiple occurrence highlighting in the SfAutocomplete drop-down](Images/HighlightingText/multipleoccurrence.png)
+![Multiple occurrence highlighting in the Autocomplete drop-down](Images/HighlightingText/multipleoccurrence.png)
 
 ## See also
 

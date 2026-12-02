@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Messages in .NET MAUI Chat control | Syncfusion®
-description: Learn here all about working with messages Syncfusion® .NET Maui Chat (SfChat) control, its elements, and more.
+description: Learn here all about working with messages Syncfusion® .NET Maui Chat control, its elements, and more.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -922,7 +922,7 @@ public class ViewModel : INotifyPropertyChanged
 **Card message without button**
 ![Syncfusion .NET MAUI Chat Card message type without button](images/messages/maui-chat-card-message-without-button.png)
 
-### Event and Command
+### Event and command
 
 The [CardMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.CardMessage.html) comes with a built-in [CardTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_CardTapped) event and [CardCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_CardCommand) that will be fired upon tapping a button in a card or tapping any card in the message. You can get the selected Card, the clicked CardButton and the actual `CardMessage` via the [CardTappedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.CardTappedEventArgs.html) as [CardTappedEventArgs.Card](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.CardTappedEventArgs.html#Syncfusion_Maui_Chat_CardTappedEventArgs_Card), [CardTappedEventArgs.Action](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.CardTappedEventArgs.html#Syncfusion_Maui_Chat_CardTappedEventArgs_Action) and [CardTappedEventArgs.Message](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.CardTappedEventArgs.html#Syncfusion_Maui_Chat_CardTappedEventArgs_Message) respectively, in both the `CardTapped` event handler and action of `CardCommand`. Handling this event/command by setting [CardTappedEventArgs.Handled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.CardTappedEventArgs.html#Syncfusion_Maui_Chat_CardTappedEventArgs_Handled) prevents the `Card.Title` or `CardButton.Value` from getting added as a new message.
 
@@ -1010,7 +1010,7 @@ public class ViewModel : INotifyPropertyChanged
 {% endtabs %}
 
 ## Delivery states
-The `SfChat` provides built-in support for displaying message delivery states such as sent, delivered, read, and failed. This feature enhances communication transparency by showing the current status of each message in the chat.
+The Chat provides built-in support for displaying message delivery states such as sent, delivered, read, and failed. This feature enhances communication transparency by showing the current status of each message in the chat.
 The [ShowDeliveryState](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ShowDeliveryState) property determines whether delivery state indicators are displayed for messages. By default, this property is set to `false`.
 
 {% tabs %}
@@ -1065,8 +1065,8 @@ namespace MauiChat
 {% endhighlight %}
 {% endtabs %}
 
-### Handling Message Delivery States
-The [DeliveryState](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IMessage.html#Syncfusion_Maui_Chat_IMessage_DeliveryState) property sets the current delivery status of a specific message. The `SfChat` control provides the following delivery states:
+### Handling message delivery states
+The [DeliveryState](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IMessage.html#Syncfusion_Maui_Chat_IMessage_DeliveryState) property sets the current delivery status of a specific message. The Chat control provides the following delivery states:
 
 - [None](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.DeliveryStates.html#Syncfusion_Maui_Chat_DeliveryStates_None) - No delivery indicator is shown. This is the default value.
 - [Sent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.DeliveryStates.html#Syncfusion_Maui_Chat_DeliveryStates_Sent) - Message has been sent from the current user.
@@ -1182,8 +1182,8 @@ public class ViewModel : INotifyPropertyChanged
 
 N> [View Sample in GitHub](https://github.com/SyncfusionExamples/message-delivery-states-.net-maui-chat)
 
-### Customizing Delivery State Icons
-The `SfChat` control allows assigning custom icon values for each Delivery State. The following API is used to define the icon for each delivery state.
+### Customizing delivery state icons
+The Chat control allows assigning custom icon values for each Delivery State. The following API is used to define the icon for each delivery state.
 - [SentIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_SentIcon) - Sets a custom image for the sent state indicator.
 - [DeliveredIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_DeliveredIcon) - Sets a custom image for the delivered state indicator.
 - [ReadIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ReadIcon) - Sets a custom image for the read state indicator.
@@ -1253,7 +1253,7 @@ namespace MauiChat
 
 ## Pin message
 
-The [`SfChat`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html) control allows you to pin messages using the [`AllowPinning`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AllowPinning) property.
+The [Chat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html) control allows you to pin messages using the [`AllowPinning`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AllowPinning) property.
 To enable pinning, set the `AllowPinning` property to `true`.
 
 {% tabs %}
@@ -1346,7 +1346,7 @@ namespace MauiChat
 
 #### Pinned container height customization
 
-The `SfChat` control allows you to set the height of the pinned message container by using the [`PinnedContainerHeight`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_PinnedContainerHeight) property. The default value is `48d`.
+The Chat control allows you to set the height of the pinned message container by using the [`PinnedContainerHeight`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_PinnedContainerHeight) property. The default value is `48d`.
 
 {% tabs %}
 {% highlight xaml hl_lines="5" %}
@@ -1450,7 +1450,7 @@ public partial class MainPage : ContentPage
 
 ### Events for pinned messages
 
-The `SfChat` control triggers the [MessagePinned](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessagePinned) and [MessageUnpinned](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessageUnpinned) events when messages are pinned and unpinned respectively. The `MessagePinned` event has the  [MessagePinnedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.MessagePinnedEventArgs.html) and `MessageUnpinned` event has the [MessageUnpinnedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.MessageUnpinnedEventArgs.html). Each event args contains the message that was pinned or unpinned.
+The Chat control triggers the [MessagePinned](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessagePinned) and [MessageUnpinned](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessageUnpinned) events when messages are pinned and unpinned respectively. The `MessagePinned` event has the  [MessagePinnedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.MessagePinnedEventArgs.html) and `MessageUnpinned` event has the [MessageUnpinnedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.MessageUnpinnedEventArgs.html). Each event args contains the message that was pinned or unpinned.
 
 {% tabs %}
 {% highlight xaml hl_lines="5, 6" %}
@@ -1481,7 +1481,7 @@ private void OnMessageUnpinned(object sender, MessageUnpinnedEventArgs e)
 
 ## Template for message
 
-`SfChat` allows the loading of custom templates for all incoming and outgoing messages using the [MessageTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessageTemplate) property. You can customize the message views as per your liking with the support to load a template for each individual message by using a custom template selector derived from [ChatMessageTemplateSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ChatMessageTemplateSelector.html) and assigning it to `MessageTemplate` as shown below. Load custom templates based on the message type, text, author, etc. The limits are endless.
+Chat allows the loading of custom templates for all incoming and outgoing messages using the [MessageTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessageTemplate) property. You can customize the message views as per your liking with the support to load a template for each individual message by using a custom template selector derived from [ChatMessageTemplateSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ChatMessageTemplateSelector.html) and assigning it to `MessageTemplate` as shown below. Load custom templates based on the message type, text, author, etc. The limits are endless.
 
 We have loaded a custom template if the message's text contains a particular text value in the below code example.
 
@@ -1629,7 +1629,7 @@ N> [View sample in GitHub](https://github.com/SyncfusionExamples/message-templat
 
 ## Customizable views
 
-The `SfChat` allows you to target and fully customize views within the chat control. The following views can be targeted and customized:
+The Chat allows you to target and fully customize views within the chat control. The following views can be targeted and customized:
 - [IncomingMessageContentView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IncomingMessageContentView.html) - Represents the incoming content view of the messages.
 - [IncomingMessageAuthorView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IncomingMessageAuthorView.html) - Represents incoming message author name area.
 - [IncomingMessageAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IncomingMessageAvatarView.html) - Represents incoming message avatar area.
@@ -1791,7 +1791,7 @@ namespace MauiChat
 
 ## Spacing between messages
 
-`SfChat` allows you to change the vertical spacing between the messages in view using the [MessageSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessageSpacing) property. The default value is `8`.
+Chat allows you to change the vertical spacing between the messages in view using the [MessageSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessageSpacing) property. The default value is `8`.
 
 {% tabs %}
 {% highlight xaml hl_lines="16" %}
@@ -2125,11 +2125,11 @@ namespace MauiChat
 
 ![Syncfusion .NET MAUI Chat Hide incoming avatar and author visibility](images/messages/maui-chat-hide-avatar.png)
 
-N> In SfChat, when no avatar image is set, the author's initials are shown automatically based on their name.
+N> In Chat, when no avatar image is set, the author's initials are shown automatically based on their name.
 
 ## Message timestamp format for incoming and outgoing messages
 
-The `SfChat` allows you specify the format in which timestamps are shown for outgoing and incoming messages. The date and time representation can be customized using the [IncomingMessageTimestampFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_IncomingMessageTimestampFormat) and [OutgoingMessageTimestampFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_OutgoingMessageTimestampFormat) properties.
+The Chat allows you specify the format in which timestamps are shown for outgoing and incoming messages. The date and time representation can be customized using the [IncomingMessageTimestampFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_IncomingMessageTimestampFormat) and [OutgoingMessageTimestampFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_OutgoingMessageTimestampFormat) properties.
 
 {% tabs %}
 {% highlight xaml hl_lines="4 5" %}
@@ -2154,7 +2154,7 @@ sfChat.OutgoingMessageTimestampFormat = "hh:mm tt";
 
 ## Customize the shape of the message
 
-The `SfChat` allows you to change the shape of the messages by using the [MessageShape](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessageShape) property.
+The Chat allows you to change the shape of the messages by using the [MessageShape](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_MessageShape) property.
 
 {% tabs %}
 {% highlight xaml hl_lines="16" %}
@@ -2208,7 +2208,7 @@ namespace MauiChat
 
 ## Hide the message input view
 
-The `SfChat` allows you to hide the message input view (editor) by setting the [ShowMessageInputView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ShowMessageInputView) property to `false`.
+The Chat allows you to hide the message input view (editor) by setting the [ShowMessageInputView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ShowMessageInputView) property to `false`.
 
 {% tabs %}
 {% highlight xaml hl_lines="16" %}
@@ -2336,7 +2336,7 @@ N> [View sample in GitHub](https://github.com/SyncfusionExamples/how-to-assign-c
 
 ## Show drop down menu on tapping a message in .NET MAUI Chat
 
-You can add drop down icon to the incoming messages in `SfChat` by writing custom control template to [IncomingMessageContentView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IncomingMessageContentView.html) using `TargetStyle`. Using [SfPopup](https://help.syncfusion.com/maui/popup/overview), you can display the drop down menu by using platform specific customization.
+You can add drop down icon to the incoming messages in Chat by writing custom control template to [IncomingMessageContentView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IncomingMessageContentView.html) using `TargetStyle`. Using [Popup](https://help.syncfusion.com/maui/popup/overview), you can display the drop down menu by using platform specific customization.
 
 ![Syncfusion .NET MAUI Chat Drop down menu](images/messages/maui-chat-show-drop-down-menu.gif)
 

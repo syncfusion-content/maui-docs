@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties of .NET MAUI Button | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Button (SfButton) control.
+description: This section explains the properties, events, and methods with Syncfusion® MAUI Button control.
 platform: MAUI
 control: SfButton
 documentation: ug

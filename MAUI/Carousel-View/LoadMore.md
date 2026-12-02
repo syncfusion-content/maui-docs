@@ -1,7 +1,7 @@
 ---
 layout : post
 title: Load More in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about Load More support in Syncfusion® .NET MAUI Carousel (SfCarousel) control and more.
+description: Learn here all about Load More support in Syncfusion® .NET MAUI Carousel control and more.
 platform : maui
 control : Carousel
 documentation : ug
@@ -28,13 +28,13 @@ The following properties are used to achieve this support:
 
 ## Prerequisites
 
-Before using the [SfCarousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Carousel`
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/carousel-view/getting-started) documentation.
 
-## Allow Load More
+## Allow load more
 
 Enable the [AllowLoadMore](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_AllowLoadMore) property to activate `LoadMore` support in the Carousel. The default value of the `AllowLoadMore` property is `false`.
 
@@ -121,7 +121,7 @@ public class CarouselViewModel
 {% endtabs %}
 
 
-## Load More Items Count
+## Load more items count
 
 The number of items displayed in the Carousel can be controlled using the [LoadMoreItemsCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_LoadMoreItemsCount) property. Use it to split a large collection into smaller, viewable chunks. The default value of the `LoadMoreItemsCount` property is `3`. The value should be a positive integer.
 
@@ -211,7 +211,7 @@ public class CarouselViewModel
 {% endtabs %}
 
 
-## Load More View
+## Load more view
 
 Use the [LoadMoreView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_LoadMoreView) property to provide a custom view instead of the default `LoadMore` label. The custom view is rendered after the last visible item in the collection.
 
@@ -332,7 +332,7 @@ The following image shows the custom LoadMore view rendered after the last carou
 
 ![Load more](images/LoadMore.png)
 
-## Load More Method
+## Load more method
 
 Call the [LoadMore](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_LoadMore) method to load the next set of items programmatically. The number of items loaded is determined by `LoadMoreItemsCount`.
 

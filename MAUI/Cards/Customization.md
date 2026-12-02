@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Cards | Syncfusion®
-description: Discover customization options for Syncfusion® .NET MAUI Cards (SfCards) control. Learn about styling, appearance, and configuration options.
+description: Discover customization options for Syncfusion® .NET MAUI Cards control. Learn about styling, appearance, and configuration options.
 platform: MAUI
 control: Cards
 documentation: ug
@@ -33,7 +33,7 @@ SfCardLayout cardLayout = new SfCardLayout()
 
 {% endtabs %}
 
-![ShowSwipedCard in MAUI SfCardLayout](images/maui-card-showswipecard.png)
+![ShowSwipedCard in MAUI Card Layout](images/maui-card-showswipecard.png)
 
 ## VisibleIndex
 
@@ -59,7 +59,7 @@ SfCardLayout cardLayout = new SfCardLayout()
 
 {% endtabs %}
 
-![VisibleCardIndex in MAUI SfCardLayout](images/maui-card-index.png)
+![VisibleCardIndex in MAUI Card Layout](images/maui-card-index.png)
 
 ## SwipeDirection
 
@@ -86,11 +86,11 @@ SfCardLayout cardLayout = new SfCardLayout()
 
 {% endtabs %}
 
-![SwipeDirection in MAUI SfCardLayout](images/maui-card-swipedirection.png)
+![SwipeDirection in MAUI Card Layout](images/maui-card-swipedirection.png)
 
 ## SwipeToDismiss
 
-The [SwipeToDismiss](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_SwipeToDismiss) property enables or disables the swiping feature in SfCardView.
+The [SwipeToDismiss](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_SwipeToDismiss) property enables or disables the swiping feature in Card View.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="1" %}
@@ -127,11 +127,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}	
 
-N> This property will not work when adding the SfCardView as a child of SfCardLayout.
+N> This property will not work when adding the Card View as a child of Card Layout.
 
-![MAUI SfCardView image](images/maui-card-swiptodismiss.gif)
+![MAUI Card View image](images/maui-card-swiptodismiss.gif)
 
-## Dismiss the Card programmatically
+## Dismiss the card programmatically
 
 The [IsDismissed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_IsDismissed) property enables you to retrieve the view state of the Card, and also provides the capability for the user to programmatically modify the Card's view state.
 
@@ -296,4 +296,4 @@ SfCardView cardView = new SfCardView()
 
 {% endtabs %}
 
-N> This property won't work when adding the SfCardView as a child of SfCardLayout.
+N> This property won't work when adding the Card View as a child of Card Layout.

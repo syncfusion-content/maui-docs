@@ -9,9 +9,9 @@ documentation: ug
 
 # Migration from Xamarin Backdrop Page to .NET MAUI Backdrop Page
 
-To migrate from the [Xamarin Backdrop Page](https://www.syncfusion.com/xamarin-ui-controls/xamarin-backdrop) to [.NET MAUI Backdrop Page](https://www.syncfusion.com/maui-controls/maui-backdrop) easier, most of the APIs from the Xamarin SfBackdropPage were kept in the .NET MAUI SfBackdropPage.
+To migrate from the [Xamarin Backdrop Page](https://www.syncfusion.com/xamarin-ui-controls/xamarin-backdrop) to [.NET MAUI Backdrop Page](https://www.syncfusion.com/maui-controls/maui-backdrop) easier, most of the APIs from the Xamarin Backdrop page were kept in the .NET MAUI Backdrop page.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -24,7 +24,7 @@ To migrate from the [Xamarin Backdrop Page](https://www.syncfusion.com/xamarin-u
 
 ## Initialize control
 
-To initialize the control, import the Backdrop namespace and initialize the SfBackdropPage as shown in the following code sample.
+To initialize the control, import the Backdrop namespace and initialize the Backdrop page as shown in the following code sample.
 
 <table>
 <tr>
@@ -110,4 +110,4 @@ public partial class BackdropSamplePage : SfBackdropPage
 
 ## Unsupported features from Xamarin.Forms
 
-* The [`OpenIcon`](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Backdrop.SfBackdropPage.html#Syncfusion_XForms_Backdrop_SfBackdropPage_OpenIcon) and [`CloseIcon`](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Backdrop.SfBackdropPage.html#Syncfusion_XForms_Backdrop_SfBackdropPage_CloseIcon) support has not been provided in the SfBackdropPage. Instead, you can achieve it using the [`OpenIconImageSource`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Backdrop.SfBackdropPage.html#Syncfusion_Maui_Backdrop_SfBackdropPage_OpenIconImageSource) and [`CloseIconImageSource`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Backdrop.SfBackdropPage.html#Syncfusion_Maui_Backdrop_SfBackdropPage_CloseIconImageSource) properties. Since the [`OpenIcon`](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Backdrop.SfBackdropPage.html#Syncfusion_XForms_Backdrop_SfBackdropPage_OpenIcon) and [`CloseIcon`](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Backdrop.SfBackdropPage.html#Syncfusion_XForms_Backdrop_SfBackdropPage_CloseIcon) are marked obsolete.
+* The [`OpenIcon`](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Backdrop.Backdrop page.html#Syncfusion_XForms_Backdrop_SfBackdropPage_OpenIcon) and [`CloseIcon`](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Backdrop.Backdrop page.html#Syncfusion_XForms_Backdrop_SfBackdropPage_CloseIcon) support has not been provided in the Backdrop page. Instead, you can achieve it using the [`OpenIconImageSource`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Backdrop.Backdrop page.html#Syncfusion_Maui_Backdrop_SfBackdropPage_OpenIconImageSource) and [`CloseIconImageSource`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Backdrop.Backdrop page.html#Syncfusion_Maui_Backdrop_SfBackdropPage_CloseIconImageSource) properties. Since the [`OpenIcon`](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Backdrop.Backdrop page.html#Syncfusion_XForms_Backdrop_SfBackdropPage_OpenIcon) and [`CloseIcon`](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Backdrop.Backdrop page.html#Syncfusion_XForms_Backdrop_SfBackdropPage_CloseIcon) are marked obsolete.

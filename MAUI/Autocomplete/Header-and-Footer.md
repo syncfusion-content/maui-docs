@@ -11,7 +11,7 @@ documentation: ug
 
 ## Prerequisites
 
-Before using the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Inputs`
 
@@ -19,11 +19,11 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 
 ## Overview
 
-You can add a header and footer view to the drop-down of the `SfAutocomplete` by enabling the [ShowDropdownHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ShowDropdownHeaderView) and [ShowDropdownFooterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ShowDropdownFooterView) properties.
+You can add a header and footer view to the drop-down of the Autocomplete by enabling the [ShowDropdownHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ShowDropdownHeaderView) and [ShowDropdownFooterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ShowDropdownFooterView) properties.
 
 ## Header Content
 
-You can add a header at the top of the SfAutocomplete drop-down. The [DropdownHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropdownHeaderView) property is used to set the content of the header. The height of the header in the `SfAutocomplete` can be adjusted by the [DropdownHeaderViewHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropdownHeaderViewHeight) property. The default value of `DropdownHeaderViewHeight` is `30`.
+You can add a header at the top of the Autocomplete drop-down. The [DropdownHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropdownHeaderView) property is used to set the content of the header. The height of the header in the Autocomplete can be adjusted by the [DropdownHeaderViewHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropdownHeaderViewHeight) property. The default value of `DropdownHeaderViewHeight` is `30`.
 
 ### Properties
 
@@ -33,7 +33,7 @@ You can add a header at the top of the SfAutocomplete drop-down. The [DropdownHe
 | `DropdownHeaderView` | `View` | `null` | Gets or sets the content of the drop-down header. |
 | `DropdownHeaderViewHeight` | `double` | `30` | Gets or sets the height of the drop-down header. |
 
-The following code example shows how to set a header view in the SfAutocomplete:
+The following code example shows how to set a header view in the Autocomplete:
 
 {% tabs %}
 
@@ -130,13 +130,13 @@ public class SocialMedia
 
 {% endtabs %}
 
-The following image illustrates a header view in the SfAutocomplete drop-down:
+The following image illustrates a header view in the Autocomplete drop-down:
 
-![Header view in the SfAutocomplete drop-down](Images/HeaderFooter/headertemplate.png)
+![Header view in the Autocomplete drop-down](Images/HeaderFooter/headertemplate.png)
 
 ## Footer Content
 
-You can add a footer at the bottom of the SfAutocomplete drop-down. The [DropDownFooterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropdownFooterView) property is used to set the content of the footer. The height of the footer in the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) can be adjusted by the [DropdownFooterViewHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropdownFooterViewHeight) property. The default value of `DropdownFooterViewHeight` is `30`.
+You can add a footer at the bottom of the Autocomplete drop-down. The [DropDownFooterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropdownFooterView) property is used to set the content of the footer. The height of the footer in the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) can be adjusted by the [DropdownFooterViewHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropdownFooterViewHeight) property. The default value of `DropdownFooterViewHeight` is `30`.
 
 ### Properties
 
@@ -146,7 +146,7 @@ You can add a footer at the bottom of the SfAutocomplete drop-down. The [DropDow
 | `DropdownFooterView` | `View` | `null` | Gets or sets the content of the drop-down footer. |
 | `DropdownFooterViewHeight` | `double` | `30` | Gets or sets the height of the drop-down footer. |
 
-The following code example shows how to set a footer view in the SfAutocomplete:
+The following code example shows how to set a footer view in the Autocomplete:
 
 {% tabs %}
 
@@ -242,9 +242,9 @@ public class SocialMedia
 
 {% endtabs %}
 
-The following image illustrates a footer view in the SfAutocomplete drop-down:
+The following image illustrates a footer view in the Autocomplete drop-down:
 
-![Footer view in the SfAutocomplete drop-down](Images/HeaderFooter/footertemplate.png)
+![Footer view in the Autocomplete drop-down](Images/HeaderFooter/footertemplate.png)
 
 ## See also
 

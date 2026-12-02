@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Swiping in .NET MAUI Bottom Sheet | Syncfusion®
-description: Learn about swiping support in the Syncfusion® .NET MAUI Bottom Sheet (SfBottomSheet) control and more.
+description: Learn about swiping support in the Syncfusion® .NET MAUI Bottom Sheet control and more.
 platform: maui
 control: SfBottomSheet
 documentation: UG

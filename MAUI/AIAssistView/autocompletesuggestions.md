@@ -7,21 +7,21 @@ control: SfAIAssistView
 documentation: ug
 ---
 
-# Display auto-complete suggestions in .NET MAUI AI AssistView
+# Display AutoComplete Suggestions in .NET MAUI AI AssistView
 
-AutoComplete suggestions in the [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) enable dynamic prompts as users type. They improve input efficiency and enhance the overall chat interaction experience.
+AutoComplete suggestions in the [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) enable dynamic prompts as users type. They improve input efficiency and enhance the overall chat interaction experience.
 
 ## Displaying AutoComplete suggestions
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control includes an `AutoCompleteSuggestions` feature that displays relevant suggestions as the user types. The suggestions appear when the user enters the required number of characters, which is defined by the [MinimumPrefixCharacters](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AutoSuggestionOverlay.html#Syncfusion_Maui_AIAssistView_AutoSuggestionOverlay_MinimumPrefixCharacters) property. The list updates automatically as the user continues typing.
+The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control includes an `AutoCompleteSuggestions` feature that displays relevant suggestions as the user types. The suggestions appear when the user enters the required number of characters, which is defined by the [MinimumPrefixCharacters](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AutoSuggestionOverlay.html#Syncfusion_Maui_AIAssistView_AutoSuggestionOverlay_MinimumPrefixCharacters) property. The list updates automatically as the user continues typing.
 
 Suggestions are provided through the [AutoSuggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AutoSuggestionOverlay.html#Syncfusion_Maui_AIAssistView_AutoSuggestionOverlay_AutoSuggestions) property, which accepts any `IEnumerable<ISuggestion>` collection. This feature helps users compose clearer and more effective prompts, making it especially valuable in conversational AI scenarios.
 
 ## AutoComplete suggestion customization
 
-The `SfAIAssistView` control provides a set of properties under the [AutoSuggestionOverlay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AutoSuggestionOverlay) that enable you to customize the autocomplete overlay's behavior, appearance, and interaction model to fit your application's needs.
+The AI AssistView control provides a set of properties under the [AutoSuggestionOverlay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AutoSuggestionOverlay) that enable you to customize the autocomplete overlay's behavior, appearance, and interaction model to fit your application's needs.
 
-### Configuring AutoSuggestions in SfAIAssistView
+### Configuring AutoSuggestions in AI AssistView
 
 The [AutoSuggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AutoSuggestionOverlay.html#Syncfusion_Maui_AIAssistView_AutoSuggestionOverlay_AutoSuggestions) property displays a bound collection of `ISuggestion` items in the autocomplete overlay. Populate this collection in your view model or code-behind for dynamic, context-aware suggestions.
 
@@ -92,7 +92,7 @@ public class GettingStartedViewModel : INotifyPropertyChanged
 
 ### Grouped suggestions view
 
-In `SfAIAssistView`, the [AssistSuggestion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistSuggestion.html) class exposes a [Category](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistSuggestion.html#Syncfusion_Maui_AIAssistView_AssistSuggestion_Category) property that you can use to group autocomplete suggestions by category label. Set `Category` when creating suggestions (for example, "Recommended", "History", or "Recent") so the overlay can present related items together.
+In AI AssistView, the [AssistSuggestion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistSuggestion.html) class exposes a [Category](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistSuggestion.html#Syncfusion_Maui_AIAssistView_AssistSuggestion_Category) property that you can use to group autocomplete suggestions by category label. Set `Category` when creating suggestions (for example, "Recommended", "History", or "Recent") so the overlay can present related items together.
 
 ### Grouping suggestions by category in view model
 
@@ -431,4 +431,4 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-N> The `IsOpen` property is read-only and is managed internally by `SfAIAssistView`. Attempting to set it directly from external code will have no effect.
+N> The `IsOpen` property is read-only and is managed internally by AI AssistView. Attempting to set it directly from external code will have no effect.

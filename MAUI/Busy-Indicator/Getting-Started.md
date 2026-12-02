@@ -10,7 +10,7 @@ keywords : .net maui busy indicator, maui busy indicator, .net maui activity ind
 
 # Getting Started with .NET MAUI Busy Indicator
 
-This section guides you through setting up and configuring a [SfBusyIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBusyIndicator.html?tabs=tabid-1) in your .NET MAUI application. Follow the steps below to add a basic Busy Indicator to your project.
+This section guides you through setting up and configuring a [Busy Indicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBusyIndicator.html?tabs=tabid-1) in your .NET MAUI application. Follow the steps below to add a basic Busy Indicator to your project.
 
 To quickly get started with the .NET MAUI Busy Indicator, watch this video.
 

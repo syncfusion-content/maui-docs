@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 The .NET MAUI Cartesian Chart provides performance optimization techniques to efficiently handle large datasets and dynamic data updates. Whether you are rendering thousands of data points or pushing real-time updates, the following strategies help you get the best rendering performance from .NET MAUI Cartesian Chart.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
 
 ## Fast chart in .NET MAUI Cartesian Charts
 
@@ -129,11 +129,11 @@ public class DataModel : INotifyPropertyChanged
 
 N> To optimize performance and avoid unnecessary event registration, the `ListenPropertyChange` property is set to `false` by default.
 
-## Deferred Real-Time Updates
+## Deferred real-time updates
 
 When performing bulk or real-time updates such as adding, removing, or modifying multiple data points, the chart refreshes for every change, which may impact performance. To optimize this, use chart-level or series-level suspend and resume notification methods to batch updates and reduce unnecessary refresh cycles based on your requirements.
 
-### Series-Level Suspend and Resume
+### Series-level suspend and resume
 
 Use [SuspendNotification](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.CartesianSeries.html#Syncfusion_Maui_Charts_CartesianSeries_SuspendNotification) and [ResumeNotification](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.CartesianSeries.html#Syncfusion_Maui_Charts_CartesianSeries_ResumeNotification) methods on a specific series instance when appending or updating data for that individual series. This suspends the series from updating until `ResumeNotification` is called.
 
@@ -172,7 +172,7 @@ series.ResumeNotification();
 
 {% endtabs %}
 
-### Chart-Level Suspend and Resume
+### Chart-level suspend and resume
 
 Use [SuspendSeriesNotification](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html#Syncfusion_Maui_Charts_SfCartesianChart_SuspendSeriesNotification) and [ResumeSeriesNotification](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html#Syncfusion_Maui_Charts_SfCartesianChart_ResumeSeriesNotification) methods on the chart instance when updating data across multiple series simultaneously. This suspends all series in the chart from updating until `ResumeSeriesNotification` is called.
 
@@ -212,7 +212,7 @@ chart.ResumeSeriesNotification();
 
 N> `SuspendNotification` and `ResumeNotification` (and their chart-level equivalents) apply only to the data source updates of the series. Other chart elements such as annotations are not considered and will not be suspended or resumed by these methods.
 
-## Additional Performance Best Practices
+## Additional performance best practices
 
 For more tips and best practices on improving chart design and rendering performance, refer to the following resources:
 

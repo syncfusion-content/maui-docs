@@ -9,9 +9,9 @@ documentation : ug
 
 # About Syncfusion® .NET MAUI Cards Control  
 
-The Syncfusion® .NET MAUI Cards ([SfCards](https://www.syncfusion.com/maui-controls/maui-cards)) control empowers you to generate either a removable card or a stack of cards, with only one card being visible initially, requires a swipe to reveal the subsequent card.
+The Syncfusion® .NET MAUI Cards control empowers you to generate either a removable card or a stack of cards, with only one card being visible initially, requires a swipe to reveal the subsequent card.
 
-   ![overview in MAUI SfCardLayout](images/maui-card-overview.gif)
+   ![overview in MAUI Card Layout](images/maui-card-overview.gif)
 
 ## Business use cases
 
@@ -80,7 +80,7 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for displaying items in structured and scrollable lists.  
 - [Accordion](https://help.syncfusion.com/maui/accordion/overview) for organizing collapsible content sections.  
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/cards/getting-started) shows how to begin using the Cards control step by step.  
 - [Customization](https://help.syncfusion.com/maui/cards/customization) shows how to configure appearance and behavior of cards.
