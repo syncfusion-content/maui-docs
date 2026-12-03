@@ -130,57 +130,6 @@ this.Content = chart;
 
 {% endtabs %}
 
-![Scale break on the numerical axis in the .NET MAUI Cartesian Chart](Axis_Images/maui_chart_scalebreaks_single.png)
-
-## Multiple scale breaks
-
-Add more than one `ChartAxisScaleBreak` to skip several ranges. The following example skips the values from 300 to 700 and from 1000 to 2500.
-
-The chart merges breaks that overlap. A break inside another break is ignored. A break that contains another break replaces it. Two breaks that partly overlap become one break that covers both ranges.
-
-{% tabs %}
-
-{% highlight xaml %}
-
-<chart:SfCartesianChart>
-    <chart:SfCartesianChart.YAxes>
-        <chart:NumericalAxis>
-            <chart:NumericalAxis.ScaleBreaks>
-                <chart:ChartAxisScaleBreak Start="300" End="700"/>
-                <chart:ChartAxisScaleBreak Start="1000" End="2500"/>
-            </chart:NumericalAxis.ScaleBreaks>
-        </chart:NumericalAxis>
-    </chart:SfCartesianChart.YAxes>
-    <!-- code omitted for brevity -->
-</chart:SfCartesianChart>
-
-{% endhighlight %}
-
-{% highlight c# %}
-
-SfCartesianChart chart = new SfCartesianChart();
-
-NumericalAxis yAxis = new NumericalAxis();
-yAxis.ScaleBreaks.Add(new ChartAxisScaleBreak()
-{
-    Start = 300,
-    End = 700
-});
-yAxis.ScaleBreaks.Add(new ChartAxisScaleBreak()
-{
-    Start = 1000,
-    End = 2500
-});
-chart.YAxes.Add(yAxis);
-// code omitted for brevity
-this.Content = chart;
-
-{% endhighlight %}
-
-{% endtabs %}
-
-![Multiple scale breaks in the .NET MAUI Cartesian Chart](Axis_Images/maui_chart_scalebreaks_multiple.png)
-
 ## Break position
 
 The skipped ranges split the axis into segments. The [BreakPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html#Syncfusion_Maui_Charts_NumericalAxis_BreakPosition) property of the axis decides how much of the axis length each segment gets. The [ScaleBreakPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ScaleBreakPosition.html) enum provides the following values:
@@ -235,7 +184,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-![Scale break position based on data count in the .NET MAUI Cartesian Chart](Axis_Images/maui_chart_scalebreaks_datacount.png)
+![Scale break position based on data count in the .NET MAUI Cartesian Chart](ScaleBreaks_images/datacount_scale_break.png)
 
 ### Scale
 
@@ -249,7 +198,7 @@ With `Scale`, each segment gets space in proportion to the size of its value ran
     <chart:SfCartesianChart.YAxes>
         <chart:NumericalAxis BreakPosition="Scale">
             <chart:NumericalAxis.ScaleBreaks>
-                <chart:ChartAxisScaleBreak Start="1000" End="2500"/>
+                <chart:ChartAxisScaleBreak Start="300" End="2500"/>
             </chart:NumericalAxis.ScaleBreaks>
         </chart:NumericalAxis>
     </chart:SfCartesianChart.YAxes>
@@ -279,7 +228,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-![Scale break position based on scale in the .NET MAUI Cartesian Chart](Axis_Images/maui_chart_scalebreaks_scale.png)
+![Scale break position based on scale in the .NET MAUI Cartesian Chart](ScaleBreaks_images/scale_scalebreak.png)
 
 ### Percent
 
@@ -288,10 +237,7 @@ With `Percent`, you set the space of each segment with the [BreakPercent](https:
 The chart applies the percentages in axis order, from the first segment to the last:
 
 1. The first segment takes its `BreakPercent` of the full axis length.
-2. The next segment takes its `BreakPercent` of the length that remains.
-3. The last segment takes all the length that remains.
-
-In the following example, the first break has `BreakPercent` set to 60 and the second has 50. The first segment gets 60 percent of the axis. The second segment gets 50 percent of the remaining 40 percent, which is 20 percent. The last segment gets the remaining 20 percent.
+2. The next segment takes all the length that remains.
 
 {% tabs %}
 
@@ -301,8 +247,7 @@ In the following example, the first break has `BreakPercent` set to 60 and the s
     <chart:SfCartesianChart.YAxes>
         <chart:NumericalAxis BreakPosition="Percent">
             <chart:NumericalAxis.ScaleBreaks>
-                <chart:ChartAxisScaleBreak Start="300" End="700" BreakPercent="60"/>
-                <chart:ChartAxisScaleBreak Start="1000" End="2500" BreakPercent="50"/>
+                <chart:ChartAxisScaleBreak Start="1000" End="2500" BreakPercent="40"/>
             </chart:NumericalAxis.ScaleBreaks>
         </chart:NumericalAxis>
     </chart:SfCartesianChart.YAxes>
@@ -339,7 +284,56 @@ this.Content = chart;
 
 {% endtabs %}
 
-![Scale break position based on percent in the .NET MAUI Cartesian Chart](Axis_Images/maui_chart_scalebreaks_percent.png)
+![Scale break position based on percent in the .NET MAUI Cartesian Chart](ScaleBreaks_images/percent_scale_break.png)
+
+## Multiple scale breaks
+
+Add more than one `ChartAxisScaleBreak` to skip several ranges. The following example skips the values from 300 to 700 and from 1000 to 2500.
+
+The chart merges breaks that overlap. A break inside another break is ignored. A break that contains another break replaces it. Two breaks that partly overlap become one break that covers both ranges.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<chart:SfCartesianChart>
+    <chart:SfCartesianChart.YAxes>
+        <chart:NumericalAxis>
+            <chart:NumericalAxis.ScaleBreaks>
+                <chart:ChartAxisScaleBreak Start="300" End="700"/>
+                <chart:ChartAxisScaleBreak Start="1000" End="2500"/>
+            </chart:NumericalAxis.ScaleBreaks>
+        </chart:NumericalAxis>
+    </chart:SfCartesianChart.YAxes>
+    <!-- code omitted for brevity -->
+</chart:SfCartesianChart>
+
+{% endhighlight %}
+
+{% highlight c# %}
+
+SfCartesianChart chart = new SfCartesianChart();
+
+NumericalAxis yAxis = new NumericalAxis();
+yAxis.ScaleBreaks.Add(new ChartAxisScaleBreak()
+{
+    Start = 300,
+    End = 700
+});
+yAxis.ScaleBreaks.Add(new ChartAxisScaleBreak()
+{
+    Start = 1000,
+    End = 2500
+});
+chart.YAxes.Add(yAxis);
+// code omitted for brevity
+this.Content = chart;
+
+{% endhighlight %}
+
+{% endtabs %}
+
+![Multiple scale breaks in the .NET MAUI Cartesian Chart](ScaleBreaks_images/multiple_scale_break.png)
 
 ## Customization
 
@@ -397,6 +391,6 @@ this.Content = chart;
 
 {% endtabs %}
 
-![Scale break customization in the .NET MAUI Cartesian Chart](Axis_Images/maui_chart_scalebreaks_customization.png)
+![Scale break customization in the .NET MAUI Cartesian Chart](ScaleBreaks_images/customization_scale_break.png)
 
 N> Scale break supports only the numerical axis, and only on the vertical (Y) axis.
