@@ -1,28 +1,28 @@
 ---
 layout: post
-title: Multiple Choice in .NET MAUI CheckBox | Syncfusion®
-description: Learn Prerequisites in MAUI  using Syncfusion controls. It supports data operations, UI customization, and enterprise features.
+title: Multiple choice in .NET MAUI CheckBox | Syncfusion®
+description: Learn how to use the Syncfusion® .NET MAUI CheckBox for single and multi-select scenarios.
 platform: MAUI
 control: SfCheckBox
 documentation: UG
 ---
 
-# Multiple Choice in .NET MAUI CheckBox
+# Multiple choice in .NET MAUI CheckBox
 
-The [.NET MAUI CheckBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html) can be used as a single or as a group. A single CheckBox is mostly used for a binary yes/no choice, such as "Remember me?", login scenario, or a terms of service agreement.
+The [.NET MAUI CheckBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html) can be used as a single control or in a group. A single CheckBox is typically used for a binary choice, such as "Remember me?", login preferences, or a terms of service agreement.
 
 {% tabs %}
 {% highlight xaml %}
 
 <buttons:SfCheckBox x:Name="checkBox"
-                    Text="I agree to the terms of services for this site" 
+                    Text="I agree to the terms of service for this site"
                     IsChecked="True"/>
 
 {% endhighlight %}
 {% highlight c# %}
 
 SfCheckBox checkBox = new SfCheckBox();
-checkBox.Text = "I agree to the terms of services for this site";
+checkBox.Text = "I agree to the terms of service for this site";
 checkBox.IsChecked = true;
 this.Content = checkBox;
 
@@ -41,7 +41,7 @@ For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion
 
 ## Multi-select group
 
-Multiple CheckBoxes can be used as a group for multi-select scenarios where a user selects one or more of several non-mutually-exclusive options. `CheckBox` itself is a single-value control; group behavior is implemented by your code, by binding to a collection, or by hosting the CheckBoxes in a layout.
+Multiple CheckBoxes can be used as a group for multi-select scenarios where a user selects one or more nonexclusive options. `CheckBox` is a single-value control; implement group behavior with code, collection binding, or a layout that hosts the CheckBoxes.
 
 {% tabs %}
 {% highlight xaml %}
@@ -101,7 +101,7 @@ The example listens to the [`StateChanged`](https://help.syncfusion.com/cr/maui/
     <buttons:SfCheckBox x:Name="selectAll" 
                         Text="Select All" 
                         IsThreeState="True" 
-                        IsChecked="{x:Null} 
+                        IsChecked="{x:Null}"
                         StateChanged="SelectAll_StateChanged"/>
     <buttons:SfCheckBox x:Name="pepperoni" Text="Pepperoni" 
                         StateChanged="CheckBox_StateChanged" Margin="30,0"/>
@@ -207,7 +207,7 @@ private void CheckBox_StateChanged(object sender, Syncfusion.Maui.Buttons.StateC
 
 You can download the multiple-choice checkbox project for this demo from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-CheckBox).
 
-## See Also
+## See also
 
 - [Visual customization in .NET MAUI CheckBox](https://help.syncfusion.com/maui/checkbox/visual-customization)
 - [Visual states in .NET MAUI CheckBox](https://help.syncfusion.com/maui/checkbox/visual-states)

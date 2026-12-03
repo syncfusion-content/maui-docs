@@ -164,7 +164,7 @@ this.Content = radioGroup;
 
 ![SelectedValue](Images/Grouping/selectedvalue.png)
 
-### CheckedChanged Event
+### CheckedChanged event
 
 The [CheckedChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfRadioGroup.html#Syncfusion_Maui_Buttons_SfRadioGroup_CheckedChanged) event of `SfRadioGroup` is raised when the checked item in the group changes. The event arguments are of type [CheckedChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.CheckedChangedEventArgs.html) and expose the following properties:
 
@@ -251,7 +251,7 @@ this.Content = radioGroup;
 
 ![.NET MAUI Radio Group horizontal orientation](Images/Grouping/radiogrouporientation.png)
 
-## See Also
+## See also
 
 - [Visual customization in .NET MAUI Radio Button](https://help.syncfusion.com/maui/radio-button/visual-customization)
 - [Getting started with .NET MAUI Radio Button](https://help.syncfusion.com/maui/radio-button/getting-started)

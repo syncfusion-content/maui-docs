@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Supported Syncfusion® A2UI Components for .NET MAUI | Syncfusion®
-description: Reference guide to all Syncfusion® A2UI for .NET MAUI adapters, grouped by category with A2UI catalog IDs and brief descriptions.
-control: A2UI Supported Components
+title: Supported Syncfusion® A2UI components for .NET MAUI | Syncfusion®
+description: Reference guide to Syncfusion® A2UI for .NET MAUI adapters, grouped by category.
+control: A2UI supported components
 platform: MAUI
 documentation: ug
 ---
 
-# Supported Syncfusion® A2UI Components for .NET MAUI
+# Supported Syncfusion® A2UI components for .NET MAUI
 
 The Syncfusion® A2UI for .NET MAUI package includes **56 Syncfusion® .NET MAUI adapters** and **18 A2UI primitives** in one A2UI v0.9 catalog.
 
 An agent can send these adapters in `createSurface` or `updateComponents` messages. `A2uiSurface` renders them through `SurfaceHost`. Use the exact adapter ID from this page in the payload's `component` property. Supported properties and events vary by adapter.
 
-See [Getting Started](./getting-started) to register the catalog and render a surface. The Composer sample shows how to author and preview A2UI messages.
+See [Getting started](./getting-started) to register the catalog and render a surface. The Composer sample shows how to author and preview A2UI messages.
 
 ## Data and collections
 
@@ -130,5 +130,5 @@ These primitives can be composed with Syncfusion® adapters in the same surface.
 ## See also
 
 - [Overview](./overview)
-- [Getting Started](./getting-started)
+- [Getting started](./getting-started)
 - [A2UI v0.9 protocol](https://a2ui.org/specification/v0.9-a2ui/)

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Supported Input Views in .NET MAUI Text Input Layout | Syncfusion®
+title: Supported input views in .NET MAUI Text Input Layout | Syncfusion®
 description: Learn which MAUI and Syncfusion® input views, including Entry, Editor, Picker, ComboBox, and Numeric Entry, are supported in .NET MAUI Text Input Layout.
 platform: maui
 control: SfTextInputLayout
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui textinputlayout supported input views, syncfusion text input layout entry maui, sftextinputlayout editor maui, sftextinputlayout autocomplete combobox maui, .net maui text input layout picker timepicker datepicker, sftextinputlayout maskedentry numericentry maui
 ---
 
-# Supported Input Views in .NET MAUI Text Input Layout
+# Supported input views in .NET MAUI Text Input Layout
 
 Host any `View` inside [.NET MAUI Text Input Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html) by assigning it to the [Content](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfContentView.html#Syncfusion_Maui_Core_SfContentView_Content) property. The most common input views are listed below.
 
@@ -31,7 +31,7 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
 ## Entry
 
@@ -113,14 +113,14 @@ Content = new VerticalStackLayout
 
 Host the Syncfusion [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) control for a text input with suggestion list. Install the `Syncfusion.Maui.Inputs` NuGet package and refer to the [Autocomplete getting started](https://help.syncfusion.com/maui/autocomplete/getting-started) page for platform setup.
 
-### Selection Modes
+### Selection modes
 
 | SelectionMode | Description |
 |---------------|-------------|
 | `Single` | Allows a single item to be selected. |
 | `Multiple` | Allows multiple items to be selected. Tokens are displayed according to `MultiSelectionDisplayMode` and `TokensWrapMode`. |
 
-### Single Selection
+### Single selection
 
 {% tabs %}
 {% highlight xaml %}
@@ -167,7 +167,7 @@ Content = new VerticalStackLayout
 
 ![Text Input Layout with SfAutocomplete in single-selection mode](images/SupportedInputViews/Autocomplete.jpg)
 
-### Multiple Selection
+### Multiple selection
 
 {% tabs %}
 {% highlight xaml %}
@@ -258,14 +258,14 @@ For more information, see the [Autocomplete Selection](https://help.syncfusion.c
 
 Host the Syncfusion [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control for a drop-down selection. Install the `Syncfusion.Maui.Inputs` NuGet package and refer to the [ComboBox getting started](https://help.syncfusion.com/maui/combobox/getting-started) page for platform setup.
 
-### Selection Modes
+### Selection modes
 
 | SelectionMode | Description |
 |---------------|-------------|
 | `Single` | Allows a single item to be selected. |
 | `Multiple` | Allows multiple items to be selected. Tokens are displayed according to `MultiSelectionDisplayMode` and `TokensWrapMode`. |
 
-### Single Selection
+### Single selection
 
 {% tabs %}
 {% highlight xaml %}
@@ -313,7 +313,7 @@ Content = new VerticalStackLayout
 
 ![Text Input Layout with SfComboBox in single-selection mode](images/SupportedInputViews/ComboBox.jpg)
 
-### Multiple Selection
+### Multiple selection
 
 {% tabs %}
 {% highlight xaml %}
@@ -620,9 +620,9 @@ Content = new VerticalStackLayout
 
 N> The Windows platform does not support the MAUI `DatePicker` as an input view of `Text Input Layout`. Use a Syncfusion input view on Windows.
 
-## See Also
+## See also
 
-- [Container Types](https://help.syncfusion.com/maui/textinputlayout/container-type)
+- [Container types](https://help.syncfusion.com/maui/textinputlayout/container-type)
 - [Assistive Labels](https://help.syncfusion.com/maui/textinputlayout/assistive-labels)
 - [Custom Icons](https://help.syncfusion.com/maui/textinputlayout/custom-icons)
 - [SfAutocomplete documentation](https://help.syncfusion.com/maui/autocomplete/overview)

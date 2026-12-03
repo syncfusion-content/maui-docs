@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Appearance in .NET MAUI TreeView Control  | Syncfusion®
-description: Learn about Appearance support in Syncfusion® .NET MAUI TreeView (SfTreeView) Control and more details.
+title: Appearance in .NET MAUI TreeView | Syncfusion®
+description: Learn how to customize item appearance in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
@@ -35,7 +35,7 @@ The `SfTreeView` allows you to customize the appearance of the content view and 
              <syncfusion:SfTreeView.ItemTemplate>
                 <DataTemplate>
                     <Grid Padding="5,0,0,0">
-                        <Label Text="{Binding ItemName}" 
+                        <Label Text="{Binding ItemName}"
                                VerticalTextAlignment="Center"/>
                    </Grid>
                 </DataTemplate>
@@ -60,7 +60,7 @@ namespace GettingStarted
             treeView = new SfTreeView();
             FileManagerViewModel viewModel = new FileManagerViewModel();
             treeView.ChildPropertyName = "SubFiles";
-            treeView.ItemsSource = viewModel.ImageNodeInfo; 
+            treeView.ItemsSource = viewModel.ImageNodeInfo;
             treeView.ItemTemplate = new DataTemplate(() => {
                 var grid = new Grid ();
                 var itemName = new Label();
@@ -103,7 +103,7 @@ For Bound Mode, you can change the binding context of the treeview items using t
              <syncfusion:SfTreeView.ItemTemplate>
                 <DataTemplate>
                     <Grid Padding="5,0,0,0">
-                        <Label Text="{Binding Content.ItemName}" 
+                        <Label Text="{Binding Content.ItemName}"
                                VerticalTextAlignment="Center"/>
                    </Grid>
                 </DataTemplate>
@@ -129,7 +129,7 @@ namespace GettingStarted
             FileManagerViewModel viewModel = new FileManagerViewModel();
             treeView.ChildPropertyName = "SubFiles";
             treeView.ItemTemplateContextType = ItemTemplateContextType.Node;
-            treeView.ItemsSource = viewModel.ImageNodeInfo; 
+            treeView.ItemsSource = viewModel.ImageNodeInfo;
             treeView.ItemTemplate = new DataTemplate(() => {
                 var grid = new Grid ();
                 var itemName = new Label();
@@ -256,7 +256,7 @@ N> When the `DataTemplateSelector` accesses node-level properties such as `Level
     </ResourceDictionary>
   </ContentPage.Resources>
      <ContentPage.Content>
-        <syncfusion:SfTreeView x:Name="treeView" 
+        <syncfusion:SfTreeView x:Name="treeView"
                                ItemTemplateContextType="Node"
                                ItemTemplate="{StaticResource ItemTemplateSelector}"/>
     </ContentPage.Content>
@@ -430,12 +430,12 @@ Download the entire source code from GitHub [here](https://github.com/Syncfusion
 ## Animation
 
 The `SfTreeView` supports animation when expanding or collapsing the [TreeViewNode](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html). To enable or disable the animation, use the [IsAnimationEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_IsAnimationEnabled) property of `SfTreeView`.
- 
+
 N> The default value of the `IsAnimationEnabled` property is `false`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        IsAnimationEnabled="true">
 {% endhighlight %}
 {% highlight c# hl_lines="10" %}
@@ -485,7 +485,7 @@ To disable the ripple effect when clicking a `TreeViewItem`, set the color value
                                ChildPropertyName="SubFiles"
                                ItemsSource="{Binding ImageNodeInfo}"/>
     </ContentPage.Content>
-</ContentPage>				
+</ContentPage>
 {% endhighlight %}
 {% endtabs %}
 

@@ -1,35 +1,33 @@
 ---
 layout: post
-title: About Syncfusion® MAUI DateTime Range Selector Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI DateTime Range Selector control and more details.
+title: About Syncfusion® .NET MAUI DateTime Range Selector control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI DateTime Range Selector control and its features.
 platform: maui
 control: SfDateTimeRangeSelector
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI DateTime Range Selector Control
+# About Syncfusion® .NET MAUI DateTime Range Selector control
 
-- The Syncfusion<sup>®</sup> .NET MAUI DateTime Range Selector ([SfDateTimeRangeSelector](https://www.syncfusion.com/maui-controls/maui-range-selector)) is an interactive control that makes selecting a range of dates or times simple and clear.
-
-- Instead of manually entering values, users can drag two thumbs across a timeline to define both the start and end points within a minimum and maximum limit.
+The Syncfusion<sup>®</sup> .NET MAUI DateTime Range Selector ([SfDateTimeRangeSelector](https://www.syncfusion.com/maui-controls/maui-range-selector)) lets users select a date or time range by dragging two thumbs within a minimum and maximum limit.
 
 ![.NET MAUI Datetime Range Selector overview ](images/overview/datetime_range_selector.png)
 
-## Business use cases
+## Use cases
 
-- Data analytics applications that require filtering datasets based on selected date and time ranges.  
-- Financial and reporting tools that depend on range-based analysis of time-series data.  
-- Dashboard applications that integrate interactive range selection with charts and visual components.  
-- Booking and scheduling systems that require selecting start and end date-time values within defined limits.  
+- Analytics applications that filter datasets by date or time range.
+- Financial and reporting applications that analyze time-series data.
+- Dashboards that integrate range selection with charts.
+- Booking and scheduling systems that select start and end date-time values.
 
-## Key features
+## Key capabilities
 
-- **DateTime range selection support** allows selecting a start and end value within a specified range.  
-- **Content integration support** allows embedding custom UI elements or controls such as [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts) within the range selector.   
-- **Ticks and dividers support** allows visualizing intervals clearly using major and minor ticks.  
-- **Discrete mode support** allows moving the selection in fixed intervals based on defined step values.  
-- **Tooltip support** allows displaying selected values clearly with customizable formatting.  
-- **Customizable labels support** allows displaying date and time values with formatting based on requirements. 
+- Date-time range selection: Select a start and end value within a specified range.
+- Content integration: Embed controls such as [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts).
+- Ticks and dividers: Visualize intervals using major and minor ticks.
+- Discrete selection: Move thumbs in fixed intervals.
+- Tooltips: Display selected values with custom formatting.
+- Labels: Format date and time values.
 
 ## Globalization
 
@@ -87,9 +85,9 @@ The following table summarizes the globalization support available in this contr
 - [DateTimeSlider](https://help.syncfusion.com/maui/datetime-slider/overview) for selecting date or time values interactively with a slider.
 
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/datetime-range-selector/getting-started) shows a step‑by‑step guide to begin using the DateTime Range Selector control.  
+- [Getting started](https://help.syncfusion.com/maui/datetime-range-selector/getting-started) explains how to add the DateTime Range Selector control.
 - [Track](https://help.syncfusion.com/maui/datetime-range-selector/track) represents the full selectable date/time range.  
 - [Thumb & Overlay](https://help.syncfusion.com/maui/datetime-range-selector/thumb-and-overlay) explains how thumbs select the range and overlay highlights the selected portion.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
@@ -264,7 +262,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/date-picker" class="explore-link">
     Watch now

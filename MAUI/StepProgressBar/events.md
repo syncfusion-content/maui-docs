@@ -13,8 +13,8 @@ documentation: ug
 
 The [`StepTapped`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfStepProgressBar.html#Syncfusion_Maui_ProgressBar_SfStepProgressBar_StepTapped) event is triggered when any step view is tapped. The associated arguments contain the following information.
 
-* `sender` - Contains the sender details.
-* [`StepTappedEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.StepTappedEventArgs.html) - Holds the step tapped event arguments.
+- `sender`: Contains the sender details.
+- [`StepTappedEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.StepTappedEventArgs.html): Holds the step tapped event arguments.
 
 {% tabs %}
 {% highlight XAML hl_lines="2" %}
@@ -38,8 +38,8 @@ private void SfStepProgressBar_StepTapped(object sender, Syncfusion.Maui.Progres
 
 The [`StepStatusChanged`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfStepProgressBar.html#Syncfusion_Maui_ProgressBar_SfStepProgressBar_StepStatusChanged) event is triggered when the step view status is changed. The associated arguments contain the following information.
 
-* `sender` - Contains the sender details.
-* [`StepStatusChangedEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.StepStatusChangedEventArgs.html) - Holds the step status changed event arguments.
+- `sender`: Contains the sender details.
+- [`StepStatusChangedEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.StepStatusChangedEventArgs.html): Holds the step status changed event arguments.
 
 {% tabs %}
 {% highlight XAML hl_lines="2" %}

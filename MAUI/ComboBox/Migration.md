@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Migrating from Xamarin to .NET MAUI ComboBox | Syncfusion®
-description: Learn all about migrating from Syncfusion® Xamarin ComboBox to Syncfusion® .NET MAUI ComboBox control and more here.
+description: Learn how to migrate from Syncfusion® Xamarin ComboBox to .NET MAUI ComboBox.
 platform: maui
 control: SfComboBox
 documentation: ug
@@ -10,9 +10,9 @@ keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobo
 
 # Migrating from Xamarin ComboBox to .NET MAUI ComboBox
 
-To migrate easier from Xamarin ComboBox to [.NET Maui ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html), we kept most of the APIs from Xamarin ComboBox in .NET Maui ComboBox. However, to maintain the consistency of API naming in .NET Maui ComboBox, we renamed some of the APIs. The APIs that have been changed in .NET Maui ComboBox from Xamarin ComboBox are detailed as follows.
+Most APIs from Xamarin ComboBox are available in [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html). Some APIs have been renamed for consistency with .NET MAUI naming conventions. The namespace, property, enum, and event changes are listed in the following sections.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>

@@ -8,10 +8,11 @@ documentation: ug
 ---
 
 # Customization in .NET MAUI Smart Text Editor
-This section explains how to change the AI-Powered Text Editor’s appearance and suggestion behavior. You can set text styles, placeholder options, and customize how suggestions are shown.
+
+This section explains how to change the AI-powered Text Editor appearance and suggestion behavior. You can set text styles, placeholder options, and customize how suggestions are displayed.
 
 ## Text customization
-Set or bind the Smart Text Editor’s text using the [Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html#Syncfusion_Maui_SmartComponents_SfSmartTextEditor_Text) property. You can use this to preloaded content or bind it to a field in your view model for data binding.
+Set or bind the Smart Text Editor’s text using the [Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html#Syncfusion_Maui_SmartComponents_SfSmartTextEditor_Text) property. You can use this property to preload content or bind it to a view model field.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -94,7 +95,7 @@ var editor = new SfSmartTextEditor
 ![Placeholder in .NET MAUI Smart Text Editor.](images/customization/maui-smarttexteditor-placeholdercolor.gif)
 
 ## Suggestion text color
-Customize the color of the suggestion text using the [SuggestionTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html#Syncfusion_Maui_SmartComponents_SfSmartTextEditor_SuggestionTextColor) property to match your theme and improves readability.
+Customize the suggestion text color using the [SuggestionTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html#Syncfusion_Maui_SmartComponents_SfSmartTextEditor_SuggestionTextColor) property to match your theme and improve readability.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

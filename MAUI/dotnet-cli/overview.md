@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Syncfusion .NET CLI Overview for .NET MAUI | Syncfusion®
+title: Syncfusion .NET CLI overview for .NET MAUI | Syncfusion®
 description: Learn to install and use the Syncfusion® .NET CLI (sfdotnet) to create .NET MAUI apps, manage Syncfusion MAUI packages, and configure AI integrations.
 platform: MAUI
 control: Syncfusion<sup>®</sup> .NET CLI

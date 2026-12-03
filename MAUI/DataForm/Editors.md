@@ -9,7 +9,7 @@ documentation: ug
 
 # Editors in .NET MAUI DataForm
 
-To get start quickly with data editors in .NET MAUI DataForm, you can check on this video:
+To quickly get started with data editors in .NET MAUI DataForm, watch this video:
 
 <style>#MAUIDataFormVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUIDataFormVideoTutorial' src='https://www.youtube.com/embed/Fv__sIKRsIA'></iframe>
 
@@ -304,7 +304,7 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 {% endhighlight %}
 {% endtabs %}
 
-## Multiline Text editor
+## Multiline text editor
 
 In the `MultilineText` editor, the [Editor](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/editor?view=net-maui-7.0) is loaded.
 
@@ -620,7 +620,7 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 
 ![Changing checkbox color in .NET MAUI DataForm.](images/editors/changing-checkbox-color.png)
 
-## Switch Editor
+## Switch editor
 
 In switch editor, [SfSwitch](https://help.syncfusion.com/maui/switch/overview) is loaded, and DataForm Switch editor supports bool data type property.
 
@@ -687,7 +687,7 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 {% endhighlight %}
 {% endtabs %}
 
-## Combo Box editor
+## ComboBox editor
 
 In the Combo Box editor, the [SfComboBox](https://help.syncfusion.com/maui/combobox/overview) will be loaded.
 
@@ -1285,7 +1285,7 @@ public class EmployeeInfo
 
 N> [View sample in GitHub](https://github.com/SyncfusionExamples/maui-dataform/tree/master/ComplexItemsSource)
 
-## RadioGroup editor
+## Radio group editor
 
 In the [RadioGroup](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/radiobutton?view=net-maui-7.0) editor, the [SfRadioButton](https://help.syncfusion.com/maui/radio-button/overview) control is loaded.
 

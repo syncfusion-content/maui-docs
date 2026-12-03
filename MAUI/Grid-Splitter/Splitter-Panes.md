@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Splitter Panes in .NET MAUI Grid Splitter | Syncfusion®
+title: Splitter panes in .NET MAUI Grid Splitter | Syncfusion®
 description: Learn how to add and organize panes in the Syncfusion® .NET MAUI Grid Splitter control, including dynamic pane management and nested pane layouts.
 platform: MAUI
 control: SfGridSplitter
 documentation: UG
 ---
 
-# Splitter Panes in .NET MAUI Grid Splitter
+# Splitter panes in .NET MAUI Grid Splitter
 
 The [.NET MAUI Grid Splitter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.GridSplitter.SfGridSplitter.html) control organizes content into multiple resizable regions known as panes. These panes are represented by the [SplitterPane](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.GridSplitter.SplitterPane.html) class and are maintained through the [SplitterPanes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.GridSplitter.SfGridSplitter.html#Syncfusion_Maui_GridSplitter_SfGridSplitter_SplitterPanes) collection.
 

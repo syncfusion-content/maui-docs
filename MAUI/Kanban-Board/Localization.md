@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Gantt SDK
 
 Localization is the process of translating application resources for specific cultures. The [SfKanban](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html) can be localized by adding `.resx` resource files.
 
-## Setting the CurrentUICulture
+## Set the CurrentUICulture
 
 Set `CurrentUICulture` in `App.xaml.cs` to change the application culture.
 
@@ -46,9 +46,7 @@ public partial class App : Application
 
 N> Add the required `.resx` files (with the culture code in the file name, for example `SfKanban.fr-FR.resx`) to the `Resources` folder, and set their build action to `EmbeddedResource` in the `.csproj`:
 
-## Localize application level
-
-## Localize application level
+## Localize application-level resources
 
 To localize the Kanban Board based on `CurrentUICulture`, follow these steps:
 

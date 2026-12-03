@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Connectors in MAUI Diagram | Syncfusion®
+title: Connectors in .NET MAUI Diagram | Syncfusion®
 description: Learn how to create and customize connectors in the Syncfusion® .NET MAUI Diagram control to define relationships and flow between nodes, ports, and points.
 platform: maui
 control: SfDiagram
@@ -20,7 +20,7 @@ Refer to the [Getting started](https://help.syncfusion.com/maui/diagram/getting-
 
 ---
 
-## Create Connector
+## Create a connector
 
 A connector is created using the [Connector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Diagram.Connector.html) class and added to the `SfDiagram.Connectors` collection.
 
@@ -62,7 +62,7 @@ diagram.Connectors.Add(connector);
 
 ## Create connection between nodes
 
-The connector can be created between nodes to display the relationship between them. The SourceID and TargetID properties allows you to represent the nodes to be connected.
+Create a connector between nodes using the `SourceID` and `TargetID` properties.
 
 ```csharp
 Connector connector = new Connector
@@ -80,8 +80,8 @@ Connector connector = new Connector
 
 The Diagram control supports two routing styles configured through [ConnectorSegmentType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Diagram.ConnectorSegmentType.html). The diagram supports two types.
 
- * Straight
- * Orthogonal
+* Straight
+* Orthogonal
 
 ### Straight connector
 

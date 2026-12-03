@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Visual State Manager in .NET MAUI Tab View
+# Visual state manager in .NET MAUI Tab View
 
 Use the `Visual State Manager (VSM)` to change `SfTabItem` properties based on the tab's visual state. The applicable visual states are `Selected`, `Normal`, and `Disabled`.
 

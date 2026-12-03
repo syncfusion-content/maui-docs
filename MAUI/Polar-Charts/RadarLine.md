@@ -8,9 +8,9 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Radar Line Chart in .NET MAUI Polar Chart
+# Radar line chart in .NET MAUI Polar Chart
 
-## Radar Line Chart
+## Radar line chart
 
 To display an line series in a radar chart, instantiate the [PolarLineSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarLineSeries.html), set the [GridLineType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_GridLineType) property of `SfPolarChart` to `Polygon`, and add the series to the `Series` collection. The polygon grid lines create the radar chart appearance.
 
@@ -65,7 +65,7 @@ this.Content = chart;
 
 ![Radar line chart type in .NET MAUI Radar Chart](Chart-types_images/MAUI_radar_line_chart.png)
 
-## Customizing Line Appearance
+## Customize line appearance
 
 You can customize the radar line series appearance using the following properties:
 
@@ -111,7 +111,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Closed Series
+## Closed series
 
 The [IsClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarSeries.html#Syncfusion_Maui_Charts_PolarSeries_IsClosed) property is used to render the series with or without a closed path. The default value is `true`, which creates a closed polygon shape. Set it to `false` to create an open path that does not connect the last point to the first.
 

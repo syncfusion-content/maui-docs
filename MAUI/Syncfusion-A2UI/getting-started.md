@@ -1,22 +1,22 @@
 ---
 layout: post
-title: Getting Started with Syncfusion® A2UI for .NET MAUI | Syncfusion®
-description: Step-by-step guide to install the Syncfusion® A2UI for .NET MAUI package and render your first A2UI v0.9 surface as a Syncfusion® .NET MAUI control.
-control: A2UI Getting Started
+title: Getting started with Syncfusion® A2UI for .NET MAUI | Syncfusion®
+description: Learn how to install Syncfusion® A2UI for .NET MAUI and render an A2UI v0.9 surface.
+control: A2UI getting started
 platform: MAUI
 documentation: ug
 ---
 
-# Getting Started with Syncfusion® A2UI for .NET MAUI
+# Getting started with Syncfusion® A2UI for .NET MAUI
 
-This section explains the steps to add and configure the [Syncfusion® A2UI for .NET MAUI](https://a2ui.org/specification/v0.9-a2ui/) package in a .NET MAUI application. Follow the steps below to integrate the A2UI renderer and render A2UI v0.9 content using Syncfusion® .NET MAUI controls.
+This section explains the steps to add and configure the [Syncfusion® A2UI for .NET MAUI](https://a2ui.org/specification/v0.9-a2ui/) package in a .NET MAUI application. Follow these steps to integrate the A2UI renderer and render A2UI v0.9 content using Syncfusion® controls.
 
-The Syncfusion® A2UI for .NET MAUI package converts streamed [A2UI v0.9](https://a2ui.org/specification/v0.9-a2ui/) messages into a `SurfaceModel` that is rendered as Syncfusion® .NET MAUI controls - **DataGrid**, **Chart**, **Scheduler**, **Calendar**, **RichTextEditor**, **PdfViewer**, **TreeView**, **Maps**, **Gauges**, and more.
+Syncfusion® A2UI for .NET MAUI converts streamed [A2UI v0.9](https://a2ui.org/specification/v0.9-a2ui/) messages into a `SurfaceModel` that is rendered by Syncfusion® controls, including DataGrid, Charts, Scheduler, Calendar, Rich Text Editor, PDF Viewer, TreeView, Maps, and Gauges.
 
 The runtime is composed of two NuGet packages:
 
-- [Syncfusion.A2UI.Core](https://www.nuget.org/packages/Syncfusion.A2UI.Core) - the framework-agnostic A2UI v0.9 engine.
-- [Syncfusion.Maui.A2UI](https://www.nuget.org/packages/Syncfusion.Maui.A2UI) - the .NET MAUI renderer that adds Syncfusion® .NET MAUI control adapters on top of the engine. When you register the combined catalog via `UseA2UIWithSyncfusionComponents()`, it transitively brings in every Syncfusion® MAUI control package it depends on (`Syncfusion.Maui.DataGrid`, `Syncfusion.Maui.Charts`, `Syncfusion.Maui.Scheduler`, `Syncfusion.Maui.Core`, and more).
+- [Syncfusion.A2UI.Core](https://www.nuget.org/packages/Syncfusion.A2UI.Core): The framework-agnostic A2UI v0.9 engine.
+- [Syncfusion.Maui.A2UI](https://www.nuget.org/packages/Syncfusion.Maui.A2UI): The .NET MAUI renderer that adds Syncfusion® control adapters to the engine.
 
 > Syncfusion® A2UI for .NET MAUI is currently in **preview (beta)** and will be published on NuGet under the package `Syncfusion.Maui.A2UI` (with `Syncfusion.A2UI.Core` as a transitive dependency).
 
@@ -51,14 +51,14 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with Visual Studio Code.
-3. Ensure that the .NET MAUI workloads are installed and configured as described [here](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-9.0&tabs=visual-studio-code).
+3. Install and configure the .NET MAUI workloads using the [Visual Studio Code setup guide](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-9.0&tabs=visual-studio-code).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the Command Palette by pressing **Ctrl+Shift+P** and type **.NET:New Project** and press Enter.
+1. Open the Command Palette by pressing **Ctrl+Shift+P**, type **.NET:New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
 3. Select the project location, type the project name and press Enter.
-4. Then choose **Create project**
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI A2UI NuGet package
 
@@ -76,24 +76,24 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
+3. Install and configure the MAUI workloads using the [JetBrains Rider setup guide](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select .NET (C#), and choose the .NET MAUI App template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI A2UI NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.A2UI](https://www.nuget.org/packages/Syncfusion.Maui.A2UI) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure that the necessary dependencies are installed and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
 
-> The Syncfusion® .NET MAUI control packages the renderer depends on (`Syncfusion.Maui.DataGrid`, `Syncfusion.Maui.Charts`, `Syncfusion.Maui.Scheduler`, `Syncfusion.Maui.Core`, etc.) come in transitively from `Syncfusion.Maui.A2UI`. No separate `dotnet add package` is needed. See [Supported Components](./supported-components) for the full list of control families the agent can render.
+> The Syncfusion® .NET MAUI control packages the renderer depends on (`Syncfusion.Maui.DataGrid`, `Syncfusion.Maui.Charts`, `Syncfusion.Maui.Scheduler`, `Syncfusion.Maui.Core`, and others) are included transitively by `Syncfusion.Maui.A2UI`. No separate `dotnet add package` is needed. See [Supported components](./supported-components) for the full list of control families that the agent can render.
 
 ## Register the A2UI service
 
@@ -137,7 +137,7 @@ using Syncfusion.Maui.A2UI.Hosting;
 {% endhighlight %}
 {% endtabs %}
 
-## Render your first MAUI A2UI surface
+## Render your first .NET MAUI A2UI surface
 
 Open **MainPage.xaml** and add an `<a2ui:A2uiSurface>` view.
 
@@ -267,11 +267,10 @@ private const string Json = """
 
 The page renders a Syncfusion® .NET MAUI `SfDataGrid` populated with sample `Orders` rows (Order ID, Customer, Freight, Order Date, Ship Country). The grid enables single-column sorting, filtering, grouping, single-row selection, alternating rows, and grid lines - all driven from a static A2UI v0.9 JSON message list. No agent is involved.
 
-> In production, replace the embedded JSON with messages streamed from an [A2UI v0.9-compatible agent](https://a2ui.org/specification/v0.9-a2ui/). See [AI Integration](./ai-integration) for the agent round-trip pattern.
+> In production, replace the embedded JSON with messages streamed from an [A2UI v0.9-compatible agent](https://a2ui.org/specification/v0.9-a2ui/).
 
 ## See also
 
 - [Overview](./overview)
-- [AI Integration](./ai-integration)
-- [Supported Components](./supported-components)
+- [Supported components](./supported-components)
 - [A2UI v0.9 protocol](https://a2ui.org/specification/v0.9-a2ui/)

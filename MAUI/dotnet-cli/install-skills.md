@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Install AI Component Skills using Syncfusion .NET CLI | Syncfusion®
-description: Learn here about how to install Syncfusion® .NET MAUI component skills for AI agents using the Syncfusion® .NET CLI (sfdotnet).
+title: Install AI component skills using Syncfusion .NET CLI | Syncfusion®
+description: Learn how to install Syncfusion® .NET MAUI component skills for AI agents using the Syncfusion® .NET CLI.
 platform: MAUI
 control: Syncfusion<sup>®</sup> .NET CLI
 documentation: UG

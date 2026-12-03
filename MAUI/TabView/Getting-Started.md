@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Tab View | Syncfusion®
+title: Getting started with .NET MAUI Tab View | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Tab View (SfTabView) control, its elements, and more.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---
 
-# Getting Started with .NET MAUI Tab View
+# Getting started with .NET MAUI Tab View
 
-This section guides you through setting up and configuring a [Tab View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html?tabs=tabid-1) in your .NET MAUI application. Follow the steps below to add a basic Tab View to your project.
+This section guides you through setting up and configuring a [Tab View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html?tabs=tabid-1) in your .NET MAUI application. Follow these steps to add a basic Tab View to your project.
 
-To quickly get started with the .NET MAUI Tab View, watch this video.
+To get started quickly, watch this video.
 
 <style>#MAUITabViewVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUITabViewVideoTutorial' src='https://www.youtube.com/embed/DYJmZ3eKfsc'></iframe>
 
@@ -70,24 +70,24 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+3. Install and configure the MAUI workloads as described in the [JetBrains Rider setup guide](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution**, Select .NET (C#) and choose the **.NET MAUI App** template.
-2. Enter the Project Name, Solution Name, and Location.
+1. Go to **File > New Solution**, select .NET (C#), and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
 3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Tab View NuGet package
 
 1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.TabView](https://www.nuget.org/packages/Syncfusion.Maui.TabView/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, open the terminal in Rider and manually run: `dotnet restore`.
+3. Ensure the necessary dependencies are installed and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
 
-## Step 3: Register Syncfusion handler
+## Step 3: Register the Syncfusion handler
 
 Make sure to add the namespace.
 
@@ -105,7 +105,7 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %} 
 {% endtabs %}
 
-## Step 4: Import Tab View namespace
+## Step 4: Import the Tab View namespace
 
 Add the following namespace in your XAML or C#.
 
@@ -122,7 +122,7 @@ using Syncfusion.Maui.TabView;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the Tab View Component
+## Step 5: Add the Tab View component
 
 Configure the `TabView` control to organize content into multiple tabs, allowing you to switch between different views within a single page. Tab items can be added to the control using the [Items](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_Items) property of [SfTabView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html).
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with MAUI Diagram | Syncfusion®
+title: Getting started with .NET MAUI Diagram | Syncfusion®
 description: Learn how to create a .NET MAUI project, add the Syncfusion® .NET MAUI Diagram (SfDiagram) control, and build a simple diagram with two connected nodes.
 platform: maui
 control: SfDiagram
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Diagram SDK
 ---
 
-# Getting Started with .NET MAUI Diagram
+# Getting started with .NET MAUI Diagram
 
 This guide shows how to add the Syncfusion .NET MAUI Diagram control to an application and create a simple diagram with two connected nodes.
 

@@ -1,26 +1,26 @@
 ---
 layout: post
-title: Custom AI for AI-Powered Components | Syncfusion®
-description: Learn how to use IChatInferenceService to integrate custom AI services with Syncfusion® .NET MAUI AI-Powered Components.
+title: Custom AI for AI-powered components | Syncfusion®
+description: Learn how to use IChatInferenceService to integrate custom AI services with Syncfusion® .NET MAUI AI-powered components.
 platform: maui
 control: SmartComponents
 documentation: ug
 ---
 
-# Custom AI Service Integration with .NET MAUI Smart Components
+# Custom AI service integration with .NET MAUI Smart Components
 
-The Syncfusion .NET MAUI Smart Components can leverage AI to provide intelligent assistance during user interaction. By default, it works with providers like `OpenAI` or `Azure OpenAI` or `Ollama`, but you can also integrate your own AI service using the `IChatInferenceService` interface. This interface ensures smooth communication between the smart components and your custom AI logic.
+Syncfusion .NET MAUI Smart Components can use AI to provide intelligent assistance during user interaction. By default, they work with providers such as `OpenAI`, `Azure OpenAI`, and `Ollama`. You can also integrate an AI service using the `IChatInferenceService` interface.
 
-## IChatInferenceService Interface
+## IChatInferenceService interface
 
-The `IChatInferenceService` interface defines how the Smart Components interacts with an AI service. It sends user input and context messages and expects an AI-generated response.
+The `IChatInferenceService` interface defines how Smart Components interact with an AI service. It sends user input and context messages and expects an AI-generated response.
 
 {% tabs %}
-{% highlight xaml tabtitle="C#" %}
+{% highlight c# tabtitle="C#" %}
 
 using Syncfusion.Maui.SmartComponents;
 
-Public interface IChatInferenceService
+public interface IChatInferenceService
 {
     Task<string> GenerateResponseAsync(List<ChatMessage> chatMessages);
 }
@@ -28,37 +28,37 @@ Public interface IChatInferenceService
 {% endhighlight %}
 {% endtabs %}
 
-- **Purpose**: Provides a standard way to connect any AI service.
-- **Parameter**: The `chatMessages` contains the user’s text and previous context.
-- **Benefit**: Lets you switch AI providers without changing the editor code.
+- **Purpose:** Provides a standard way to connect any AI service.
+- **Parameter:** `chatMessages` contains the user's text and previous context.
+- **Benefit:** Lets you switch AI providers without changing the editor code.
 
-## Custom AI Service Implementation
+## Custom AI service implementation
 
 Here’s a simple example of a mock AI service that implements `IChatInferenceService`. You can replace the logic with your own AI integration:
 
 {% tabs %}
-{% highlight xaml tabtitle="C#" %}
+{% highlight c# tabtitle="C#" %}
 
 using Microsoft.Extensions.AI;
 using Syncfusion.Maui.SmartComponents;
 
 public class MockAIService : IChatInferenceService
 {
-    public Task<string> GenerateResponseAsync(List<ChatMessage> chatMessages);
+    public Task<string> GenerateResponseAsync(List<ChatMessage> chatMessages)
     {
-
+        throw new NotImplementedException();
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-## Registering the Custom AI Service
+## Register the custom AI service
 
 Register the custom AI service in **MauiProgram.cs**:
 
 {% tabs %}
-{% highlight xaml tabtitle="C#" %}
+{% highlight c# tabtitle="C#" %}
 
 using Syncfusion.Maui.Core.Hosting;
 using Syncfusion.Maui.SmartComponents;
@@ -71,7 +71,7 @@ builder.Services.AddSingleton<IChatInferenceService, MockAIService>();
 {% endhighlight %}
 {% endtabs %}
 
-## How to test Custom AI Integration
+## Test the custom AI integration
 
 1. Implement and register your custom AI service.
 2. Add SfSmartTextEditor to your page.
@@ -79,7 +79,7 @@ builder.Services.AddSingleton<IChatInferenceService, MockAIService>();
 4. Check if suggestions appear based on your AI logic.
 5. Use SuggestionDisplayMode to choose Inline or Popup display.
 
-## Implemented AI Services
+## Implemented AI services
 
 Here are examples of AI services integrated using the `IChatInferenceService` interface. These are only examples; you can use `IChatInferenceService` to create your own service.
 
@@ -93,4 +93,4 @@ Here are examples of AI services integrated using the `IChatInferenceService` in
 ## Troubleshooting
 
 If the custom AI service does not work as expected, try the following:
-- **No Suggestions Displayed**: Ensure the `IChatInferenceService` implementation is registered in **MauiProgram.cs** and returns valid responses. Check for errors in the `GenerateResponseAsync` method.
+- **No suggestions displayed:** Ensure the `IChatInferenceService` implementation is registered in **MauiProgram.cs** and returns valid responses. Check for errors in the `GenerateResponseAsync` method.

@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Properties of .NET MAUI Kanban Board control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI Kanban Board (SfKanban) control.
+title: Properties of the .NET MAUI Kanban Board control | Syncfusion®
+description: Learn about properties, events, and methods of the Syncfusion® .NET MAUI Kanban Board (SfKanban) control.
 platform: maui
 control: SfKanban
 documentation: ug
 appliesto: UI Component Suite, Gantt SDK
 ---
 
-# API Reference for .NET MAUI Kanban Board
+# API reference for .NET MAUI Kanban Board
 
 ## Properties
 

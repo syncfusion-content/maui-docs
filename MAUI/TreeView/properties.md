@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI TreeView control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI TreeView (SfTreeView) control.
+description: Learn about the properties, events, and methods of the Syncfusion® MAUI TreeView (SfTreeView) control.
 platform: maui
 control: SfTreeView
 documentation: ug
 ---
 
-# API Reference for .NET MAUI TreeView
+# API reference for .NET MAUI TreeView
 
 ## Properties
 

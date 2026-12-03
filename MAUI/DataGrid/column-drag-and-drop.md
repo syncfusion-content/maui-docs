@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Column Drag and Drop in .NET MAUI Data Grid | Syncfusion®
+title: Column drag and drop in .NET MAUI Data Grid | Syncfusion®
 description: Learn all about column drag-and-drop support in Syncfusion® .NET MAUI Data Grid, including column reordering, customization options, and usage examples.
 platform: MAUI
 control: SfDataGrid
@@ -9,7 +9,7 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Column Drag and Drop in .NET MAUI Data Grid
+# Column drag and drop in .NET MAUI Data Grid
 
 The SfDataGrid allows you to drag and drop a column header by setting the [SfDataGrid.AllowDraggingColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_AllowDraggingColumn) property to `true.` A drag view is displayed while dragging a column header. You can handle drag and drop operations based on your requirements by using the [SfDataGrid.QueryColumnDragging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_QueryColumnDragging) event.
 

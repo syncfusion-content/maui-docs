@@ -1,28 +1,28 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI ComboBox | Syncfusion®
-description: Learn how to enable and customize the Liquid Glass Effect in the Syncfusion® .NET MAUI ComboBox (SfComboBox) control.
+title: Liquid glass effect in .NET MAUI ComboBox | Syncfusion®
+description: Learn how to enable and customize the Liquid Glass effect in the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfComboBox
 documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu, liquid glass combobox, maui glass effect, acrylic combobox.
 ---
 
-# Liquid Glass Effect in .NET MAUI ComboBox
+# Liquid glass effect in .NET MAUI ComboBox
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control.
 
 ## Prerequisites
 
-Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html), Install the [Syncfusion.Maui.Inputs](https://www.nuget.org/packages/Syncfusion.Maui.Inputs) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
+Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html), install the [Syncfusion.Maui.Inputs](https://www.nuget.org/packages/Syncfusion.Maui.Inputs) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages. The `Syncfusion.Maui.Core` package provides the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass effect.
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 N>
 * The Liquid Glass Effect is supported only on **.NET 10** targeting **macOS 26 or higher** and **iOS 26 or higher**.
 * It is not supported on Android or Windows.
 
-## Apply Liquid Glass Effect
+## Apply Liquid Glass effect
 
 Follow these steps to enable and configure the Liquid Glass Effect in the ComboBox control.
 
@@ -30,7 +30,7 @@ Follow these steps to enable and configure the Liquid Glass Effect in the ComboB
 
 To apply the Liquid Glass Effect to the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control, wrap it inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class. The glass effect is applied to the wrapped content and any popups it opens (such as the drop-down).
 
-### Step 2: Enable the Liquid Glass Effect on the ComboBox
+### Step 2: Enable the Liquid Glass effect on the ComboBox
 
 Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_EnableLiquidGlassEffect) property to `true` on the ComboBox control. The default value is `false`. When enabled, the effect is also applied to the drop-down popup for a consistent glass-like appearance.
 
@@ -138,7 +138,7 @@ The following image illustrates the ComboBox inside an acrylic container, with t
 
 N> If `Background` or `DropDownBackground` is not set to `Transparent`, the glass effect may not render correctly. Both must be `Transparent` for the underlying content to show through the tinted glass.
 
-## See Also
+## See also
 
 * [Header and footer](https://help.syncfusion.com/maui/combobox/header-and-footer)
 * [UI customization](https://help.syncfusion.com/maui/combobox/ui-customization)

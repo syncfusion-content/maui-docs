@@ -1,17 +1,17 @@
 ---
 layout: post
-title: AI-Powered Smart Paste in .NET MAUI DataForm | Syncfusion®
+title: AI-powered smart paste in .NET MAUI DataForm | Syncfusion®
 description: Learn how to implement AI-powered smart paste functionality in .NET MAUI DataForm for intelligent data extraction and field population.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# AI-Powered Smart Paste in .NET MAUI DataForm
+# AI-powered smart paste in .NET MAUI DataForm
 
 This guide introduces the integration of AI-powered Smart Paste functionality into the .NET MAUI [DataForm](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html), enhancing user experience by automating data entry through intelligent clipboard parsing. Smart Paste is an AI-powered feature that automates data entry by intelligently pasting and organizing clipboard content into the correct fields of a form. It reduces manual errors and boosts efficiency, especially useful in scenarios like customer feedback forms, surveys, and registrations
 
-## Integrating AI-powered Smart Paste in .NET MAUI DataForm
+## Integrating AI-powered smart paste in .NET MAUI DataForm
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
 
@@ -48,7 +48,7 @@ internal async Task<string> GetResultsFromAI(string userPrompt)
 {% endhighlight %}
 {% endtabs %}
 
-### Step 1: Create the DataForm Model
+### Step 1: Create the DataForm model
 
 Define a model class (FeedBackForm) that represents the fields of the form. Add properties such as Name, Email, Product Name, Product Version, Rating and Comments. Use data annotations to configure display labels and validation rules.
 
@@ -250,7 +250,7 @@ In XAML, set up the form layout - including labels, images, dataform control. Ad
 
 {% endtabs %}
 
-### Step 4: Implement Smart Paste Functionality.
+### Step 4: Implement smart paste
 
 The Smart Paste feature enables users to quickly populate form fields using unstructured text copied to the clipboard. This functionality leverages Azure OpenAI’s GPT model to interpret the clipboard content and convert it into structured data that matches the form’s data model.
 
@@ -361,7 +361,7 @@ Once the AI returns a response, the application deserialize the JSON string into
 
 {% endtabs %}
 
-### Step 5: Validate and Submit the form
+### Step 5: Validate and submit the form
 
 Enable DataForm validation for all the fields during submission using the `Validate` method. If validation passes, display a confirmation message. If validation fails, show appropriate error messages.
 

@@ -10,7 +10,7 @@ keywords: .net maui sfchipgroup events, syncfusion chips selection changed maui,
 
 # Events in .NET MAUI Chips
 
-[Chip Group](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html) and [Chips](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) raise events to notify users application when the user interacts with the chips. This page documents the events exposed by both controls.
+[Chip Group](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html) and [Chips](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) raise events when users interact with the chips.
 
 ## Prerequisites
 
@@ -18,9 +18,9 @@ Before using the [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Co
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
 
-## Supported Events
+## Supported events
 
 | Event | Control | EventArgs | Trigger |
 |-------|---------|-----------|---------|
@@ -36,7 +36,7 @@ N> The `SelectionChanging` and `SelectionChanged` events are supported only for 
 
 The [SelectionChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_SelectionChanging) event is raised before a chip is selected. Cancel the selection by setting the `Cancel` property of the event argument to `true`.
 
-### Event Arguments
+### Event arguments
 
 | Property | Type | Description |
 |----------|------|-------------|
@@ -84,7 +84,7 @@ Content = layout;
 The `SelectionChanging` event can be handled in C# as follows:
 
 {% tabs %}
-{% highlight xaml %}
+{% highlight c# %}
 
 private void OnSelectionChanging(object? sender, SelectionChangingEventArgs e)
 {
@@ -102,7 +102,7 @@ private void OnSelectionChanging(object? sender, SelectionChangingEventArgs e)
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_SelectionChanged) event is raised after a chip is selected.
 
-### Event Arguments
+### Event arguments
 
 | Property | Type | Description |
 |----------|------|-------------|
@@ -147,7 +147,7 @@ Content = layout;
 The `SelectionChanged` event can be handled in C# as follows:
 
 {% tabs %}
-{% highlight xaml %}
+{% highlight c# %}
 
 void OnSelectionChanged(object? sender, SelectionChangedEventArgs e)
 {
@@ -162,7 +162,7 @@ void OnSelectionChanged(object? sender, SelectionChangedEventArgs e)
 
 ## Chip clicked event
 
-The [ChipClicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_ChipClicked) event is raised when a chip is clicked. The event argument is of type `EventArgs`, which exposes the clicked chip.
+The [ChipClicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_ChipClicked) event is raised when a chip is clicked. The event argument is of type `EventArgs`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -201,7 +201,7 @@ Content = layout;
 The `ChipClicked` event can be handled in C# as follows:
 
 {% tabs %}
-{% highlight xaml %}
+{% highlight c# %}
 
 void OnChipClicked(object? sender, EventArgs e)
 {
@@ -216,9 +216,9 @@ void OnChipClicked(object? sender, EventArgs e)
 
 ## Item removed event
 
-The [ItemRemoved](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_ItemRemoved) event is raised after a chip is removed from the `Chip Group`. The argument contains the following information,
+The [ItemRemoved](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_ItemRemoved) event is raised after a chip is removed from the `Chip Group`. The event argument contains the following properties:
 
-### Event Arguments
+### Event arguments
 
 | Property | Type | Description |
 |----------|------|-------------|
@@ -305,7 +305,7 @@ public class EmployeeViewModel : INotifyPropertyChanged
 The `ItemRemoved` event can be handled in C# as follows:
 
 {% tabs %}
-{% highlight xaml %}
+{% highlight c# %}
 
 void OnChipItemRemoved(object sender, SelectionChangedEventArgs e)
 {
@@ -356,7 +356,7 @@ Content = new VerticalStackLayout
 The `CloseButtonClicked` event can be handled in C# as follows:
 
 {% tabs %}
-{% highlight xaml %}
+{% highlight c# %}
 
 void OnCloseButtonClicked(object? sender, CloseButtonClickedEventArgs e)
 {
@@ -366,7 +366,7 @@ void OnCloseButtonClicked(object? sender, CloseButtonClickedEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/chips/customization)
 - [Chip Types](https://help.syncfusion.com/maui/chips/chips-types)

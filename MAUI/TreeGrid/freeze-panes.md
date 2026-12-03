@@ -3,12 +3,12 @@ layout: post
 title: Freeze Panes in .NET MAUI Tree Grid | Syncfusion®
 description: Learn how to freeze columns in Syncfusion® .NET MAUI Tree Grid to keep specific columns visible while scrolling horizontally through large datasets.
 platform: MAUI
-control: STreeGrid
+control: SfTreeGrid
 documentation: UG
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, maui gridview, grid in maui, .net maui treegrid, .net maui grid, .net grid maui, freeze panes, freeze columns
 ---
 
-# Freeze Panes in .NET MAUI Tree Grid
+# Freeze panes in .NET MAUI Tree Grid
 
 ## Overview
 
@@ -18,7 +18,7 @@ The .NET MAUI [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.T
 
 ---
 
-## Freeze Panes Properties
+## Freeze panes properties
 
 You can freeze columns by setting the following properties on the [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html):
 
@@ -27,7 +27,7 @@ You can freeze columns by setting the following properties on the [SfTreeGrid](h
 | [FrozenColumnCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_FrozenColumnCount) | `int` | `0` | Sets the number of columns to freeze at the left side of the TreeGrid. |
 | [FooterFrozenColumnCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_FooterFrozenColumnCount) | `int` | `0` | Sets the number of columns to freeze at the right side of the TreeGrid. |
 
-## Freeze Columns
+## Freeze columns
 
 You can freeze columns by setting the [FrozenColumnCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_FrozenColumnCount) property to a non-negative value. Frozen columns remain visible when scrolling horizontally and are useful for identifier columns that should always be visible.
 
@@ -59,7 +59,7 @@ The frozen column remains visible at the left edge while scrolling horizontally 
 
 > **Note:** FrozenColumnCount must be less than the total number of columns in the TreeGrid. When FrozenColumnCount is set to `0`, no columns are frozen on the left side.
 
-## Freeze Footer Columns
+## Freeze footer columns
 
 You can freeze footer (rightmost) columns by setting the [FooterFrozenColumnCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_FooterFrozenColumnCount) property to a non-negative value. Footer frozen columns remain visible when scrolling horizontally and are useful for summary or action columns.
 
@@ -95,7 +95,7 @@ The frozen footer column remains visible at the right edge while scrolling horiz
 
 You can customize the visual appearance of freeze panes using [TreeGridStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html). Apply this style through the `SfTreeGrid.DefaultStyle` property.
 
-### Freeze Pane Line Color
+### Freeze pane line color
 
 Customize the color of the line that divides frozen and non-frozen regions using the [TreeGridStyle.FreezePaneLineColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_FreezePaneLineColor) property.
 
@@ -124,7 +124,7 @@ Customize the color of the line that divides frozen and non-frozen regions using
 
 <img alt="Tree Grid with Freeze pane UI" src="Images\freeze-panes\maui-treegrid-freezepane-linecolor.png" width="404"/>
 
-### Freeze Pane Line Thickness
+### Freeze pane line thickness
 
 Customize the thickness of the freeze pane line using the [TreeGridStyle.FreezePaneLineStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_FreezePaneLineStrokeThickness) property. This affects all frozen columns in both left and right regions.
 

@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI DateTime Range Slider | Syncfusion®
+title: Getting started with .NET MAUI DateTime Range Slider | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI DateTime Range Slider control. Explore setup, features, examples, and customization options.
 platform: maui
 control: SfDateTimeRangeSlider
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI DateTime Range Slider
+# Getting started with .NET MAUI DateTime Range Slider
 
-This section explains the steps required to add the [DateTime Range Slider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfDateTimeRangeSlider.html) control and its elements track, ticks, labels, and tooltip. This section covers only the basic features needed to know to get started with Syncfusion<sup>®</sup> DateTime Range Slider.
+This section explains how to add a [DateTime Range Slider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfDateTimeRangeSlider.html) and configure its track, ticks, labels, and tooltip.
 
 To quickly get started with the .NET MAUI DateTime Range Slider, watch this video.
 
@@ -51,10 +51,10 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the Command Palette by pressing **Ctrl+Shift+P** and type **.NET:New Project** and press Enter.
+1. Open the Command Palette by pressing **Ctrl+Shift+P**, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
-3. Select the project location, type the project name and press Enter.
-4. Then choose **Create project**
+3. Select the project location, type the project name, and press **Enter**.
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Sliders NuGet package
 
@@ -76,15 +76,15 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Sliders NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.Sliders](https://www.nuget.org/packages/Syncfusion.Maui.Sliders/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
@@ -124,7 +124,7 @@ using Syncfusion.Maui.Sliders;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Create a DateTime Range Slider with Labels and Ticks
+## Step 5: Create a DateTime Range Slider with labels and ticks
 
 Initialize the [SfDateTimeRangeSlider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfDateTimeRangeSlider.html?tabs=tabid-2) and configure its visual elements using label and tick properties. The [ShowLabels](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_ShowLabels) property enables labels to be displayed at specified intervals along the slider. The [ShowTicks](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_ShowTicks) property enables the ticks, while the [MinorTicksPerInterval](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_MinorTicksPerInterval) property enables the minor ticks between the major ticks.
 
@@ -162,4 +162,4 @@ rangeSlider.MinorTicksPerInterval = 1;
 
 ![DateTimeRangeSlider ticks](images/getting-started/ticks.png)
 
-You can download the Datetime Range Slider Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-the-dotnet-maui-datetime-range-slider).
+You can download the DateTime Range Slider getting started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-the-dotnet-maui-datetime-range-slider).

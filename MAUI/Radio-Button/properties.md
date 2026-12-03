@@ -7,7 +7,7 @@ control: SfRadioButton
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Radio Button
+# API reference for .NET MAUI Radio Button
 
 ## Properties
 

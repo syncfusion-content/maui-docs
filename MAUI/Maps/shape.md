@@ -177,7 +177,7 @@ You can apply hover color, hover stroke color and hover stroke thickness to the 
 
 {% endtabs %}
 
-## Applying colors based on the data
+## Apply colors based on the data
 
 You can apply colors to the shapes based on a specific value from the data source. The [`ShapeColorValuePath`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapShapeLayer.html#Syncfusion_Maui_Maps_MapShapeLayer_ShapeColorValuePath) property provides a color directly. The color will then be applied to the respective shape. Otherwise, you must provide [`ColorMapping`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapShapeLayer.html#Syncfusion_Maui_Maps_MapShapeLayer_ColorMappings).
 

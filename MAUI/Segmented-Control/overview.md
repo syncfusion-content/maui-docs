@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About Syncfusion® .NET MAUI Segmented Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Segmented control and more details.
+description: Learn about Syncfusion® Essential Studio .NET MAUI Segmented Control.
 platform: maui
 control: Segmented (SfSegmented) Control
 documentation: ug
@@ -13,19 +13,19 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI Segmented Control (SfSegmentedControl)
 
 ![.NET MAUI Segmented Control overview ](images/overview/segment_overview.png)
 
-## Business use cases
+## Use cases
 
 - Applications that require quick switching between views such as list, grid, or chart layouts.  
 - Filtering interfaces that allow users to toggle between categories or data segments.  
 - Mobile and desktop apps that provide compact selection controls for limited screen space.  
 - Business applications that require grouped button-based selection for better usability.  
 
-## Key features
+## Key capabilities
 
-- **Segment item display** allows showing text, images, or a combination within each segment.  
-- **Scrollable segment** allows accommodating a large number of items without increasing layout size.  
-- **Selection indicator** allows choosing from styles such as fill, border, top, or bottom indicators.  
-- **Selection restriction** allows controlling which segments can be selected.  
+- Segment content: Display text, images, or a combination in each segment.
+- Scrollable segments: Accommodate many items without increasing layout size.
+- Selection indicators: Choose fill, border, top, or bottom indicator styles.
+- Selection restriction: Control which segments can be selected.
 
 ## Globalization
 
@@ -78,11 +78,11 @@ The following table summarizes the globalization support available in this contr
 - [Radio Button](https://help.syncfusion.com/maui/radio-button/overview) for selecting a single option from a group.  
 - [Chips](https://help.syncfusion.com/maui/chips/overview) for compact selection and filtering using chip elements.  
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/segmented-control/getting-started) shows a step‑by‑step guide to begin using the Segmented Control.  
-- [Customization](https://help.syncfusion.com/maui/segmented-control/customization) explains how to customize appearance and behavior.  
-- [Selection](https://help.syncfusion.com/maui/segmented-control/selection) helps configure selection modes and interaction.  
+- [Getting started](https://help.syncfusion.com/maui/segmented-control/getting-started): Set up and use the Segmented Control.
+- [Customization](https://help.syncfusion.com/maui/segmented-control/customization): Customize appearance and behavior.
+- [Selection](https://help.syncfusion.com/maui/segmented-control/selection): Configure selection modes and interaction.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.  
 
 ## Resources

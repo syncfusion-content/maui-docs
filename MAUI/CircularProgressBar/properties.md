@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Circular Progress Bar control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Circular Progress Bar (SfCircularProgressBar) control.
+description: Learn about properties, methods, and events of the Syncfusion® .NET MAUI Circular Progress Bar control.
 platform: maui
 control: SfCircularProgressBar
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Circular Progress Bar
+# API reference for .NET MAUI Circular Progress Bar
 
 ## Properties
 
@@ -80,7 +80,7 @@ documentation: ug
     <tr valign="top">
         <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_ProgressBar_SfCircularProgressBar_ProgressCornerStyle" aria-label="View ProgressCornerStyle property in API reference">ProgressCornerStyle</a></td>
         <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.CornerStyle.html" aria-label="View CornerStyle enum in API reference">CornerStyle</a></td>
-        <td>Shape of the <code>progress arc</code> ends. Choose a supported <code>CornerStyle</code> value such as <code>Square</code>, <code>Round</code>, or <code>Flat</code> to style the cap.</td>
+        <td>Shape of the <code>progress arc</code> ends. Choose a supported <code>CornerStyle</code> value to style the cap.</td>
     </tr>
     <tr valign="top">
         <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_ProgressBar_ProgressBarBase_ProgressFill" aria-label="View ProgressFill property in API reference">ProgressFill</a></td>
@@ -120,7 +120,7 @@ documentation: ug
     <tr valign="top">
         <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_ProgressBar_SfCircularProgressBar_TrackCornerStyle" aria-label="View TrackCornerStyle property in API reference">TrackCornerStyle</a></td>
         <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.CornerStyle.html" aria-label="View CornerStyle enum in API reference">CornerStyle</a></td>
-        <td>Shape of the <code>track arc</code> ends. Choose a supported <code>CornerStyle</code> value to style the cap of the background arc.</td>
+        <td>Shape of the <code>track arc</code> ends. Choose a supported <code>CornerStyle</code> value to style the background arc cap.</td>
     </tr>
     <tr valign="top">
         <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_ProgressBar_ProgressBarBase_TrackFill" aria-label="View TrackFill property in API reference">TrackFill</a></td>

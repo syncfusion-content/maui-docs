@@ -50,7 +50,7 @@ rangeSlider.ShowDividers = true;
 
 ![Range Slider numeric discrete mode](images/selection/step-size.gif)
 
-## Interval Selection
+## Interval selection
 
 Both the thumbs are moved to the selected interval if the [EnableIntervalSelection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeSliderBase-1.html#Syncfusion_Maui_Sliders_RangeSliderBase_1_EnableIntervalSelection) property is true, otherwise the nearest thumb is moved to the touch position.
 

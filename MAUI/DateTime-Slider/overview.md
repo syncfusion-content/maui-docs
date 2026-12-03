@@ -1,35 +1,33 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI DateTime Slider Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI DateTime Slider control and more details.
+title: About Syncfusion® .NET MAUI DateTime Slider control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI DateTime Slider control and its features.
 platform: maui
 control: SfDateTimeSlider
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI DateTime Slider Control
+# About Syncfusion® .NET MAUI DateTime Slider control
 
-- The Syncfusion<sup>®</sup> .NET MAUI DateTime Slider ([SfDateTimeSlider](https://www.syncfusion.com/maui-controls/maui-slider)) is a lightweight, interactive control that makes choosing a date or time quickly.
-
-- Instead of typing values or navigating multiple pickers, users simply drag the slider thumb across a timeline to select the exact point they need.
+The Syncfusion<sup>®</sup> .NET MAUI DateTime Slider ([SfDateTimeSlider](https://www.syncfusion.com/maui-controls/maui-slider)) lets users select a date or time by dragging a thumb across a timeline.
 
 ![.NET MAUI DateTime Slider overview ](images/overview/datetime_slider_overview.png)
 
-## Business use cases
+## Use cases
 
-- Data analysis applications that require selection of a specific date or time value for filtering datasets.  
-- Dashboard applications that allow users to navigate through time-based data using a slider interface.  
-- Scheduling applications that require quick selection of a precise date or time point.  
-- Configuration panels that use single value sliders for adjusting time-based parameters.  
+- Analytics applications that filter datasets by a date or time value.
+- Dashboards that navigate through time-based data.
+- Scheduling applications that select a precise date or time.
+- Configuration panels that adjust time-based parameters.
 
-## Key features
+## Key capabilities
 
-- **Single DateTime value selection support** allows selecting a specific value within a defined range.  
-- **Orientation support** allows displaying the slider in horizontal or vertical layouts based on UI design.  
-- **Customizable labels support** allows rendering date values with formatting based on application requirements.  
-- **Ticks and dividers support** allows indicating intervals clearly using major and minor tick marks.  
-- **Discrete mode support** allows moving the slider thumb in fixed steps based on configured intervals.  
-- **Tooltip support** allows displaying the selected value clearly during interaction.  
+- Date-time value selection: Select a value within a defined range.
+- Orientation: Display the slider horizontally or vertically.
+- Labels: Format date and time values.
+- Ticks and dividers: Indicate intervals using major and minor ticks.
+- Discrete selection: Move the thumb in fixed steps.
+- Tooltips: Display the selected value during interaction.
 
 ## Globalization
 
@@ -86,10 +84,10 @@ The following table summarizes the globalization support available in this contr
 - [Range Selector](https://help.syncfusion.com/maui/range-selector/overview) for advanced range selection with integrated content and visualization.  
 - [Date Picker](https://help.syncfusion.com/maui/datepicker/overview) for selecting individual dates using a picker interface.  
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/datetime-slider/getting-started) shows a step‑by‑step guide to begin using the DateTime Slider control.  
-- [Thumb & Overlay](https://help.syncfusion.com/maui/datetime-slider/thumb-and-overlay) lets you customize the slider thumb and its overlay to improve visibility and give users a clear handle for selecting values.  
+- [Getting started](https://help.syncfusion.com/maui/datetime-slider/getting-started) explains how to add the DateTime Slider control.
+- [Thumb and overlay](https://help.syncfusion.com/maui/datetime-slider/thumb-and-overlay) explains how to customize the thumb and overlay.
 - [Labels](https://help.syncfusion.com/maui/datetime-slider/labels) explains how to configure label formatting and interval display.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
 
@@ -263,7 +261,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/date-picker" class="explore-link">
     Watch now

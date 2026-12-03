@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Needle Pointer in .NET MAUI Radial Gauge
+# Needle pointer in .NET MAUI Radial Gauge
 
 The [`Needle Pointer`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html) contains three parts, namely needle, knob, and tail, and can be placed on a gauge to mark values.
 
@@ -63,7 +63,7 @@ The needle can be customized using the following properties:
 
 * [`NeedleFill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_NeedleFill) - Specifies the color of the needle.
 
-### Needle length customization
+### Customize needle length
 
 The needle length can be controlled using the [`NeedleLength`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_NeedleLength) and [`NeedleLengthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_NeedleLengthUnit) properties. The length can be set either in pixels or factor using [`NeedleLengthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_NeedleLengthUnit).
 
@@ -110,7 +110,7 @@ this.Content = sfRadialGauge;
 
 ![Needle Pointer Length in .NET MAUI Radial Gauge](images/needle-pointer/maui-radial-gauge-needle-pointer-length.png)
 
-### Needle width customization
+### Customize needle width
 
 The width of the needle pointer can be customized using the [`NeedleStartWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_NeedleStartWidth) and [`NeedleEndWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_NeedleEndWidth) properties.
 
@@ -159,7 +159,7 @@ this.Content = sfRadialGauge;
 
 ![Custom Needle Width in .NET MAUI Radial Gauge](images/needle-pointer/maui-radial-gauge-custom-needle-width.png)
 
-## Knob customization
+## Customize the knob
 
 The knob can be customized using the following properties:
 
@@ -173,7 +173,7 @@ The knob can be customized using the following properties:
 
 * [`KnobSizeUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_KnobSizeUnit) - Specifies whether the knob radius and stroke width values are in pixels or factor.
 
-### Knob radius customization
+### Customize knob radius
 
 The radius of the knob can be customized using the [`KnobRadius`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_KnobRadius) and [`KnobSizeUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_KnobSizeUnit). If [`KnobSizeUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_KnobSizeUnit) is set to [`SizeUnit.Pixel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SizeUnit.html#Syncfusion_Maui_Gauges_SizeUnit_Pixel), the pixel value can be set to the [`KnobRadius`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.NeedlePointer.html#Syncfusion_Maui_Gauges_NeedlePointer_KnobRadius).
 
@@ -271,7 +271,7 @@ this.Content = sfRadialGauge;
 
 ![Knob Stroke in .NET MAUI Radial Gauge](images/needle-pointer/maui-radial-gauge-knob-stroke.png)
 
-## Tail customization
+## Customize the tail
 
 The tail of the needle can be customized using the following properties:
 

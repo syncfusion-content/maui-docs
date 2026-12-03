@@ -7,7 +7,7 @@ control: SfRangeSelector
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Range Selector
+# API reference for .NET MAUI Range Selector
 
 ## Properties
 

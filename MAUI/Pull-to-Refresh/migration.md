@@ -87,7 +87,7 @@ To make migration easier from `Xamarin.Forms SfPullToRefresh` to `.NET MAUI SfPu
 </tr>
 </table>
 
-### Enum Members
+### Enum members
 
 The `TransitionType` (Xamarin) and `PullToRefreshTransitionType` (.NET MAUI) enums expose the following members, which have been preserved with the same values:
 

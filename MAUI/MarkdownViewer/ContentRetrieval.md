@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Content Retrieval in .NET MAUI Markdown Viewer | Syncfusion®
+title: Content retrieval in .NET MAUI Markdown Viewer | Syncfusion®
 description: Learn how to retrieve and transform markdown content using built-in methods in the Syncfusion® .NET MAUI Markdown Viewer control.
 platform: MAUI
 control: SfMarkdownViewer
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui markdownviewer get text, syncfusion markdownviewer get html maui, sfmarkdownviewer get markdown text maui, .net maui markdown to html, .net maui markdown extract text, markdown viewer api maui
 ---
 
-# Content Retrieval in .NET MAUI Markdown Viewer
+# Content retrieval in .NET MAUI Markdown Viewer
 
 The [.NET MAUI Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) control provides built-in methods to retrieve and transform markdown content programmatically. These methods allow developers to access the raw markdown, convert it to HTML, or extract plain text without formatting.
 
@@ -20,7 +20,7 @@ Before using the [SfMarkdownViewer](https://help.syncfusion.com/cr/maui/Syncfusi
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/markdownviewer/gettingstarted) documentation.
 
-## Supported Methods
+## Supported methods
 
 | Method | Return Type | Description |
 |--------|-------------|-------------|
@@ -94,7 +94,7 @@ string text = markdownViewer.GetText();
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Loading Markdown Content](https://help.syncfusion.com/maui/markdownviewer/databinding)
 - [Customize Appearance](https://help.syncfusion.com/maui/markdownviewer/appearance)

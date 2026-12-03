@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Pyramid Chart | Syncfusion®
+title: Getting started with .NET MAUI Pyramid Chart | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Pyramid Chart control. Explore setup, customization, data labels, and visualization features.
 keywords: maui pyramid chart, getting started, setup, project creation, initialization
 platform: maui
@@ -9,7 +9,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Pyramid Chart
+# Getting started with .NET MAUI Pyramid Chart
 
 This section explains how to populate the pyramid chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the pyramid chart.
 

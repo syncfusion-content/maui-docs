@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Custom controls in .NET MAUI Parallax View Control | Syncfusion®
-description: Learn here all about scrolling support for custom controls in Syncfusion® .NET MAUI Parallax View (SfParallaxView) control and more.
+title: Custom controls in .NET MAUI Parallax View control | Syncfusion®
+description: Learn about scrolling support for custom controls in the Syncfusion® .NET MAUI Parallax View (SfParallaxView) control.
 platform: MAUI
 control: SfParallaxView
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Scrolling support for custom controls in .NET MAUI Parallax View
 
-The Parallax View supports custom scrollable controls using the [`IParallaxView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.IParallaxView.html) interface. This interface Exposes the [`ScrollableContentSize`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.IParallaxView.html#Syncfusion_Maui_Core_IParallaxView_ScrollableContentSize) property and the [`Scrolling`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.IParallaxView.html#Syncfusion_Maui_Core_IParallaxView_Scrolling) event.
+The Parallax View supports custom scrollable controls using the [`IParallaxView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.IParallaxView.html) interface. This interface exposes the [`ScrollableContentSize`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.IParallaxView.html#Syncfusion_Maui_Core_IParallaxView_ScrollableContentSize) property and [`Scrolling`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.IParallaxView.html#Syncfusion_Maui_Core_IParallaxView_Scrolling) event.
 
 {% highlight c# %}
 
@@ -27,7 +27,7 @@ namespace ParallaxViewCustomControl
 
 {% endhighlight %}
 
-## Scrollable ContentSize
+## Scrollable content size
 
 The [`ScrollableContentSize`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.IParallaxView.html#Syncfusion_Maui_Core_IParallaxView_ScrollableContentSize) represents the total scrollable content size of the scrollable custom control.
 

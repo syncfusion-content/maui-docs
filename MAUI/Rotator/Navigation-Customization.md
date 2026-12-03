@@ -7,7 +7,7 @@ control: Rotator
 documentation: ug
 ---
 
-# Navigation Customization in .NET MAUI Rotator
+# Navigation customization in .NET MAUI Rotator
 
 ## Overview
 
@@ -29,7 +29,7 @@ Before using the [SfRotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/rotator/getting-started) documentation.
 
-## Properties Reference
+## Properties reference
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
@@ -42,11 +42,11 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 | `NavigationButtonIconColor` | `Color` | `Color.FromRgb(73, 69, 79)` | The icon color of the navigation buttons. |
 | `NavigationButtonBackgroundColor` | `Color` | `Color.FromRgb(247, 242, 251)` | The background color of the navigation buttons. |
 
-## Dots Customization
+## Dots customization
 
 Customize the dot stroke, the selected dot color, and the unselected dot color.
 
-### DotsStroke Color
+### DotsStroke color
 
 The [`DotsStroke`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_DotsStroke) property customizes the color of the dot stroke.
 
@@ -136,7 +136,7 @@ public class RotatorViewModel
 
 ![Rotator with custom dot stroke color](images/DotsStroke.png)
 
-### Selected Dot Color
+### Selected dot color
 
 The [`SelectedDotColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_SelectedDotColor) property customizes the color of the selected dot.
 
@@ -228,7 +228,7 @@ public class RotatorViewModel
 
 ![SfRotator with custom selected dot color](images/SelectedDotColor.png)
 
-### Unselected Dot Color
+### Unselected dot color
 
 The [`UnselectedDotColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_UnselectedDotColor) property customizes the color of the unselected dots.
 
@@ -323,11 +323,11 @@ public class RotatorViewModel
 
 ![SfRotator with custom unselected dot color](images/UnselectedDotColor.png)
 
-## Thumbnails Customization
+## Thumbnails customization
 
 Customize the stroke of the selected and unselected thumbnails.
 
-### Selected Thumbnail Stroke
+### Selected thumbnail stroke
 
 The [`SelectedThumbnailStroke`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_SelectedThumbnailStroke) property customizes the color of the selected thumbnail stroke. Set `NavigationStripMode` to `Thumbnail` for the navigation buttons and thumbnail strip to appear.
 
@@ -420,7 +420,7 @@ public class RotatorViewModel
 
 ![SfRotator with custom selected thumbnail stroke](images/SelectedThumbnailStroke.png)
 
-### Unselected Thumbnail Stroke
+### Unselected thumbnail stroke
 
 The [`UnselectedThumbnailStroke`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_UnselectedThumbnailStroke) property customizes the color of the unselected thumbnail strokes.
 
@@ -515,7 +515,7 @@ public class RotatorViewModel
 
 ![Rotator with custom unselected thumbnail stroke](images/UnSelectedThumbnailStroke.png)
 
-## Customizing Position
+## Customize position
 
 The [`NavigationStripPosition`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_NavigationStripPosition) property specifies the placement of the navigation strip (thumbnails or dots) relative to the slider area. The available values are `Bottom`, `Top`, `Left`, and `Right`. The following example sets the position to `Top`.
 
@@ -607,11 +607,11 @@ public class RotatorViewModel
 
 ![Rotator with navigation strip position set to Top](images/NavigationStripPosition.png)
 
-## Navigation Button Customization
+## Navigation button customization
 
 Customize the icon color and background color of the navigation buttons. The navigation buttons are only visible when [`NavigationStripMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_NavigationStripMode) is set to `Thumbnail`.
 
-### Navigation Button Icon Color
+### Navigation button icon color
 
 The [`NavigationButtonIconColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_NavigationButtonIconColor) property customizes the icon color of the navigation buttons.
 
@@ -701,7 +701,7 @@ public class RotatorViewModel
 
 ![Rotator with custom navigation button icon color](images/NavigationButtonIconColor.png)
 
-### Navigation Button Background Color
+### Navigation button background color
 
 The [`NavigationButtonBackgroundColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_NavigationButtonBackgroundColor) property customizes the background color of the navigation buttons.
 
@@ -796,7 +796,7 @@ public class RotatorViewModel
 
 ![SfRotator with custom navigation button background color](images/NavigationButtonBackgroundColor.png)
 
-## Navigation Visibility
+## Navigation visibility
 
 Use the [`ShowNavigationButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_ShowNavigationButton) property to show or hide the navigation buttons. The buttons are only relevant when `NavigationStripMode` is set to `Thumbnail`.
 

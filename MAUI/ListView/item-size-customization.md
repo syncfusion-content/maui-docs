@@ -7,7 +7,7 @@ control: SfListView
 documentation: ug
 ---
 
-# Item Size Customization in .NET MAUI ListView
+# Item size customization in .NET MAUI ListView
 
 This section explains how to customize the item size in the `.NET MAUI ListView` (SfListView).
 
@@ -50,7 +50,7 @@ private void ListView_QueryItemSize(object sender, QueryItemSizeEventArgs e)
 
 ![Syncfusion .NET MAUI ListView QueryItemSize](Images/item-size-customization/maui-listview-query-item-size.jpg)
 
-## AutoFit the items based on the content
+## Auto-fit items based on the content
 
 The `SfListView` allows dynamically adjusting size of items based on the content loaded in the [SfListView.ItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ItemTemplate) by defining the [SfListView.AutoFitMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_AutoFitMode) property.
 

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Pane Customization in .NET MAUI Grid Splitter | Syncfusion®
+title: Pane customization in .NET MAUI Grid Splitter | Syncfusion®
 description: Learn how to customize pane sizes using the Syncfusion® .NET MAUI Grid Splitter control for flexible, resizable user interfaces.
 platform: MAUI
 control: SfGridSplitter
 documentation: UG
 ---
 
-# Pane Customization in .NET MAUI Grid Splitter
+# Pane customization in .NET MAUI Grid Splitter
 
 The [SplitterPane](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.GridSplitter.SplitterPane.html) class represents an individual pane within the [SfGridSplitter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.GridSplitter.SfGridSplitter.html) control. Each pane can host custom content and provides several properties to control its appearance and behavior.
 

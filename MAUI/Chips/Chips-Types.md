@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Chips Types in .NET MAUI Chips | Syncfusion®
+title: Chip types in .NET MAUI Chips | Syncfusion®
 description: Learn about the four ChipType values (Input, Choice, Filter, Action) supported by the Syncfusion® .NET MAUI Chips control.
 platform: maui
 control: Chips
 documentation: ug
 ---
 
-# Chips Types in .NET MAUI Chips
+# Chip types in .NET MAUI Chips
 
 [SfChipGroup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html) supports four `ChipType` values that determine how users interact with the Chips. Use the table below to choose the type that matches your scenario.
 
@@ -24,7 +24,7 @@ Before using the [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Co
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
 
 ## Input
 
@@ -113,10 +113,10 @@ public class EmployeeViewModel : INotifyPropertyChanged
 
 {% endtabs %}
 
-The Entry's `Completed` event can be handled in C# as follows:
+The Entry `Completed` event can be handled in C# as follows:
 
 {% tabs %}
-{% highlight xaml %}
+{% highlight c# %}
 
 private void OnEntryCompleted(object sender, EventArgs e)
 {
@@ -537,7 +537,7 @@ The following image illustrates the `Action` `ChipType`:
 
 ![Action typed in .NET MAUI Chip Group](images/items/Action.png)
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/chips/customization)
 - [Events](https://help.syncfusion.com/maui/chips/events)

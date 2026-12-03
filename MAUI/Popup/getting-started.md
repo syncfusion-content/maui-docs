@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Popup control | Syncfusion®
+title: Getting started with the .NET MAUI Popup control | Syncfusion®
 canonical_url: "https://www.syncfusion.com/maui-controls/maui-popup"
-description: Learn here all about how to get started with Syncfusion® .NET MAUI Popup (SfPopup) control, its elements and more.
+description: Learn how to get started with the Syncfusion® .NET MAUI Popup (SfPopup) control.
 platform: MAUI
 control: SfPopup
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Popup
+# Getting started with .NET MAUI Popup
 
 This section guides you through setting up and configuring a [Popup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html) in your .NET MAUI application. Follow the steps below to add a basic Popup to your project.
 
@@ -74,8 +74,8 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution**, Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
 3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Popup NuGet package

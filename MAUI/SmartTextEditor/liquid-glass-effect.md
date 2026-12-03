@@ -1,33 +1,33 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Smart Text Editor | Syncfusion®
+title: Liquid Glass effect in .NET MAUI Smart Text Editor | Syncfusion®
 description: Learn how to apply liquid glass effect in Syncfusion® .NET MAUI Smart Text Editor control for modern translucent design.
 platform: MAUI
 control: SfSmartTextEditor
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Smart Text Editor
+# Liquid Glass effect in .NET MAUI Smart Text Editor
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI AI-Powered Text Editor control.
+The Liquid Glass effect adds a modern, translucent design with adaptive color tinting and light refraction. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI AI-powered Text Editor control.
 
 ## Apply liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in the AI-Powered Text Editor control:
+Follow these steps to enable and configure the Liquid Glass effect in the AI-powered Text Editor control:
 
-### Step 1: Wrap the control inside glass effect view
+### Step 1: Wrap the control inside the glass effect view
 
-To apply the Liquid Glass Effect to Syncfusion® .NET MAUI [SfSmartTextEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html) control, wrap the control inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
+To apply the Liquid Glass effect to the Syncfusion® .NET MAUI [SfSmartTextEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html) control, wrap the control inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
 
 For more details, refer to the [Liquid Glass Getting Started documentation](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
 ### Step 2: Enable the liquid glass effect on Smart Text Editor
 
-Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html#Syncfusion_Maui_SmartComponents_SfSmartTextEditor_EnableLiquidGlassEffect) property to `true` in the [SfSmartTextEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html) control to apply the Liquid Glass Effect. When enabled, the effect is also applied to its dependent controls and provides responsive interaction for a smooth and engaging user experience.
+Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html#Syncfusion_Maui_SmartComponents_SfSmartTextEditor_EnableLiquidGlassEffect) property to `true` in the [SfSmartTextEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html) control to apply the Liquid Glass effect. When enabled, the effect is also applied to dependent controls and provides responsive interaction.
 
 ### Step 3: Customize the background
 
-To achieve a glass like background in the Smart Text Editor, set the `Background` property to `Transparent`. The background will then be treated as a tinted color, ensuring a consistent glass effect across the controls.
+To achieve a glass-like background in the Smart Text Editor, set the `Background` property to `Transparent`. The background is then treated as a tinted color.
 
 The following code snippet demonstrates how to apply the Liquid Glass Effect to the [SfSmartTextEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html) control:
 

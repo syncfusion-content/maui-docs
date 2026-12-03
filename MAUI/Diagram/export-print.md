@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Export and Print in MAUI Diagram | Syncfusion®
+title: Export and print in .NET MAUI Diagram | Syncfusion®
 description: Learn how to export the Syncfusion® .NET MAUI Diagram control to an external format and print it using the ExportDiagramAsync and PrintAsync methods.
 platform: maui
 control: SfDiagram

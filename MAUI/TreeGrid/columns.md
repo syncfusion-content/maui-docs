@@ -44,7 +44,7 @@ The table below shows the column type created for the respective data types. For
 </tr>
 </table>
 
-### Auto-generation Modes
+### Auto-generation modes
 
 The auto generation of columns in `SfTreeGrid` is controlled by the `AutoGenerateColumnsMode` property. The default value is [AutoGenerateColumnsMode.Reset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.AutoGenerateColumnsMode.html#Syncfusion_Maui_TreeGrid_AutoGenerateColumnsMode_Reset).
 
@@ -77,7 +77,7 @@ The following modes are available:
 </tr>
 </table>
 
-### Customize Auto-generated Columns
+### Customize auto-generated columns
 
 Auto-generated columns can be customized by handling the [AutoGeneratingColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AutoGeneratingColumn) event, which is raised when each column is auto-generated.
 
@@ -200,7 +200,7 @@ this.Content = treeGrid;
 
 You can get the columns from the `SfTreeGrid.Columns` property.
 
-### Adding column to TreeGrid
+### Add a column to TreeGrid
 
 You can add a column to the TreeGrid at runtime by adding an instance of a `TreeGridColumn` to the `SfTreeGrid.Columns` collection.
 
@@ -214,7 +214,7 @@ this.treeGrid.Columns.Add(new TreeGridTextColumn()
 {% endhighlight %}
 {% endtabs %}
 
-### Accessing a column
+### Access a column
 
 You can access a column through its column index or [TreeGridColumn.MappingName](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_MappingName) from the `SfTreeGrid.Columns` collection.
 
@@ -228,7 +228,7 @@ TreeGridColumn column = this.treeGrid.Columns["EmployeeID"];
 {% endhighlight %}
 {% endtabs %}
 
-### Clearing or removing a column
+### Clear or remove a column
 
 You can remove all the columns by clearing the `SfTreeGrid.Columns` property.
 

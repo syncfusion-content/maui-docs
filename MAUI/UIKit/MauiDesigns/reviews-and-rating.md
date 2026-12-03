@@ -7,11 +7,11 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for Review and Rating Designs
+# Syncfusion<sup>®</sup> UI Kit for review and rating designs
 
-The Essential<sup>®</sup> UI Kit for .NET MAUI Review and Rating offers a collection of **2 screens**, designed to streamline your development process and elevate your application’s user experience.  
+The Essential<sup>®</sup> UI Kit for .NET MAUI Review and Rating provides **2 screens** for displaying and collecting application reviews and ratings.
 
-## Reviews and Ratings	
+## Reviews and ratings
 
 <style>
 .form-card {

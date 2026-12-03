@@ -9,7 +9,7 @@ keywords: .net maui chart, cupertino theme, glass effect, maui cupertino chart, 
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Liquid Glass Effect in .NET MAUI Polar Chart
+# Liquid Glass effect in .NET MAUI Polar Chart
 
 The Liquid Glass Effect is a modern design style that provides a sleek, minimalist appearance with clean lines, subtle visual effects, and elegant styling. It features smooth rounded corners and sophisticated visual treatments that create a polished, professional look for your charts.
 
@@ -17,14 +17,14 @@ N> **Prerequisite:** Ensure that the required NuGet package is installed, the ne
 
 N> The liquid glass effect is supported only on `.NET 10` and on `iOS` and `macOS` versions 26 or later
 
-## How it Enhances Chart UI on macOS and iOS
+## How it enhances chart UI on macOS and iOS
 
 The Liquid Glass Effect enhances MAUI [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html) with a sleek, glassy look and improved interactivity.
 
 - **Tooltip:** Applies a glassy appearance to tooltips for clearer data highlights.
 - **Chart Background:** Wrap the chart in an [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) to give the chart surface a blurred or clear glass background.
 
-## Apply Liquid Glass Effect to .NET MAUI Polar Charts
+## Apply Liquid Glass effect to .NET MAUI Polar Charts
 
 Wrap the [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html) inside an [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) to give the chart surface a glass (blurred or clear) appearance. `SfGlassEffectView` is available in the [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core/) package.
 
@@ -74,7 +74,7 @@ var glass = new SfGlassEffectView
 
 For detailed guidance on [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html), refer to the Getting Started [documentation](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
-### Enable Liquid Glass Effect to .NET MAUI Polar Charts Tooltip
+### Enable Liquid Glass effect for Polar Chart tooltips
 
 To Enable Liquid Glass Effect to the tooltip, set `True` to [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartBase.html#Syncfusion_Maui_Charts_ChartBase_EnableLiquidGlassEffect) property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html) and [EnableTooltip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html#Syncfusion_Maui_Charts_ChartSeries_EnableTooltip) property of [ChartSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html).
 
@@ -115,7 +115,7 @@ this.Content = chart;
 
 ![Polar line Chart with Liquid Glass Tooltip](Liquid-Glass-Images/polar_liquid_tooltip.png)
 
-### Best Practices and Tips
+### Best practices and tips
 
 - Host the chart inside an [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) to give the chart body a glass appearance.
 - Liquid glass effects are most visible over images or colorful backgrounds.

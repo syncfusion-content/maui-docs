@@ -1,23 +1,23 @@
 ---
 layout: post
-title: Data label in .NET MAUI Circular Chart | Syncfusion®
-description: Data label in .NET MAUI Circular Chart displays data point values directly on chart segments, improving readability and enabling quick data interpretation.
+title: Data labels in .NET MAUI Circular Charts | Syncfusion®
+description: Learn how to display data point values on circular chart segments.
 platform: maui
 control: SfCircularChart
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Data Labels in .NET MAUI Circular Chart
+# Data labels in .NET MAUI Circular Charts
 
-Data labels are used to display values related to a chart segment. Values from data point(x, y) or other custom properties from a data source can be displayed. 
+Data labels display values or custom properties associated with chart segments.
 
 Each data label can be represented by the following:
 
 * Label - displays the segment label content at the (X, Y) point.
 * Connector line - used to connect the (X, Y) point and the label element.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/circular-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/circular-charts/getting-started).
 
 ## Enable data labels
 

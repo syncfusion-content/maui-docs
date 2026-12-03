@@ -1,24 +1,24 @@
 ---
 layout: post
-title: Gemini AI for AI-Powered Components | Syncfusion®
-description: Learn how to implement a custom AI service using Google's Gemini API with Syncfusion<sup>&reg;</sup> AI-Powered Components.
+title: Gemini AI for AI-powered components | Syncfusion®
+description: Learn how to implement a custom AI service using the Gemini API with Syncfusion<sup>&reg;</sup> AI-powered components.
 platform: maui
 control: SmartComponents
 documentation: ug
 ---
 
-# Gemini AI Integration with .NET MAUI Smart Components
+# Gemini AI integration with .NET MAUI Smart Components
 
 The Syncfusion .NET MAUI AI-powered components can enhance applications with intelligent capabilities. By default, it works with providers like OpenAI or Azure OpenAI, but you can integrate `Google Gemini AI` using the `IChatInferenceService` interface. This guide explains how to implement and register Gemini AI for the Smart Text Editor in a .NET MAUI app.
 
-## Setting Up Gemini
+## Set up Gemini
 
 1. **Get a Gemini API Key**  
    Visit [Google AI Studio](https://ai.google.dev/gemini-api/docs/api-key), sign in, and generate an API key.
 2. **Review Model Details**  
    Refer to [Gemini Models Documentation](https://ai.google.dev/gemini-api/docs/models) for details on available models.
 
-## Define Request and Response Models
+## Define request and response models
 
 Create a file named `GeminiModels.cs` in the Services folder and add:
 
@@ -64,7 +64,7 @@ public class GeminiChatParameters
 {% endhighlight %}
 {% endtabs %}
 
-## Create a Gemini AI Service
+## Create a Gemini AI service
 
 Create a service class to handle `Gemini API` calls, including authentication, request/response handling, and safety settings.
 
@@ -179,7 +179,7 @@ public class GeminiInferenceService : IChatInferenceService
 {% endhighlight %}
 {% endtabs %}
 
-## Register Services in MAUI
+## Register services in .NET MAUI
 
 Update `MauiProgram.cs`:
 

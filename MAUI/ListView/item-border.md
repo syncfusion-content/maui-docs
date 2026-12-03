@@ -7,11 +7,11 @@ control: SfListView
 documentation: ug
 ---
 
-# Item Border Customization in .NET MAUI ListView
+# Item border customization in .NET MAUI ListView
 
 This section explains how to customize item borders in the `.NET MAUI ListView` (SfListView) using the built-in APIs.
 
-## Enable Item Border
+## Enable item border
 
 The [SfListView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.html) allows applying borders to each item by setting the [ShowItemBorder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ShowItemBorderProperty) property to `true`. By default, item borders are not displayed. You can customize the color, thickness, margin, and corner radius of the borders using the respective APIs.
 
@@ -71,7 +71,7 @@ listView.ShowItemBorder = true;
 
 ![Syncfusion .NET MAUI ListView Border Example](Images/item-border/maui-listview-item-border-example.jpg)
 
-## Border Customization
+## Border customization
 
 After enabling the item border, you can customize its appearance using the following properties:
 
@@ -117,15 +117,15 @@ listView.ItemBorderRadius = new CornerRadius(20,0,0,20);
 - Item borders are not supported when [SfListView.ItemsLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ItemsLayout) is set to [GridLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.GridLayout.html).
 - [ItemBorderRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ItemBorderRadiusProperty) is applicable only when [ItemBorderThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ItemBorderThicknessProperty) has uniform values on all sides.
 
-## See Also
+## See also
 
 - [Syncfusion .NET MAUI ListView Item Size Customization](https://help.syncfusion.com/maui/listview/item-size-customization)
 
-## Group Header Border Customization in .NET MAUI ListView (SfListView)
+## Group header border customization in .NET MAUI ListView (SfListView)
 
 This section explains how to customize group header borders in the `.NET MAUI ListView` (SfListView) using the built-in APIs.
 
-## Enable Group Header Border
+## Enable group header border
 
 The [SfListView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.html) allows applying borders to each group header by setting the `ShowGroupHeaderBorder` property to `true`. By default, group header borders are not displayed. You can customize the color, thickness, margin, and corner radius of the borders using the respective APIs.
 
@@ -162,7 +162,7 @@ The [SfListView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.ht
 
 N> `GroupHeaderBorderRadius` is applicable only when `GroupHeaderBorderThickness` has uniform values on all sides.
 
-### XAML Example
+### XAML example
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
@@ -190,7 +190,7 @@ listView.ShowGroupHeaderBorder = true;
 
 ![Syncfusion .NET MAUI ListView Group Header Border Example](Images/item-border/maui-listview-groupheader-border-example.jpg)
 
-## Border Customization
+## Border customization
 
 After enabling the group header border, you can customize its appearance using the following properties:
 
@@ -237,6 +237,6 @@ listView.GroupHeaderBorderRadius = new CornerRadius(20,0,0,20);
 - `GroupHeaderBorderRadius` is applicable only when `GroupHeaderBorderThickness` has uniform values on all sides.
 - Group header borders are only supported with grouped data sources (when `GroupKeySelector` is set).
 
-## See Also
+## See also
 
 - [Grouping in .NET MAUI ListView](https://help.syncfusion.com/maui/listview/grouping)

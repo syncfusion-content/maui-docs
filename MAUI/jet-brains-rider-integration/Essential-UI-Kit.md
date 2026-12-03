@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Essential® UI Kit for .NET MAUI with JetBrains | MAUI | Syncfusion® 
+title: Essential® UI Kit for .NET MAUI with JetBrains | MAUI | Syncfusion®
 description: The Syncfusion® Essential® UI Kit for .NET MAUI extension provides predefined design screens for MAUI apps in JetBrains Rider.
 platform: maui
 control: Syncfusion® Extensions
@@ -11,7 +11,7 @@ documentation: ug
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI provides ready-to-use XAML templates, making it easy to design user interfaces for cross-platform applications in JetBrains Rider. It follows a structured separation of View, ViewModel, and Model classes, simplifying the integration of business logic and the modification of existing views.
 
-## Installation of Essential<sup>®</sup> UI Kit for .NET MAUI in JetBrains Rider
+## Install the Essential<sup>®</sup> UI Kit for .NET MAUI in JetBrains Rider
 
 To get started with Essential<sup>®</sup> UI Kit for .NET MAUI in JetBrains Rider, install the required Syncfusion® integration, if available, from the JetBrains Marketplace through Rider's plugin management system. Once installed, it enables access to Syncfusion® features and resources within Rider for .NET MAUI application development.
 
@@ -23,13 +23,13 @@ To get started with Essential<sup>®</sup> UI Kit for .NET MAUI in JetBrains Rid
 
     ![Syncfusion Essential UI Kit for .NET MAUI Context menu in MAUI](Essential_UI_Kit_images/jetbrains-rider-intergration-context-menu.png)
 
-3. The Category dialogue box will then appear, with its pre-defined templates.
+3. The Category dialog box appears with the predefined templates.
 
     ![Add new item dialog box in MAUI JetBrains Rider Integration](Essential_UI_Kit_images/jetbrains-rider-intergration-item-dialog-box.png)
 
-4. Now, select the required pages from any of the specified categories then click ‘Next’.
+4. Select the required pages from a category, and then click **Next**.
 
-5. Now add a name for the page, then click ‘Add’ to add the page and the necessary class files, resources, and NuGet package references to your project.
+5. Enter a name for the page, and then click **Add** to add the page and its class files, resources, and NuGet package references to your project.
 
     ![Edit page Name in MAUI JetBrains Rider Integration](Essential_UI_Kit_images/jetbrains-rider-intergration-page-name.png)
 
@@ -41,9 +41,9 @@ To get started with Essential<sup>®</sup> UI Kit for .NET MAUI in JetBrains Rid
 
     ![Added Resources in MAUI JetBrains Rider Integration](Essential_UI_Kit_images/jetbrains-rider-intergration-resources.png)
 
-7. Then, Syncfusion<sup>®</sup> licensing registration required message box will be shown if you installed the trial setup or NuGet packages since Syncfusion<sup>®</sup> introduced the licensing system from 2018 Volume 2 (v16.2.0.41) Essential Studio<sup>®</sup> release. Navigate to the [help topic](https://help.syncfusion.com/common/essential-studio/licensing/overview#how-to-generate-syncfusion-license-key), which is shown in the licensing message box to generate and register the Syncfusion<sup>®</sup> license key to your project. Refer to this [blog](https://www.syncfusion.com/blogs/post/whats-new-in-2018-volume-2.aspx) post for understanding the licensing changes introduced in Essential Studio<sup>®</sup>.
+7. A license registration message appears if you installed the trial setup or NuGet packages. Follow the [licensing help topic](https://help.syncfusion.com/common/essential-studio/licensing/overview#how-to-generate-syncfusion-license-key) shown in the message box to generate and register a Syncfusion<sup>®</sup> license key for your project.
 
-## Run the UI Template Item
+## Run the UI template item
 
 To set your preferred UI template as the start page of your application, open the App.xaml.cs file in your .NET MAUI project and apply the following changes.
 

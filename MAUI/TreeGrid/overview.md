@@ -1,33 +1,33 @@
 ---
 layout: post
-title: About Syncfusion .NET MAUI Tree Grid control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Tree Grid control and more details.
+title: About Syncfusion® .NET MAUI Tree Grid control | Syncfusion®
+description: Learn about the Syncfusion® Essential Studio .NET MAUI Tree Grid control.
 platform: MAUI
 control: SfTreeGrid
 documentation: ug
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, maui gridview, grid in maui, .net maui treegrid, .net maui grid, .net grid maui
 ---
 
-# About Syncfusion .NET MAUI Tree Grid Control
+# About Syncfusion® .NET MAUI Tree Grid control
 
 The [.NET MAUI Tree Grid](https://www.syncfusion.com/maui-controls/maui-treegrid) control is used to display and manipulate hierarchical data in a tabular view. It combines the clarity of a grid with the ability to present parent-child relationships in an organized structure. Built from the ground up to deliver excellent performance, it handles large datasets efficiently while maintaining smooth interaction.
 
 <img alt="MAUI Tree Grid" src="Images/overview/maui-treegrid.png" width="567"/>
 
-## Business use cases
+## Use cases
 
 - Organizational charts and reporting hierarchies.
 - Sales, inventory, and project data with nested parent-child records.
 - Financial or operational systems that require grouped hierarchical views.
 - Analytics and reporting tools that need structured drill-down data presentation.
 
-## Key features
+## Key capabilities
 
-- **Hierarchical data binding** — Display parent-child and self-referencing data sources.
-- **Flexible data binding** — Collections, tables, and MVVM sources.
-- **Rich column types** — Text, numeric, date, checkbox, image, and template columns.
-- **Data operations** — Sorting and filtering.
-- **Styling and customization** — Conditional formatting, stacked headers, freeze panes, and theme support.
+- Hierarchical data binding: Display parent-child and self-referencing data sources.
+- Flexible data binding: Bind collections, tables, and MVVM sources.
+- Column types: Use text, numeric, date, checkbox, image, and template columns.
+- Data operations: Sort and filter hierarchical data.
+- Styling and customization: Apply conditional formatting, stacked headers, freeze panes, and themes.
 
 ## Globalization
 
@@ -89,9 +89,9 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for flexible and lightweight collection display.
 - [TreeMap](https://help.syncfusion.com/maui/treemap/overview) for hierarchical or comparative visualization.
 
-## See Also
+## See also
 
-- [Getting Started]() shows a step-by-step guide to begin using the TreeGrid.
+- [Getting started](/maui/treegrid/getting-started) provides setup instructions.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.
 
 ## Resources

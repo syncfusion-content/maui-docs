@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Migrating from Xamarin to .NET MAUI Effects View | Syncfusion®
-description: Learn here all about migrating from Syncfusion® Xamarin Effects View to Syncfusion® .NET MAUI Effects View control and more.
+description: Learn how to migrate from Syncfusion® Xamarin Effects View to .NET MAUI Effects View.
 platform: MAUI
 control: SfEffectsView
 documentation: UG
@@ -11,7 +11,7 @@ documentation: UG
 
 To ease the migration from Xamarin Effects View to .NET MAUI Effects View, most APIs from Xamarin Effects View have been retained in .NET MAUI Effects View. However, to maintain API naming consistency in .NET MAUI Effects View, some APIs have been renamed. The changes in .NET MAUI Effects View from Xamarin Effects View are detailed as follows.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>

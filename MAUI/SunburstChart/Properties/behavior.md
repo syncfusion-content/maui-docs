@@ -1,6 +1,6 @@
 ---
 layout: post
-title: SunburstTooltipBehaviors in .NET MAUI Sunburst Chart | Syncfusion®
+title: Sunburst tooltip behaviors in .NET MAUI Sunburst Chart | Syncfusion®
 description: This section lists the public API members of the SunburstTooltipSettings class available in the Syncfusion® .NET MAUI Sunburst Chart API.
 platform: maui
 control: SfSunburstChart

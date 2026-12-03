@@ -1,35 +1,35 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Smart Text Editor Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Smart Text Editor control and more details.
+title: About Syncfusion® .NET MAUI Smart Text Editor control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Smart Text Editor control.
 platform: maui
 control: SfSmartTextEditor
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Smart Text Editor Control
+# About Syncfusion® .NET MAUI Smart Text Editor control
 
-Syncfusion<sup>&reg;</sup> [.NET MAUI AI-Powered Text Editor](https://www.syncfusion.com/maui-controls/maui-smart-texteditor) (SfSmartTextEditor) is a multiline input control that accelerates typing with predictive suggestions. It supports inline and popup suggestion display, can integrate with an AI inference service for context aware completions, and falls back to your custom phrase list when AI is unavailable. The control provides full text styling, placeholder customization, and command/event hooks for text changes.
+Syncfusion<sup>&reg;</sup> [.NET MAUI AI-Powered Text Editor](https://www.syncfusion.com/maui-controls/maui-smart-texteditor) (`SfSmartTextEditor`) is a multiline input control that accelerates typing with predictive suggestions. It supports inline and popup suggestion display, integrates with an AI inference service for context-aware completions, and uses a custom phrase list when AI is unavailable. The control provides text styling, placeholder customization, and command and event support for text changes.
 
 ![Overview in .NET MAUI Smart Text Editor.](images/overview/maui-smarttexteditor-overview.gif)
 
-## Business use cases
+## Use cases
 
-- Messaging and chat applications that require predictive text suggestions for faster communication.  
-- Content creation tools that support AI-assisted writing and text completion.  
-- Form-based applications that enhance user input experience with intelligent suggestions.  
-- Productivity applications that require context-aware text entry with improved accuracy and speed.  
+- Messaging and chat applications that require predictive text suggestions for faster communication.
+- Content creation tools that support AI-assisted writing and text completion.
+- Form-based applications that provide intelligent input suggestions.
+- Productivity applications that require context-aware text entry.
 
-## Key features
+## Key capabilities
 
-- **Suggestion display mode** allows presenting suggestions inline or in popup mode based on user interaction.  
-- **AI-powered suggestion** allows generating context-aware completions using AI inference services.  
-- **Custom phrase fallback** allows using predefined phrases when AI suggestions are not available.  
-- **Maximum length validation** allows restricting input length for controlled data entry.  
-- **Keyboard interaction** allows accepting suggestions quickly using keys such as Tab or arrow keys.  
-- **Touch interaction** allows selecting suggestions through tap or click gestures.  
-- **Placeholder text** allows configuring placeholder text with style options.  
-- **Customization** allows modifying fonts, colors, sizes, and layout for consistent UI design.  
+- Suggestion display mode: Present suggestions inline or in popup mode.
+- AI-powered suggestions: Generate context-aware completions by using an AI inference service.
+- Custom phrase fallback: Use predefined phrases when AI suggestions are unavailable.
+- Maximum length validation: Restrict input length for controlled data entry.
+- Keyboard interaction: Accept suggestions using the Tab or arrow keys.
+- Touch interaction: Select suggestions using tap or click gestures.
+- Placeholder text: Configure placeholder text and styling.
+- Customization: Modify fonts, colors, sizes, and layout.
 
 ## Globalization
 
@@ -86,11 +86,11 @@ The following table summarizes the globalization support available in this contr
 - [MarkDown Viewer](https://help.syncfusion.com/maui/markdownviewer/overview) for displaying formatted Markdown content.
 - [Text Input Layout](https://help.syncfusion.com/maui/textinputlayout/overview) for enhancing input fields with labels and validation UI.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/smarttexteditor/getting-started) shows a step‑by‑step guide to begin using the Smart Text Editor control.  
-- [Suggestions](https://help.syncfusion.com/maui/smarttexteditor/suggestion-display-mode) explains how to configure suggestion behavior and AI integration.  
-- [Customization](https://help.syncfusion.com/maui/smarttexteditor/customization) helps customize appearance and interaction settings.  
+- [Getting Started](https://help.syncfusion.com/maui/smarttexteditor/getting-started) provides a step-by-step guide to using the Smart Text Editor control.
+- [Suggestions](https://help.syncfusion.com/maui/smarttexteditor/suggestion-display-mode) explains how to configure suggestion behavior and AI integration.
+- [Customization](https://help.syncfusion.com/maui/smarttexteditor/customization) explains how to customize appearance and interaction settings.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
 
 ## Resources

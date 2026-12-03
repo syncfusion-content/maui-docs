@@ -1,14 +1,14 @@
 ---
 layout: post
-title: UI Customization in .NET MAUI ComboBox | Syncfusion®
-description: Learn all about UI customization support in Syncfusion® .NET MAUI ComboBox control into .NET MAUI application and its basic features here.
+title: UI customization in .NET MAUI ComboBox | Syncfusion®
+description: Learn how to customize the Syncfusion® .NET MAUI ComboBox appearance and behavior.
 platform: maui
 control: SfComboBox
 documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu.
 ---
 
-# UI Customization in .NET MAUI ComboBox
+# UI customization in .NET MAUI ComboBox
 
 This section explains the different UI customizations available in [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html).
 
@@ -22,7 +22,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Placeholder
 
@@ -151,7 +151,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox placeholder color](Images/UICustomization/PlaceholderColor.png)
 
-## Clear Button Icon Color
+## Clear button icon color
 
 The clear button icon color can be changed by using the [ClearButtonIconColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDropdownEntry.html#Syncfusion_Maui_Core_SfDropdownEntry_ClearButtonIconColorProperty) property. The default value of the ClearButtonIconColor property is `Colors.Black`.
 
@@ -213,7 +213,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox clear button color](Images/UICustomization/ClearButtonColor.png)
 
-## DropDown Icon Color
+## Drop-down icon color
 
 The DropDown icon color can be changed by using the [DropDownIconColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_DropDownIconColor) property. The default value of the `DropDownIconColor` property is `Colors.Black`.
 
@@ -403,7 +403,7 @@ public class SocialMedia
 
 ![.NET MAUI ComboBox Selection Text Highlight Color](Images/UICustomization/SelectionTextHighlightColor.png)
 
-## CustomView for ComboBox
+## Custom view for ComboBox
 
 [CustomView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_CustomView) property is used to provide a custom view instead of an Entry in the ComboBox. Its default height and width match the control height and width.
 
@@ -444,7 +444,7 @@ SfComboBox comboBox = new SfComboBox
 
 N> `SfComboBox` clear button will not be supported when using Custom View.
 
-## Maximum DropDown Height
+## Maximum drop-down height
 
 The maximum height of the drop-down can be changed by using the [MaxDropDownHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDropdownEntry.html#Syncfusion_Maui_Core_SfDropdownEntry_MaxDropDownHeight) property of the ComboBox control. The default value of `MaxDropDownHeight` property is `400d`.
 
@@ -1735,7 +1735,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox ItemTemplateSelector](Images/UICustomization/TemplateSelector.png)
 
-## DropDown button customization
+## Drop-down button customization
 
 We can customize the size of the drop down button in [ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) by using the `Width` and `Height` properties in [DropDownButtonSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_DropDownButtonSettings).
 
@@ -2036,7 +2036,7 @@ The following image illustrates the result of the above code.
 ![.NET MAUI ComboBox token item style](Images/UICustomization/Tokenitemstyle.png)
 
 
-## Completed Event
+## Completed event
 
 The [Completed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_Completed) event is raised when the user finalizes the text in the ComboBox editable mode by pressing return key on the keyboard.The handler for the event is a generic event handler, taking the `sender` and `EventArgs`(the `EventArgs` value is `string.Empty`):
 
@@ -2116,7 +2116,7 @@ The following image illustrates the result of the above code:
 
 N> The `Completed` event is not supported in the Android platform.
 
-## DropDownOpening Event
+## Drop-down opening event
 
 The [DropDownOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDropdownEntry.html#Syncfusion_Maui_Core_SfDropdownEntry_DropdownOpening) event will be fired whenever opening the dropdown menu in the ComboBox. It can cancel dropdown opening with `CancelEventArgs` that contains the following property:
 
@@ -2195,7 +2195,7 @@ The `DropdownOpening` event can be handled in C# as follows:
 
 {% endtabs %}
 
-## DropDownOpened Event
+## Drop-down opened event
 
 The [DropDownOpened](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDropdownEntry.html#Syncfusion_Maui_Core_SfDropdownEntry_DropdownOpened) event occurs when the ComboBox drop-down is opened.
 
@@ -2272,7 +2272,7 @@ private void comboBox_DropdownOpened(object sender, EventArgs e)
 
 {% endtabs %}
 
-## DropDownClosed Event
+## Drop-down closed event
 
 The [DropDownClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_DropDownClosed) event occurs when the ComboBox drop-down is closed.
 
@@ -2344,7 +2344,7 @@ private void SfComboBox_DropDownClosed(object sender, EventArgs e)
 
 N> When `WindowSoftInputModeAdjust.Resize` is set in the sample and `ComboBox` is placed inside a `ScrollView`, the dropdown may close unexpectedly due to layout resizing. To prevent this, override `OnSizeAllocated` and handle the `DropDownClosing`. For more details, refer to the [KB article](https://support.syncfusion.com/agent/kb/19349).
 
-## ValueChanged Event
+## Value changed event
 When the value of comboBox changes, the [ValueChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_ValueChanged) event is triggered. This event is raised when the value changes due to user interaction, programmatic updates, or any other mechanism. It provides both `OldValue` and `NewValue`, allowing for responsive handling of changes. The ValueChanged event contains the following properties:
 
 * `OldValue` - Contains the previous text value before the change.
@@ -2419,7 +2419,7 @@ private async void OnValueChanged(object sender, ComboBoxValueChangedEventArgs e
 
 {% endtabs %} 
  
-## CursorPosition
+## Cursor position
 
 The cursor position in the input view can be obtained or updated using the [CursorPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDropdownEntry.html#Syncfusion_Maui_Core_SfDropdownEntry_CursorPosition) property in the ComboBox.
 
@@ -2467,7 +2467,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox showborder](Images/UICustomization/ShowBorder.png)
 
-## TextAlignment
+## Text alignment
 
 The ComboBox provides support to customize the text alignment by using the [HorizontalTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_HorizontalTextAlignment) and [VerticalTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_VerticalTextAlignment) properties.
 
@@ -2496,7 +2496,7 @@ The following image illustrates the result of the above code:
 
 ![TextAlignment](Images/UICustomization/TextAlignment.png)
 
-## ReturnType
+## Return type
 
 The [ReturnType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ReturnType) property specifies the return button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action button is pressed.
 
@@ -2636,7 +2636,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox ClearButtonPath](Images/UICustomization/clearbuttoncustomization.png)
 
-## ClearButtonClicked Event
+## Clear button clicked event
 
 The [ClearButtonClicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_ClearButtonClicked) event is raised when the user activates the clear button in the `ComboBox` editable mode by tapping or pressing the clear button on the keyboard. The handler for the event is a generic event handler, taking the `sender` and `EventArgs`.
 
@@ -2707,7 +2707,7 @@ private async void comboBox_ClearButtonClicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## Return Command and Return Command Parameter
+## Return command and return command parameter
 
 - [ReturnCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ReturnCommand), of type ICommand, defines the command to be executed when the return key is pressed.
 - [ReturnCommandParameter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_ReturnCommandParameter), of type object, specifies the parameter for the `ReturnCommand`.
@@ -2794,7 +2794,7 @@ The following screenshot illustrates the AutomationIds of inner elements.
 
 ![.NET MAUI ComboBox AutomationId Image demonstration](Images/UICustomization/ComboBox_AutomationID.png)
 
-## See Also
+## See also
 
 * [Header and footer](https://help.syncfusion.com/maui/combobox/header-and-footer)
 * [No results found](https://help.syncfusion.com/maui/combobox/no-results-found)

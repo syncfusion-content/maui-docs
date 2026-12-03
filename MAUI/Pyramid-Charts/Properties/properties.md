@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Properties in .NET MAUI Pyramid Chart | Syncfusion®
+title: Properties of the .NET MAUI Pyramid Chart | Syncfusion®
 description: This section lists the public API members in the Syncfusion® .NET MAUI Pyramid Chart (SfPyramidChart) API.
 platform: maui
 control: SfPyramidChart
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# API API Reference for .NET MAUI Pyramid Chart
+# API reference for .NET MAUI Pyramid Chart
 
 The Pyramid Chart API is documented across the pages below. Each page lists the public properties, methods, and events declared by a related group of classes.
 

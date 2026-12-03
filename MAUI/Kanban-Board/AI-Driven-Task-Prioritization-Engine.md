@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Gantt SDK
 ---
 
-# AI-Driven Task Prioritization Engine in .NET MAUI Kanban Board
+# AI-driven task prioritization engine in .NET MAUI Kanban Board
 
 This document walks you through implementing an AI-powered task prioritization engine using the Syncfusion [.NET MAUI Kanban](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html) control. The example leverages Azure OpenAI to analyze task deadlines, impact, and dependencies, then automatically reorder tasks to help teams focus on the most important work items first.
 
-## Integrate Azure AI for Task Prioritize
+## Integrate Azure AI for task prioritization
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
 
@@ -59,7 +59,7 @@ public async Task<string?> GetResultsFromAI(string prompt)
 {% endhighlight %}
 {% endtabs %}
 
-## Creating the task model
+## Create the task model
 
 The `CardDetails` model stores task information such as title, description, due date, workflow category, assignee details, and visual properties used to highlight AI-prioritized tasks.
 
@@ -160,7 +160,7 @@ public class CardDetails : INotifyPropertyChanged
 
 {% endtabs %}
 
-## Creating the ViewModel
+## Create the view model
 
 The `ViewModel` maintains the collection of Kanban cards displayed in the board. Tasks are organized into workflow stages such as `To Do`, `In Progress`, `Review`, and `Done`. The `Index` property is used by the Kanban control to determine card ordering.
 
@@ -217,7 +217,7 @@ public class ViewModel
 
 {% endtabs %}
 
-## Implementing AI-based task prioritization
+## Implement AI-based task prioritization
 
 Create a custom behavior that connects the Kanban Board with Azure OpenAI. This behavior is responsible for collecting active tasks, sending task information to Azure OpenAI for analysis, reordering tasks based on the AI response, and highlighting high-priority tasks within the Kanban Board.
 
@@ -454,7 +454,7 @@ public class KanbanAIReorderBehavior : Behavior<ContentPage>
 
 {% endtabs %}
 
-## Creating the Kanban Board user interface
+## Create the Kanban Board user interface
 
 The [SfKanban](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html) control binds to the ViewModel task collection and displays tasks across four workflow stages: To Do, In Progress, Review, and Done. The AI action button initiates task prioritization and refreshes the board with the AI-generated ordering.
 
@@ -593,7 +593,7 @@ The [SfKanban](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanb
 
 {% endtabs %}
 
-## Running the application
+## Run the application
 
 When the application launches, tasks are displayed in their respective Kanban columns.
 

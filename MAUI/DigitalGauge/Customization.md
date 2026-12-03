@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Customize Character Segments in .NET MAUI Digital Gauge | Syncfusion®
-description: Customize Character Segments in .NET MAUI Digital Gauge enables segment-level styling and appearance customization for flexible digital value displays.
+title: Customize character segments in .NET MAUI Digital Gauge | Syncfusion®
+description: Learn how to customize character segment size, spacing, stroke, and background in the Digital Gauge.
 platform: maui
 control: DigitalGauge
 documentation: ug
@@ -9,11 +9,11 @@ keywords: .net maui, .net maui digital gauge, digital gauge, character segments,
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Customize Character Segments in .NET MAUI Digital Gauge
+# Customize character segments in .NET MAUI Digital Gauge
 
 The characters of a digital gauge can be customized in terms of [CharacterWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterWidth), [CharacterHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterHeight), [CharacterSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterSpacing), and [CharacterStroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterStroke).
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfDigitalGauge** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/digitalgauge/getting-started)** guide.
+N> **Prerequisite:** Ensure that the NuGet package is installed and the **SfDigitalGauge** control is configured. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/digitalgauge/getting-started).
 
 ## Customize character size
 
@@ -43,7 +43,7 @@ this.Content = digital;
 
 ![height-width-for-text in .NET MAUI Digital Gauge](Images\height-width-for-text.png)
 
-## Setting character spacing
+## Set character spacing
 
 The spacing between digital characters can be customized using the [CharacterSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterSpacing) property.
 

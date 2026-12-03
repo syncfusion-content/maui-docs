@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Custom Content in .NET MAUI Circular Progress Bar | Syncfusion®
+title: Custom content in .NET MAUI Circular Progress Bar | Syncfusion®
 description: Learn about adding custom views and content in Syncfusion® .NET MAUI Circular Progress Bar (SfCircularProgressBar) control.
 platform: MAUI
 control: SfCircularProgressBar
 documentation: ug
 ---
 
-# Custom Content in .NET MAUI Circular Progress Bar
+# Custom content in .NET MAUI Circular Progress Bar
 
 In the Circular Progress Bar, add any view to the center using the [`Content`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_ProgressBar_SfCircularProgressBar_Content) property.
 
@@ -81,4 +81,4 @@ this.Content = circularProgressBar;
 
 ![.NET MAUI Circular Progress Bar with custom content](images/custom-content/content.png)
 
-N> Refer to our [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) feature tour page for its groundbreaking feature representations. Also explore our [.NET MAUI Circular Progress Bar example](https://github.com/syncfusion/maui-demos/) that shows how to configure a SfCircularProgressBar in .NET MAUI.
+N> Explore the [.NET MAUI Circular Progress Bar demos](https://github.com/syncfusion/maui-demos/) for examples of configuring `SfCircularProgressBar`.

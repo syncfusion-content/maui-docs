@@ -7,7 +7,7 @@ control: SfPullToRefresh
 documentation: ug
 ---
 
-# API Reference for .NET MAUI PullToRefresh
+# API reference for .NET MAUI PullToRefresh
 
 ## Properties
 

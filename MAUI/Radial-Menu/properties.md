@@ -7,7 +7,7 @@ control: SfRadialMenu
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Radial Menu
+# API reference for .NET MAUI Radial Menu
 
 ## Properties
 

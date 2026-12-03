@@ -1,16 +1,16 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI TreeView Control | Syncfusion®
+title: Getting started with .NET MAUI TreeView | Syncfusion®
 canonical_url: "https://www.syncfusion.com/maui-controls/maui-treeview"
-description: Learn here about getting started with the Syncfusion® .NET MAUI TreeView (SfTreeView) control, its elements and more.
+description: Learn how to set up and use the Syncfusion® .NET MAUI TreeView (SfTreeView) control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI TreeView
+# Getting started with .NET MAUI TreeView
 
-This section guides you through setting up and configuring a [TreeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html) in your .NET MAUI application. Follow the steps below to add a basic TreeView to your project.
+This section guides you through setting up and configuring a [TreeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html) in your .NET MAUI application. Follow these steps to add a basic TreeView to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -31,7 +31,7 @@ Before proceeding, ensure the following are set up:
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.TreeView](https://www.nuget.org/packages/Syncfusion.Maui.TreeView/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, open the Terminal in VS and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed and the project is restored. If not, open the terminal in Visual Studio and run `dotnet restore`.
 
 {% endtabcontent %}
 {% tabcontent Visual Studio Code %}
@@ -55,7 +55,7 @@ Before proceeding, ensure the following are set up:
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.TreeView](https://www.nuget.org/packages/Syncfusion.Maui.TreeView/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, open the Terminal in VS Code and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed and the project is restored. If not, open the terminal in VS Code and run `dotnet restore`.
 
 {% endtabcontent %}
 {% tabcontent JetBrains Rider %}
@@ -66,24 +66,24 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider v2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+3. Install and configure the MAUI workloads as described in the [JetBrains Rider setup guide](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select .NET (C#), and choose the .NET MAUI App template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI TreeView NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.TreeView](https://www.nuget.org/packages/Syncfusion.Maui.TreeView/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
 
-## Step 3: Register Syncfusion handler
+## Step 3: Register the Syncfusion handler
 
 Make sure to add the namespace.
 
@@ -98,9 +98,9 @@ Register the Syncfusion core handler in your `CreateMauiApp` method of `MauiProg
 {% tabs %}
 {% highlight c# %}
 builder.ConfigureSyncfusionCore();
-{% endhighlight %} 
+{% endhighlight %}
 {% endtabs %}
- 
+
 ## Step 4: Import the TreeView namespace
 
 Add the following namespace to your XAML or C#.

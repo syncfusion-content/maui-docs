@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Properties of .NET MAUI Data Pager control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Data Pager (SfDataPager) control.
+title: Properties of .NET MAUI DataPager control | Syncfusion®
+description: Learn about properties, events, and methods of the Syncfusion® .NET MAUI DataPager control.
 platform: maui
 control: SfDataPager
 documentation: ug
 keywords: .net maui datapager, .net maui sfdatapager, syncfusion datapager, datapager maui.
 ---
 
-# API Reference for .NET MAUI DataPager
+# API reference for .NET MAUI DataPager
 
 ## Properties
 

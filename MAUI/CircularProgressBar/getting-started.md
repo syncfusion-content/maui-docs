@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Circular Progress Bar | Syncfusion®
+title: Getting started with .NET MAUI Circular Progress Bar | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Circular Progress Bar control. Explore setup, features, examples, and customization options.
 platform: MAUI
 control: SfCircularProgressBar
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Circular Progress Bar
+# Getting started with .NET MAUI Circular Progress Bar
 
 This section explains the steps required to add the Circular Progress Bar control and customize its elements, such as indeterminate state, segments, progress fill, and track fill. It covers the basic features needed to get started with the Syncfusion<sup>&reg;</sup> Circular Progress Bar. Follow the steps below to add a .NET MAUI Circular Progress Bar control to your project.
 
@@ -76,15 +76,15 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Progress Bar NuGet package
 
-1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
+1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.ProgressBar](https://www.nuget.org/packages/Syncfusion.Maui.ProgressBar/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
@@ -146,8 +146,8 @@ The following screenshot illustrates the result of the above code.
 
 ![.NET MAUI Circular Progress Bar](images/getting-started/progress-bar.png)
 
-You can download the Circular Progress Bar Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-Circular-ProgressBar-control.-)
+You can download the Circular Progress Bar getting started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-Circular-ProgressBar-control.-).
 
 N> 
 * By default, the value of progress should be specified between 0 and 100. To determine the progress value between 0 and 1, set the Minimum property to 0 and the Maximum property to 1.
-* Refer to our [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) feature tour page for its groundbreaking feature representations.
+* Explore [.NET MAUI Circular Progress Bar features](https://www.syncfusion.com/maui-controls/maui-progressbar).

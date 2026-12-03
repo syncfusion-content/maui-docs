@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 ---
 
-# Working with MVVM in MAUI Popup
+# Working with MVVM in .NET MAUI Popup
 
 `SfPopup` can be easily used in MVVM-based applications. In the following example, the [SfPopup.IsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html#Syncfusion_Maui_Popup_SfPopup_IsOpen) property is bound to a property in the `ViewModel` based on which the popup is opened or closed.
 
@@ -86,7 +86,7 @@ public class ViewModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-## How to use commands with popup buttons?
+## Use commands with popup buttons
 
 `SfPopup` provides command support for the popup buttons,
 
@@ -94,7 +94,7 @@ public class ViewModel : INotifyPropertyChanged
 
  * [SfPopup.DeclineCommand](https://help.syncfusion.com/maui/popup/popup-events#decline-command)
 
-## How to define a reusable popup view?
+## Define a reusable popup view
 
 To use the `SfPopup` as a page, create a new XAML file with an `SfPopup` instance. You can use this XAML file instance (SfPopup view) across any file in your project wherever you may want to display a popup, thus allowing you to re-use the same instance of the popup where you can modify or change the required properties alone based on the current context to be displayed.
 
@@ -280,7 +280,7 @@ public class ViewModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-## How to retrieve a text value from an Entry control in the popup's ContentTemplate?
+## Retrieve a text value from an Entry in the popup's ContentTemplate
 
 This can be done by binding the `Text` property of the `Entry` to a property in the `ViewModel`.
 

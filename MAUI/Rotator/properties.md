@@ -7,7 +7,7 @@ control: SfRotator
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Rotator
+# API reference for .NET MAUI Rotator
 
 ## Properties
 

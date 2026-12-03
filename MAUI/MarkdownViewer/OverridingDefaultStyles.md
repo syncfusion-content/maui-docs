@@ -1,6 +1,6 @@
 ---
 layout: post
-title: How to Apply CSS Style in .NET MAUI Markdown Viewer | Syncfusion®
+title: How to apply CSS styles in .NET MAUI Markdown Viewer | Syncfusion®
 description: Learn how to override the default appearance of markdown content using custom CSS in the Syncfusion® .NET MAUI Markdown Viewer control.
 platform: MAUI
 control: SfMarkdownViewer
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui markdownviewer css, syncfusion markdownviewer custom css maui, sfmarkdownviewer css style rules maui, .net maui markdown style override, markdownviewer webkit scrollbar maui, .net maui markdownviewer table css
 ---
 
-# How to Apply CSS Style in .NET MAUI Markdown Viewer
+# How to apply CSS styles in .NET MAUI Markdown Viewer
 
 The [.NET MAUI Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) control comes with a set of built-in default styles that ensure markdown content is rendered cleanly and consistently across platforms. However, in many real-world applications, developers may need to override these defaults to match their app's branding, improve readability, or create a custom visual experience.
 
@@ -22,7 +22,7 @@ Before using the [SfMarkdownViewer](https://help.syncfusion.com/cr/maui/Syncfusi
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/markdownviewer/gettingstarted) documentation.
 
-## What You Can Style with CSS
+## What you can style with CSS
 
 - Headings (`h1`-`h6`), paragraphs (`p`), and inline text emphasis.
 - Images displayed in markdown content.
@@ -31,7 +31,7 @@ For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion
 - Hyperlinks and both unordered and ordered lists.
 - Scrollbar appearance (WebKit/Blink-based platforms only - Windows and Android).
 
-## Defining Styles
+## Define styles
 
 The following XAML example defines a CSS resource in `ContentPage.Resources`.
 
@@ -106,7 +106,7 @@ By defining custom styles, you can transform SfMarkdownViewer into a fully brand
 
 N> Apply CSS styles only when necessary as they will override the properties of individual Markdown elements such as [H1FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_H1FontSize), [H1Color](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_H1Color), [BodyTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyTextColor), [TableHeaderFontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_TableHeaderFontSize), etc., defined in the [MarkdownStyleSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html) class.
 
-## Define Styles for Images
+## Define styles for images
 
 Images are a vital part of markdown content, providing visual context and detail. SfMarkdownViewer allows you to override the appearance of images through CSS, enabling custom sizing, borders, or even special effects. The image selector targets only images embedded in the markdown content.
 
@@ -132,7 +132,7 @@ Adjust the `margin` or `max-width` to fit the layout of your application.
 
 ![Image rendered with rounded corners, a subtle border, and a soft drop shadow](Images/maui-markdownviewer-image-styling.png)
 
-## Define Styles for Tables
+## Define styles for tables
 
 Tables are commonly used to present data and comparisons. While basic table styling (such as header font size, text color, and table background) can be set using properties of the [MarkdownStyleSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html) class (see the [Customize Appearance](https://help.syncfusion.com/maui/markdownviewer/appearance) documentation), you can take your table designs further by using custom CSS through the [CssStyleRules](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_CssStyleRules) property.
 
@@ -173,7 +173,7 @@ CSS styles provide much finer control over table appearance than the standard st
 
 ![Table Customization with CSS Styling](Images/maui-markdownviewer-table-styling.png)
 
-## Define Styles for the Scrollbar
+## Define styles for the scrollbar
 
 Scrollbars are crucial for navigating through long markdown documents, especially on desktop platforms or when embedding the control in a constrained space. SfMarkdownViewer enables you to customize the scrollbar appearance using CSS:
 
@@ -209,7 +209,7 @@ You can further hide the scrollbar by setting `display: none;` in the `::-webkit
 
 With tailored scrollbar, table, image, and body styles, SfMarkdownViewer delivers beautiful, readable, and fully brand-aligned markdown content in your .NET MAUI applications.
 
-## See Also
+## See also
 - [Customize Appearance](https://help.syncfusion.com/maui/markdownviewer/appearance)
 - [Loading Markdown Content](https://help.syncfusion.com/maui/markdownviewer/databinding)
 - [Retrieve Content Programmatically](https://help.syncfusion.com/maui/markdownviewer/contentretrieval)

@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Record Template View in .NET MAUI Data Grid | Syncfusion®
-description: Learn how to use Record Template View in Syncfusion® .NET MAUI DataGrid to create fully customized row layouts and enhance data presentation.
+title: Record template view in .NET MAUI Data Grid | Syncfusion®
+description: Learn how to use record template view in the Syncfusion® .NET MAUI DataGrid to create customized row layouts.
 platform: MAUI
 control: SfDataGrid
 documentation: UG
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Record Template View in .NET MAUI Data Grid
+# Record template view in .NET MAUI Data Grid
 
 The SfDataGrid provides support to represent additional information of a row using [TemplateViewDefinition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.TemplateViewDefinition.html) that can be defined in datagrid. It allows you to load any controls to [TemplateViewDefinition.RowTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.TemplateViewDefinition.html#Syncfusion_Maui_DataGrid_TemplateViewDefinition_RowTemplate) in order to display the additional information of a row. You can expand or collapse the row template view by using an expander in a row or programmatically.
 
@@ -18,10 +18,11 @@ The SfDataGrid provides support to represent additional information of a row usi
 
 Template view can be generated for the master row by using the `RowTemplate` defined in the `TemplateViewDefinition`.
 
-Follow the below steps to define the row template,
-* Create `TemplateViewDefinition`.
-* Define data template for the `TemplateViewDefinition.RowTemplate` property.
-* Then add `TemplateViewDefinition` to the [SfDataGrid.DetailsViewDefinition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_DetailsViewDefinition). 
+Follow these steps to define a row template:
+
+- Create `TemplateViewDefinition`.
+- Define a data template for the `TemplateViewDefinition.RowTemplate` property.
+- Add `TemplateViewDefinition` to the [SfDataGrid.DetailsViewDefinition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_DetailsViewDefinition).
 
 You can bind the row data using the `Data.PropertyName` (where Data is the underlying object bound).
 
@@ -327,7 +328,7 @@ this.dataGrid.CollapseDetailsViewAt(1);
 {% endhighlight %}
 {% endtabs %}
 
-## Handling events 
+## Handling events
 
 ### DetailsViewExpanding
 

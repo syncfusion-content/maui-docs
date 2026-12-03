@@ -1,31 +1,31 @@
 ---
 
 layout: post
-title: About Syncfusion® .NET MAUI Rating Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Rating control | Syncfusion®
 description: Learn here all about the introduction of Syncfusion® Essential Studio .NET MAUI Rating control, its elements and more.
 platform: maui
 control: Rating
 documentation: ug
 
 ---
-# About Syncfusion® .NET MAUI Rating Control
+# About Syncfusion® .NET MAUI Rating control
 
-The Syncfusion® [.NET MAUI Rating](https://www.syncfusion.com/maui-controls/maui-rating) control provides the number of stars that represents a rating. Also used to configure the item size, item spacing and the number of displayed items in the SfRating control. Essential .NET MAUI Rating control can be used in various scenarios like movie rating, rating the application etc.
+The Syncfusion® [.NET MAUI Rating](https://www.syncfusion.com/maui-controls/maui-rating) control represents a rating using selectable items such as stars. It also supports configuring item size, item spacing, and the number of displayed items. Use it for scenarios such as rating products, movies, applications, or user feedback.
 
    ![Rating OverView](images/overview.png)
 
-## Business use cases
+## Use cases
 
 - E-commerce applications that collect product Rating and user feedback using star-based inputs.  
 - Media and entertainment apps that display Rating for movies, songs, or content items.  
 - Survey and feedback systems that require simple and intuitive user Rating inputs.  
 - Business applications that measure user satisfaction or performance Rating.  
 
-## Key features
+## Key capabilities
 
-- **[Precision](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_Precision)** allows defining the accuracy of Rating values such as full, half, or fractional Rating.
-- **[Item count](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_ItemCount)** allows configuring the total number of Rating items displayed.
-- **[Rating shape](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.RatingShape.html)** allows choosing predefined shapes for Rating items to match application design.
+- [Precision](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_Precision): Use whole, half, or fractional rating values.
+- [Item count](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_ItemCount): Configure the number of rating items.
+- [Rating shape](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.RatingShape.html): Choose a predefined or custom rating shape.
 
 ## Globalization
 
@@ -82,11 +82,11 @@ The following table summarizes the globalization support available in this contr
 - [Radio Button](https://help.syncfusion.com/maui/radio-button/overview) for handling single selection scenarios.
 - [ComboBox](https://help.syncfusion.com/maui/checkbox/overview) for dropdown-based user input.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/rating/getting-started) shows a step‑by‑step guide to begin using the Rating control.  
-- [Customization](https://help.syncfusion.com/maui/rating/appearance-customization) explains how to customize rating appearance and behavior.  
-- [Precision](https://help.syncfusion.com/maui/rating/precision-mode) helps configure rating precision and value handling.  
+- [Getting started](https://help.syncfusion.com/maui/rating/getting-started): Set up and use the Rating control.
+- [Customization](https://help.syncfusion.com/maui/rating/appearance-customization): Customize rating appearance and behavior.
+- [Precision](https://help.syncfusion.com/maui/rating/precision-mode): Configure rating precision and value handling.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
 
 ## Resources

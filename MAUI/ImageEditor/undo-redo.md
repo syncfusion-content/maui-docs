@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Undo Redo in .NET MAUI Image Editor | Syncfusion®
+title: Undo and redo in .NET MAUI Image Editor | Syncfusion®
 description: Learn about undo and redo support in Syncfusion® .NET MAUI Image Editor control to revert or reapply editing changes.
 platform: MAUI
 control: SfImageEditor
 documentation: ug
 ---
 
-# Undo Redo in .NET MAUI Image Editor
+# Undo and redo in .NET MAUI Image Editor
 
 One of the important features of the image editor control is to perform the `Undo` and `Redo` to revert the edited changes.
 

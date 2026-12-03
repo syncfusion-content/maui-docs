@@ -74,11 +74,11 @@ this.Content = sfRadialGauge;
 
 ![Annotation Position in .NET MAUI Radial Gauge](images/annotation/maui-radial-gauge-annotation-position.png)
 
-## Positioning annotation
+## Position annotations
 
 The annotation can be positioned using either the [`Angle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.AnnotationDirection.html#Syncfusion_Maui_Gauges_AnnotationDirection_Angle) or the [`Axis value`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.AnnotationDirection.html#Syncfusion_Maui_Gauges_AnnotationDirection_AxisValue). It can be controlled by the [`DirectionUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAnnotation.html#Syncfusion_Maui_Gauges_GaugeAnnotation_DirectionUnit) property of [`Annotation`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAnnotation.html). The default value is [`Angle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.AnnotationDirection.html#Syncfusion_Maui_Gauges_AnnotationDirection_Angle).
 
-### Positioning annotation using angle
+### Position annotations using an angle
 
 The following example shows how to position the annotation using angle.
 
@@ -140,7 +140,7 @@ this.Content = sfRadialGauge;
 
 ![Annotation Position with Angle in .NET MAUI Radial Gauge](images/annotation/maui-radial-gauge-annotation-position-with-angle.png)
 
-### Positioning annotation using the axis value
+### Position annotations using an axis value
 
 The following example shows how to position the annotation using the axis value.
 
@@ -199,7 +199,7 @@ this.Content = sfRadialGauge;
 
 The [`PositionFactor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAnnotation.html#Syncfusion_Maui_Gauges_GaugeAnnotation_PositionFactor) moves the annotation from the center of the axis toward its edge. For example, when [`PositionFactor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAnnotation.html#Syncfusion_Maui_Gauges_GaugeAnnotation_PositionFactor) is set to `0.5`, the annotation is moved from the center to the corresponding direction by half the radius value of the axis. The default value of [`PositionFactor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAnnotation.html#Syncfusion_Maui_Gauges_GaugeAnnotation_PositionFactor) is `0`, which positions the annotation at the center of the axis.
 
-## Setting image for annotation
+## Set an image for an annotation
 
 Annotations provide options to add any image over the gauge control with respect to its offset position. You can add multiple images in a single control.
 
@@ -291,7 +291,7 @@ this.Content = sfRadialGauge;
 
 ![Image Annotation in .NET MAUI Radial Gauge](images/annotation/maui-radial-gauge-image-annotation.png)
 
-## Alignment of annotation
+## Align annotations
 
 [`Annotation`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAnnotation.html) can be aligned to `Start`, `Center`, or `End` using the [`HorizontalAlignment`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAnnotation.html#Syncfusion_Maui_Gauges_GaugeAnnotation_HorizontalAlignment) and [`VerticalAlignment`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAnnotation.html#Syncfusion_Maui_Gauges_GaugeAnnotation_VerticalAlignment) properties of the annotation. Both properties use the [`GaugeAlignment`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeAlignment.html) enum, and their default value is `Center`.
 

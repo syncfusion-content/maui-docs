@@ -7,11 +7,11 @@ control: SfNavigationDrawer
 documentation: UG
 ---  
 
-# Migrate from Xamarin Navigation Drawer to .NET MAUI Navigation Drawer 
+# Migrate from Xamarin Navigation Drawer to .NET MAUI Navigation Drawer
 
 To simplify the migration process from Xamarin Navigation Drawer to .NET MAUI Navigation Drawer, most of the APIs from Xamarin Navigation Drawer have been retained in .NET MAUI Navigation Drawer. However, some APIs have been renamed to ensure consistency in API naming within .NET MAUI Navigation Drawer. The changes to APIs between Xamarin Navigation Drawer and .NET MAUI Navigation Drawer are as follows:
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>

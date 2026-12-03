@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Features in .NET MAUI DockLayout Control | Syncfusion®
-description: Learn here all about features in the Syncfusion® .NET MAUI DockLayout (SfDockLayout) control, including spacing and child expansion behavior.
+title: Features in .NET MAUI DockLayout | Syncfusion®
+description: Learn how to configure expansion, spacing, docking, and RTL behavior in the Syncfusion® .NET MAUI DockLayout control.
 platform: MAUI
 control: SfDockLayout
 documentation: ug
@@ -9,8 +9,8 @@ documentation: ug
 
 # Features in .NET MAUI DockLayout
 
-## Expand Last Child
-The [ShouldExpandLastChild](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html#Syncfusion_Maui_Core_SfDockLayout_ShouldExpandLastChild) property (of type `bool`) determines whether the last docked child should automatically occupy all remaining space after other docked children have been positioned. By default, this property is set to `True`. This feature is particularly valuable for ensuring that the last child element fully utilizes available space, resulting in a seamless and gap-free layout.
+## Expand the last child
+The [ShouldExpandLastChild](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html#Syncfusion_Maui_Core_SfDockLayout_ShouldExpandLastChild) property determines whether the last child occupies the remaining space after the other children are positioned. The default value is `true`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -66,7 +66,7 @@ The [GetDock](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLay
 
 `GetDock(BindableObject view)`
 
-### Return Value
+### Return value
 Returns a `Dock` value indicating the current docking position of the view. Possible values are `Dock.Left`, `Dock.Right`, `Dock.Top`, and `Dock.Bottom`.
 
 ### Parameters
@@ -124,7 +124,7 @@ Content = dockLayout;
 
 {% endtabs %}
 
-## Right To Left (RTL)
+## Right-to-left layout
 
 The .NET MAUI DockLayout control supports Right-to-Left (RTL) layout direction. When the `FlowDirection` property is set to `RightToLeft`, the docking positions are mirrored to align with RTL language standards.
 

@@ -7,7 +7,7 @@ control: Rotator
 documentation: ug
 ---
 
-# Navigation Modes in .NET MAUI Rotator
+# Navigation modes in .NET MAUI Rotator
 
 
 ## Overview
@@ -25,14 +25,14 @@ Before using the [SfRotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/rotator/getting-started) documentation.
 
-## Properties Reference
+## Properties reference
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
 | `NavigationStripMode` | `NavigationStripMode` | `Dots` | The appearance of the navigation bar. Supported values are `Dots` and `Thumbnail`. |
 | `NavigationStripPosition` | `NavigationStripPosition` | `Bottom` | The placement of the navigation bar relative to the slider area. Supported values are `Bottom`, `Top`, `Left`, and `Right`. |
 
-## Navigation Strip Mode
+## Navigation strip mode
 
 The [`NavigationStripMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_NavigationStripMode) property specifies the appearance of the navigation bar items. The image data can be selected using either the `Thumbnail` or the `Dots` mode.
 
@@ -212,7 +212,7 @@ public class RotatorViewModel
 
 ![SfRotator with Dots navigation strip mode](images/RotatorImages.png)
 
-## Navigation Strip Position
+## Navigation strip position
 
 The [`NavigationStripPosition`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_NavigationStripPosition) property specifies the placement of the navigation bar (thumbnails or dots) relative to the slider area.
 

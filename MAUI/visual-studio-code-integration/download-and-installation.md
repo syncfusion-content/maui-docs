@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Download and Installation in .NET MAUI Extension | Syncfusion®
-description: Learn here more about how to download and install in the Syncfusion® .NET MAUI Extension for Visual Studio Code and much more.
+title: Download and install the .NET MAUI extension | Syncfusion®
+description: Learn how to download and install the Syncfusion® .NET MAUI extension for Visual Studio Code.
 platform: MAUI
 component: Common
 documentation: ug
 ---
 
-# Download and Installation Guide
+# Download and installation guide
 
 [Essential MAUI](#essential-maui)
 
@@ -25,24 +25,24 @@ The following software prerequisites must be installed to install the Syncfusion
 
 * [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
 
-* [.NET 8.0 SDK or later](https://dotnet.microsoft.com/en-us/download) with the .NET MAUI workload (`dotnet workload install maui`)
+* [.NET 8.0 SDK or later](https://dotnet.microsoft.com/en-us/download) with the .NET MAUI workload
 
-## Install through the Visual Studio Code Extensions
+## Install through Visual Studio Code Extensions
 The following instructions outline the process of installing the Syncfusion<sup>®</sup> .NET MAUI extensions from Visual Studio Code Extensions.
 
 1.	Open Visual Studio Code.
 
-2.	Navigate to **View > Extensions**, and the Manage Extensions option will appear on the left side of the window.
+2.	Navigate to **View > Extensions** to open the Extensions view.
 
-3.	By entering the keyword **Syncfusion<sup>®</sup> .NET MAUI** in the search box, you can find the Syncfusion<sup>®</sup> .NET MAUI Visual Studio Code extension in the Visual Studio Code Marketplace.
+3.	Search for **Syncfusion<sup>®</sup> .NET MAUI** to find the extension in the Visual Studio Code Marketplace.
 
 4.	Install the **.NET MAUI VSCode Extensions - Syncfusion<sup>®</sup>** extension by clicking the Install button.
 
-5.	After installation, reload Visual Studio Code using the **Reload Window** command in the Visual Studio Code palette. You can access the command palette by pressing **Ctrl+Shift+P** and searching for Reload Window among the Visual Studio Code commands.
+5.	After installation, reload Visual Studio Code using the **Reload Window** command in the Command Palette (**Ctrl+Shift+P**).
 
     ![Reload-Window](images/Reload-Window.png)
 
-6.	You can now create a new Syncfusion<sup>®</sup> .NET MAUI application using the Syncfusion<sup>®</sup> .NET MAUI extensions from the Visual Studio Code Palette. Find the **Syncfusion<sup>®</sup> .NET MAUI Template Studio: Launch** option among the Visual Studio Code commands to open the Syncfusion<sup>®</sup> .NET MAUI Template Studio wizard.
+6.	Create a new Syncfusion<sup>®</sup> .NET MAUI application by selecting **Syncfusion<sup>®</sup> .NET MAUI Template Studio: Launch** in the Command Palette.
 
     ![CreateProjectPalette](images/CreateProjectPalette.png)
 
@@ -64,7 +64,7 @@ The following instructions outline the process of downloading and installing Syn
 
     ![CreateProjectPalette](images/CreateProjectPalette.png)
 
-## Manually Installing an Extension in Visual Studio Code
+## Manually install an extension in Visual Studio Code
 
 The following instructions detail the manual installation process of the Syncfusion<sup>®</sup> .NET MAUI extensions in Visual Studio Code.
 
@@ -86,7 +86,7 @@ The following instructions detail the manual installation process of the Syncfus
 ## Essential UI Kit
 Syncfusion<sup>®</sup> publishes the Visual Studio Code extension on the [Visual Studio Code marketplace](https://marketplace.visualstudio.com/items?itemName=SyncfusionInc.MAUI-UI-Kit-VSCode-Extensions). You can install it directly from Visual Studio Code or download and install it from the Visual Studio Code marketplace.
 
-## Install the Essential UI Kit Extension through the Visual Studio Code Extensions
+## Install the Essential UI Kit extension through Visual Studio Code Extensions
 The following instructions outline the process of installing the Essential<sup>®</sup> UI Kit for .NET MAUI - Syncfusion<sup>®</sup> extensions from Visual Studio Code Extensions.
 
 1.	Open Visual Studio Code.
@@ -101,7 +101,7 @@ The following instructions outline the process of installing the Essential<sup>�
 
     ![Reload-Window](images/Reload-Window.png)
 
-## Install the Essential UI Kit Extension from the Visual Studio Code Marketplace
+## Install the Essential UI Kit extension from the Visual Studio Code Marketplace
 
 The following instructions outline the process of downloading and installing Essential<sup>®</sup> UI Kit for .NET MAUI applications from the Visual Studio Code Marketplace.
 
@@ -115,7 +115,7 @@ The following instructions outline the process of downloading and installing Ess
 
     ![Reload-Window](images/Reload-Window.png)
 
-## Manually Installing the Essential UI Kit Extension in Visual Studio Code
+## Manually install the Essential UI Kit extension in Visual Studio Code
 
 The following instructions detail the manual installation process of the Essential<sup>®</sup> UI Kit for .NET MAUI - Syncfusion<sup>®</sup> extensions in Visual Studio Code.
 

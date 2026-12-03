@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Shape Selection in .NET MAUI Maps
+# Shape selection in .NET MAUI Maps
 
 You can select a shape to highlight that area on a map. You can use the event for performing any action during shape selection.
 

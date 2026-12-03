@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Visual State Manager in .NET MAUI Switch | Syncfusion®
+title: Visual state manager in .NET MAUI Switch | Syncfusion®
 description: Learn how to use the Visual State Manager to customize the appearance of the Syncfusion® .NET MAUI Switch in different states.
 platform: MAUI
 control: SfSwitch
@@ -8,7 +8,7 @@ documentation: UG
 keywords : .net maui switch, maui switch, .net maui switch visual states, maui switch visuals.
 ---
 
-# Visual State Manager in .NET MAUI Switch
+# Visual state manager in .NET MAUI Switch
 
 Use the `Visual State Manager (VSM)` to change Switch properties in response to visual state changes. The `CommonStates` group is automatically maintained by .NET MAUI and contains the following states:
 
@@ -25,11 +25,11 @@ Before using the [SfSwitch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/switch/getting-started) documentation.
 
-## Common Visual State Group
+## Common visual state group
 
 The `VisualStateGroup` must be named `CommonStates` for the .NET MAUI VSM to apply the states automatically. The `Indeterminate` family of states is only active when [AllowIndeterminateState](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html#Syncfusion_Maui_Buttons_SfSwitch_AllowIndeterminateState) is set to `true`.
 
-The following example shows how to apply a different [SwitchSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SwitchSettings.html) object to each state. For the full list of properties available on `SwitchSettings`.
+The following example applies a different [SwitchSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SwitchSettings.html) object to each state.
 
 {% tabs %}
 
@@ -270,7 +270,7 @@ The following GIF demonstrates the Visual State Manager applying different `Swit
 
 ![Visual state manager](Images/VSM/VSM.gif)
 
-## See Also
+## See also
 
 - [Customization in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/customization)
 - [States in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/states)

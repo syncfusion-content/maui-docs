@@ -7,7 +7,7 @@ control: SfParallaxView
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Parallax View
+# API reference for .NET MAUI Parallax View
 
 ## Properties
 

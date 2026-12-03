@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Migration from Xamarin to .NET MAUI Parallax View | Syncfusion®
-description: Learn here all about how to migrate from Syncfusion® Xamarin.Forms Parallax View control to .NET MAUI Parallax View control.
+description: Learn how to migrate from the Syncfusion® Xamarin.Forms Parallax View control to the .NET MAUI Parallax View control.
 platform: MAUI
 control: SfParallaxView
 documentation: ug
@@ -28,7 +28,7 @@ Syncfusion.Maui.ParallaxView
 </tr>
 </table>
 
-To facilitate easier migration, most APIs from the Xamarin [SfParallaxView](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.ParallaxView.SfParallaxView.html) have been preserved in the .NET MAUI [SfParallaxView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ParallaxView.SfParallaxView.html). Please refer to the following details and API migration information.
+Most APIs from the Xamarin [SfParallaxView](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.ParallaxView.SfParallaxView.html) have been preserved in the .NET MAUI [SfParallaxView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ParallaxView.SfParallaxView.html). Refer to the following API migration information.
 
 ## Initialize control
 
@@ -187,7 +187,7 @@ this.Content = parallax;
 </tr>
 </table>
 
-## API Migration
+## API migration
 
 ### Parallax View
 

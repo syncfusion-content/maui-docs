@@ -12,7 +12,7 @@ keywords : maui datapager, datapager appearance, datapager style, customize appe
 
 The DataPager allows you to change its appearance by modifying the properties of [DataPagerStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.DataPagerStyle.html) and then assigning it to the `SfDataPager.DefaultStyle` property.
 
-## Customizing appearance
+## Customize the appearance
 
 The `SfDataPager` enables customization of its appearance using the following properties:
 

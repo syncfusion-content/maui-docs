@@ -1,32 +1,32 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Tab View Control | Syncfusion®
-description: Learn about the introduction of the Syncfusion® Essential Studio .NET MAUI Tab View (SfTabView) control, its elements, and more.
+title: About Syncfusion® .NET MAUI Tab View control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Tab View (SfTabView) control and its elements.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI Tab View Control
+# About Syncfusion® .NET MAUI Tab View control
 
-The advanced Syncfusion® [.NET MAUI Tab View](https://www.syncfusion.com/maui-controls/maui-tab-view) provides a simple and intuitive interface for tab navigation in both mobile and desktop applications. This allows users to explore and switch between different tabs efficiently.
+Syncfusion® [.NET MAUI Tab View](https://www.syncfusion.com/maui-controls/maui-tab-view) provides tab navigation for mobile and desktop applications. Users can switch between multiple content sections in a single container.
 
    ![.NET MAUI Tab View](images/TabView.png)
 
-## Business use cases
+## Use cases
 
-- Mobile and desktop applications that require tab-based navigation to switch between multiple screens or sections.  
-- Dashboard applications that organize different data views such as reports, charts, or summaries into tabs.  
-- Content-driven applications that display categorized information within a single layout.  
-- Business applications that require efficient use of screen space by grouping related content into tabs.  
+- Mobile and desktop applications that switch between screens or sections.
+- Dashboards that organize reports, charts, or summaries.
+- Content-driven applications that display categorized information.
+- Business applications that group related content into tabs.
 
-## Key features
+## Key capabilities
 
-- **Multiple tab** allows displaying different content sections within a single container.  
-- **Nested tab** allows organizing tabs within other tabs for complex UI structures.  
-- **Flexible header placement** allows positioning tab headers in different locations.  
-- **Scrollable and fixed header** allows handling large numbers of tabs efficiently.  
-- **Text and image header** allows displaying icons and labels within tab headers for better usability.
+- Multiple tabs: Display different content sections in one container.
+- Nested tabs: Organize tabs within other tabs.
+- Flexible header placement: Position headers at the top, bottom, left, or right.
+- Scrollable headers: Navigate a large number of tabs.
+- Text and image headers: Display labels, icons, or both.
 
 ## Globalization
 
@@ -79,12 +79,12 @@ The following table summarizes the globalization support available in this contr
 - [TreeView](https://help.syncfusion.com/maui/treeview/overview) for hierarchical navigation structures with expandable nodes.  
 - [Rotator](https://help.syncfusion.com/maui/rotator/overview) for cycling through content or images in a sliding view. 
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/tabview/getting-started) shows a step-by-step guide to begin using the Tab View control.  
-- [Headers](https://help.syncfusion.com/maui/tabview/header-display-mode) explains how to configure header placement and styles.  
-- [Tab Bar Customization](https://help.syncfusion.com/maui/tabview/tab-bar-customization) helps customize tab bar appearance and behavior. 
-- [Tab Item Customization](https://help.syncfusion.com/maui/tabview/tab-item-customization) details how to style and configure individual tab items. 
+- [Getting started](https://help.syncfusion.com/maui/tabview/getting-started) provides setup instructions.
+- [Headers](https://help.syncfusion.com/maui/tabview/header-display-mode) explains header placement and styles.
+- [Tab bar customization](https://help.syncfusion.com/maui/tabview/tab-bar-customization) explains tab bar appearance and behavior.
+- [Tab item customization](https://help.syncfusion.com/maui/tabview/tab-item-customization) explains individual tab item styling.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples. 
 
 ## Resources

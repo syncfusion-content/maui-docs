@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Gantt SDK
 
 # Column in .NET MAUI Kanban Board
 
-## Customizing Column Size
+## Customize column size
 
 By default, columns are sized automatically to present the default card elements with good readability. You can adjust this behavior using the [`MinimumColumnWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_MinimumColumnWidth) and [`MaximumColumnWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_MaximumColumnWidth) properties to define the allowable column width range.
 
@@ -63,7 +63,7 @@ this.kanban.ColumnWidth = 250;
 
 {% endtabs %}
 
-## Categorizing Columns
+## Categorize columns
 
 To categorize columns based on a specific property, you must explicitly define the property path using the [`ColumnMappingPath`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_ColumnMappingPath) property. However, only the properties of [`KanbanModel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanModel.html) can be assigned to [`ColumnMappingPath`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_ColumnMappingPath). By default, [`SfKanban`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html) will categorize the items using the Category property of KanbanModel.
 
@@ -155,7 +155,7 @@ this.Content = kanban;
 
 {% endtabs %}
 
-## Expand/Collapse Column
+## Expand or collapse a column
 
 Tap the toggle button in the top-right corner of a column header to expand or collapse the column. Use the [`IsExpanded`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html#Syncfusion_Maui_Kanban_KanbanColumn_IsExpanded) property (`bool`, default `true`) of [`KanbanColumn`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html) to programmatically expand or collapse the column. The property is bindable and reflects the current toggle state. The following code example shows this behavior.
 
@@ -185,7 +185,7 @@ this.Content = kanban;
 
 {% endtabs %}
 
-## Enable/Disable Drag & Drop
+## Enable or disable drag and drop
 
 Enable or disable drag-and-drop operations for a particular column using the [`AllowDrag`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html#Syncfusion_Maui_Kanban_KanbanColumn_AllowDrag) and [`AllowDrop`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html#Syncfusion_Maui_Kanban_KanbanColumn_AllowDrop) properties (`bool`, default `true`) of [`KanbanColumn`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html).
 
@@ -197,7 +197,7 @@ The following code disables the drag operation from the `In Progress` column:
 
 <kanban:SfKanban x:Name="kanban" AutoGenerateColumns="False">
     <kanban:SfKanban.Columns>
-        <kanban:KanbanColumn Tittle="In Progress" AllowDrag="False" />
+        <kanban:KanbanColumn Title="In Progress" AllowDrag="False" />
     </kanban:SfKanban.Columns>
 </kanban:SfKanban>
 
@@ -239,7 +239,7 @@ this.Content = kanban;
 
 {% endtabs %}
 
-## Items Count
+## Items count
 
 Use the [`ItemsCount`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html#Syncfusion_Maui_Kanban_KanbanColumn_ItemsCount) property (`int`) to get the total number of cards in a column. The value updates as cards are added, removed, or moved between columns.
 
@@ -250,7 +250,7 @@ int count = todoColumn.ItemsCount;
 {% endhighlight %}
 
 
-## Work In-Progress Limit
+## Work-in-progress limit
 
 Use the [`MinimumLimit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html#Syncfusion_Maui_Kanban_KanbanColumn_MinimumLimit) and [`MaximumLimit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html#Syncfusion_Maui_Kanban_KanbanColumn_MaximumLimit) properties (`int`, default `0` meaning "no limit") to define the minimum and maximum number of items in a column. If the number of items exceeds `MaximumLimit` or falls below `MinimumLimit`, error bars indicate the violation. The following properties of [`ErrorBarSettings`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanColumn.html#Syncfusion_Maui_Kanban_KanbanColumn_ErrorBarSettings) customize the appearance of the error bar:
 

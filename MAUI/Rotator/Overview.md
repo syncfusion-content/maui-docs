@@ -1,31 +1,31 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Rotator Control | Syncfusion®
-description: Learn here all about introduction of Syncfusion® Essential Studio .NET MAUI Rotator (SfRotator) control, its elements and more.
+title: About Syncfusion® .NET MAUI Rotator control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Rotator (SfRotator) control and its features.
 platform: maui 
 control: Rotator 
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Rotator Control 
+# About Syncfusion® .NET MAUI Rotator control
 
 The Syncfusion® [.NET MAUI Rotator](https://www.syncfusion.com/maui-controls/maui-rotator) is a data control used to display image data and navigate through them. The images can be selected either by [`Thumbnail`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Rotator.NavigationStripMode.html#Syncfusion_Maui_Core_Rotator_NavigationStripMode_Thumbnail) or by [`Dots`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Rotator.NavigationStripMode.html#Syncfusion_Maui_Core_Rotator_NavigationStripMode_Dots) support.
 
    ![Rotator Overview Image](images/RotatorOverview.png)
 
-## Business use cases
+## Use cases
 
 - Image gallery applications that require smooth navigation between multiple images or media items.  
 - E-commerce applications that showcase product images using swipe-based navigation.  
 - Mobile apps that display banners, promotions, or featured content sections.  
 - Content-driven applications that require interactive browsing of visual or informational items.  
 
-## Key features
+## Key capabilities
 
-- **Navigation mode** allows switching between dot indicators or thumbnail-based navigation for item selection.  
-- **Flexible position** allows placing navigation indicators on any side of the control layout.  
-- **Autoplay** allows automatically transitioning between items without user interaction.  
-- **Looping** allows continuously navigating through items in a circular manner.  
+- Navigation mode: Switch between dot and thumbnail indicators.
+- Flexible position: Place navigation indicators on any side of the control.
+- Autoplay: Transition between items automatically.
+- Looping: Navigate through items continuously.
 
 ## Globalization
 
@@ -86,11 +86,11 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for displaying items in structured list formats.  
 - [Cards](https://help.syncfusion.com/maui/cards/overview) for presenting content in card-based layouts.  
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/rotator/getting-started) shows a step‑by‑step guide to begin using the Rotator control.  
-- [Navigation](https://help.syncfusion.com/maui/rotator/navigation-modes) explains how to configure navigation modes and placement.  
-- [Customization](https://help.syncfusion.com/maui/rotator/navigation-customization) helps customize appearance and behavior.  
+- [Getting started](https://help.syncfusion.com/maui/rotator/getting-started): Set up and use the Rotator control.
+- [Navigation](https://help.syncfusion.com/maui/rotator/navigation-modes): Configure navigation modes and placement.
+- [Customization](https://help.syncfusion.com/maui/rotator/navigation-customization): Customize appearance and behavior.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

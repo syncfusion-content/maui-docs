@@ -9,7 +9,7 @@ documentation: ug
 
 ---
 
-# Restrict User Selection in .NET MAUI Rating
+# Restrict user selection in .NET MAUI Rating
 
 ## Prerequisites
 

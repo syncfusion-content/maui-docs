@@ -1,23 +1,23 @@
 ---
 layout: post
-title: AI-Powered Formatting in .NET MAUI Rich Text Editor | Syncfusion®
+title: AI-powered formatting in .NET MAUI Rich Text Editor | Syncfusion®
 description: Learn how to use Azure OpenAI to format unstructured content into structured business documents in Syncfusion® .NET MAUI Rich Text Editor applications.
 platform: MAUI
 control: SfRichTextEditor
 documentation: ug
 ---
 
-# AI-Powered Smart Formatting in .NET MAUI Rich Text Editor
+# AI-powered smart formatting in .NET MAUI Rich Text Editor
 
 This document demonstrates how to integrate Azure OpenAI with the Syncfusion [.NET MAUI Rich Text Editor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.RichTextEditor.SfRichTextEditor.html) control to transform raw or semi-structured content into a professional, structured business document. The sample accepts user-provided notes, sends them to an AI model, and then renders the output as rich HTML inside the editor.
 
 The implementation is designed for practical business scenarios such as meeting notes, support tickets, project updates, and interview transcripts. It automatically creates polished headings, paragraphs, bullet points, numbered steps, and action items while preserving the source information.
 
-## Integrating Azure OpenAI with the .NET MAUI app
+## Integrate Azure OpenAI with the .NET MAUI app
 
 Before implementing smart formatting, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [Rich Text Editor getting started](https://help.syncfusion.com/maui/rich-text-editor/getting-started) steps.
 
-## Implementing AI-Powered Smart Formatting
+## Implement AI-powered smart formatting
 
 **Step 1: Create a .NET MAUI app**
 
@@ -771,7 +771,7 @@ You can find the complete sample from this [link](https://github.com/syncfusion/
 
 ## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/rich-text-editor/getting-started) explains how to configure the Rich Text Editor control in a .NET MAUI application.
+- [Getting started](https://help.syncfusion.com/maui/rich-text-editor/getting-started) explains how to configure the Rich Text Editor control in a .NET MAUI application.
 - [Overview](https://help.syncfusion.com/maui/rich-text-editor/overview) provides the core capabilities and features of the Rich Text Editor.
 - [Smart Text Editor](https://help.syncfusion.com/maui/smarttexteditor/overview) helps when you need AI-assisted editing and predictive text entry in .NET MAUI apps.
 - [Smart AI Solutions](https://help.syncfusion.com/maui/SmartAISolutions/Overview) showcases related AI-powered sample implementations across Syncfusion .NET MAUI controls.

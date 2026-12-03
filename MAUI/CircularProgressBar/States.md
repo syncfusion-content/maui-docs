@@ -13,7 +13,7 @@ Configure the states of the Circular Progress Bar control depending on the usage
 
 ## Determinate
 
-This is the default state. Use it when the progress estimation is known.
+This is the default state. Use it when the progress value is known.
 
 ## Indeterminate
 
@@ -40,4 +40,4 @@ this.Content = circularProgressBar;
 
 ![.NET MAUI Circular Progress Bar in indeterminate state](images/states/circular-progressbar-indeterminate.gif)
 
-N> Refer to our [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) feature tour page for its groundbreaking feature representations. Also explore our [.NET MAUI Circular Progress Bar example](https://github.com/syncfusion/maui-demos/) that shows how to configure a SfCircularProgressBar in .NET MAUI.
+N> Explore the [.NET MAUI Circular Progress Bar demos](https://github.com/syncfusion/maui-demos/) for examples of configuring `SfCircularProgressBar`.

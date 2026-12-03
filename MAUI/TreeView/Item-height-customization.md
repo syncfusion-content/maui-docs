@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Item Height Customization in .NET MAUI TreeView | Syncfusion®
-description: Learn here all about Item Height Customization support in Syncfusion® .NET MAUI TreeView (SfTreeView) control.
+title: Item height customization in .NET MAUI TreeView | Syncfusion®
+description: Learn how to customize item heights in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
 ---
 
-# Item Height Customization in .NET MAUI TreeView
+# Item height customization in .NET MAUI TreeView
 
 The TreeView offers several options for customizing the height of items. The following sections describe each option.
 

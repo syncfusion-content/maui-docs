@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Migrate SfDigitalGauge to .NET MAUI SfDigitalGauge | Syncfusion®
-description: Migrate from Xamarin.Forms SfDigitalGauge to .NET MAUI SfDigitalGauge with updated APIs, improved performance, and modern digital gauge features.
+title: Migrating from Xamarin to .NET MAUI Digital Gauge | Syncfusion®
+description: Learn how to migrate from Xamarin SfDigitalGauge to .NET MAUI SfDigitalGauge.
 platform: maui
 control: DigitalGauge
 documentation: ug
@@ -9,9 +9,9 @@ keywords: .net maui, .net maui digital gauge, digital gauge, character segments,
 appliesto: UI Component Suite, Chart SDK
 ---  
 
-# Migrate from Xamarin.Forms SfDigitalGauge to .NET MAUI SfDigitalGauge
+# Migrating from Xamarin SfDigitalGauge to .NET MAUI SfDigitalGauge
 
-To make the migration from the [Xamarin SfDigitalGauge](https://www.nuget.org/packages/Syncfusion.Xamarin.SfGauge) to the [.NET MAUI SfDigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge) easier, most of the similar APIs from the [Xamarin SfDigitalGauge](https://www.nuget.org/packages/Syncfusion.Xamarin.SfGauge) were kept in the [.NET MAUI SfDigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge). Also, the APIs have been restructured by considering various use cases and maintaining API consistency. Please find the differences in the following topics.
+Most APIs from the [Xamarin SfDigitalGauge](https://www.nuget.org/packages/Syncfusion.Xamarin.SfGauge) are available in [.NET MAUI SfDigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge). Some APIs have been renamed for consistency. The differences are listed in the following sections.
 
 
 ## Initialize control
@@ -229,7 +229,7 @@ this.Content = digital;
 </tr>
 </table>
 
-## Character Types
+## Character types
 
 <table>
 <tr>
@@ -350,7 +350,7 @@ this.Content = digital;
 </td></tr>
 </table>
 
-## Event
+## Events
 <table>
 <tr>
 <th>Xamarin SfDigitalGauge</th>

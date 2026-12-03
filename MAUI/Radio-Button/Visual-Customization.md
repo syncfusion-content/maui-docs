@@ -7,7 +7,7 @@ control: SfRadioButton
 documentation: UG
 ---
 
-# Visual Customization in .NET MAUI Radio Button 
+# Visual customization in .NET MAUI Radio Button
 
 This section covers the visual properties of [.NET MAUI Radio Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfRadioButton.html) and how to customize them.
 
@@ -19,7 +19,7 @@ Before using the [SfRadioButton](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/radio-button/getting-started) documentation.
 
-## State Colors
+## State colors
 
 The checked and unchecked state colors of `Radio Button` can be customized using the [CheckedColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_CheckedColor) and [UncheckedColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_UncheckedColor) properties. The circle is filled with `CheckedColor` when the state is checked and with `UncheckedColor` when the state is unchecked.
 
@@ -95,7 +95,7 @@ this.Content = radioGroup;
 
 ![StrokeThickness](Images/VisualCustomization/radiostrokethickness.png)
 
-## Setting the Caption
+## Set the caption
 
 The Radio Button caption is defined using the [Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_Text) property. This caption typically describes the meaning of the Radio Button and is displayed next to it.
 
@@ -116,7 +116,7 @@ this.Content = radioButton;
 
 ![.NET MAUI Radio Button](Images/Getting-Started/radiobutton.png)
 
-## Text Appearance
+## Text appearance
 
 The display text of `Radio Button` can be customized using the following properties:
 
@@ -297,7 +297,7 @@ this.Content = radioButton;
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Getting started with .NET MAUI Radio Button](https://help.syncfusion.com/maui/radio-button/getting-started)
 - [Grouping in .NET MAUI Radio Button](https://help.syncfusion.com/maui/radio-button/grouping)

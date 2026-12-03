@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Tab View | Syncfusion®
-description: Learn here about providing liquid glass support for Syncfusion® .NET MAUI Tab View (SfTabView) control and more.
+title: Liquid Glass effect in .NET MAUI Tab View | Syncfusion®
+description: Learn how to enable the Liquid Glass effect in Syncfusion® .NET MAUI Tab View.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---
 
-# Liquid Glass Effect in .NET MAUI Tab View
+# Liquid Glass effect in .NET MAUI Tab View
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible while maintaining readable contrast. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Tab View control.
+The Liquid Glass effect adds a translucent design with adaptive color tinting and light refraction. This section explains how to enable the effect in Tab View.
 
 ## Prerequisites
 
-Before using the [SfTabView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html), Install the [Syncfusion.Maui.TabView](https://www.nuget.org/packages/Syncfusion.Maui.TabView) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
+Before using [SfTabView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html), install the [Syncfusion.Maui.TabView](https://www.nuget.org/packages/Syncfusion.Maui.TabView) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages. The `Syncfusion.Maui.Core` package provides the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container.
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/tabview/getting-started) documentation.
 

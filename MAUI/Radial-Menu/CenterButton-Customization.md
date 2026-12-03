@@ -7,7 +7,7 @@ control: SfRadialMenu
 documentation: UG
 ---
 
-# Center Button Customization in .NET MAUI Radial Menu
+# Center button customization in .NET MAUI Radial Menu
 
 The center button (or back button) in the Radial Menu is the view at the center of the menu. It performs operations such as opening and closing the menu and navigating to the next-level items. You can customize the center button / back button with a `FontIcon`, a `Custom View`, and a text `Caption`.
 
@@ -19,7 +19,7 @@ Before using the [SfRadialMenu](https://help.syncfusion.com/cr/maui/Syncfusion.M
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/radial-menu/getting-started) documentation.
 
-## Properties Summary
+## Properties summary
 
 | Property | Type | Default | Description |
 | --- | --- | --- | --- |

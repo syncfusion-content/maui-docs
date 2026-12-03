@@ -9,7 +9,7 @@ documentation: ug
 
 ---
 
-# Appearance and Styling in .NET MAUI Rating
+# Appearance and styling in .NET MAUI Rating
 
 ## Prerequisites
 
@@ -23,7 +23,7 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 
 When the default view is not needed, you can customize the view of the [.NET MAUI SfRating](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html) control. The Rating control provides support to customize the item size, item count, value, and space between rating items.
 
-## Set Size
+## Set size
 
 The [`ItemSize`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_ItemSize) property sets the size of the rating items, in device-independent units (DIU). The value must be greater than zero. The default value of this property is 50.
 
@@ -48,7 +48,7 @@ SfRating rating = new SfRating()
 
 ![SfRating Item Size customization](images/item-size.png)
 
-## Set Number of Items
+## Set the number of items
 
 The [`ItemCount`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_ItemCount) property sets the number of Rating items to be displayed. The value must be an integer greater than zero. The default value of this property is 5.
 
@@ -73,7 +73,7 @@ SfRating rating = new SfRating()
 
 ![Set number of Rating items](images/item-count.png)
 
-## Set Space between Items
+## Set spacing between items
 
 The [`ItemSpacing`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_ItemSpacing) property sets the spacing between the Rating items, in device-independent units (DIU). The value must be greater than or equal to zero. The default value of this property is 5.
 
@@ -98,7 +98,7 @@ SfRating rating = new SfRating()
 
 ![Space between rating items](images/item-spacing.png)
 
-## Set Value
+## Set value
 
 The [`Value`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_Value) property of the `Rating` control determines the Rating selected among the items. The following code example sets a display value of three with five Rating items. The [`Value`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_Value) property accepts a `double`, so it also supports half and other fractional values when used with the [Precision](https://help.syncfusion.com/maui/rating/precision-mode) mode. The property is two-way bindable and fires the [`ValueChanged`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html#Syncfusion_Maui_Inputs_SfRating_ValueChanged) event when the value changes.
 
@@ -123,7 +123,7 @@ SfRating rating = new SfRating()
 
 {% endtabs %}
 
-## Rating Settings
+## Rating settings
 
 This section explains the Rating settings available in the `Rating` control. Use the [`RatingSettings`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.RatingSettings.html) class to customize the fill, stroke, and stroke thickness of the rated and unrated items.
 

@@ -1,14 +1,14 @@
 ---
 layout: post
 title: Properties in .NET MAUI ComboBox | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® .NET MAUI ComboBox (SfComboBox) control.
+description: Learn about properties, events, and methods of the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfComboBox
 documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu.
 ---
 
-# API Reference for .NET MAUI ComboBox
+# API reference for .NET MAUI ComboBox
 
 ## Properties
 

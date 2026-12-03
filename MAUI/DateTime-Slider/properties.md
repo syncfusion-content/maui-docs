@@ -7,7 +7,7 @@ control: SfDateTimeSlider
 documentation: ug
 ---
 
-# API Reference for .NET MAUI DateTime Slider
+# API reference for .NET MAUI DateTime Slider
 
 ## Properties
 

@@ -110,7 +110,7 @@ private void SfSwitch_StateChanging(object sender, SwitchStateChangingEventArgs 
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Customization in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/customization)
 - [States in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/states)

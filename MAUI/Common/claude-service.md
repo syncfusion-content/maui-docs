@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Claude AI for AI-Powered Components | Syncfusion®
-description: Learn how to implement a custom AI service using the Claude API with Syncfusion<sup>&reg;</sup> AI-Powered Components.
+title: Claude AI for AI-powered components | Syncfusion®
+description: Learn how to implement a custom AI service using the Claude API with Syncfusion<sup>&reg;</sup> AI-powered components.
 platform: maui
 control: SmartComponents
 documentation: ug
 ---
 
-# Claude AI Integration with .NET MAUI Smart Components
+# Claude AI integration with .NET MAUI Smart Components
 
 The Syncfusion .NET MAUI AI-powered components can enhance applications with intelligent capabilities. You can integrate Anthropic `Claude AI` using the `IChatInferenceService` interface, which acts as a bridge between the editor and your custom AI service.
 
-## Setting Up Claude
+## Set up Claude
 
 1. **Create an Anthropic Account**  
    Visit [Anthropic Console](https://console.anthropic.com), sign up, and complete the verification process.
@@ -20,7 +20,7 @@ The Syncfusion .NET MAUI AI-powered components can enhance applications with int
 3. **Review Model Specifications**  
    Refer to [Claude Models Documentation](https://docs.anthropic.com/claude/docs/models-overview) for details on available models.
 
-## Define Request and Response Models
+## Define request and response models
 
 Create a file named `ClaudeModels.cs` in the Services folder and add:
 
@@ -54,7 +54,7 @@ public class ClaudeContentBlock
 {% endhighlight %}
 {% endtabs %}
 
-## Create a Claude AI Service
+## Create a Claude AI service
 
 This service handles communication with the Claude API, including authentication and response parsing.
 
@@ -159,7 +159,7 @@ public class ClaudeInferenceService : IChatInferenceService
 {% endhighlight %}
 {% endtabs %}
 
-## Register Services in MAUI
+## Register services in .NET MAUI
 
 Update `MauiProgram.cs`:
 

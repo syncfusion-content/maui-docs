@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Pie Chart in .NET MAUI Circular Chart | Syncfusion®
+title: Pie chart in .NET MAUI Circular Charts | Syncfusion®
 description: Pie Chart in .NET MAUI Circular Chart represents data as proportional slices, helping users visualize part-to-whole relationships clearly and effectively.
 platform: maui
 control: SfCircularChart
@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Pie Chart in .NET MAUI Circular Chart
+# Pie chart in .NET MAUI Circular Charts
 
 To render a [PieSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PieSeries.html) in a circular chart, create an instance of the [PieSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PieSeries.html) and add it to the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html#Syncfusion_Maui_Charts_SfCircularChart_Series) collection property of [SfCircularChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html).
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/circular-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/circular-charts/getting-started).
 
 N> The circular chart has [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html#Syncfusion_Maui_Charts_SfCircularChart_Series) as its default content.
 

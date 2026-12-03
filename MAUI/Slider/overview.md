@@ -1,33 +1,33 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Slider Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Slider (SfSlider) control and more details.
+title: About Syncfusion® .NET MAUI Slider control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Slider (SfSlider) control.
 platform: maui
 control: SfSlider
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Slider Control
+# About Syncfusion® .NET MAUI Slider control
 
 The Syncfusion<sup>®</sup> .NET MAUI Slider ([SfSlider](https://www.syncfusion.com/maui-controls/maui-slider)) is a highly interactive UI control, allowing users to select a single value from a range of values. It provides rich features, such as track, labels, ticks, dividers, and tooltip.
 
 ![.NET MAUI Slider overview ](images/overview/slider_overview.png)
 
-## Business use cases
+## Use cases
 
 - Applications that require adjusting numeric values such as volume, brightness, or intensity using a Slider.  
 - Data-driven apps that allow users to filter or refine results based on a selected value range.  
 - Configuration panels that use Sliders for setting thresholds or tuning parameters.  
 - Mobile applications that require quick and intuitive value selection through touch interaction.  
 
-## Key features
+## Key capabilities
 
-- **Numeric value selection** allows selecting a single value within a defined minimum and maximum range.  
-- **Orientation** allows displaying the Slider in horizontal or vertical layouts based on design requirements.  
-- **Customizable label** allows rendering value labels with user-defined formatting.  
-- **Ticks and dividers** allows visualizing intervals clearly using major and minor ticks.  
-- **Discrete mode** allows moving the Slider thumb in fixed steps using defined intervals.  
-- **Tooltip** allows displaying the selected value clearly during interaction. 
+- Numeric value selection: Select a value within minimum and maximum limits.
+- Orientation: Display the Slider horizontally or vertically.
+- Customizable labels: Render formatted value labels.
+- Ticks and dividers: Visualize intervals with major and minor ticks.
+- Discrete mode: Move the thumb in fixed steps.
+- Tooltips: Display the selected value during interaction.
 
 ## Globalization
 
@@ -84,11 +84,11 @@ The following table summarizes the globalization support available in the contro
 - [Range Selector](https://help.syncfusion.com/maui/range-selector/overview) for advanced range selection with integrated content and visualization.
 - [Numeric Entry](https://help.syncfusion.com/maui/numericentry/overview) for precise numeric input using text-based entry.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/slider/getting-started) shows a step‑by‑step guide to begin using the Slider control.  
-- [Thumb & Overlay](https://help.syncfusion.com/maui/slider/thumb-and-overlay) explains how to customize the thumb and its overlay to make it easy to see and simple to use.  
-- [Labels](https://help.syncfusion.com/maui/slider/labels) helps configure labels and interval display.  
+- [Getting started](https://help.syncfusion.com/maui/slider/getting-started): Set up and use the Slider control.
+- [Thumb and overlay](https://help.syncfusion.com/maui/slider/thumb-and-overlay): Customize the thumb and overlay.
+- [Labels](https://help.syncfusion.com/maui/slider/labels): Configure labels and interval display.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

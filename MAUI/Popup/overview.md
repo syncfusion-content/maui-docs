@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Overview about .NET MAUI Popup control | Syncfusion®
-description: Learn here all about the introduction of Syncfusion® .NET MAUI Popup (SfPopup) control, its elements and more.
+title: Overview of the .NET MAUI Popup control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Popup (SfPopup) control and its features.
 platform: MAUI
 control: SfPopup
 documentation: ug
@@ -13,22 +13,22 @@ Syncfusion® [.NET MAUI Popup](https://www.syncfusion.com/maui-controls/maui-pop
 
 ![Syncfusion .NET MAUI popup overview](Images/overview/popup_overview.png)
 
-## Business use cases
+## Use cases
 
 - Applications that require displaying alerts, confirmations, or notifications to users.  
 - Form-based workflows that use modal dialogs for validation, input confirmation, or action prompts.  
 - Mobile apps that present contextual content such as tips, menus, or additional details in overlays.  
 - Business applications that require custom popup layouts for interactive user experiences.  
 
-## Key features
+## Key capabilities
 
-- **Flexible positioning** allows displaying the popup at any location on the screen.  
-- **Relative positioning** allows aligning the popup based on a target UI element.  
-- **Full-screen mode** allows displaying popup content across the entire screen for engaging experiences.  
-- **Auto sizing** allows adjusting popup dimensions automatically based on loaded content.  
-- **Predefined layout** allows using built-in layouts such as single-button or two-button dialog styles.  
-- **Template** allows loading custom views for header, content, and footer using templates.  
-- **Modal behavior** allows preventing interaction with background content until the popup is closed.  
+- Flexible positioning: Display the popup at a screen location.
+- Relative positioning: Align the popup to a target UI element.
+- Full-screen mode: Display popup content across the screen.
+- Auto sizing: Adjust popup dimensions based on content.
+- Predefined layouts: Use single-button or two-button dialog styles.
+- Templates: Load custom header, content, and footer views.
+- Modal behavior: Prevent interaction with background content until the popup closes.
 
 ## Globalization
 
@@ -85,12 +85,12 @@ The following table summarizes the globalization support available in this contr
 - [Backdrop Page](https://help.syncfusion.com/maui/backdrop/overview) for implementing layered UI interactions with front and back panels.
 - [Busy Indicator](https://help.syncfusion.com/maui/busy-indicator/overview) for displaying loading or status feedback within popup overlays.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/popup/getting-started) shows a step‑by‑step guide to begin using the Popup control.  
-- [Customization](https://help.syncfusion.com/maui/popup/layout-customizations) explains how to customize layout and appearance.  
-- [Positioning](https://help.syncfusion.com/maui/popup/popup-positioning) helps configure popup positioning and alignment.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.  
+- [Getting started](https://help.syncfusion.com/maui/popup/getting-started): Set up and use the Popup control.
+- [Customization](https://help.syncfusion.com/maui/popup/layout-customizations): Customize layout and appearance.
+- [Positioning](https://help.syncfusion.com/maui/popup/popup-positioning): Configure popup positioning and alignment.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and ready-made UI examples.
 
 ## Resources
 

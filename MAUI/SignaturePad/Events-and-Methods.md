@@ -7,7 +7,7 @@ control: SfSignaturePad
 documentation: ug
 ---
 
-# Events and Methods in .NET MAUI Signature Pad
+# Events and methods in .NET MAUI Signature Pad
 
 This section covers the events and methods exposed by the [.NET MAUI Signature Pad](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SignaturePad.SfSignaturePad.html) control:
 
@@ -260,7 +260,7 @@ private void OnLoadStrokeData(object? sender, EventArgs e)
 
 {% endtabs %}
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/signaturepad/getting-started)
 * [Customization](https://help.syncfusion.com/maui/signaturepad/customization)

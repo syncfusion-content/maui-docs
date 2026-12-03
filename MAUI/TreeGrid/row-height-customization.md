@@ -9,7 +9,7 @@ keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegr
 appliesto: UI Component Suite
 ---
 
-# Row Height Customization in .NET MAUI Tree Grid
+# Row height customization in .NET MAUI Tree Grid
 
 The [.NET MAUI Tree Grid](https://www.syncfusion.com/maui-controls/maui-treegrid) (SfTreeGrid) allows you to customize row heights by using fixed values or automatically sizing rows based on their content.
 
@@ -17,7 +17,7 @@ By default, data rows use the value specified by [SfTreeGrid.RowHeight](https://
 
 To automatically calculate row heights based on content, handle the [QueryRowHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_QueryRowHeight) event and use the [GetIntrinsicRowHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridQueryRowHeightEventArgs.html#Syncfusion_Maui_TreeGrid_TreeGridQueryRowHeightEventArgs_GetIntrinsicRowHeight_System_Int32_System_Boolean_System_Collections_Generic_List_System_String__) method.
 
-## Set the Default Row Height
+## Set the default row height
 
 The default height of all data rows can be customized by using the `RowHeight` property.
 
@@ -41,7 +41,7 @@ treeGrid.RowHeight = 60;
 {% endhighlight %}
 {% endtabs %}
 
-## Set the Header Row Height
+## Set the header row height
 
 The height of the header row can be customized by using the `HeaderRowHeight` property.
 
@@ -65,7 +65,7 @@ treeGrid.HeaderRowHeight = 70;
 {% endhighlight %}
 {% endtabs %}
 
-## Auto-Fit Data Rows Based on Content
+## Auto-fit data rows based on content
 
 Handle the `QueryRowHeight` event and assign the calculated height returned by `GetIntrinsicRowHeight`.
 
@@ -104,7 +104,7 @@ private void TreeGrid_QueryRowHeight(object? sender, TreeGridQueryRowHeightEvent
 
 <img alt="Row Height Customization in Tree Grid" src="Images\row-height-customization\maui-treegrid-autorowheight.png" width="404"/>
 
-## Calculate Height Based on Certain Columns
+## Calculate height based on certain columns
 
 You can exclude specific columns from the row height calculation by using the `excludedColumns` parameter.
 
@@ -121,7 +121,7 @@ private void TreeGrid_QueryRowHeight(object? sender, TreeGridQueryRowHeightEvent
 {% endhighlight %}
 {% endtabs %}
 
-## Include Hidden Columns in the Calculation
+## Include hidden columns in the calculation
 
 Hidden columns are excluded by default when calculating row height. To include them, set `canIncludeHiddenColumns` to `true`.
 
@@ -138,7 +138,7 @@ private void TreeGrid_QueryRowHeight(object? sender, TreeGridQueryRowHeightEvent
 {% endhighlight %}
 {% endtabs %}
 
-## Auto-Fit Header Row Based on Header Content
+## Auto-fit the header row based on header content
 
 The height of the header row can be calculated automatically based on its content.
 
@@ -155,7 +155,7 @@ private void TreeGrid_QueryRowHeight(object? sender, TreeGridQueryRowHeightEvent
 {% endhighlight %}
 {% endtabs %}
 
-## Apply a Custom Height to Specific Rows
+## Apply a custom height to specific rows
 
 Use the `QueryRowHeight` event to apply a custom height to specific rows.
 
@@ -172,7 +172,7 @@ private void TreeGrid_QueryRowHeight(object? sender, TreeGridQueryRowHeightEvent
 {% endhighlight %}
 {% endtabs %}
 
-## Get the Content-Based Height Outside the Event
+## Get the content-based height outside the event
 
 Use the `GetRowHeight` extension method to retrieve the content-based height of a row outside the `QueryRowHeight` event.
 

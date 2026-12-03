@@ -8,9 +8,9 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Polar Area Chart in .NET MAUI Polar Chart
+# Polar area chart in .NET MAUI Polar Chart
 
-## Polar Area Chart
+## Polar area chart
 
 To display an area series in a polar chart, instantiate the [PolarAreaSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarAreaSeries.html) and include it in the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) collection property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html).
 
@@ -62,7 +62,7 @@ this.Content = chart;
 
 ![Polar area chart type in .NET MAUI Polar Chart](Chart-types_images/MAUI_polar_area_chart.png)
 
-## Closed Series
+## Closed series
 
 The [IsClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarSeries.html#Syncfusion_Maui_Charts_PolarSeries_IsClosed) property is used to render the series with or without a closed path. The default value is `true`, which creates a closed polygon shape. Set to `false` to create an open path that doesn't connect the last point to the first.
 

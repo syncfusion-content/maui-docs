@@ -19,13 +19,13 @@ margin-top: 1.5em;     margin-bottom: 1.5em;
 
 # Syncfusion<sup>®</sup> Licensing in .NET MAUI
 
-We have introduced a new licensing system starting with the version 20.2.0.x release of Essential Studio<sup>®</sup>. These modifications apply to all evaluators and paid customers who use NuGet packages from [nuget.org](https://www.nuget.org/). Starting with v20.2.0.x, if you use the evaluation installer or the NuGet feed to reference Syncfusion<sup>®</sup> assemblies, you must also include the corresponding platform and version license key in your projects.
+Licensing changes introduced in Essential Studio<sup>®</sup> version 20.2.0.x apply to evaluators and paid customers who use NuGet packages from [nuget.org](https://www.nuget.org/). Starting with v20.2.0.x, projects that reference Syncfusion<sup>®</sup> assemblies from the evaluation installer or NuGet feed must include the corresponding platform and version license key.
 
 ## Difference between unlock key and license key
 
-Please note that this license key is different from the installer unlock key that you might have used in the past and needs to be separately generated from Syncfusion<sup>®</sup> website. Refer to this KB [article](https://support.syncfusion.com/kb/article/7863/difference-between-the-unlock-key-and-licensing-key) to know more about the difference between the Syncfusion<sup>®</sup> Unlock Key and the Syncfusion<sup>®</sup> License Key.
+The license key is different from the installer unlock key. Generate it separately from the Syncfusion<sup>®</sup> website. For more information, refer to the [unlock key and license key](https://support.syncfusion.com/kb/article/7863/difference-between-the-unlock-key-and-licensing-key) Knowledge Base article.
 
-Following licensing error will be shown if the license key is not registered in your projects, while using assemblies from evaluation installer or from the nuget.org.
+The following licensing error is shown if the license key is not registered in projects that use assemblies from the evaluation installer or nuget.org.
 
 <div id="license">
 
@@ -33,15 +33,15 @@ This application was built using a trial version of Syncfusion<sup>®</sup> Esse
 
 </div>
 
-## Registering Syncfusion<sup>®</sup> license keys in Build server
+## Register license keys on build servers
 
 | Source of Syncfusion<sup>®</sup> assemblies | Details | License Key needs to be registered? | Where to get license key from |
 | ------------- | ------------- | ------------- | ------------- |
-| **NuGet package** | If the Syncfusion<sup>®</sup> assemblies used in the Build Server are from the Syncfusion<sup>®</sup> NuGet packages, there is no need to install any Syncfusion<sup>®</sup> installer. You can directly use the required Syncfusion<sup>®</sup> NuGet packages from [nuget.org](https://nuget.org/). <br><br>However, if using NuGet packages from the [nuget.org](https://www.nuget.org/packages?q=syncfusion), you must register the Syncfusion<sup>®</sup> license key in the application.| Yes | Use any developer license to [generate](https://help.syncfusion.com/maui/licensing/how-to-generate) keys for Build Environments as well. |
+| **NuGet package** | If the Syncfusion<sup>®</sup> assemblies used on the build server are from Syncfusion<sup>®</sup> NuGet packages, an installer is not required. You can use the required packages from [nuget.org](https://nuget.org/). <br><br>Register the Syncfusion<sup>®</sup> license key in applications that use NuGet packages from [nuget.org](https://www.nuget.org/packages?q=syncfusion).| Yes | Use a developer license to [generate](https://help.syncfusion.com/maui/licensing/how-to-generate) keys for build environments. |
 | **Trial installer** | If the Syncfusion<sup>®</sup> assemblies used in Build Server are from Trial Installer, you should register the license key in the application for the corresponding version and platforms, to avoid trial license warning. | Yes | Use any developer trial license to [generate](https://help.syncfusion.com/maui/licensing/how-to-generate) keys for Build Environments as well. |
 | **Licensed installer** |If the Syncfusion<sup>®</sup> assemblies used in Build Server were from Licensed Installer, then there is no need to register the license keys.<br><br>You can [download](https://help.syncfusion.com/maui/installation/web-installer/how-to-download#download-the-license-version) and [install](https://help.syncfusion.com/maui/installation/web-installer/how-to-install) the licensed version of our installer. | No | Not applicable |
 
-## See Also
+## See also
 
 * [How to Generate Syncfusion<sup>®</sup> .NET MAUI License Key?](https://help.syncfusion.com/maui/licensing/how-to-generate)
 * [How to Register Syncfusion<sup>®</sup> License Key in the Application?](https://help.syncfusion.com/maui/licensing/how-to-register-in-an-application)

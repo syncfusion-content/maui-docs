@@ -8,7 +8,7 @@ documentation: ug
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegrid, .net maui tree grid row drag and drop, maui treegrid row drag and drop, treegrid reorder rows
 ---
 
-# Row Drag and Drop in .NET MAUI Tree Grid
+# Row drag-and-drop in .NET MAUI Tree Grid
 
 The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) control allows you to drag and drop rows by setting the [SfTreeGrid.AllowDraggingRow](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowDraggingRow) property to `true`. Dragging is enabled by long pressing and dragging a row on mobile platforms and by clicking and dragging on desktop platforms. A row drag view is displayed during the drag operation. You can handle drag-and-drop operations based on your requirements by using the [SfTreeGrid.QueryRowDragging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_QueryRowDragging) event.
 

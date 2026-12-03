@@ -22,7 +22,7 @@ To learn more about the .NET MAUI Maps markers, you can check the following vide
 <style>#MAUIMapsVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUIMapsVideoTutorial' src="https://www.youtube.com/embed/XGeOzARor3U?start=170"></iframe>
 
 
-## Adding markers
+## Add markers
 
 ### Shape layer
 
@@ -411,7 +411,7 @@ public MarkerTool()
 
 ![Marker customization in .NET MAUI Maps](images/markers/marker_customization.png)
 
-## Adding custom markers
+## Add custom markers
 
 You can show custom markers using the [`MarkerTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLayer.html#Syncfusion_Maui_Maps_MapLayer_MarkerTemplate) property of the [`MapShapeLayer`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapShapeLayer.html) which returns the template to customize markers.
 
@@ -538,7 +538,7 @@ N> The `map.png` image used in the marker template must be added to your project
 
 ![Custom marker in .NET MAUI Maps](images/markers/custom_marker.png)
 
-### Customizing data templates in marker tooltip
+### Customize data templates in the marker tooltip
 
 A data template can be used to customize the marker tooltip using the [`MarkerTooltipTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLayer.html#Syncfusion_Maui_Maps_MapLayer_MarkerTooltipTemplate) property. The following code example shows the usage of `DataTemplate`.
 
@@ -775,7 +775,7 @@ A data template can be used to customize the marker tooltip using the [`MarkerTo
 
 ![Marker tooltip appearance customization in .NET MAUI Maps](images/markers/marker_tooltip.png)
 
-### Customizing data templates selector in markers
+### Customize the data template selector in markers
 
 A data template selector can also be used to customize the appearance of each item with different templates based on specific constraints. You can choose a DataTemplate for each item at runtime based on the value of the data-bound property using DataTemplateSelector in the [`MarkerTooltipTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLayer.html#Syncfusion_Maui_Maps_MapLayer_MarkerTooltipTemplate) property.
 

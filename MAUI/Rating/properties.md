@@ -7,7 +7,7 @@ control: SfRating
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Rating
+# API reference for .NET MAUI Rating
 
 ## Properties
 
@@ -95,7 +95,7 @@ documentation: ug
 </tr>
 </table>
 
-## RatingSettings Properties
+## RatingSettings properties
 
 <table>
 <tr>

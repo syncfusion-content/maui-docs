@@ -17,7 +17,7 @@ Before using the [SfMaskedEntry](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started) documentation.
 
-## Setting culture
+## Set culture
 
 The Masked Entry allows you to set any [Culture](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_Culture) support for currency symbols, date separators, time separators, group separators, and decimal separators by using the following special symbols.
 
@@ -87,7 +87,7 @@ Based on the France Culture, the '$' will be localized to '€'; '.' will be loc
 
 ![MAUI Masked Entry culture](MaskedEntry_Images/maui_masked_entry_culture.gif)
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started)
 * [Validation](https://help.syncfusion.com/maui/masked-entry/validation)

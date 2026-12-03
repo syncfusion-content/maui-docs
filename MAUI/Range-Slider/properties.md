@@ -7,7 +7,7 @@ control: SfRangeSlider
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Range Slider
+# API reference for .NET MAUI Range Slider
 
 ## Properties
 

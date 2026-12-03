@@ -1,15 +1,15 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI A2UI | Syncfusion®
-description: Learn about introduction of Syncfusion® A2UI for .NET MAUI and how it builds agent-driven user interfaces using Syncfusion® .NET MAUI controls.
+title: About Syncfusion® A2UI for .NET MAUI | Syncfusion®
+description: Learn about Syncfusion® A2UI for .NET MAUI and how it builds agent-driven user interfaces using Syncfusion® controls.
 platform: MAUI
-control: A2UI Overview
+control: A2UI overview
 documentation: ug
 ---
 
-# About Syncfusion® A2UI Overview
+# About Syncfusion® A2UI for .NET MAUI
 
-The `Syncfusion® A2UI for .NET MAUI package` brings the [A2UI v0.9](https://a2ui.org/specification/v0.9-a2ui/) agent-to-UI protocol to .NET MAUI applications, enabling AI agents to dynamically generate rich, interactive user interfaces using Syncfusion® .NET MAUI controls. Instead of returning plain text or HTML, applications can display fully functional controls such as [DataGrid](https://www.syncfusion.com/maui-controls/maui-datagrid), [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts), [Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler), [Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/maui-rich-text-editor), [Image Editor](https://www.syncfusion.com/maui-controls/maui-image-editor), and more through structured UI messages - significantly reducing manual UI development effort.
+The `Syncfusion.Maui.A2UI` package brings the [A2UI v0.9](https://a2ui.org/specification/v0.9-a2ui/) agent-to-UI protocol to .NET MAUI applications. AI agents can dynamically generate rich, interactive user interfaces using Syncfusion® controls instead of returning plain text or HTML.
 
 > The package is currently in preview (beta) and may undergo API enhancements before its first stable release. The underlying **A2UI v0.9 wire format** remains stable, with future updates expected to be additive and backward compatible.
 
@@ -18,18 +18,18 @@ The `Syncfusion® A2UI for .NET MAUI package` brings the [A2UI v0.9](https://a2u
 Before installing Syncfusion® A2UI for .NET MAUI, ensure you have:
 
 - An existing **.NET MAUI application** targeting **.NET 10** or **.NET 11** on Android, iOS, Mac Catalyst, or Windows.
-- The companion [Syncfusion.A2UI.Core](https://www.nuget.org/packages/Syncfusion.A2UI.Core) runtime - a framework-agnostic protocol engine that ships as a transitive dependency of the MAUI package. The Core engine also supports Blazor, WPF, WinForms, and ASP.NET Core hosts.
+- The companion [Syncfusion.A2UI.Core](https://www.nuget.org/packages/Syncfusion.A2UI.Core) runtime: A framework-agnostic protocol engine that ships as a transitive dependency of the MAUI package. The Core engine also supports Blazor, WPF, WinForms, and ASP.NET Core hosts.
 - The Syncfusion® .NET MAUI packages that back the controls the agent is expected to render - for example, DataGrid, Charts, Scheduler, PDF Viewer, DataForm, Rich Text Editor, Image Editor, Maps, TreeMap, and Gauges. Install only the packages for the controls you intend to use.
 - An [A2UI v0.9-compatible agent](https://a2ui.org/specification/v0.9-a2ui/) that emits messages conforming to the four-message lifecycle - `createSurface`, `updateComponents`, `updateDataModel`, and `deleteSurface`.
 - A registered Syncfusion® license key if your application also uses other Syncfusion® controls outside the A2UI surface.
 
-## What problem does it solve?
+## What problem does it solve
 
 Modern AI agents are expected to do more than return text. A user who asks "Show me last quarter's sales by region" expects an interactive chart, not a plain text table. A user who asks "Schedule a meeting with the design team next Tuesday" expects a calendar interface, not just a confirmation message.
 
 A2UI is an open protocol that uses a lightweight JSON-RPC–based message format. It allows AI agents to describe user interfaces declaratively rather than generating raw markup or platform-specific UI code.
 
-The protocol defines four message types - `createSurface`, `updateComponents`, `updateDataModel`, and `deleteSurface` - along with a tree of named components. The host application processes these messages through the platform-independent `MessageProcessor` (from `Syncfusion.A2UI.Core`) to build a `SurfaceModel`, which is then rendered as UI.
+The protocol defines four message types: `createSurface`, `updateComponents`, `updateDataModel`, and `deleteSurface`. The host application processes these messages through the platform-independent `MessageProcessor` from `Syncfusion.A2UI.Core` to build a `SurfaceModel`, which is then rendered as UI.
 
 The `Syncfusion® A2UI for .NET MAUI` package provides the Syncfusion® implementation of the rendering layer:
 
@@ -63,7 +63,7 @@ The following workflow illustrates how A2UI messages flow from an AI agent throu
  5. The Syncfusion® renderers walk the model and render every component with its Syncfusion® adapter, producing a fully interactive .NET MAUI control tree.
  6. The user interacts with the surface; the action handler dispatches the action back to the agent, which produces the next message stream. The cycle repeats.
 
-## Who is it for?
+## Use cases
 
 The package is for teams that want to combine the power of a generative AI agent with the native experience, accessibility, and feature depth of Syncfusion® .NET MAUI controls.
 
@@ -74,21 +74,21 @@ The package is for teams that want to combine the power of a generative AI agent
 
 Because each adapter renders a Syncfusion® .NET MAUI control, generated surfaces inherit the capabilities of the underlying controls - accessibility support, keyboard navigation, platform-specific interactions, and consistent behavior across Android, iOS, Mac Catalyst, and Windows platforms.
 
-## What you get in the package
+## Key capabilities
 
-- **A2UI primitives** - `Column`, `Row`, `Text`, `Image`, `Icon`, `Divider`, `Card`, `Modal`, `Tabs`, `List`, `Button`, `TextField`, `CheckBox`, `Slider`, `ChoicePicker`, `DateTimeInput`, `AudioPlayer`, `Video` (18 basic catalog renderers).
-- **Syncfusion® .NET MAUI control adapters** - 56 components covering the Syncfusion® MAUI suite, including:
-  - **Data Grid** and **DataForm** for tabular data and data entry.
+- A2UI primitives: `Column`, `Row`, `Text`, `Image`, `Icon`, `Divider`, `Card`, `Modal`, `Tabs`, `List`, `Button`, `TextField`, `CheckBox`, `Slider`, `ChoicePicker`, `DateTimeInput`, `AudioPlayer`, `Video` (18 basic catalog renderers).
+- Syncfusion® .NET MAUI control adapters: 56 components covering the Syncfusion® MAUI suite, including:
+  - **DataGrid** and **DataForm** for tabular data and data entry.
   - **Charts** (Cartesian, Pie) and **Gauges** (Linear, Radial, Digital) for visualizations.
   - **Scheduler** and **Calendar** for scheduling and date selection.
   - **Rich Text Editor** and **Image Editor** for document and image workflows.
   - **Maps**, **TreeMap**, and **PDF Viewer** for geospatial, hierarchical, and document surfaces.
   - **Inputs** - Button, CheckBox, RadioButton, Switch, Segmented, ChipGroup, Sliders, Range Sliders, Range Selector, Date/Time Pickers, ColorPicker, ComboBox, Rating, Autocomplete, MaskedEntry, NumericEntry.
-  - **Layout & Navigation** - Card, CardLayout, TabView, Toolbar, ListView, Popup, NavigationDrawer, Rotator, Carousel.
-  - **Display & Feedback** - BadgeView, AvatarView, BusyIndicator, Shimmer, ProgressBar variants, EffectsView, TextInputLayout.
-- **MAUI app-builder extensions** - `UseA2UIWithSyncfusionComponents()` and `AddSyncfusionComponents()` register the `SurfaceHost`, the combined catalog, and the markdown renderer.
-- **AOT-friendly chart data plumbing** - A cached dynamic row-type factory lets `SfCartesianChart` bind to strongly typed rows without `dynamic` or runtime reflection, keeping the package AOT-compatible.
-- **Schemas and strongly typed models** - Schema definitions for every supported component, giving the host application and the agent implementation a single source of truth for the A2UI wire format.
+  - **Layout and navigation:** Card, CardLayout, TabView, Toolbar, ListView, Popup, NavigationDrawer, Rotator, and Carousel.
+  - **Display and feedback:** BadgeView, AvatarView, BusyIndicator, Shimmer, ProgressBar variants, EffectsView, and TextInputLayout.
+- MAUI app-builder extensions: `UseA2UIWithSyncfusionComponents()` and `AddSyncfusionComponents()` register the `SurfaceHost`, combined catalog, and markdown renderer.
+- AOT-friendly chart data plumbing: A cached dynamic row-type factory lets `SfCartesianChart` bind to strongly typed rows without `dynamic` or runtime reflection.
+- Schemas and strongly typed models: Definitions for every supported component provide a single source of truth for the A2UI wire format.
 
 ## When to use it and when not to use it
 
@@ -114,5 +114,5 @@ Two support channels are available while you integrate Syncfusion® A2UI for .NE
 
 ## See also
 
-- [Getting Started](./getting-started)
+- [Getting started](./getting-started)
 - [A2UI v0.9 protocol](https://a2ui.org/specification/v0.9-a2ui/)

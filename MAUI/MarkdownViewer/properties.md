@@ -7,7 +7,7 @@ control: SfMarkdownViewer
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Markdown Viewer
+# API reference for .NET MAUI Markdown Viewer
 
 ## Properties
 
@@ -74,7 +74,7 @@ documentation: ug
   </tr>
 </table>
 
-## MarkdownStyleSettings Properties
+## MarkdownStyleSettings properties
 
 <table>
   <tr>
@@ -168,7 +168,7 @@ documentation: ug
   </tr>
 </table>
 
-## MarkdownStyleSettings Methods
+## MarkdownStyleSettings methods
 
 <table>
   <tr>

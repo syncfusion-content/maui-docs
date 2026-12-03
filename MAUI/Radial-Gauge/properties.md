@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# API Reference for .NET MAUI Radial Gauge
+# API reference for .NET MAUI Radial Gauge
 
 ## Properties
 
@@ -26,7 +26,7 @@ appliesto: UI Component Suite, Chart SDK
 </tr>
 </table>
 
-## Radial Axis Properties
+## Radial Axis properties
 
 <table>
 <tr>

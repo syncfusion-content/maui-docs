@@ -1,18 +1,18 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI TreeMap | Syncfusion®
-description: Learn how to get started with the Syncfusion® .NET MAUI TreeMap control. Explore setup, hierarchical data visualization, customization, and key features.
+title: Getting started with .NET MAUI TreeMap | Syncfusion®
+description: Learn how to set up and use the Syncfusion® .NET MAUI TreeMap control.
 platform: maui
 control: TreeMap (SfTreeMap)
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI TreeMap
+# Getting started with .NET MAUI TreeMap
 
 This section provides a quick overview of how to get started with the [.NET MAUI TreeMap](https://www.syncfusion.com/maui-controls/maui-tree-map) and a walk-through to configure the .NET MAUI TreeMap in a real-time scenario. Follow the steps below to add the .NET MAUI TreeMap control to your project.
 
-To get started quickly with our .NET MAUI TreeMap, you can check the below video.
+To get started quickly, watch this video.
 
 <style>#MAUITreeMapVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUITreeMapVideoTutorial' src='https://www.youtube.com/embed/ZqorS_FjHxg'></iframe>
 
@@ -46,7 +46,7 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with Visual Studio Code.
-3. Ensure that the .NET MAUI workloads are installed and configured as described [here](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-9.0&tabs=visual-studio-code).
+3. Install and configure the .NET MAUI workloads using the [Visual Studio Code setup guide](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-9.0&tabs=visual-studio-code).
 
 ## Step 1: Create a new .NET MAUI project
 
@@ -69,23 +69,23 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
+3. Install and configure the MAUI workloads as described in the [JetBrains Rider setup guide](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
 1. Go to **File > New Solution**, select .NET (C#), and choose the **.NET MAUI App** template.
-2. Enter the Project Name, Solution Name, and Location.
+2. Enter the project name, solution name, and location.
 3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI TreeMap NuGet package
 
 1. In the **NuGet** window, search for [Syncfusion.Maui.TreeMap](https://www.nuget.org/packages/Syncfusion.Maui.TreeMap/) and install the latest version.
-2. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, open the Terminal in Rider and manually run: `dotnet restore`
+2. Ensure the necessary dependencies are installed and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
 
-## Step 3: Register Syncfusion handler
+## Step 3: Register the Syncfusion handler
 
 Make sure to add the namespace.
 
@@ -153,7 +153,7 @@ public class PopulationViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Add the TreeMap Component
+## Step 6: Add the TreeMap component
 
 Initialize the `TreeMap` control and configure its properties to represent hierarchical data using a compact, space-efficient visualization. The TreeMap organizes data into nested rectangles, where each item's size and color can reflect specific values. To populate the TreeMap items, utilize the [DataSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_DataSource) property of [SfTreeMap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html). Additionally, ensure that the [PrimaryValuePath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_PrimaryValuePath) property of [SfTreeMap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html) is mapped from the corresponding property in the [DataSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_DataSource) while initializing the TreeMap control.
 

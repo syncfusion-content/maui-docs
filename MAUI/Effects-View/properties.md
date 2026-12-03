@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Effects View control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI Effects View (SfEffectsView) control.
+description: Learn about properties, methods, and events of the Syncfusion® .NET MAUI Effects View control.
 platform: maui
 control: SfEffectsView
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Effects View
+# API reference for .NET MAUI Effects View
 
 ## Properties
 

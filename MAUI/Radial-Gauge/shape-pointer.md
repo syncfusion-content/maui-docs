@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Shape Pointer in .NET MAUI Radial Gauge
+# Shape pointer in .NET MAUI Radial Gauge
 
 Indicate current values by using different types of shape pointers. You can change the shape type using the [`ShapeType`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.ShapeType.html) property.
 
@@ -59,7 +59,7 @@ Gauge supports the following types of shapes:
 
 ![Markers in .NET MAUI Radial Gauge](images/marker-pointers/maui-radial-gauge-markers.png)
 
-## Shape customization
+## Customize shape pointers
 
 The shape pointer can be customized using the following properties:
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Color Picker | Syncfusion®
-description: This section explains how to customize the Syncfusion® .NET MAUI Color Picker control (SfColorPicker), and more.
+description: Learn how to customize the Syncfusion® .NET MAUI Color Picker control.
 platform: MAUI
 control: SfColorPicker
 documentation: UG
@@ -18,7 +18,7 @@ Before using the [SfColorPicker](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/colorpicker/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/colorpicker/getting-started).
 
 ## Selected color
 
@@ -855,7 +855,7 @@ this.Content = colorPicker;
 
 ## See also
 
-* [Mode and Value in .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/mode)
-* [Display View Customization](https://help.syncfusion.com/maui/colorpicker/display-view)
-* [Events and Commands](https://help.syncfusion.com/maui/colorpicker/events)
+* [Mode and value in .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/mode)
+* [Display view customization](https://help.syncfusion.com/maui/colorpicker/display-view)
+* [Events and commands](https://help.syncfusion.com/maui/colorpicker/events)
 * [Inline Rendering](https://help.syncfusion.com/maui/colorpicker/inline-rendering)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Create .NET MAUI Projects using Syncfusion .NET CLI | Syncfusion®
-description: Learn here about how to create a Syncfusion® .NET MAUI project using the Syncfusion® .NET CLI (sfdotnet) through the interactive wizard or direct commands.
+title: Create .NET MAUI projects using Syncfusion .NET CLI | Syncfusion®
+description: Learn how to create a Syncfusion® .NET MAUI project using the Syncfusion® .NET CLI through the interactive wizard or direct commands.
 platform: MAUI
 control: Syncfusion<sup>®</sup> .NET CLI
 documentation: UG

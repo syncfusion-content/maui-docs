@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Editing in .NET MAUI ComboBox | Syncfusion®
-description: Learn all about editable modes support in Syncfusion® .NET MAUI ComboBox (SfComboBox) control and more here.
+description: Learn how to configure editable and non-editable modes in the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfComboBox
 documentation: ug
@@ -18,7 +18,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Editable ComboBox
 
@@ -309,8 +309,8 @@ public class EmployeeViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
-* [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started)
+* [Getting started](https://help.syncfusion.com/maui/combobox/getting-started)
 * [Selection](https://help.syncfusion.com/maui/combobox/selection)
 * [Filtering](https://help.syncfusion.com/maui/combobox/filtering)

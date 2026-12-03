@@ -7,11 +7,11 @@ control: Rotator
 documentation: ug
 ---
 
-# Adding Looping and Delays in .NET MAUI Rotator
+# Add looping and delays in .NET MAUI Rotator
 
 Looping and delay can be enabled in the [.NET MAUI Rotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html?tabs=tabid-1) control in .NET MAUI.
 
-## Properties Reference
+## Properties reference
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
@@ -28,7 +28,7 @@ Before using the [SfRotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/rotator/getting-started) documentation.
 
-## Enable AutoPlay
+## Enable autoplay
 
 The [`EnableAutoPlay`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_EnableAutoPlay) property specifies whether the items should navigate automatically based on the `NavigationDelay` property when `EnableAutoPlay` is set to `true`.
 
@@ -117,7 +117,7 @@ public class RotatorViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Setting Navigation Delay
+## Set navigation delay
 
 The [`NavigationDelay`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_NavigationDelay) property specifies the delay duration before switching to the next item when `EnableAutoPlay` is enabled.
 
@@ -209,7 +209,7 @@ public class RotatorViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Looping Items
+## Loop items
 
 The [`EnableLooping`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_EnableLooping) property specifies whether the items should navigate to the first item once they reach the last item and vice-versa.
 
@@ -388,7 +388,7 @@ public class RotatorViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Navigation Customization in .NET MAUI Rotator](https://help.syncfusion.com/maui/rotator/navigation-customization)
 - [Navigation Mode in .NET MAUI Rotator](https://help.syncfusion.com/maui/rotator/navigation-modes)

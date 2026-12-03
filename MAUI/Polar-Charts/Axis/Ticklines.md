@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Tick Lines in .NET MAUI Polar Chart
+# Tick lines in .NET MAUI Polar Chart
 
 Tick lines are the small lines drawn on the axis line to represent the axis labels. By default, tick lines are drawn outside of the axis.
 
@@ -54,7 +54,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Positioning the ticks
+## Position the ticks
 
 The tick lines can be positioned inside or outside the chart area using the [TickPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxis.html#Syncfusion_Maui_Charts_ChartAxis_TickPosition) property. The default value of [TickPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxis.html#Syncfusion_Maui_Charts_ChartAxis_TickPosition) is `AxisElementPosition.Outside`.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Header and Footer in .NET MAUI ComboBox | Syncfusion®
+title: Header and footer in .NET MAUI ComboBox | Syncfusion®
 description: Learn about the header and footer support in the Syncfusion® .NET MAUI ComboBox (SfComboBox) control.
 platform: maui
 control: SfComboBox
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu.
 ---
 
-# Header and Footer in .NET MAUI ComboBox
+# Header and footer in .NET MAUI ComboBox
 
 The [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control supports adding custom header and footer views to the drop-down. Use the header to display content such as a title or filter above the items, and the footer to display content such as an action button below the items.
 
@@ -18,7 +18,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Show or hide the header and footer
 
@@ -254,7 +254,7 @@ public class SocialMedia
 
 ![Footer view at the bottom of the .NET MAUI ComboBox drop-down](Images/HeaderFooter/footertemplate.png)
 
-## See Also
+## See also
 
 * [Selection](https://help.syncfusion.com/maui/combobox/selection)
 * [Filtering](https://help.syncfusion.com/maui/combobox/filtering)

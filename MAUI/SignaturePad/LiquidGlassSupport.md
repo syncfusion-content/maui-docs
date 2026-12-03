@@ -7,7 +7,7 @@ control: SfSignaturePad
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Signature Pad
+# Liquid Glass effect in .NET MAUI Signature Pad
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® [.NET MAUI Signature Pad](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SignaturePad.SfSignaturePad.html) control.
 
@@ -21,7 +21,7 @@ N>
 * The Liquid Glass Effect is supported only on **.NET 10** targeting **macOS 26 or higher** and **iOS 26 or higher**.
 * It is not supported on Android or Windows.
 
-## Apply the Liquid Glass Effect
+## Apply the Liquid Glass effect
 
 Follow these steps to enable and configure the Liquid Glass Effect in the SignaturePad control:
 
@@ -113,7 +113,7 @@ The following screenshot illustrates the `SfSignaturePad` rendered inside a Liqu
 
 ![Signature Pad with Liquid Glass Effect](images/getting-started/SignaturePad_liquidglass.png)
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/signaturepad/getting-started)
 * [Customization](https://help.syncfusion.com/maui/signaturepad/customization)

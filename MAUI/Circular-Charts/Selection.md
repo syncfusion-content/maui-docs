@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Selection in .NET MAUI Circular Chart | Syncfusion®
+title: Selection in .NET MAUI Circular Charts | Syncfusion®
 description: Selection in .NET MAUI Circular Chart allows users to highlight and interact with specific chart segments, improving data analysis and user engagement.
 platform: maui
 control: SfCircularChart
@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Selection in .NET MAUI Circular Chart
+# Selection in .NET MAUI Circular Charts
 
 The [SfCircularChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html) provides selection behavior support, which allows you to select or highlight a segment (data points) in a series using the [DataPointSelectionBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DataPointSelectionBehavior.html). When a user taps or clicks on a segment, the selection behavior highlights that data point with the specified selection brush color.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/circular-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/circular-charts/getting-started).
 
 ## Enable selection
 
@@ -54,7 +54,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Behavior customization 
+## Behavior customization
 
 The following properties are used to customize the [ChartSelectionBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html):
 
@@ -72,7 +72,7 @@ The following properties are used to customize the [ChartSelectionBehavior](http
 
 The following selection events are available in the [ChartSelectionBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html). Use `SelectionChanging` to validate or cancel a selection before it takes effect, and `SelectionChanged` to respond after the selection is confirmed.
 
-### SelectionChanging
+### Selection changing
 
 The [SelectionChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html#Syncfusion_Maui_Charts_ChartSelectionBehavior_SelectionChanging) event occurs before the data point is being selected. This is a cancelable event. Set the `Cancel` property to `true` to prevent the selection. The following properties are contained in the event arguments:
 
@@ -80,7 +80,7 @@ The [SelectionChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Char
 * [OldIndexes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionChangingEventArgs.html#Syncfusion_Maui_Charts_ChartSelectionChangingEventArgs_OldIndexes), of type `List<int>`, contains the indexes of data points being deselected.
 * `Cancel`, of type `bool`, determines whether the selection action should be canceled.
 
-### SelectionChanged
+### Selection changed
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html#Syncfusion_Maui_Charts_ChartSelectionBehavior_SelectionChanged) event occurs after a data point has been selected. Use this event to respond to confirmed selection changes, such as updating UI or triggering downstream logic. The following properties are contained in the event arguments:
 

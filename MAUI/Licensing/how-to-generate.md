@@ -8,18 +8,18 @@ documentation: UG
 ---
 
 
-# License Key Generation
+# License key generation
 
 License keys for .NET MAUI can be generated from the [License & Downloads](https://www.syncfusion.com/account/downloads) or [Trial & Downloads](https://www.syncfusion.com/account/manage-trials/downloads) sections of your Syncfusion<sup>®</sup> account. 
 
 ![Get license key](licensing-images/generate-license.png)
 
-I> * Syncfusion<sup>®</sup> license keys are **version and platform specific**, refer to the [KB](https://support.syncfusion.com/kb/article/7898/how-to-generate-license-key-for-licensed-products) to generate the license key for the required version and platform.
-* Refer this [KB](https://support.syncfusion.com/kb/article/7865/which-version-syncfusion-license-key-should-i-use-in-my-application) to know which version of the Syncfusion<sup>®</sup> license key should be used in your application.
+I> * Syncfusion<sup>®</sup> license keys are **version and platform specific**. Refer to the [Knowledge Base article](https://support.syncfusion.com/kb/article/7898/how-to-generate-license-key-for-licensed-products) to generate a key for the required version and platform.
+* Refer to the [version selection article](https://support.syncfusion.com/kb/article/7865/which-version-syncfusion-license-key-should-i-use-in-my-application) to determine which license key version to use in your application.
 
 ## Claim license key
 
-Syncfusion<sup>®</sup> License keys can also be generated from the **"Claim License Key"** page based on the trial or valid license associated with your Syncfusion<sup>®</sup> account.
+Syncfusion<sup>®</sup> license keys can also be generated from the **Claim License Key** page based on the trial or valid license associated with your Syncfusion<sup>®</sup> account.
 
 You can obtain the license key based on the license availability in your Syncfusion<sup>®</sup> account.
 
@@ -31,7 +31,7 @@ If your Syncfusion<sup>®</sup> account is associated with a valid license, the 
 
 ### Active trial
 
-If you have a Syncfusion<sup>®</sup> account associated with valid trial license, license key will be generated from claim license key page with expiry date.
+If your Syncfusion<sup>®</sup> account is associated with a valid trial license, the claim license key page provides a license key with an expiry date.
 
 ![Active trial](licensing-images/active-trial.png)
 

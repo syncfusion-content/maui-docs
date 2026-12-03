@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Tooltip in .NET MAUI DateTime Range Slider control | Syncfusion®
-description: Learn here all about adding the Tooltip feature of Syncfusion® .NET MAUI Range Slider (SfDateTimeRangeSlider) control and more.
+title: Tooltip in .NET MAUI DateTime Range Slider | Syncfusion®
+description: Learn how to configure tooltips in the Syncfusion® .NET MAUI DateTime Range Slider control.
 platform: maui
 control: SfDateTimeRangeSlider
 documentation: ug

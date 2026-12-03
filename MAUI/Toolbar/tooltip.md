@@ -11,7 +11,7 @@ documentation: ug
 
 The tooltip is enabled in the view when the [TooltipText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_ToolTipText) or [Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_Text) property is set for the ToolbarItems.
 
-## Tooltip Text
+## Tooltip text
 
 You can set the tooltip text by setting the [TooltipText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_ToolTipText) property.
 
@@ -157,7 +157,7 @@ namespace ToolbarGettingStarted
 
 ![toolbar-tooltip](images/toolbar-tooltip.png)
 
-## Tooltip Settings
+## Tooltip settings
 
 The Toolbar control supports customizing tooltip using [ToolTipSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ToolTipSettings) property. You can set [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarToolTipSettings.html#Syncfusion_Maui_Toolbar_ToolbarToolTipSettings_Background), [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarToolTipSettings.html#Syncfusion_Maui_Toolbar_ToolbarToolTipSettings_TextStyle) and [ToolTipPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarToolTipSettings.html#Syncfusion_Maui_Toolbar_ToolbarToolTipSettings_ToolTipPosition).
 

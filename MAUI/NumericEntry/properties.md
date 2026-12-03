@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Numeric Entry
+# API reference for .NET MAUI Numeric Entry
 
 ## Properties
 

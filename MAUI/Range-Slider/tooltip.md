@@ -7,7 +7,7 @@ control: SfRangeSlider
 documentation: ug
 ---
 
-# Tooltip in .NET MAUI Range Slider control
+# Tooltip in .NET MAUI Range Slider
 
 This section helps to learn about how to add tooltip in the Range Slider.
 

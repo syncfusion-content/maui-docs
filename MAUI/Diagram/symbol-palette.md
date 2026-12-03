@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Symbol Palette in MAUI Diagram | Syncfusion®
+title: Symbol palette in .NET MAUI Diagram | Syncfusion®
 description: Learn how to use the SymbolPalette in the Syncfusion® .NET MAUI Diagram control to display reusable symbols and drag them onto diagrams.
 platform: maui
 control: SfDiagram

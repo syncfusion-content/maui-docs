@@ -9,7 +9,7 @@ documentation: ug
 
 ---
 
-# Precision Mode in .NET MAUI Rating
+# Precision mode in .NET MAUI Rating
 
 ## Prerequisites
 
@@ -112,7 +112,7 @@ SfRating rating = new SfRating()
 
 ![SfRating exact precision mode](images/exact.png)
 
-## See Also
+## See also
 
 * [Restrict User Selection in .NET MAUI Rating](https://help.syncfusion.com/maui/rating/restrict-user-selection)
 * [Appearance and Styling in .NET MAUI Rating](https://help.syncfusion.com/maui/rating/appearance-and-styling)

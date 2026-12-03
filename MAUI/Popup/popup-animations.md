@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Popup Animations in .NET MAUI Popup Control | Syncfusion®
-description: Learn here all about Animations support in the Syncfusion® .NET MAUI Popup (SfPopup) control and more.
+title: Popup animations in .NET MAUI Popup control | Syncfusion®
+description: Learn about animation support in the Syncfusion® .NET MAUI Popup (SfPopup) control.
 platform: MAUI
 control: SfPopup
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Animations in .NET MAUI Popup
 
-## Animation Modes
+## Animation modes
 
 Built-in animations are available in SfPopup, which is applied when the PopupView opens and closes in the screen. By default, the animation mode is set to `Fade`. The following animation modes are available in SfPopup:
 

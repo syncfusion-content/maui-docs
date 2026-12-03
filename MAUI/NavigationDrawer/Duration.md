@@ -6,7 +6,7 @@ platform: MAUI
 control: SfNavigationDrawer
 documentation: UG
 ---
-# Animation Duration in .NET MAUI Navigation Drawer
+# Animation duration in .NET MAUI Navigation Drawer
 
 ## Prerequisites
 

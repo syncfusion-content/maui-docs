@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Migrating from Xamarin to .NET MAUI Text Input Layout | Syncfusion®
+title: Migrate from Xamarin to .NET MAUI Text Input Layout | Syncfusion®
 description: Learn all about Migrating from Syncfusion® Xamarin Text Input Layout to Syncfusion® .NET MAUI Text Input Layout control and more here.
 platform: maui
 control: SfTextInputLayout
@@ -8,11 +8,11 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---  
 
-# Migrating from Xamarin to .NET MAUI Text Input Layout
+# Migrate from Xamarin to .NET MAUI Text Input Layout
 
 To migrate easier from Xamarin Text Input Layout to .NET MAUI Text Input Layout, we kept most of the APIs from Xamarin Text Input Layout in .NET MAUI Text Input Layout. However, to maintain the consistency of API naming in .NET MAUI Text Input Layout, we renamed some of the APIs. The APIs changed in .NET MAUI Text Input Layout from Xamarin Text Input Layout as detailed in the following:
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -64,6 +64,6 @@ To migrate easier from Xamarin Text Input Layout to .NET MAUI Text Input Layout,
 </table>
 
 
-## Known Issues
+## Known issues
 
 Manually input values don't update the Stroke Value due to an issue at the framework level in .NET 8.0. This problem arises because the manual value doesn't override an implicit style. However, you can resolve this by setting the Stroke Value using the Visual State Manager (VSM) through Style. Refer to this [link](https://github.com/dotnet/maui/issues/18103) for more details.

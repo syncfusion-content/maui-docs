@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Chips | Syncfusion®
-description: Learn how to customize Syncfusion® .NET MAUI Chips, including SfChip and SfChipGroup, to create interactive and visually appealing chip experiences
+description: Learn how to customize Syncfusion® .NET MAUI Chips, including SfChip and SfChipGroup.
 platform: maui
 control: Chips
 documentation: ug
@@ -11,7 +11,7 @@ documentation: ug
 
 The [.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) controls support customizing the background color, border color, close button color, selection indicator, text, icons, and more. This page documents the customization properties for both [`SfChip`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) and [Chip Group](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html).
 
-- For `Chip Group` samples that bind `ItemsSource` to `Employees`, set the page's `BindingContext` to a ViewModel that exposes an `ObservableCollection<Employee>` (see the [Populating Items](https://help.syncfusion.com/maui/chips/populating-items) page for a complete model and ViewModel).
+- For `Chip Group` samples that bind `ItemsSource` to `Employees`, set the page's `BindingContext` to a ViewModel that exposes an `ObservableCollection<Employee>` (see [Populating items](https://help.syncfusion.com/maui/chips/populating-items) for a complete model and ViewModel).
 - For samples that reference an image (e.g., `ChipUserContact.png`, `lion.png`, `john.png`), add the image to the `Resources/Images` folder of your .NET MAUI project and register it as a `MauiImage` in the `.csproj` file.
 
 ## Prerequisites
@@ -20,9 +20,9 @@ Before using the [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Co
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
 
-## SfChip Customization
+## SfChip customization
 
 The following properties customize the appearance of an individual `SfChip`.
 
@@ -529,7 +529,7 @@ public class CommandDemoViewModel : INotifyPropertyChanged
 
 ![SfChip with Command](images/customization-images/chip_command_image.png)
 
-## SfChipGroup Customization
+## SfChipGroup customization
 
 The chip group supports customizing the chip's background color, border color, text color, and more. The chip group can be customized using the following properties.
 
@@ -1955,7 +1955,7 @@ public class EmployeeViewModel : INotifyPropertyChanged
 
 The [IsSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html#Syncfusion_Maui_Core_SfChip_IsSelected) property of `SfChip` indicates whether a chip is selected in the `Choice` and `Filter` `ChipType` values. Set `IsSelected="True"` to mark a chip as selected by default.
 
-## See Also
+## See also
 
 - [Chips Types](https://help.syncfusion.com/maui/chips/chips-types)
 - [Events](https://help.syncfusion.com/maui/chips/events)

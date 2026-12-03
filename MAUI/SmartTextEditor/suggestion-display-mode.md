@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Suggestion Display Mode in .NET MAUI Smart Text Editor | Syncfusion®
+title: Suggestion display mode in .NET MAUI Smart Text Editor | Syncfusion®
 description: Explore suggestion display modes in Syncfusion® .NET MAUI Smart Text Editor control with inline and popup modes for text completion display.
 platform: maui
 control: SfSmartTextEditor
 documentation: ug
 ---
 
-# Suggestion Display Mode in .NET MAUI Smart Text Editor
+# Suggestion display mode in .NET MAUI Smart Text Editor
 
-The AI-Powered Text Editor supports two display modes for showing completions as you type: `Inline` and `Popup`.
+The AI-powered Text Editor supports two display modes for showing completions as you type: `Inline` and `Popup`.
 - [Inline](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SuggestionDisplayMode.html#Syncfusion_Maui_SmartComponents_SuggestionDisplayMode_Inline): Renders the predicted text in place after the caret, matching your text style.
 - [Popup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SuggestionDisplayMode.html#Syncfusion_Maui_SmartComponents_SuggestionDisplayMode_Popup): Shows a compact hint near the caret that you can tap or accept via key press.
 
@@ -53,7 +53,7 @@ var smarttexteditor = new SfSmartTextEditor
 ![Inline Suggestion in .NET MAUI Smart Text Editor.](images/suggestion-display-mode/maui-smarttexteditor-inline-mode.gif)
 
 ## Popup suggestion mode
-Popup mode displays the suggested text in a small overlay near the caret, making it easy to review and accept without interrupting your typing. This mode is especially useful on touch based devices where tapping the suggestion feels natural and convenient.
+Popup mode displays the suggested text in a small overlay near the caret, making it easy to review and accept without interrupting your typing. This mode is especially useful on touch-based devices.
 
 {% tabs %}
 {% highlight C# tabtitle="XAML" hl_lines="9" %}

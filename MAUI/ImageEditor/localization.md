@@ -11,7 +11,7 @@ documentation: ug
 
 Localization is translating the application resources into different languages for specific cultures. The Image Editor can be localized by adding a `resource` file.
 
-## Setting CurrentUICulture to the application
+## Set the UI culture
 
 Application culture can be changed by setting `CurrentUICulture`. in the `App.xaml.cs` file.
 
@@ -37,7 +37,7 @@ public partial class App : Application
 {% endhighlight %}
 {% endtabs %}
 
-## Localize application level
+## Localize the application
 
 To localize the [`ImageEditor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ImageEditor.SfImageEditor.html) based on the `CurrentUICulture` using `resource` files, follow the steps below.
 

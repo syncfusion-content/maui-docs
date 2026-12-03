@@ -269,7 +269,7 @@ public partial class MainPage : ContentPage
 
 <img alt="Merged cells based on content in .NET MAUI Data Grid" src="Images\mergedcell\maui-datagrid-merge-cells-based-on-content.png" width="404"/>
 
-## Merge cells in Master-Details view
+## Merge cells in master-details view
 
 In a Master-Details view, you can merge cells in the nested details grid by handling the `QueryCoveredRange` event of the [DetailsViewDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DetailsViewDataGrid.html). Each details grid instance maintains its own merged cell collection independently from the parent grid.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Switch | Syncfusion®
+title: Getting started with .NET MAUI Switch | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Switch (SfSwitch) control, its elements, and more.
 platform: MAUI
 control: SfSwitch
@@ -8,11 +8,11 @@ documentation: UG
 keywords : .net maui switch, maui switch, .net maui switch control, maui switch control.  
 ---
 
-# Getting Started with .NET MAUI Switch
+# Getting started with .NET MAUI Switch
 
 This section guides you through setting up and configuring a [SfSwitch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html) in your .NET MAUI application. Follow the steps below to add a basic [SfSwitch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html) to your project.
 
-To quickly get started with the .NET MAUI Switch, watch this video.
+To get started quickly, watch this video.
 
 <style>#MAUISwitchVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUISwitchVideoTutorial' src='https://www.youtube.com/embed/BJDUlLdsQyo'></iframe>
 
@@ -71,24 +71,24 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+3. Install and configure the MAUI workloads as described in the [JetBrains Rider setup guide](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the **.NET MAUI App** template.
-2. Enter the Project Name, Solution Name, and Location.
+1. Go to **File > New Solution**, select .NET (C#), and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
 3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Buttons NuGet package
 
 1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.Buttons](https://www.nuget.org/packages/Syncfusion.Maui.Buttons/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`.
+3. Ensure the necessary dependencies are installed and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
 
-## Step 3: Register Syncfusion handler
+## Step 3: Register the Syncfusion handler
 
 Make sure to add the namespace.
 
@@ -106,7 +106,7 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %} 
 {% endtabs %}
 
-## Step 4: Import Switch namespace
+## Step 4: Import the Switch namespace
 
 Add the following namespace in your XAML or C#.
 
@@ -123,9 +123,9 @@ using Syncfusion.Maui.Buttons;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the Switch Component
+## Step 5: Add the Switch component
 
-You can switch between states in the .NET MAUI Switch control. When the state changes,the [StateChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SwitchStateChangingEventArgs.html) and [StateChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SwitchStateChangedEventArgs.html) events are triggered. These events allow you to perform specific actions depending on the current state of the Switch. The [StateChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SwitchStateChangingEventArgs.html) event also allows you to cancel the transition to a new state if needed.
+The [StateChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SwitchStateChangingEventArgs.html) and [StateChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SwitchStateChangedEventArgs.html) events are triggered when the state changes. Use these events to perform actions based on the current Switch state. The `StateChanging` event also allows you to cancel the transition.
 
 The following code example displays a message box when the .NET MAUI Switch is switched to the off state after the work is completed.
 

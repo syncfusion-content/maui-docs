@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Sorting in .NET MAUI Kanban Board | Syncfusion®
-description: Learn about Sorting support in the Syncfusion® .NET MAUI Kanban Board using custom fields and index-based sorting.
+description: Learn about sorting support in the Syncfusion® .NET MAUI Kanban Board using custom fields and index-based sorting.
 platform: maui
 control: Kanban (SfKanban)
 documentation: ug
@@ -13,10 +13,10 @@ appliesto: UI Component Suite, Gantt SDK
 
 The Kanban control supports sorting cards within columns based on data fields such as `Priority`, `DueDate`, or `Status`. Configure sorting programmatically and update it dynamically at runtime using the following properties:
 
-* [SortingMappingPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_SortingMappingPath) - Used to map the sorting field to a property name in the [KanbanModel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanModel.html) or `CustomModel`. The default value is `string.Empty`, in which case the cards will not be sorted.
-* [SortingOrder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_SortingOrder) - Used to define the direction of cards sorting within each column.
-   * [Ascending](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanSortingOrder.html#Syncfusion_Maui_Kanban_KanbanSortingOrder_Ascending) - Cards with lower values appear first.
-   * [Descending](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanSortingOrder.html#Syncfusion_Maui_Kanban_KanbanSortingOrder_Descending) - Cards with higher values appear first. 
+* [SortingMappingPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_SortingMappingPath): Maps the sorting field to a property name in [KanbanModel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanModel.html) or a custom model. The default is `string.Empty`, which does not sort cards.
+* [SortingOrder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_SortingOrder): Defines the sorting direction within each column.
+  * [Ascending](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanSortingOrder.html#Syncfusion_Maui_Kanban_KanbanSortingOrder_Ascending): Cards with lower values appear first.
+  * [Descending](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanSortingOrder.html#Syncfusion_Maui_Kanban_KanbanSortingOrder_Descending): Cards with higher values appear first.
 
 N> The [SortingOrder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_SortingOrder) property is applicable only when a valid value is assigned to [SortingMappingPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_SortingMappingPath).
 
@@ -27,7 +27,7 @@ Sorting in the Kanban control can be implemented using the following approaches.
    * Custom
    * Index
 
-### Custom Field Sorting
+### Custom field sorting
 
 Map a valid property name from the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_ItemsSource) to the [SortingMappingPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_SortingMappingPath) property to enable custom sorting. This mapping sorts cards by the corresponding property value during initialization and drag-and-drop operations.
 
@@ -169,7 +169,7 @@ N>
  * To apply sorting after a drop operation, handle the [DragEnd](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_DragEnd) event and explicitly call the [RefreshKanbanColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_RefreshKanbanColumn) method. This ensures the column updates to reflect the new card order based on the defined sorting logic.
  * When using a custom data model, the default card UI is not applicable. To render the card content, you must define a custom `DataTemplate` using the [CardTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_CardTemplate) property.
 
-### Index-Based Sorting
+### Index-based sorting
 
 Use the index-based approach to drop cards at precise positions within a column. On drop, the card's `Index` is updated based on the index of the previous card. The index of the next card is also incremented to maintain continuous ordering. The `Index` property of the data model must always be set to a non-null value because the helper code uses `Convert.ToInt32` (which throws on `null`).
 

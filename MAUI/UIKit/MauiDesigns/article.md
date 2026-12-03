@@ -7,12 +7,12 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Article Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI article designs
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI Article offers a collection of **3 screens**, designed to streamline your development process and elevate your application’s user experience.
 
 
-## Article	
+## Article
 	
 <style>
 .form-card {

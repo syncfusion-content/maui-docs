@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Expander control | Syncfusion®
-description: Learn here all about Customization in the Syncfusion® .NET MAUI Expander (SfExpander) control and more.
+description: Learn how to customize animation, state behavior, and events in the Syncfusion® .NET MAUI Expander control.
 platform: MAUI
 control: SfExpander
 documentation: ug
@@ -119,7 +119,7 @@ The events are fired in sequence when the expander state changes:
 
 These events can be used together to validate user actions, prevent state changes, log activity, update UI elements, or execute custom business logic during the expand and collapse life cycle.
 
-### Expanding Event
+### Expanding event
 
 The [Expanding](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html#Syncfusion_Maui_Expander_SfExpander_Expanding) event is triggered when the expander control is being expanded. You can cancel expansion by using the [ExpandingAndCollapsingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html), which contains the following property:
 
@@ -142,7 +142,7 @@ private void SfExpander_Expanding(object sender, ExpandingAndCollapsingEventArgs
 {% endhighlight %}
 {% endtabs %}
 
-### Expanded Event
+### Expanded event
 
 The [Expanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html#Syncfusion_Maui_Expander_SfExpander_Expanded) event is triggered when the expander is fully expanded. You can execute custom code when this event occurs.
 
@@ -165,7 +165,7 @@ private void SfExpander_Expanded(object sender, ExpandedAndCollapsedEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-### Collapsing Event
+### Collapsing event
 
 The [Collapsing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html#Syncfusion_Maui_Expander_SfExpander_Collapsing) event is triggered when the expander control is being collapsed. You can cancel collapsing by using the [ExpandingAndCollapsingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html), which contains the following property:
 
@@ -186,7 +186,7 @@ private void SfExpander_Collapsing(object sender, ExpandingAndCollapsingEventArg
 {% endhighlight %}
 {% endtabs %}
 
-### Collapsed Event
+### Collapsed event
 
 The [Collapsed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html#Syncfusion_Maui_Expander_SfExpander_Collapsed) event is triggered when the expander is fully collapsed. You can execute custom code when this event occurs.
 

@@ -191,7 +191,7 @@ namespace ListViewSample.ViewModel
 
 N> When you bind a command on a control that lives inside `SfListView.ItemTemplate` (for example, a nested `SfListView` or a `Button`), set the binding's `Source` to the root list view by using `Source={x:Reference listView}`. Otherwise the binding resolves against the data item's `BindingContext` and the ViewModel's command will not be invoked.
 
-## Binding command of inner ListView to Model Command
+## Bind an inner ListView command to a model command
 
 You can bind a `Button`'s command inside an `ItemTemplate` to a command defined on the model by setting the `Source` property to the root element. This ensures the bound command property is executed.
 
@@ -244,7 +244,7 @@ public class ContactInfo_NestedListView
 {% endhighlight %}
 {% endtabs %}
 
-## Binding command of Button inside the ItemTemplate of .NET MAUI ListView to ViewModel Command
+## Bind a Button command inside an ItemTemplate to a view model command
 
 You can bind a `Button`'s command inside an `ItemTemplate` to a command defined in the ViewModel by setting the `Source` property to the root element. This ensures the bound command property is executed.
 

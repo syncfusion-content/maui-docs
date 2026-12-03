@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Custom Icons in .NET MAUI Text Input Layout | Syncfusion®
+title: Custom icons in .NET MAUI Text Input Layout | Syncfusion®
 description: Learn how to add leading and trailing icons (Unicode, font, or any view) to the Syncfusion® .NET MAUI Text Input Layout control.
 platform: maui
 control: SfTextInputLayout
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui textinputlayout custom icons, syncfusion text input layout leading icon maui, sftextinputlayout trailing icon maui, .net maui text input layout view position, sftextinputlayout showleadingview maui, sftextinputlayout showtrailingview maui
 ---
 
-# Custom Icons in .NET MAUI Text Input Layout
+# Custom icons in .NET MAUI Text Input Layout
 
 Add a leading or trailing icon to the input view of [.NET MAUI Text Input Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html) by setting the [LeadingView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_LeadingView) or [TrailingView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_TrailingView) property. Any `View` can be used as the icon - a `Label` for Unicode characters or font icons, an `Image`, or even a `Button` for interactive actions.
 
@@ -25,9 +25,9 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
-## ViewPosition Reference
+## ViewPosition reference
 
 The leading and trailing views can be placed inside or outside the container using the [ViewPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ViewPosition.html) enum.
 
@@ -268,8 +268,8 @@ public class TextInputLayoutViewModel : INotifyPropertyChanged
 
 ![Text Input Layout with both the leading and trailing views hidden using ShowLeadingView and ShowTrailingView](images/CustomIcons/LeadTrailCust.png)
 
-## See Also
+## See also
 
-- [Container Types](https://help.syncfusion.com/maui/textinputlayout/container-type)
+- [Container types](https://help.syncfusion.com/maui/textinputlayout/container-type)
 - [Custom Font](https://help.syncfusion.com/maui/textinputlayout/custom-font)
 - [Assistive Labels](https://help.syncfusion.com/maui/textinputlayout/assistive-labels)

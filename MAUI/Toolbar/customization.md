@@ -9,9 +9,9 @@ documentation: ug
 
 # Customization in .NET MAUI Toolbar
 
-This section explains the ways about support for customization in syncfusion .NET MAUI Toolbar (SfToolbar) control.
+This section explains how to customize the appearance and behavior of the Syncfusion® .NET MAUI Toolbar (`SfToolbar`) control.
 
-## Toolbar Item Customization
+## Toolbar item customization
 
 The Toolbar control supports customization of Toolbar items using properties [IsEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_IsEnabled),[TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_TextStyle) and `Color`.
 
@@ -211,7 +211,7 @@ The following code sample demonstrates how to create a Toolbar control with Tool
 
 ![toolbar-items-customization](images/toolbaritem-customization.png)
 
-## Set Highlight Color for Selected Toolbar Item
+## Set highlight color for selected Toolbar item
 
 The [`SelectionHighlightColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_SelectionHighlightColor) property of the [SfToolbarItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html) is used to define the color that highlights a Toolbar item when it is tapped. This makes the selected item visually distinct from the others in the Toolbar.
 
@@ -330,7 +330,7 @@ public partial class MainPage : ContentPage
 
 ![Toolbar-Item-SelectionHighlightColor](images/toolbaritem-selectionhighlightcolor.gif)
 
-## Separator Item Customization
+## Separator item customization
 
 The Toolbar control supports customization of separator item using properties [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SeparatorToolbarItem.html#Syncfusion_Maui_Toolbar_SeparatorToolbarItem_Stroke) and [StrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SeparatorToolbarItem.html#Syncfusion_Maui_Toolbar_SeparatorToolbarItem_StrokeThickness).
 
@@ -474,7 +474,7 @@ public partial class MainPage : ContentPage
 
 ![separator-item-customization](images/separator-customization.png)
 
-## Navigation Button Customization
+## Navigation button customization
 
 The Toolbar control supports customization of navigation buttons using properties [ForwardButtonIconColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ForwardButtonIconColor), [BackwardButtonIconColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_BackwardButtonIconColor), [ForwardButtonBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ForwardButtonBackground), [BackwardButtonBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_BackwardButtonBackground).
 
@@ -625,7 +625,7 @@ public partial class MainPage : ContentPage
 
 ![navigation-button-customization](images/navigation-button-customization.png)
 
-## Navigation Button appearance using DataTemplate
+## Navigation button appearance using DataTemplate
 You can customize the navigation appearance by using the [ForwardButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ForwardButtonTemplate) and [BackwardButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_BackwardButtonTemplate) Properties.
 
 * **ForwardButtonTemplate** : Enables customization of the forward navigation button by allowing the integration of user-defined views.
@@ -826,7 +826,7 @@ The following code sample demonstrates how to create a Toolbar control with navi
 
 ![navigation-button-template](images/navigation-button-template.png)
 
-## More Button Customization
+## More button customization
 
 The Toolbar control supports customization of more button using properties [MoreButtonIconColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreButtonIconColor), [MoreButtonBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreButtonBackground).
 
@@ -974,7 +974,7 @@ public partial class MainPage : ContentPage
 
 ![more-button-customization](images/more-button-customization.png)
 
-## Divider Customization
+## Divider customization
 
 The Toolbar control supports customization for dividerLine using properties [DividedLineStroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_DividedLineStroke) and [DividedLineStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_DividedLineStrokeThickness).
 
@@ -1126,7 +1126,7 @@ public partial class MainPage : ContentPage
 
 ![divider-line-customization](images/divider-customization.png)
 
-## Corner Radius Customization
+## Corner radius customization
 
 The Toolbar control supports customizing its corners using the [CornerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_CornerRadius) property, allowing rounded or sharp edges to match your design preferences.
 
@@ -1248,7 +1248,7 @@ public partial class MainPage : ContentPage
 
 ![corner-radius](images/corner-radius.png)
 
-## Selection Corner Radius Customization
+## Selection corner radius customization
 
 The Toolbar control supports customizing corners of the selection using the [SelectionCornerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_SelectionCornerRadius) property, allowing the corners of the selected item to be rounded or sharp based on your preference.
 

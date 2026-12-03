@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Popup Positioning in .NET MAUI Popup control | Syncfusion®
-description: Learn all about Popup Positioning support in the Syncfusion® .NET MAUI Popup (SfPopup) control, its elements, and more.
+title: Popup positioning in .NET MAUI Popup control | Syncfusion®
+description: Learn about popup positioning support in the Syncfusion® .NET MAUI Popup (SfPopup) control.
 platform: MAUI
 control: SfPopup
 documentation: ug
@@ -385,7 +385,7 @@ Refer to the following code example for dismissing popup.
 
 ## How to
 
-### Returning result
+#### Return a result
 
 The [ShowAsync()](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html#Syncfusion_Maui_Popup_SfPopup_ShowAsync) method of the Popup allows you to display the popup and returns `true` if the user closes it using the accept button, or `false` if dismissed via the decline button or outside tap.
 

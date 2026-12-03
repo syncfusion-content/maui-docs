@@ -27,7 +27,7 @@ Before using the [SfNavigationDrawer](https://help.syncfusion.com/cr/maui/Syncfu
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/navigationdrawer/getting-started) documentation.
 
-## Event life cycle
+## Event lifecycle
 
 The events fire in the following order during a state change:
 

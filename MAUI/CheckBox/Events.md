@@ -23,7 +23,7 @@ For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion
 
 The [StateChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_StateChanged) event occurs when the value of the [IsChecked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html#Syncfusion_Maui_Buttons_SfCheckBox_IsChecked) property changes, either by user interaction or programmatically through XAML or C# code. The event arguments are of type [StateChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.StateChangedEventArgs.html), exposing the following property:
 
-* `IsChecked` (bool?) : The new checked state of the CheckBox. Returns `true` when checked, `false` when unchecked, and `null` when the CheckBox is in an indeterminate state (requires [`IsThreeState`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html#Syncfusion_Maui_Buttons_SfCheckBox_IsThreeState) to be enabled).
+- `IsChecked` (bool?): The new checked state of the CheckBox. Returns `true` when checked, `false` when unchecked, and `null` when the CheckBox is in an indeterminate state (requires [`IsThreeState`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html#Syncfusion_Maui_Buttons_SfCheckBox_IsThreeState) to be enabled).
 
 N> The example below mutates the CheckBox's `Text` inside the handler to visually demonstrate the new state.
 
@@ -77,8 +77,8 @@ private void CheckBox_StateChanged(object sender, Syncfusion.Maui.Buttons.StateC
 
 The [StateChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_StateChanging) event is triggered when the [IsChecked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html#Syncfusion_Maui_Buttons_SfCheckBox_IsChecked) property is about to change, either by user interaction (tapping) or programmatically. The event arguments are of type [StateChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.StateChangingEventArgs.html), providing the following properties:
 
-* `IsChecked` (bool?) : Represents the new state value of the CheckBox.
-* `Cancel` : Set to `true` to cancel the selection change.
+- `IsChecked` (bool?): Represents the new state value of the CheckBox.
+- `Cancel`: Set to `true` to cancel the selection change.
 
 {% tabs %}
 {% highlight xaml %}
@@ -112,7 +112,7 @@ private void OnStateChanging(object sender, StateChangingEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Visual customization in .NET MAUI CheckBox](https://help.syncfusion.com/maui/checkbox/visual-customization)
 - [Visual states in .NET MAUI CheckBox](https://help.syncfusion.com/maui/checkbox/visual-states)

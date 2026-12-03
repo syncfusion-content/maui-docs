@@ -101,7 +101,7 @@ public class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI ListView Data Template Selector](Images/appearance/maui-listview-applying-the-data-template-selector.jpg)
 
-## Setting DisplayMemberPath
+## Set DisplayMemberPath
 
 The [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_DisplayMemberPath) property in the SfListView provides a simple and efficient way to display a specific property from business objects without creating custom item template. This feature is especially useful for simple lists where you want to display a single property without defining a custom template.
 
@@ -134,7 +134,7 @@ listView.Orientation = ItemsLayoutOrientation.Horizontal;
 
 ![Syncfusion .NET MAUI Horizontal ListView](Images/appearance/maui-listview-horizontal-view.gif)
 
-### Navigate across views (like TabView)
+### Navigate across views (similar to TabView)
 
 The `SfListView` allows you to layout the items like `TabView` in the horizontal direction by setting the [Orientation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_Orientation) property as `Horizontal` using the [ItemTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ItemTapped) event. It brings any desired view above the horizontal list as follows.
 

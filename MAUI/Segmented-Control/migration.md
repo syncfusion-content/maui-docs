@@ -7,7 +7,7 @@ control: Segmented (SfSegmented) Control
 documentation: ug
 ---
 
-# Migration to .NET MAUI Segmented Control
+# Migrate to .NET MAUI Segmented Control
 
 To make the migration from the [Xamarin Segmented Control](https://www.syncfusion.com/xamarin-ui-controls/xamarin-segmented-control) to the [.NET MAUI Segmented Control](https://www.syncfusion.com/maui-controls/maui-segmented-control) easier, most of the APIs from the `Xamarin Segmented Control` were kept in the `.NET MAUI Segmented Control`. However, to maintain the consistency of API naming in the `.NET MAUI SfSegmented Control`, some of the APIs have been renamed. Please find the difference in the following topics.
 
@@ -22,7 +22,7 @@ To make the migration from the [Xamarin Segmented Control](https://www.syncfusio
 <td>Syncfusion.Maui.Buttons</td></tr>
 </table>
 
-## Initialize Control
+## Initialize control
 
 To initialize the control, import the segmented Control namespace and initialize the [SfSegmentedControl](https://www.syncfusion.com/maui-controls/maui-segmented-control) as shown in the following code sample.
 

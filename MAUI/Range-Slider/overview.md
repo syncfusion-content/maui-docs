@@ -1,33 +1,33 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Range Slider Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Range Slider control and more details.
+title: About Syncfusion® .NET MAUI Range Slider control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Range Slider control.
 platform: maui
 control: SfRangeSlider
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Range Slider Control
+# About Syncfusion® .NET MAUI Range Slider control
 
-The Syncfusion<sup>®</sup> .NET MAUI Range Slider ([SfRangeSlider](https://www.syncfusion.com/maui-controls/maui-range-slider)) is a highly interactive UI control, allowing users to select a range values within a minimum and maximum limit. It provides rich features, such as track, labels, ticks, dividers, and tooltip.
+The Syncfusion<sup>®</sup> .NET MAUI Range Slider ([SfRangeSlider](https://www.syncfusion.com/maui-controls/maui-range-slider)) allows users to select values within a defined minimum and maximum range. It provides track, label, tick, divider, and tooltip support.
 
 ![.NET MAUI Range Slider overview ](images/overview/range_slider_overview.png)
 
-## Business use cases
+## Use cases
 
 - Data-driven applications that require filtering values such as price ranges, ratings, or quantities using a Slider interface.  
 - Dashboard applications that allow users to adjust numeric ranges dynamically for data analysis and visualization.  
 - E-commerce applications that provide range-based filtering such as price, discount, or product attributes.  
 - Configuration screens that require setting minimum and maximum thresholds for numeric values.  
 
-## Key features
+## Key capabilities
 
-- **Numeric range selection** allows selecting values between defined minimum and maximum limits.  
-- **Orientation** allows displaying the Slider in horizontal or vertical layouts based on UI design.  
-- **Customizable label** allows rendering values with formatting based on application requirements.  
-- **Ticks and dividers** allows visualizing intervals clearly using major and minor tick marks.  
-- **Discrete mode** allows moving Slider thumbs in fixed steps using defined intervals.  
-- **Tooltip** allows displaying selected values clearly with customizable text formatting.
+- Numeric range selection: Select values between minimum and maximum limits.
+- Orientation: Display the Slider horizontally or vertically.
+- Customizable labels: Format values for application requirements.
+- Ticks and dividers: Visualize intervals with major and minor tick marks.
+- Discrete mode: Move Slider thumbs in fixed steps.
+- Tooltips: Display selected values with customizable formatting.
 
 ## Globalization
 
@@ -84,11 +84,11 @@ The following table summarizes the globalization support available in the contro
 - [Slider](https://help.syncfusion.com/maui/slider/overview) for selecting a single value from a numeric range.  
 - [Numeric Entry](https://help.syncfusion.com/maui/numericentry/overview) for precise numeric value input and adjustments.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/range-slider/getting-started) shows a step‑by‑step guide to begin using the Range Slider control.  
-- [Thumb & Overlay](https://help.syncfusion.com/maui/range-slider/thumb-and-overlay) explains how to customize the thumb and its overlay for clear, user‑friendly selection.  
-- [Labels](https://help.syncfusion.com/maui/range-slider/labels) helps configure labels and interval display.  
+- [Getting started](https://help.syncfusion.com/maui/range-slider/getting-started): Set up and use the Range Slider control.
+- [Thumb and overlay](https://help.syncfusion.com/maui/range-slider/thumb-and-overlay): Customize the thumb and overlay.
+- [Labels](https://help.syncfusion.com/maui/range-slider/labels): Configure labels and interval display.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

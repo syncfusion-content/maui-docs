@@ -1,15 +1,15 @@
 ---
 layout: post
-title:  Page Template Dependencies | Essential® UI Kit .NET MAUI | Syncfusion®
-description: The list of screen-wise resources and NuGet packages required for each Individual Essential® UI Kit for .NET MAUI Screens.
+title: Page template dependencies | Essential® UI Kit for .NET MAUI | Syncfusion®
+description: Lists the NuGet packages and resources required for each Essential® UI Kit for .NET MAUI screen.
 platform: maui
 control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Page Dependencies of Essential<sup>®</sup> UI Kit for .NET MAUI
+# Page dependencies of Essential<sup>®</sup> UI Kit for .NET MAUI
 
-This page lists the dependencies (NuGet packages) required for each XAML page in the Essential<sup>®</sup> UI Kit for .NET MAUI project  
+This page lists the NuGet package dependencies for each XAML page in the Essential<sup>®</sup> UI Kit for .NET MAUI project.
 
 ## Forms
 
@@ -517,7 +517,7 @@ This page lists the dependencies (NuGet packages) required for each XAML page in
 </div>
 </div>
 
-## Review And Ratings
+## Reviews and ratings
 
 <div class="container">
 <!-- Card 1 -->
@@ -550,7 +550,7 @@ This page lists the dependencies (NuGet packages) required for each XAML page in
 </div>
 </div>
 
-## Contact Us
+## Contact us
 
 <div class="container">
 <!-- Card 1 -->
@@ -571,7 +571,7 @@ This page lists the dependencies (NuGet packages) required for each XAML page in
 </div>
 </div>
 
-## About Us
+## About us
 
 <div class="container">
 <!-- Card 1 -->
@@ -837,7 +837,7 @@ This page lists the dependencies (NuGet packages) required for each XAML page in
 </div>
 </div>
 
-## Error And Empty
+## Error and empty
 
 <div class="container">
 <!-- Card 1 -->
@@ -1285,7 +1285,7 @@ This page lists the dependencies (NuGet packages) required for each XAML page in
 </div>
 </div>
 
-## DashBoard
+## Dashboard
 
 <div class="container">
 <!-- Card 1 -->

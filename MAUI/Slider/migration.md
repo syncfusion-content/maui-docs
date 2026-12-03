@@ -14,7 +14,7 @@ In Xamarin.Forms, the Range Slider and Slider are combined as the [Xamarin Range
 1. SfDateTimeSlider – For date-time scale.
 2. SfSlider – For numeric scale.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>

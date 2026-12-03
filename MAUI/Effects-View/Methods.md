@@ -17,7 +17,7 @@ Before using the [SfEffectsView](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/effects-view/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/effects-view/getting-started).
 
 ## ApplyEffects
 

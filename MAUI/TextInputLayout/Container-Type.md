@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Container Types in .NET MAUI Text Input Layout | Syncfusion®
+title: Container types in .NET MAUI Text Input Layout | Syncfusion®
 description: Learn how to choose and customize the container type (Filled, Outlined, or None) in the Syncfusion® .NET MAUI Text Input Layout control.
 platform: maui
 control: SfTextInputLayout
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui textinputlayout container type, syncfusion text input layout filled maui, sftextinputlayout outlined maui, .net maui text input layout none, sftextinputlayout corner radius maui, sftextinputlayout inputview padding maui
 ---
 
-# Container Types in .NET MAUI Text Input Layout
+# Container types in .NET MAUI Text Input Layout
 
 Containers improve the discoverability of the input view by creating contrast between the input view and the surrounding assistive elements (helper text, error text, character counter, and password toggle).
 
@@ -18,13 +18,13 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
-## Available Container Types
+## Available container types
 
 The [ContainerType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_ContainerType) property accepts the `ContainerType` enum. The default value is `Outlined`.
 
-| Container Type | Visual Style | When to Use |
+| Container type | Visual style | When to use |
 |----------------|--------------|-------------|
 | [Filled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ContainerType.html#Syncfusion_Maui_Core_ContainerType_Filled) | Filled background with a bottom stroke that changes color/thickness with state. | Compact forms, dense lists, and Material-style layouts. |
 | [Outlined](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ContainerType.html#Syncfusion_Maui_Core_ContainerType_Outlined) | Rounded-corner border around the input view. | Emphasized fields, settings pages, and forms that need clear separation. |
@@ -226,7 +226,7 @@ Content = new VerticalStackLayout
 
 ![Text Input Layout rendered with the None container type, showing no background or border](images/ContainerType/None_focused.jpg)
 
-## See Also
+## See also
 
 - [Assistive Labels](https://help.syncfusion.com/maui/textinputlayout/assistive-labels)
 - [Flow Direction](https://help.syncfusion.com/maui/textinputlayout/right-to-left)

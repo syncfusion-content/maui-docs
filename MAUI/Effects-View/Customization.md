@@ -17,9 +17,9 @@ Before using the [SfEffectsView](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/effects-view/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/effects-view/getting-started).
 
-## Animation Durations
+## Animation durations
 
 The three animation-duration properties control how long each effect takes to complete, in milliseconds.
 
@@ -223,7 +223,7 @@ this.Content = effectsView;
 
 {% endtabs %}
 
-## Size and Position
+## Size and position
 
 ### InitialRippleFactor
 
@@ -496,7 +496,7 @@ private async void SelectImage(SfEffectsView effectsView, Border tickFrame)
 
 ![Scale factor of 0.85 during the Scale effect](Customization_images/EffectsView_Scale.gif)
 
-## Background Colors
+## Background colors
 
 ### HighlightBackground
 
@@ -1018,4 +1018,4 @@ private void SfEffectsView_TouchDown(object sender, EventArgs e)
 
 - [Effects](https://help.syncfusion.com/maui/effects-view/effects/overview)  
 - [Features](https://help.syncfusion.com/maui/effects-view/features) 
-- [Getting Started](https://help.syncfusion.com/maui/effects-view/getting-started)
+- [Getting started](https://help.syncfusion.com/maui/effects-view/getting-started)

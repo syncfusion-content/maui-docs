@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Configure MCP Server using Syncfusion .NET CLI | Syncfusion®
-description: Learn here about how to configure the Syncfusion® .NET MAUI MCP server for AI coding clients using the Syncfusion® .NET CLI (sfdotnet).
+title: Configure MCP server using Syncfusion .NET CLI | Syncfusion®
+description: Learn how to configure the Syncfusion® .NET MAUI MCP server for AI coding clients using the Syncfusion® .NET CLI.
 platform: MAUI
 control: Syncfusion<sup>®</sup> .NET CLI
 documentation: UG

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Row Drag and Drop in .NET MAUI Data Grid | Syncfusion®
+title: Row drag and drop in .NET MAUI Data Grid | Syncfusion®
 description: Learn how to enable and customize row drag-and-drop in Syncfusion® .NET MAUI Data Grid to reorder and move records interactively.
 platform: MAUI
 control: SfDataGrid
@@ -27,7 +27,7 @@ To enable row drag and drop functionality, refer to the code example below:
  </syncfusion:SfDataGrid>
 {% endhighlight %}
 {% highlight c# %}
-dataGrid.AllowDraggingRow = true;
+dataGrid.AllowDraggingRowÂ =Â true;
 {% endhighlight %}
 {% endtabs %}
 
@@ -325,7 +325,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 
-## Disable auto scrolling 
+## Disable auto scrolling
 
 By default, the grid automatically scrolls when the drag view reaches the top or bottom boundaries during row drag operations. To disable this behavior, set the `CanAutoScroll` property to `false` in the `QueryRowDragging` event handler.
 

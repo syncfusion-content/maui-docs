@@ -1,13 +1,13 @@
 ---
 layout: post
-title: AI-Powered Process Diagram Drafting in .NET MAUI Diagram | Syncfusion®
+title: AI-powered process diagram drafting in .NET MAUI Diagram | Syncfusion®
 description: Learn how to generate a process diagram from a natural-language workflow description in Syncfusion® .NET MAUI Diagram.
 platform: maui
 control: SfDiagram
 documentation: ug
 ---
 
-# AI-Powered Process Diagram Drafting in .NET MAUI Diagram
+# AI-powered process diagram drafting in .NET MAUI Diagram
 
 Demonstrates how to combine Azure OpenAI with the Syncfusion® [.NET MAUI Diagram](https://help.syncfusion.com/maui/diagram/getting-started) control to generate a workflow diagram from a natural-language process description.
 
@@ -371,7 +371,7 @@ The generated workflow appears in the Syncfusion® .NET MAUI Diagram control.
 
 ![AI-powered process diagram drafting](Images/diagram-drafting.gif).
 
-## See Also
+## See also
 
 - [AI solution prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites)
 - [.NET MAUI Diagram getting started](https://help.syncfusion.com/maui/diagram/getting-started)

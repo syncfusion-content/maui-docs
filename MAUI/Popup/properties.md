@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Popup
+# API reference for .NET MAUI Popup
 
 ## Properties
 

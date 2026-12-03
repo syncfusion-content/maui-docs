@@ -7,7 +7,7 @@ control: Installation and Deployment
 documentation: UG
 ---
 
-# Installing Syncfusion<sup>®</sup> .NET MAUI web installer
+# Install the Syncfusion<sup>®</sup> .NET MAUI web installer
 
 **Applies to:** Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> .NET MAUI Web Installer on Windows.
 

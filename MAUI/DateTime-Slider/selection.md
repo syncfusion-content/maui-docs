@@ -7,9 +7,9 @@ control: SfDateTimeSlider
 documentation: ug
 ---
 
-# Value Selection in .NET MAUI DateTime Slider
+# Value selection in .NET MAUI DateTime Slider
 
-This section helps to learn about the value selection in the DateTime Slider.
+This section explains value selection in the DateTime Slider.
 
 ## Discrete selection
 

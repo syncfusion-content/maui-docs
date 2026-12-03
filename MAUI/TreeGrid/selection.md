@@ -66,7 +66,7 @@ Keyboard navigation is determined by the [NavigationMode](https://help.syncfusio
 
 Keyboard navigation can be turned off by setting [AllowKeyboardNavigation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowKeyboardNavigation) to `false`.
 
-## Selection Modes
+## Selection modes
 
 The [TreeGridSelectionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSelectionMode.html) enumeration applies to both row and cell selection.
 
@@ -148,7 +148,7 @@ The `SfTreeGrid` provides [SelectedIndex](https://help.syncfusion.com/cr/maui/Sy
 
 `SfTreeGrid.CurrentRow` : Provides the underlying data object of the row that contains the current cell.
 
-## Getting selected cells
+## Get selected cells
 
 When `SelectionUnit` is `Cell`, the `SfTreeGrid` provides the [GetSelectedCells](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_GetSelectedCells) and [GetSelectedCellInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_GetSelectedCellInfo_Syncfusion_Maui_GridCommon_ScrollAxis_RowColumnIndex_) methods to get the details of selected cells. Both return an empty result (an empty list or `null`) when `SelectionUnit` is not `Cell`.
 
@@ -198,7 +198,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Programmatic Selection
+## Programmatic selection
 
 ### Process selection using properties
 
@@ -224,7 +224,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Multiple Selection
+### Multiple selection
 
 When the selection mode is multiple, programmatically select more than one row by adding the underlying data objects to the `SelectedRows` collection.
 
@@ -270,7 +270,7 @@ this.treeGrid.SelectCells(
 
 N> `SelectCell` and `SelectCells` take effect only when `SelectionUnit` is `Cell`.
 
-### Select All
+### Select all
 
 Select all rows or cells in the TreeGrid using the [SelectAll()](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_SelectAll) method. When `SelectionUnit` is `Row`, all rows are selected; when it is `Cell`, all cells are selected. You can also press <kbd>Ctrl</kbd>+<kbd>A</kbd>.
 
@@ -296,7 +296,7 @@ public partial class MainPage : ContentPage
 
 N> `SelectAll` selects items only when `SelectionMode` is `Multiple`. It has no effect in `Extended` mode.
 
-## Programmatic Navigation
+## Programmatic navigation
 
 The `SfTreeGrid` supports navigation without using keys. Use the following methods to move the current cell.
 
@@ -370,7 +370,7 @@ treeGrid.SelectionMode = TreeGridSelectionMode.Extended;
 
 N> Pointer-based range selection and dragging are available for mouse input on Windows and macOS.
 
-## Shift and ctrl Key Combinations
+## Shift and Ctrl key combinations
 
 When `SelectionMode` is `Extended`, you can select multiple rows or cells by holding <kbd>Shift</kbd> while pressing the navigation keys. Before navigation begins, the current cell is marked as the pressed (anchor) cell, and the selection includes all rows or cells between the anchor and the new current cell. When <kbd>Ctrl</kbd> is added, the current cell first jumps to the boundary (first or last row or column) and the selection extends up to it.
 
@@ -430,7 +430,7 @@ When `SelectionMode` is `Extended`, you can select multiple rows or cells by hol
 
 N> When `SelectionUnit` is `Row`, <kbd>Shift</kbd> with the <kbd>Up</kbd> and <kbd>Down</kbd> keys extends the selection by rows. When `SelectionUnit` is `Cell`, the selection is extended as a rectangular range of cells.
 
-## Extended Selection Limitations
+## Extended selection limitations
 
 `Extended` selection in [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.html) has the following limitations:
 
@@ -535,7 +535,7 @@ The following properties control when selection is applied.
 {% endhighlight %}
 {% endtabs %}
 
-## Clear Selection
+## Clear selection
 
 The TreeGrid allows you to clear selection either by setting the `SelectionMode` to None or by calling the [ClearSelection()](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ClearSelection) method, which clears both selected rows and cells.
 
@@ -593,7 +593,7 @@ By default, the selected rows are deleted when the <kbd>Delete</kbd> key is pres
 {% endhighlight %}
 {% endtabs %}
 
-## Events in Selection
+## Selection events
 
 The TreeGrid provides the following events for selection. They are raised for both row and cell selection.
 
@@ -655,9 +655,9 @@ public partial class MainPage : ContentPage
 
 [CurrentCellActivating](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_CurrentCellActivating) is raised before the current cell changes and can be canceled. [CurrentCellActivated](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_CurrentCellActivated) is raised after it changes. Both provide `OldRowColumnIndex` and `NewRowColumnIndex`.
 
-## Customizing Selection Appearance
+## Customize selection appearance
 
-### Selected Row Styling
+### Selected row styling
 
 Change the selection background color and text color of selected rows using the [SelectionBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_SelectionBackground) and [SelectedRowTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_SelectedRowTextColor) properties.
 
@@ -682,7 +682,7 @@ treeGrid.DefaultStyle.SelectedRowTextColor = Colors.Black;
 
 <img alt="MAUI Tree Grid Selected Row Styling" src="Images/selection/maui_treegrid_rowselection_style.png" width="404"/>
 
-### Current Cell Border Styling
+### Current cell border styling
 
 The border drawn around the current cell can be customized using the [CurrentCellStroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_CurrentCellStroke) and [CurrentCellBorderWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_CurrentCellBorderWidth) properties. When `NavigationMode` is `Row`, use [CurrentRowHighlightColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_CurrentRowHighlightColor) to customize the current row highlight.
 
@@ -725,7 +725,7 @@ The `SfTreeGrid` supports highlighting the current row when the `SelectionMode` 
 
 <img alt="Customize the current row highlight color in .NET MAUI Tree Grid" src="Images/selection/maui_treegrid_rowhighlight.png" width="404" />
 
-## Binding Selection Properties
+## Bind selection properties
 
 The `SfTreeGrid` allows binding selection-related properties such as `SelectedIndex` and `SelectedRow` directly to properties in the ViewModel.
 

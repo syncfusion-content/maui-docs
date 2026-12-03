@@ -100,7 +100,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ![Separator](images/separator.png)
 
-## Setting input length
+## Set input length
 
 You can specify the number of input fields to match the desired OTP code length by using the Length property. The default value is `4`.
 

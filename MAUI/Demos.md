@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Installation of .NET MAUI Sample Browser App | Syncfusion®
-description: Describes how to download and install the Syncfusion® .NET MAUI Sample Browser App on each platform.
+title: Install the .NET MAUI Sample Browser app | Syncfusion®
+description: Learn how to download and install the Syncfusion® .NET MAUI Sample Browser app on each platform.
 platform: MAUI
 control: Demo
 documentation: UG
 ---
 
-# How to Get and Install the .NET MAUI Sample Browser App
+# Get and install the .NET MAUI Sample Browser app
 
 The .NET MAUI Sample Browser App is available for Android, Windows, iOS, and macOS platforms.
 

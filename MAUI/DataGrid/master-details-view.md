@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Master Details View in .NET MAUI Data Grid | Syncfusion®
+title: Master-details view in .NET MAUI Data Grid | Syncfusion®
 description: Learn how to use Master Details View in Syncfusion® .NET MAUI Data Grid to display hierarchical data with expandable parent and child records.
 platform: MAUI
 control: SfDataGrid
@@ -12,17 +12,17 @@ appliesto: UI Component Suite, Grid SDK
 # Master Details View in .NET MAUI Data Grid
 The [SfDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html) supports displaying hierarchical data using the `Master-Details View`, allowing you to represent parent-child relationships in a structured format. This feature enables the nesting of multiple levels of related data within the grid.
 
-## Key Features
+## Key capabilities
    - Display hierarchical data in a structured format using nested tables.
    - Expand or collapse [DetailsViewDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DetailsViewDataGrid.html) using an expander in a row or programmatically.
    - Support for unlimited nesting levels with relational data.
 
 <img alt="Master-Details-View" src="Images\master-details-view\maui-datagrid-detailsview-main.png" width="604"/>    
 
-## Generating Master-Details View from IEnumerable
+## Generating master-details View from IEnumerable
 The `Master-Details View` can be generated using properties of type [IEnumerable](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=net-7.0) in the underlying data model.
 
-### Steps to Generate Master-Details View for IEnumerable Properties
+### Steps to Generate master-details View for IEnumerable Properties
 1. Create a Data Model with Relations
    - Define properties of type `IEnumerable` (such as ObservableCollection<T>) to establish hierarchical relationships.
 2. Define Relations in the `SfDataGrid`
@@ -267,10 +267,10 @@ dataGrid.DetailsViewDefinition.Add(gridViewDefinition1);
 
 <img alt="manual-generate-relation" src="Images\master-details-view\maui-datagrid-manual-generate-relation2.png" width="604" /> 
 
-## Generating Master-Details View from DataTable
+## Generating master-details View from DataTable
 A `Master-Details View` can be created using [DataTable](https://learn.microsoft.com/en-us/dotnet/api/system.data.datatable?view=net-6.0) when a [DataRelation](https://learn.microsoft.com/en-us/dotnet/api/system.data.datarelation?view=net-7.0) is established between two tables in the underlying [DataSet](https://learn.microsoft.com/en-us/dotnet/api/system.data.dataset?view=net-7.0).
 
-### Steps to Generate Master-Details Relations for DataTable
+### Steps to Generate master-details Relations for DataTable
 1. **Create DataTables with Relations**
 Define multiple `DataTable` objects inside a DataSet and establish relationships between them using `DataRelation`.
 
@@ -565,7 +565,7 @@ We can customize the header appearance of `DetailsViewDataGrid` , through `Heade
 
 <img alt="auto-relation-headerstyle" src="Images\master-details-view\maui-datagrid-header-color.png" width="604" /> 
 
-### Hiding header row of Master-Details View
+### Hiding header row of master-details View
 We can hide the header row of `DetailsViewDataGrid` by setting [HeaderRowHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_HeaderRowHeight) property.
 
 {% tabs %}

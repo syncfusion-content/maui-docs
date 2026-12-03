@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Manage Syncfusion MAUI NuGet Packages using .NET CLI | Syncfusion®
-description: Learn here about how to add, update, list, and search Syncfusion® .NET MAUI NuGet packages in an existing project using the Syncfusion® .NET CLI (sfdotnet).
+title: Manage Syncfusion MAUI NuGet packages using .NET CLI | Syncfusion®
+description: Learn how to add, update, list, and search Syncfusion® .NET MAUI NuGet packages using the Syncfusion® .NET CLI.
 platform: MAUI
 control: Syncfusion<sup>®</sup> .NET CLI
 documentation: UG

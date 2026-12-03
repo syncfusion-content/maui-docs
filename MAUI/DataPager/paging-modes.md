@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Paging Modes and Navigation in .NET MAUI DataPager | Syncfusion®
-description: Learn about different paging modes (Normal and On-Demand) and programmatic navigation methods for the Syncfusion® .NET MAUI DataPager control.
+title: Paging modes and navigation in .NET MAUI DataPager | Syncfusion®
+description: Learn about normal and on-demand paging and programmatic navigation in the Syncfusion® .NET MAUI DataPager control.
 platform: MAUI
 control: SfDataPager
 documentation: UG
 keywords : maui datapager, paging modes, normal paging, on-demand paging, programmatic navigation, .net maui datapager
 ---
 
-# Paging Modes and Navigation
+# Paging modes and navigation
 
 The DataPager control supports different paging modes and provides methods for programmatic navigation to support various paging scenarios and use cases.
 
@@ -16,14 +16,14 @@ The DataPager control supports different paging modes and provides methods for p
 
 There are two different modes in paging:
 
-* **NormalPaging**: It loads the entire data collection to the `SfDataPager`.
-* **OnDemandPaging**: It loads data to the current page dynamically in `SfDataPager`.
+* `NormalPaging`: Loads the entire data collection into `SfDataPager`.
+* `OnDemandPaging`: Loads data dynamically for the current page.
 
 ### Normal paging
 
 The DataPager performs data paging using the `SfDataPager`. To enable paging, follow these steps:
 
-* Create a new instance of `SfDataPager`, and bind the data collection to the `SfDataPager.Source` property. This will internally create `SfDataPager.PagedSource`. 
+* Create a `SfDataPager` instance and bind the data collection to the `SfDataPager.Source` property. This creates `SfDataPager.PagedSource`.
 * Bind the `PagedSource` property to the `ItemsSource` of a data display control such as SfDataGrid.
 * Set the `SfDataPager.PageSize` property to determine the number of rows to be displayed on each page.
 * Set the `SfDataPager.NumericButtonCount` property to specify the number of buttons that should be displayed in view.
@@ -97,7 +97,7 @@ The following screenshot shows the result of running the above code:
 
 <img alt="Normal paging .NET MAUI DataPager." src="Images\paging-mode\net-maui-datapager-normal-paging.png" width="404" Height = "429"/>
 
-### On-Demand Paging	
+### On-demand paging
 
 In normal paging, the data collection is entirely loaded initially into the `SfDataPager`. However, the control also allows for dynamically loading the data for the current page by setting [SfDataPager.UseOnDemandPaging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_UseOnDemandPaging) to `true`.
 
@@ -172,7 +172,7 @@ private void dataPager_OnDemandLoading(object sender, OnDemandLoadingEventArgs e
 {% endhighlight %}
 {% endtabs %}
 
-> **Note:** In on-demand paging, you should not assign a value to the `Source` property. Instead, set the `PageCount` property to the total number of pages needed to display all data. This generates the required numeric buttons in the view. For example, if you have 1000 items and a page size of 15, set `PageCount` to 67.
+> **Note:** In on-demand paging, do not assign a value to the `Source` property. Instead, set `PageCount` to the total number of pages needed to display all data. For example, for 1000 items and a page size of 15, set `PageCount` to 67.
 
 When using `OnDemandPaging`, `SfDataPager.PagedSource` loads only the current page data. Upon navigation to another page, `OnDemandLoading` event is fired which loads another set of data, but maintains the previous page data in cache. When you navigate to the previous page again, `OnDemandLoading` event is not fired, and the cached data is loaded directly. 
 

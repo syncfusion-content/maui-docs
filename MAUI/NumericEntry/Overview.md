@@ -1,31 +1,31 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Numeric Entry Control | Syncfusion®
-description: Learn here all about introduction of Syncfusion® Essential Studio .NET MAUI Numeric Entry (SfNumericEntry) control, its features, and more.
+title: About Syncfusion® .NET MAUI Numeric Entry control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Numeric Entry (SfNumericEntry) control and its features.
 platform: MAUI
 control: SfNumericEntry
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Numeric Entry Control
+# About Syncfusion® .NET MAUI Numeric Entry control
 
 The Syncfusion® [.NET MAUI Numeric Entry](https://www.syncfusion.com/maui-controls/maui-numeric-entry) control is designed to provide a user-friendly and advanced input experience for numeric values. It supports a wide range of numeric formats, including currency, percentages, decimals, and more. With its key features, it enables enhanced user experience and facilitates input validation.
 
 ![.NET MAUI Numeric Entry structure](Overview_images/overview_img.png)
 
-## Business use cases
+## Use cases
 
 - Financial applications that require currency, percentage, or decimal value input with validation.  
 - Form-based applications that collect numeric data such as quantity, price, or measurements.  
 - Business systems that enforce accurate numeric input with formatting and validation rules.  
 - Data-driven applications that require increment and decrement functionality for numeric adjustments.  
 
-## Key features
+## Key capabilities
 
-- **Validation** allows validating numeric input when focus is lost or when the enter key is pressed.  
-- **Up and down buttons** provide a simple way to adjust values by incrementing or decrementing. 
-- **Flexible formatting** allows displaying values in formats such as currency, percentage, and decimals.  
-- **Culture-aware formatting** allows adapting value display based on regional and cultural settings.   
+- Validation: Validate numeric input when focus is lost or the Enter key is pressed.
+- Up and down buttons: Increment or decrement values.
+- Flexible formatting: Display currency, percentage, and decimal values.
+- Culture-aware formatting: Adapt value display to regional and cultural settings.
 
 ## Globalization
 
@@ -78,11 +78,11 @@ The following table summarizes the globalization support available in this contr
 - [Masked Entry](https://help.syncfusion.com/maui/masked-entry/overview) for formatted and restricted input scenarios.
 - [Text Input Layout](https://help.syncfusion.com/maui/textinputlayout/overview) for enhancing input fields with floating labels, validation, and styling. 
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/numericentry/getting-started) shows a step‑by‑step guide to begin using the Numeric Entry control.  
-- [Features](https://help.syncfusion.com/maui/numericentry/basic-features) explains core capabilities like validation and culture support.  
-- [Formatting](https://help.syncfusion.com/maui/numericentry/formatting) helps configure numeric formats and display.  
+- [Getting started](https://help.syncfusion.com/maui/numericentry/getting-started): Set up and use the Numeric Entry control.
+- [Features](https://help.syncfusion.com/maui/numericentry/basic-features): Explore validation and culture support.
+- [Formatting](https://help.syncfusion.com/maui/numericentry/formatting): Configure numeric formats and display.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

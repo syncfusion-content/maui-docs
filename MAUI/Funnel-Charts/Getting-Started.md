@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Funnel Chart | Syncfusion®
+title: Getting started with .NET MAUI Funnel Chart | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Funnel Chart control. Explore setup, customization, data labels, and visualization features.
 keywords: maui funnel chart, getting started, setup, project creation, initialization
 platform: maui
@@ -9,7 +9,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Funnel Chart
+# Getting started with .NET MAUI Funnel Chart
 
 This section explains how to populate the funnel chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the funnel chart.
 
@@ -254,4 +254,4 @@ The following screenshot illustrates the result of the above code.
 
 ![Funnel chart in .NET MAUI Funnel Chart](Getting-Started_Images/MAUI_funnel_chart.png)
 
-You can download the FunnelCharts Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-Funnel-Chart).
+You can download the Funnel Chart getting started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-Funnel-Chart).

@@ -8,7 +8,7 @@ documentation: ug
 keywords : maui treegrid expander column, maui tree grid expander, .net maui treegrid expander icon, maui hierarchical grid expander, maui treegrid node expansion
 ---
 
-# Expander Column Customization in .NET MAUI Tree Grid
+# Expander column customization in .NET MAUI Tree Grid
 
 The [.NET MAUI Tree Grid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) displays hierarchical data using an expander column that allows users to expand and collapse parent nodes. The `SfTreeGrid` provides various customization options for the expander column, including customizing the expander icon, changing the expander column, modifying the expander column width, and controlling the initial expansion state through a data source property.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Overview of Syncfusion® Essential Studio® .NET MAUI Products
+title: Overview of Syncfusion® Essential Studio® .NET MAUI products
 description: Basic overview of the list of available features on Syncfusion® .NET MAUI components and steps to use the guide.
 platform: MAUI
 control: .NET MAUI
@@ -9,17 +9,17 @@ documentation: UG
 
 # Welcome to Syncfusion® Essential Studio® for .NET MAUI
 
-Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> for .NET MAUI is a comprehensive suite of .NET MAUI components for building modern, cross-platform applications. It offers a wide range of high-performance, feature-rich controls such as Charts, DataGrid, Scheduler, Gauges, and Tab View. These controls help developers create visually appealing, responsive, and scalable applications with ease.
+Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> for .NET MAUI provides components for building modern cross-platform applications. It includes controls such as Charts, DataGrid, Scheduler, Gauges, and Tab View.
 
 <img src="../Images/maui-banner.webp" alt=".NET MAUI banner" />
 
-## Supported Platforms
+## Supported platforms
 
 <table class="platform-table">
   <thead>
     <tr>
-      <th>Target Platform</th>
-      <th>Supported Version</th>
+      <th>Target platform</th>
+      <th>Supported version</th>
     </tr>
   </thead>
   <tbody>
@@ -47,7 +47,7 @@ Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> for .NET MAUI is a compreh
 * .NET 10.0
 * .NET 11.0
 
-## Controls List
+## Controls list
 
 <style>
 #table
@@ -198,7 +198,7 @@ line-height: 1;
 <!-- COLUMN 1 -->
 <td>
 
-<div><p class="category-topics">SMART COMPONENTS</p></div>
+<div><p class="category-topics">Smart components</p></div>
 
 <div class="controlanchorlink">
 <a target="_self" href="https://help.syncfusion.com/maui/smartdatagrid/overview">
@@ -221,7 +221,7 @@ line-height: 1;
 </a>
 </div>
 
-<div><p class="category-topics">GRIDS</p></div>
+<div><p class="category-topics">Grids</p></div>
 
 <div class="controlanchorlink">
 <a target="_self" href="https://help.syncfusion.com/maui/datagrid/overview">
@@ -243,7 +243,7 @@ line-height: 1;
 
 <!-- Calendars -->
 <div>
-    <p class="category-topics">CALENDARS</p>
+    <p class="category-topics">Calendars</p>
 </div>
 <div class="controlanchorlink">
     <a target="_self" href="https://help.syncfusion.com/maui/scheduler/overview">
@@ -256,7 +256,7 @@ line-height: 1;
     </a>
 </div>
 
-<div><p class="category-topics">EDITORS</p></div>
+<div><p class="category-topics">Editors</p></div>
 
 <div class="controlanchorlink">
 <a target="_self" href="https://help.syncfusion.com/maui/autocomplete/overview">
@@ -352,7 +352,7 @@ line-height: 1;
 
 <!-- COLUMN 2 -->
 <td>
-<div><p class="category-topics">BUTTONS</p></div>
+<div><p class="category-topics">Buttons</p></div>
 
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/button/overview" aria-label="Overview of Syncfusion Button"><span class="sf-home-icon sf-icon-button"></span>Button</a></div>
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/checkbox/overview" aria-label="Overview of CheckBox control"><span class="sf-home-icon sf-icon-checkbox"></span>CheckBox</a></div>
@@ -361,7 +361,7 @@ line-height: 1;
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/segmented-control/overview" aria-label="Overview of Segmented Control"><span class="sf-home-icon sf-icon-segmented-button"></span>Segmented Control</a></div>
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/switch/overview" aria-label="Overview of Switch control"><span class="sf-home-icon sf-icon-switch"></span>Switch</a></div>
 
-<div><p class="category-topics">NAVIGATION</p></div>
+<div><p class="category-topics">Navigation</p></div>
 
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/navigationdrawer/overview" aria-label="Overview of Navigation Drawer"><span class="sf-home-icon sf-icon-navigation-drawer"></span>Navigation Drawer</a></div>
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/radial-menu/overview" aria-label="Overview of Radial Menu"><span class="sf-home-icon sf-icon-radial-menu"></span>Radial Menu</a></div>
@@ -369,7 +369,7 @@ line-height: 1;
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/tabview/overview" aria-label="Overview of Tab View"><span class="sf-home-icon sf-icon-tabs"></span>Tab View</a></div>
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/treeview/overview" aria-label="Overview of TreeView"><span class="sf-home-icon sf-icon-tree-view"></span>TreeView</a></div>
 
-<div><p class="category-topics">LAYOUT</p></div>
+<div><p class="category-topics">Layout</p></div>
 
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/backdrop/overview" aria-label="Learn about the Backdrop control"><span class="sf-home-icon sf-icon-backdrop"></span>Backdrop</a></div>
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/listview/overview" aria-label="Learn about the ListView control"><span class="sf-home-icon sf-icon-list-view"></span>ListView</a></div>
@@ -390,7 +390,7 @@ line-height: 1;
 
 <!-- Notification -->
 <div>
-    <p class="category-topics">NOTIFICATION</p>
+    <p class="category-topics">Notification</p>
 </div>
 <div class="controlanchorlink">
     <a target="_self" href="https://help.syncfusion.com/maui/badge-view/overview">
@@ -425,7 +425,7 @@ line-height: 1;
 
 <!-- Data Visualization -->
 <div>
-    <p class="category-topics">DATA VISUALIZATION</p>
+    <p class="category-topics">Data visualization</p>
 </div>
 <div class="controlanchorlink">
     <a href="https://help.syncfusion.com/maui/cartesian-charts/overview">
@@ -493,7 +493,7 @@ line-height: 1;
     </a>
 </div>
 
-<div><p class="category-topics">SLIDERS</p></div>
+<div><p class="category-topics">Sliders</p></div>
 
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/slider/overview" aria-label="Overview of the Slider control"><span class="sf-home-icon sf-icon-slider"></span>Slider</a></div>
 <div class="controlanchorlink"><a target="_self" href="https://help.syncfusion.com/maui/range-slider/overview" aria-label="Overview of the Range Slider control"><span class="sf-home-icon sf-icon-range-slider"></span>Range Slider</a></div>
@@ -505,7 +505,7 @@ line-height: 1;
 
 <!-- Project Management -->
 <div>
-    <p class="category-topics">PROJECT MANAGEMENT</p>
+    <p class="category-topics">Project management</p>
 </div>
 <div class="controlanchorlink">
     <a href="https://help.syncfusion.com/maui/kanban-board/overview">
@@ -514,7 +514,7 @@ line-height: 1;
 </div>
 <!-- Toolbar -->
 <div>
-    <p class="category-topics">TOOLBAR</p>
+    <p class="category-topics">Toolbar</p>
 </div>
 <div class="controlanchorlink">
     <a href="https://help.syncfusion.com/maui/toolbar/overview">
@@ -523,7 +523,7 @@ line-height: 1;
 </div>
 <!-- Viewer -->
 <div>
-    <p class="category-topics">VIEWER</p>
+    <p class="category-topics">Viewer</p>
 </div>
 <div class="controlanchorlink">
     <a target="_self" href="https://help.syncfusion.com/maui/markdownviewer/overview">
@@ -537,7 +537,7 @@ line-height: 1;
 </div>
 <!--Miscellaneous-->
 <div>
-    <p class="category-topics">MISCELLANEOUS</p>
+    <p class="category-topics">Miscellaneous</p>
 </div>
 <div class="controlanchorlink">
     <a target="_self" href="https://help.syncfusion.com/maui/avatar-view/overview">
@@ -557,7 +557,7 @@ line-height: 1;
 
 <!-- Conversational UI -->
 <div>
-    <p class="category-topics">CONVERSATIONAL UI</p>
+    <p class="category-topics">Conversational UI</p>
 </div>
 <div class="controlanchorlink">
     <a target="_self" href="https://help.syncfusion.com/maui/chat/overview">
@@ -712,7 +712,7 @@ line-height: 1;
     <div class="icon-circle">
         <span class="card-icon card-ai"></span>
     </div>
-    <h3 class="form-title">Feature Tour</h3>
+    <h3 class="form-title">Feature tour</h3>
 </div>
 <div class="form-description">Get a quick overview of key features and capabilities to kick start your journey.</div>
 <a href="https://www.syncfusion.com/maui-controls" class="explore-link">
@@ -744,7 +744,7 @@ Explore Features
     <div class="icon-circle">
     <span class="card-icon card-videos"></span>
     </div>
-    <h3 class="form-title">Tutorial Videos</h3>
+    <h3 class="form-title">Tutorial videos</h3>
 </div>
     <div class="form-description">
       Watch step‑by‑step video guides to quickly understand concepts and implementation.
@@ -762,7 +762,7 @@ Explore Features
     <div class="icon-circle">
     <span class="card-icon card-knowledge-base"></span>
     </div>
-    <h3 class="form-title">Knowledge Base</h3>
+    <h3 class="form-title">Knowledge base</h3>
 </div>
     <div class="form-description">
        Find practical solutions, troubleshooting tips and how‑to guides for common scenarios.
@@ -804,7 +804,7 @@ Read Blogs
             <div class="icon-circle">
                 <span class="card-icon card-support"></span>
             </div>
-            <h3 class="form-title">Support Ticket</h3>
+            <h3 class="form-title">Support ticket</h3>
         </div>
         <div class="form-description">
             Need assistance? Submit a support ticket and our team will help you resolve your issue quickly.
@@ -820,7 +820,7 @@ Read Blogs
             <div class="icon-circle">
                 <span class="card-icon card-feedback"></span>
             </div>
-            <h3 class="form-title">Feedback Portal</h3>
+            <h3 class="form-title">Feedback portal</h3>
         </div>
         <div class="form-description">
             Have a suggestion or feature request? Share your ideas in our Feedback Portal to help us improve.

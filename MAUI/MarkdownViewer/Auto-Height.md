@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Auto-Height in .NET MAUI Markdown Viewer | Syncfusion®
+title: Auto-height in .NET MAUI Markdown Viewer | Syncfusion®
 description: Learn how to adjust height automatically in the Syncfusion® .NET MAUI Markdown Viewer based on its rendered Markdown content.
 platform: maui
 control: SfMarkdownViewer
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui markdownviewer autosize, syncfusion markdown viewer automatic sizing, sfmarkdownviewer enableautoheight, .net maui markdown content measurement
 ---
 
-# Auto-Height in .NET MAUI Markdown Viewer
+# Auto-height in .NET MAUI Markdown Viewer
 
 ## Overview
 

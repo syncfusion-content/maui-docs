@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Explicit Data Editors in .NET MAUI DataForm | Syncfusion®
+title: Explicit data editors in .NET MAUI DataForm | Syncfusion®
 description: Learn how to explicitly create and configure data editors in Syncfusion® .NET MAUI DataForm (SfDataForm) for custom data form layouts.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# Explicit Data Editors in .NET MAUI DataForm
+# Explicit data editors in .NET MAUI DataForm
 
 ## Explicitly create data editors
 

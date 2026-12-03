@@ -14,11 +14,11 @@ The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Sf
 
 > **Note:** **Styling Priority Order:** Column-level styles (explicit) take precedence over implicit TargetType styles, which take precedence over the default TreeGridStyle.
 
-## Column Styling
+## Column styling
 
 You can apply the style for a particular column by using [TreeGridColumn.CellStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_CellStyle) and [TreeGridColumn.HeaderStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_HeaderStyle) property. Column-level styling allows you to customize the appearance of cells and headers for a specific column in TreeGrid.
 
-### Cell Styling
+### Cell styling
 You can apply styling for cells of a particular column in TreeGrid using [TreeGridColumn.CellStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_CellStyle) property.
 
 {% tabs %}
@@ -54,7 +54,7 @@ You can apply styling for cells of a particular column in TreeGrid using [TreeGr
 
 <img alt="Column cell style" src="Images\styling\maui-treegrid-column-cell-styling.png" width="404"/>
 
-### Header Styling
+### Header styling
 You can apply styling for header cell of a particular column in TreeGrid using [TreeGridColumn.HeaderStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_HeaderStyle) property.
 
 {% tabs %}
@@ -88,11 +88,11 @@ You can apply styling for header cell of a particular column in TreeGrid using [
 
 <img alt="Column header style" src="Images\styling\maui-treegrid-column-header-styling.png" width="404"/>
 
-## Implicit Styling
+## Implicit styling
 
 The appearance of `TreeGrid` and its inner elements can be customized by writing style of TargetType to those control. If the key is not specified, then the style will be applied to all the SfTreeGrid in its scope.
 
-### Styling Record Cell
+### Styling record cells
 
 The record cells can be customized by writing a style for [TreeGridCell](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridCell.html) TargetType. The underlying record serves as the DataContext for `TreeGridCell`.
 
@@ -134,7 +134,7 @@ The record cells can be customized by writing a style for [TreeGridCell](https:/
 
 <img alt="Implicit cell style" src="Images\styling\maui-treegrid-implicit-record-cell-style.png" width="404"/>
 
-### Styling Header Cell
+### Styling header cells
 
 The header cells can be customized by writing a style for [TreeGridHeaderCell](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridHeaderCell.html) TargetType.
 
@@ -159,7 +159,7 @@ The header cells can be customized by writing a style for [TreeGridHeaderCell](h
 
 <img alt="Implicit header style" src="Images\styling\maui-treegrid-implicit-header-cell-style.png" width="404"/>
 
-### Styling Record Row
+### Styling record rows
 
 The record row can be customized by writing a style for [TreeGridRow](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridRow.html) TargetType.
 
@@ -180,7 +180,7 @@ The record row can be customized by writing a style for [TreeGridRow](https://he
 
 <img alt="Implicit row style" src="Images\styling\maui-treegrid-implicit-record-row-style.png" width="404"/>
 
-### Styling Header Row
+### Styling header rows
 
 The header row can be customized by writing a style for [TreeGridHeaderRow](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridHeaderRow.html) TargetType.
 
@@ -201,7 +201,7 @@ The header row can be customized by writing a style for [TreeGridHeaderRow](http
 
 <img alt="Implicit header row style" src="Images\styling\maui-treegrid-implicit-header-row-style.png" width="404"/>
 
-## Default Styling
+## Default styling
 
 You can customize the appearance of the TreeGrid by using the `DefaultStyle` property. The following example demonstrates how to apply basic styling:
 
@@ -233,7 +233,7 @@ this.Content = treeGrid;
 
 <img alt="Default style" src="Images\styling\maui-treegrid-default-style.png" width="404"/>
 
-### Set TreeGrid Style from Application Resources
+### Set the TreeGrid style from application resources
 
 You can write custom style for the properties in the `SfTreeGrid.DefaultStyle` class using the application resource and consume the custom style as a static resource to the DefaultStyle property for the required TreeGrid used on that page.
 
@@ -258,7 +258,7 @@ You can write custom style for the properties in the `SfTreeGrid.DefaultStyle` c
 {% endhighlight %}
 {% endtabs %}
 
-### Set TreeGrid Style from Page Resources
+### Set the TreeGrid style from page resources
 
 You can write custom style for the properties in the `SfTreeGrid.DefaultStyle` class using page resource and consume the custom style as a static resource to the DefaultStyle property for the required TreeGrid used on that page.
 
@@ -354,7 +354,7 @@ this.Content = treeGrid;
 
 <img alt="Changing the border color" src="Images\styling\maui-treegrid-grid-line-customization.png" width="404"/>
 
-### Stroke Thickness
+### Stroke thickness
 
 The grid line stroke thickness of column header and data row cells can be customized by setting [TreeGridStyle.GridLineStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_GridLineStrokeThickness) and [TreeGridStyle.HeaderGridLineStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_HeaderGridLineStrokeThickness) properties.
 

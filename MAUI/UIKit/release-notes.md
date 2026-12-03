@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Release Notes | Essential® UI Kit for .NET MAUI | Syncfusion®
-description: this page contains details about Essential® UI Kit for .NET MAUI Release notes History | Syncfusion®
+description: Lists release notes for Essential® UI Kit for .NET MAUI.
 platform: maui
 control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Essential UI Kit for .NET MAUI Release Notes
+# Essential UI Kit for .NET MAUI release notes
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI offers elegantly designed XAML pages for MAUI apps, compatible with Windows, Android, iOS, and macOS. These pages uses the MVVM design pattern for seamless integration.
 

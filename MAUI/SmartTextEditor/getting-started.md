@@ -1,16 +1,16 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Smart Text Editor | Syncfusion®
+title: Getting started with .NET MAUI Smart Text Editor | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Smart Text Editor control. Explore setup, features, examples, and customization options.
 platform: maui
 control: SfSmartTextEditor
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Smart Text Editor
-This section explains how to add the [.NET MAUI SmartTextEditor](https://www.syncfusion.com/maui-controls/maui-smart-texteditor) control. It covers only the basic features needed to get started with the Syncfusion AI-Powered Text Editor. Follow the steps below to add a .NET MAUI AI-Powered Text Editor control to your project.
+# Getting started with .NET MAUI Smart Text Editor
+This section explains how to add the [.NET MAUI SmartTextEditor](https://www.syncfusion.com/maui-controls/maui-smart-texteditor) control. It covers the basic features required to get started with the Syncfusion AI-powered Text Editor.
 
-N> The Smart Text Editor is distributed as part of the `Syncfusion.Maui.SmartComponents` package provides advanced AI-assisted features to enhance text editing and content management. Ensure your application has the required AI service configuration to enable these features.
+N> The Smart Text Editor is distributed as part of the `Syncfusion.Maui.SmartComponents` package, which provides advanced AI-assisted features. Ensure your application has the required AI service configuration to enable these features.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -20,16 +20,16 @@ N> The Smart Text Editor is distributed as part of the `Syncfusion.Maui.SmartCom
 Before proceeding, ensure the following are set up:
 1. Install .NET SDK
   - [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later must be installed.
-2. Set up a .NET MAUI Environment with Visual Studio. Supported Visual Studio Versions:
+2. Set up a .NET MAUI environment with Visual Studio. Supported Visual Studio versions:
   - Visual Studio 2026: Required for .NET 10 or later development.
 
-## Step 1: Create a New .NET MAUI Project
+## Step 1: Create a new .NET MAUI project
 
 1. Go to **File > New > Project** and choose the **.NET MAUI App** template.
 2. Name the project and choose a location. Then click **Next**.
 3. Select the .NET framework version and click **Create**.
 
-## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI SmartComponents NuGet Package
+## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI SmartComponents NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.SmartComponents](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.html) and install the latest version.
@@ -41,17 +41,17 @@ Before proceeding, ensure the following are set up:
 ## Prerequisites
 
 Before proceeding, ensure the following are set up:
-1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later is installed.
+1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with Visual Studio Code. 
-3. Ensure that the .NET MAUI extension is installed and configured as described [here.](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-8.0&tabs=visual-studio-code)
+3. Install and configure the .NET MAUI extension as described in the [Visual Studio Code setup guide](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-8.0&tabs=visual-studio-code).
 
-## Step 1: Create a New .NET MAUI Project
+## Step 1: Create a new .NET MAUI project
 1. Open the command palette by pressing `Ctrl+Shift+P` and type **.NET:New Project** and enter.
 2. Choose the **.NET MAUI App** template.
 3. Select the project location, type the project name and press **Enter**.
 4. Then choose **Create project.**
 
-## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI SmartComponents NuGet Package
+## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI SmartComponents NuGet package
 
 1. Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (backtick) to open the integrated terminal in Visual Studio Code.
 2. Ensure you're in the project root directory where your .csproj file is located.
@@ -67,16 +67,16 @@ Before proceeding, ensure the following are set up:
 Before proceeding, ensure the following are set up:
 
 1. Ensure you have the latest version of JetBrains Rider.
-2. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later is installed.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+2. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
+3. Install and configure the MAUI workloads as described in the [JetBrains Rider setup guide](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
-## Step 1: Create a new .NET MAUI Project
+## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select .NET (C#), and choose the .NET MAUI App template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
-## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI SmartComponents NuGet Package
+## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI SmartComponents NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.SmartComponents](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.html) and install the latest version.
@@ -85,7 +85,7 @@ Before proceeding, ensure the following are set up:
 {% endtabcontent %}
 {% endtabcontents %}
 
-## Step 3: Register Syncfusion handler
+## Step 3: Register the Syncfusion handler
 
 Make sure to add the namespace.
 
@@ -103,7 +103,7 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %} 
 {% endtabs %}
 
-## Step 4: Register the AI Service
+## Step 4: Register the AI service
 
 Make sure to add the namespace.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: RTL Support in .NET MAUI Step Progress Bar | Syncfusion®
+title: RTL support in .NET MAUI Step Progress Bar | Syncfusion®
 description: Learn about right-to-left support in Syncfusion® .NET MAUI Step Progress Bar (SfStepProgressBar) control for RTL languages.
 platform: maui
 control: SfStepProgressBar

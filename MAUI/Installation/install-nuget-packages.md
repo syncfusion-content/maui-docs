@@ -9,9 +9,9 @@ documentation: UG
 
 # Install Syncfusion<sup>®</sup> MAUI NuGet packages
 
-**Applies to:** Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> MAUI NuGet packages on .NET MAUI.
+**Applies to:** Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> MAUI NuGet packages for .NET MAUI.
 
-**NuGet** is a package management system for Visual Studio that allows you to easily add, update, and remove external libraries in your application. Syncfusion<sup>®</sup> publishes all MAUI NuGet packages on [nuget.org](https://www.nuget.org/packages?q=Tag%3A%22Maui%22+Syncfusion). The Syncfusion<sup>®</sup> MAUI NuGet packages can be used without installing the Syncfusion<sup>®</sup> installer. You can simply reference the Syncfusion<sup>®</sup> MAUI NuGet packages in your MAUI application to develop with the Syncfusion<sup>®</sup> MAUI components.
+**NuGet** is a package management system for Visual Studio that adds, updates, and removes external libraries in your application. Syncfusion<sup>®</sup> publishes the MAUI NuGet packages on [nuget.org](https://www.nuget.org/packages?q=Tag%3A%22Maui%22+Syncfusion). You can use these packages without installing the Syncfusion<sup>®</sup> installer.
 
 ## Prerequisites
 
@@ -19,7 +19,7 @@ documentation: UG
 * A .NET MAUI project that targets a Syncfusion<sup>®</sup> MAUI-supported target framework (see the [Syncfusion MAUI system requirements](https://help.syncfusion.com/maui/system-requirements)).
 * An internet connection so Visual Studio can reach the `nuget.org` package source.
 
-## Installation using Package Manager UI
+## Install using Package Manager UI
 
 The NuGet **Package Manager UI** allows you to search, install, uninstall, and update Syncfusion<sup>®</sup> MAUI NuGet packages in your applications and solutions. To find and install the Syncfusion<sup>®</sup> MAUI NuGet packages in your Visual Studio MAUI application, follow the steps below.
 
@@ -43,7 +43,7 @@ The NuGet **Package Manager UI** allows you to search, install, uninstall, and u
 
 5. At this point, your application has all the required Syncfusion<sup>®</sup> assemblies, and you will be ready to start building a high-performance, responsive app with [Syncfusion<sup>®</sup> MAUI components](https://www.syncfusion.com/maui-controls). You can also refer to the [MAUI help documentation](https://help.syncfusion.com/maui/introduction/overview) for development.
 
-## Installation using the dotnet (.NET) CLI
+## Install using the dotnet CLI
 
 The [dotnet Command Line Interface (CLI)](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-dotnet-cli) allows you to add, restore, pack, publish, and manage packages without making any changes to your application files. [`dotnet add package`](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-add-package?tabs=netcore2x) adds a package reference to the project file, then runs [`dotnet restore`](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-restore?tabs=netcore2x) to install the package.
 
@@ -76,7 +76,7 @@ Follow the instructions below to use the dotnet CLI command to install the Syncf
 
 5. Your application now has all the required Syncfusion<sup>®</sup> assemblies, and you are ready to start building a high-performance, responsive app with [Syncfusion<sup>®</sup> MAUI components](https://www.syncfusion.com/maui-controls). You can also refer to the [MAUI help documentation](https://help.syncfusion.com/maui/introduction/overview) for development.
 
-## Installation using Package Manager Console
+## Install using Package Manager Console
 
 The **Package Manager Console** saves NuGet package installation time since you do not have to search for the Syncfusion<sup>®</sup> MAUI NuGet package you want to install; you can type the installation command to install the appropriate Syncfusion<sup>®</sup> MAUI NuGet package. Follow the instructions below to use the Package Manager Console to reference the Syncfusion<sup>®</sup> MAUI component as NuGet packages in your MAUI application.
 

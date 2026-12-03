@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Legend API Reference for .NET MAUI Pyramid Chart
+# Legend API reference for .NET MAUI Pyramid Chart
 
 ## Properties
 

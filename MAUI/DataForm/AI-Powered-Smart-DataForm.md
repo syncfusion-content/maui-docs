@@ -1,17 +1,17 @@
 ---
 layout: post
-title: AI-Powered Smart Data Entry in .NET MAUI DataForm | Syncfusion®
+title: AI-powered smart data entry in .NET MAUI DataForm | Syncfusion®
 description: Learn how to build AI-powered smart data entry forms in .NET MAUI DataForm by integrating Azure OpenAI services for intelligent field handling.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# AI-Powered Smart Data Entry in .NET MAUI DataForm
+# AI-powered smart data entry in .NET MAUI DataForm
 
 This guide explains how to implement AI-powered smart data forms in a .NET MAUI application using Syncfusion® DataForm ([SfDataForm](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html)) and AIAssistView ([SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html)) controls. These forms automatically generate fields, validate input, and guide users interactively using AI logic from Azure OpenAI Services.
 
-## Integrating AI-powered smart DataForm Generation in .NET MAUI DataForm
+## Integrating AI-powered smart DataForm generation
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
 
@@ -48,9 +48,9 @@ internal async Task<string> GetResultsFromAI(string userPrompt)
 {% endhighlight %}
 {% endtabs %}
 
-### Step 1: Designing the User Interface
+### Step 1: Design the user interface
 
-#### Editor and Button - Capturing User Prompts
+#### Editor and button: Capturing user prompts
 
 Use an Editor to collect natural language prompts and a Button to send the prompt to Azure OpenAI. The Editor allows users to describe the form they want, while the Button triggers the logic to process the prompt and generate the form.
 
@@ -91,7 +91,7 @@ Use an Editor to collect natural language prompts and a Button to send the promp
 
 {% endtabs %}
 
-#### Busy Indicator - Showing Processing Status
+#### Busy indicator: Showing processing status
  
 The SfBusyIndicator provides visual feedback while the AI processes the prompt. It is shown during form generation and hidden once the form is ready.
 
@@ -110,7 +110,7 @@ xmlns:core="clr-namespace:Syncfusion.Maui.Core;assembly=Syncfusion.Maui.Core"
 
 {% endtabs %}
 
-#### DataForm - Displaying the Generated Form
+#### DataForm: Displaying the generated form
 
 The SfDataForm renders the generated form dynamically based on the AI response. 
 
@@ -135,7 +135,7 @@ xmlns:dataform="clr-namespace:Syncfusion.Maui.DataForm;assembly=Syncfusion.Maui.
 
 {% endtabs %}
 
-#### AI AssistView - Providing Suggestions
+#### AI AssistView: Providing suggestions
  
 The SfAIAssistView offers contextual help, such as real-time suggestions or chatbot-style assistance. 
 
@@ -163,9 +163,9 @@ The SfAIAssistView offers contextual help, such as real-time suggestions or chat
 
 {% endtabs %}
 
-### Step 2: Create and Edit DataForm Items using Azure OpenAI
+### Step 2: Create and edit DataForm items using Azure OpenAI
 
-#### Creating DataForm Items
+#### Create DataForm items
 
 We first create a button click event that triggers the AI-powered form item generation process.
 
@@ -194,7 +194,7 @@ We first create a button click event that triggers the AI-powered form item gene
 
 {% endtabs %}
 
-#### Generate Items from User Prompts
+#### Generate items from user prompts
 
 The following method sends the user’s prompt to Azure OpenAI and processes the response to generate actions such as New Form, Change Title, Add, Remove, or Replace.
 
@@ -302,11 +302,11 @@ private async void GenerateAIDataForm(string userPrompt)
 
 {% endtabs %}
 
-#### Generating a New DataForm
+#### Generate a new DataForm
 
 When the user request is identified as "New Form", a complete form can be created dynamically.
 
-#### Editing DataForm Items
+#### Edit DataForm items
 
 Azure OpenAI also allows editing an existing form. The following operations are supported:
  

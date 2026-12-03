@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Highlighting Matched Text in .NET MAUI ComboBox | Syncfusion®
+title: Highlighting matched text in .NET MAUI ComboBox | Syncfusion®
 description: Learn about highlighting matched text in the Syncfusion® .NET MAUI ComboBox (SfComboBox) control and more.
 platform: maui
 control: SfComboBox
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu.
 ---
 
-# Highlighting Matched Text in .NET MAUI ComboBox
+# Highlighting matched text in .NET MAUI ComboBox
 
 The [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control can highlight the characters that match the text typed into the editor, making items in the drop-down easier to identify. Highlighting is enabled through the [TextHighlightMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_TextHighlightMode) property and is applied only when `IsEditable` and `IsFilteringEnabled` are `true`.
 
@@ -18,7 +18,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Highlight modes
 
@@ -194,7 +194,7 @@ public class SocialMedia
 
 ![Multiple Occurrence highlight in the .NET MAUI ComboBox drop-down](images/HighlightingText/multipleoccurence2.png)
 
-## See Also
+## See also
 
 * [Searching](https://help.syncfusion.com/maui/combobox/searching)
 * [Editing](https://help.syncfusion.com/maui/combobox/editing)

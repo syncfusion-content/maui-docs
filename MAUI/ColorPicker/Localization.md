@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Localization in the .NET MAUI Color Picker | Syncfusion®
-description: Learn about localization support in the Syncfusion® .NET MAUI Color Picker (SfColorPicker) control and more.
+description: Learn how to localize the Syncfusion® .NET MAUI Color Picker control.
 platform: MAUI
 control: SfColorPicker
 documentation: UG
@@ -18,7 +18,7 @@ Before using the [SfColorPicker](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/colorpicker/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/colorpicker/getting-started).
 
 ## Set the UI culture
 
@@ -108,12 +108,12 @@ To localize the color picker based on `CurrentUICulture` using `.resx` files, fo
 
    ![resource-file-name-value-pair](Images/Localization/add-name-value-pair.png)
 
-7. Rebuild the project so the resource generator emits the strongly-typed `Color Picker` (or your custom) resource class.
+6. Rebuild the project so the resource generator emits the strongly typed `ColorPicker` resource class.
 
-8. Run the app. The color picker reads strings from the `.resx` that matches `CurrentUICulture`. If no match is found, the neutral `SfColorPicker.resx` is used.
+7. Run the app. The color picker reads strings from the `.resx` that matches `CurrentUICulture`. If no match is found, the neutral `SfColorPicker.resx` is used.
 
 ## See also
 
 * [Customization in .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/customization)
-* [Mode and Value](https://help.syncfusion.com/maui/colorpicker/mode)
-* [Display View Customization](https://help.syncfusion.com/maui/colorpicker/display-view)
+* [Mode and value](https://help.syncfusion.com/maui/colorpicker/mode)
+* [Display view customization](https://help.syncfusion.com/maui/colorpicker/display-view)

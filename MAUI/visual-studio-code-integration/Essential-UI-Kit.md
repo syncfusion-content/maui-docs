@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Essential® UI Kit for .NET MAUI | MAUI | Syncfusion®
-description: The Syncfusion® Essential® UI Kit for .NET MAUI extension offers the predefined design Screens for the MAUI Apps.
+title: Essential® UI Kit for .NET MAUI in Visual Studio Code | Syncfusion®
+description: Learn how to add prebuilt UI Kit templates to a .NET MAUI application in Visual Studio Code.
 platform: maui
 control: Syncfusion<sup>®</sup> Extensions
 documentation: ug

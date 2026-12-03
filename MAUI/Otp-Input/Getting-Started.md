@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI OTP Input | Syncfusion®
+title: Getting started with .NET MAUI OTP Input | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI OTP Input (SfOtpInput) control in your cross-platform applications.
 platform: MAUI
 control: SfOtpInput
 documentation: UG
 ---
 
-# Getting Started with .NET MAUI OTP Input
+# Getting started with .NET MAUI OTP Input
 
 This section provides a detailed guide on how to get started with the OTP Input for .NET MAUI and includes a walkthrough to configure the .NET MAUI OTP Input in a real-time scenario. Follow the steps below to add the .NET MAUI OTP Input to your project.
 
@@ -29,7 +29,7 @@ Before proceeding, ensure the following are set up:
 
 ## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI  NuGet package
 
-1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
+1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for Syncfusion.Maui.OtpInput and install the latest version.
 3. Ensure the necessary dependencies are installed correctly, and the project is restored.
 
@@ -49,7 +49,7 @@ Before proceeding, ensure the following are set up:
 1. Open the command palette by pressing `Ctrl+Shift+P` and type **.NET:New Project** and enter.
 2. Choose the **.NET MAUI App** template.
 3. Select the project location, type the project name and press **Enter**.
-4. Then choose **Create project.**
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI  NuGet package
 
@@ -67,19 +67,19 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+3. Make sure the MAUI workloads are installed and configured as described in the [Rider documentation](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI  NuGet package
 
-1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
+1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for Syncfusion.Maui.OtpInput and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed correctly and that the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}

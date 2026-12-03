@@ -353,7 +353,7 @@ The following code example illustrates the converter used for applying custom gr
 
 {% tabs %}
 {% highlight c# %}
-public class GroupConverter : IValueConverter
+publicÂ classÂ GroupConverterÂ :Â IValueConverter
 {
     public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
     {
@@ -650,7 +650,7 @@ The [DataGridColumnGroupChangedEventArgs](https://help.syncfusion.com/cr/maui/Sy
 
  `Syncfusion.Data.Group`: Retrieves the expanded group.
 
-### GroupCollapsing event 
+### GroupCollapsing event
 
 The [SfDataGrid.GroupCollapsing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_GroupCollapsing) event occurs when group is being collapsed.
 

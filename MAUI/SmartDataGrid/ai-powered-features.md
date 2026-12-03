@@ -1,7 +1,7 @@
 ---
 layout: post
-title: AI-Powered Features in .NET MAUI Smart Data Grid control | Syncfusion®
-description: Learn to use AI-powered natural language commands in in Syncfusion® .NET MAUI Smart Data Grid to analyze, interact with, and manage data effortlessly.
+title: AI-powered features in .NET MAUI Smart Data Grid control | Syncfusion®
+description: Learn how to use AI-powered natural language commands in the Syncfusion® .NET MAUI Smart Data Grid to analyze and manage data.
 platform: MAUI
 control: SfSmartDataGrid
 documentation: UG
@@ -9,7 +9,7 @@ keywords : maui datagrid, ai assist, natural language commands, sorting, groupin
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# AI-Powered features in .NET MAUI Smart Data Grid
+# AI-powered features in .NET MAUI Smart Data Grid
 
 The [SfSmartDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartDataGrid.html) provides AI-powered capabilities that enable grid operations through natural language prompts. Instead of manually configuring sort criteria, filter conditions, or grouping levels through UI controls, you can type natural language commands to perform these actions instantly. Actions such as sorting, grouping, filtering, highlighting, and clearing can be applied using simple text commands. Multi-column operations are supported in a single prompt for efficient interaction with the grid.
 
@@ -17,7 +17,7 @@ The [SfSmartDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartC
 
 Sorting organizes data by one or more columns in ascending or descending order. Multi-column sorting can be applied in a single command, and previously applied sorting can be removed using a clear command.
 
-### Example Prompts
+### Example prompts
 
 ```
 // Applies sort to the City column in Descending direction
@@ -36,7 +36,7 @@ clear sorting
 
 Grouping organizes data by one or more columns as specified in the command. Multiple commands can be combined to create multi-level grouping, and grouping can be removed using a clear command.
 
-### Example Prompts
+### Example prompts
 
 ```
 // Groups data by Country column
@@ -53,9 +53,9 @@ clear grouping
 
 ## Filtering
 
-Filtering uses natural language conditions like *equals*, *contains*, *greaterThan*, or *between* to build predicates internally and apply them to the grid. Multi step filters using **AND/OR** can be expressed in a single prompt and filters can be cleared with a single command.
+Filtering uses natural language conditions such as *equals*, *contains*, *greaterThan*, or *between* to build predicates and apply them to the grid. Multi-step filters using **AND/OR** can be expressed in a single prompt, and filters can be cleared with a single command.
 
-### Example Prompts
+### Example prompts
 
 ```
 // Filters rows where Country equals Germany
@@ -74,13 +74,13 @@ clear filters
 
 Highlighting applies styles to rows or cells that meet specified conditions. A color can be included in the command; if no color is specified, the default highlight color is used. Multiple highlight rules can be combined, and highlights can be cleared individually or all at once.
 
-### Supported Color Formats
+### Supported color formats
 
 - **Named colors**: Red, LightPink, Yellow, Green, Blue, etc. (standard .NET color names)
 - **Hex format**: #FF0000 or FF0000 (6-digit hexadecimal)
 - **RGB format**: RGB(255, 0, 0) or (255, 0, 0)
 
-### Example Prompts
+### Example prompts
 
 ```
 // Highlights rows where Total is greater than 1000 with LightPink color

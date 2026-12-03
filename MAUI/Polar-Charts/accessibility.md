@@ -12,7 +12,7 @@ appliesto: UI Component Suite, Chart SDK
 
 Enhance .NET MAUI Polar Charts' accessibility with user-friendly design, ensuring inclusive features for seamless navigation and usability for all users. Polar chart data points are fully accessible with individual focus and screen reader announcements.
 
-## Chart Elements and Announcements
+## Chart elements and announcements
 
 <table>
 <tr>
@@ -39,7 +39,7 @@ Enhance .NET MAUI Polar Charts' accessibility with user-friendly design, ensurin
 
 N> Accessibility support for chart segment navigation and screen reader announcements is not available for PolarAreaSeries. For this series, individual data points cannot receive accessibility focus and their values are not announced by the screen reader.
 
-## Enable Accessibility
+## Enable accessibility
 To enable accessibility support on your device:
 <table>
 <tr>
@@ -64,7 +64,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Keyboard Navigation
+## Keyboard navigation
 
 ### Windows (Narrator)
 
@@ -112,7 +112,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Gesture Navigation
+## Gesture navigation
 
 ### Android (TalkBack)
 
@@ -164,6 +164,6 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Related Documentation
+## Related documentation
 
 - [Syncfusion MAUI Cartesian Charts Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)

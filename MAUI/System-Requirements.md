@@ -7,7 +7,7 @@ control: Installation and Deployment
 documentation: UG
 ---
 
-# System Requirements for .NET MAUI Controls
+# System requirements for .NET MAUI controls
 
 The following are the system requirements for using the .NET MAUI controls.
 
@@ -314,7 +314,7 @@ The following are the system requirements for using the .NET MAUI controls.
   }
 </style>
 
-## Operating Systems & Hardware
+## Operating systems and hardware
 
 The following table summarizes the operating systems and hardware required to develop, build, and run .NET MAUI applications on Windows and macOS (Mac Catalyst).
 
@@ -347,7 +347,7 @@ The following table summarizes the operating systems and hardware required to de
 </div>
 
 
-## Development Environment
+## Development environment
 
 Our .NET MAUI components are compatible with the following development environments.
 
@@ -380,7 +380,7 @@ Our .NET MAUI components are compatible with the following development environme
 </style>
 
 
-## Supported .NET Versions
+## Supported .NET versions
 
 The following .NET versions are supported.
 
@@ -397,7 +397,7 @@ The following .NET versions are supported.
   </div>
 </div>
 
-## Supported Platforms
+## Supported platforms
 
 .NET Multi-platform App UI (.NET MAUI) apps can be developed for the following platforms.
 

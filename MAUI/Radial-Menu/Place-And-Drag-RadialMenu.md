@@ -7,7 +7,7 @@ control: SfRadialMenu
 documentation: UG
 ---
 
-# Placing and Dragging in .NET MAUI Radial Menu
+# Place and drag in .NET MAUI Radial Menu
 
 You can place the Radial Menu anywhere on its parent layout and drag it within that layout. The default position is the center of the parent; set the [Point](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.RadialMenu.SfRadialMenu.html#Syncfusion_Maui_RadialMenu_SfRadialMenu_Point) property to override that. Enable dragging with the [IsDragEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.RadialMenu.SfRadialMenu.html#Syncfusion_Maui_RadialMenu_SfRadialMenu_IsDragEnabled) property and react to drag start / end with the [DragBegin](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.RadialMenu.SfRadialMenu.html#Syncfusion_Maui_RadialMenu_SfRadialMenu_DragBegin) and [DragEnd](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.RadialMenu.SfRadialMenu.html#Syncfusion_Maui_RadialMenu_SfRadialMenu_DragEnd) events.
 
@@ -19,7 +19,7 @@ Before using the [SfRadialMenu](https://help.syncfusion.com/cr/maui/Syncfusion.M
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/radial-menu/getting-started) documentation.
 
-## Dragging Radial Menu
+## Drag the Radial Menu
 
 You can enable or disable dragging by using the [IsDragEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.RadialMenu.SfRadialMenu.html#Syncfusion_Maui_RadialMenu_SfRadialMenu_IsDragEnabled) property. When dragging is enabled, the user can grab the rim and move the menu within its parent layout.
 
@@ -201,7 +201,7 @@ private void RadialMenu_DragEnd(object sender, DragEndEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## Placing the Radial Menu
+## Place the Radial Menu
 
 You can place the Radial Menu at a specific position on its parent layout by setting the [Point](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.RadialMenu.SfRadialMenu.html#Syncfusion_Maui_RadialMenu_SfRadialMenu_Point) property. The position of the Radial Menu is calculated based on the parent layout’s center point.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Clipboard Operations in .NET MAUI Data Grid | Syncfusion®
-description: Learn all about Clipboard Operations in Syncfusion® .NET MAUI Data Grid, including copying, pasting, and customizing clipboard behavior.
+title: Clipboard operations in .NET MAUI Data Grid | Syncfusion®
+description: Learn how to copy, paste, cut, and customize clipboard behavior in the Syncfusion® .NET MAUI Data Grid.
 platform: MAUI
 control: SfDataGrid
 documentation: ug
@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Grid SDK
 ---
 
 
-# Clipboard Operations in .NET MAUI Data Grid
+# Clipboard operations in .NET MAUI Data Grid
 
 The [SfDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.html) provides support for clipboard operations such as cut, copy, and paste data within the control and between other applications such as Notepad and Excel. Clipboard operations for copy and paste are enabled by default. You can copy selected records/cells from SfDataGrid by pressing  <kbd>Ctrl+C</kbd> and paste the content from [Clipboard](https://learn.microsoft.com/en-us/dotnet/api/system.windows.clipboard?view=windowsdesktop-7.0&viewFallbackFrom=net-5.0) to SfDataGrid by pressing <kbd>Ctrl+V</kbd>.
 
@@ -352,7 +352,7 @@ this.dataGrid.CopyPasteController.Cut();
 
 ### Paste Operations
 
-#### Programmatically Paste in DataGrid   
+#### Programmatically Paste in DataGrid
 
 To paste clipboard values into SfDataGrid, use the [Paste](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DataGridCopyPasteController.html#Syncfusion_Maui_DataGrid_DataGridCopyPasteController_Paste) method in `CopyPasteController`:
 

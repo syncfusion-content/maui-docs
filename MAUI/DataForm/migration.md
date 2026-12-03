@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Migration to .NET MAUI DataForm | Syncfusion®
-description: Learn about migration from Syncfusion® Xamarin DataForm to .NET MAUI DataForm control with API comparisons.
+title: Migrating to .NET MAUI DataForm | Syncfusion®
+description: Learn how to migrate from Syncfusion® Xamarin DataForm to .NET MAUI DataForm.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# Migration from Xamarin DataForm to .NET MAUI DataForm
+# Migrating from Xamarin DataForm to .NET MAUI DataForm
 
-To make the migration from the [Xamarin SfDataForm](https://www.syncfusion.com/xamarin-ui-controls/xamarin-dataform) to the [.NET MAUI SfDataForm](https://www.syncfusion.com/maui-controls/maui-dataform) easier, most of the APIs from the `Xamarin SfDataForm` were kept in the `.NET MAUI SfDataForm`. However, to maintain the consistency of API naming in the `.NET MAUI SfDataForm`, some of the APIs have been renamed. Please find the difference in the following topics.
+Most APIs from [Xamarin SfDataForm](https://www.syncfusion.com/xamarin-ui-controls/xamarin-dataform) are available in [.NET MAUI SfDataForm](https://www.syncfusion.com/maui-controls/maui-dataform). Some APIs have been renamed for consistency with .NET MAUI naming conventions. The namespace, class, property, enum, event, and method changes are listed in the following sections.
 
 ## Namespaces
 

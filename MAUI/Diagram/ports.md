@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Ports in MAUI Diagram | Syncfusion®
+title: Ports in .NET MAUI Diagram | Syncfusion®
 description: Learn how to add and customize PointPort connections in the Syncfusion® .NET MAUI Diagram control for precise node connector interactions.
 platform: maui
 control: SfDiagram
@@ -67,7 +67,7 @@ using Syncfusion.Maui.Diagram;
 
 ---
 
-## Port Position
+## Port position
 
 The `Offset` property defines the position of a port relative to its host node. The position is specified using normalized coordinates, where the values range from `0` to `1`.
 

@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Popup
+# Liquid Glass effect in .NET MAUI Popup
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Popup (SfPopup) control.
 
@@ -15,7 +15,7 @@ The Liquid Glass Effect introduces a modern, translucent design with adaptive co
 
 Follow these steps to enable and configure the Liquid Glass Effect in the Popup control:
 
-### Step 1: Enable the liquid glass effect on Popup
+### Step 1: Enable the liquid glass effect on the Popup
 
 Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html#Syncfusion_Maui_Popup_SfPopup_EnableLiquidGlassEffect) property to `true` on the [SfPopup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html) control to apply the Liquid Glass Effect. When enabled, the effect is also applied to popup view and dependent controls and provides responsive interaction for a smooth and engaging user experience.
 

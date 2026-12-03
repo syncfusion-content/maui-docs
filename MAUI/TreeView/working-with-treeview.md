@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Working with .NET MAUI TreeView Control | Syncfusion®
-description: Learn here all about Working with Syncfusion® .NET MAUI TreeView (SfTreeView) control, its elements, and more.
+title: Working with .NET MAUI TreeView | Syncfusion®
+description: Learn how to interact with nodes and handle changes in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
@@ -222,7 +222,7 @@ public class MainPage : ContentPage
 ## Reset TreeView items
 
 You can reset the visible TreeView items by using the [ResetTreeViewItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_ResetTreeViewItems_System_Object_) method. If the parameter is null, all the visible TreeView items will reset. If you are passing the data object as a parameter, a particular TreeView item will reset.
- 
+
 **Reset all visible items:**
 
 {% tabs %}

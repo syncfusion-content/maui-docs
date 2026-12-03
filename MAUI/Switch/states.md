@@ -85,7 +85,7 @@ this.Content = sfSwitch;
 
 ![Indeterminate state.](Images/States/net-maui-switch-indeterminate.png)
 
-## Disabled On state
+## Disabled on state
 
 Set the [IsOn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html#Syncfusion_Maui_Buttons_SfSwitch_IsOn) property to `true` and the [IsEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html#Syncfusion_Maui_Buttons_SfSwitch_IsEnabled) property to `false` to put the Switch in the disabled `On` state.
 
@@ -111,7 +111,7 @@ this.Content = sfSwitch;
 
 ![Disabled On state.](Images/States/net-maui-switch-disabled-on.png)
 
-## Disabled Off state
+## Disabled off state
 
 Set the [IsOn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html#Syncfusion_Maui_Buttons_SfSwitch_IsOn) property to `false` and the [IsEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html#Syncfusion_Maui_Buttons_SfSwitch_IsEnabled) property to `false` to put the Switch in the disabled `Off` state.
 
@@ -134,7 +134,7 @@ this.Content = sfSwitch;
 
 ![Disabled Off state.](Images/States/net-maui-switch-disabled-off.png)
 
-## Disabled Indeterminate state
+## Disabled indeterminate state
 
 Set [AllowIndeterminateState](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html#Syncfusion_Maui_Buttons_SfSwitch_AllowIndeterminateState) to `true`, [IsOn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html#Syncfusion_Maui_Buttons_SfSwitch_IsOn) to `null`, and [IsEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html#Syncfusion_Maui_Buttons_SfSwitch_IsEnabled) to `false` to put the Switch in the disabled `Indeterminate` state.
 
@@ -160,7 +160,7 @@ this.Content = sfSwitch;
 
 ![Disabled Indeterminate state.](Images/States/net-maui-switch-disabled-indeterminate.png)
 
-## See Also
+## See also
 
 - [Customization in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/customization)
 - [States in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/states)

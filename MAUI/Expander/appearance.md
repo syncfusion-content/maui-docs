@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Appearance in .NET MAUI Expander control | Syncfusion®
-description: Learn here all about Appearance support in Syncfusion® .NET MAUI Expander (SfExpander) control and more.
+title: Appearance in .NET MAUI Expander | Syncfusion®
+description: Learn how to customize the header icon, background, and icon color in the Syncfusion® .NET MAUI Expander control.
 platform: MAUI
 control: SfExpander
 documentation: ug
@@ -1038,7 +1038,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI Expander Header Icon Color customization](Images/appearance/maui-expander-header-iconcolor.png) 
 
-## Visual State Manager
+## Visual state manager
 
 The appearance of the [SfExpander](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html) can be customized using the following `VisualStates`:
 

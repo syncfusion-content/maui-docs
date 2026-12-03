@@ -1,17 +1,17 @@
 ---
 layout: post
-title: AI-Powered Smart Searching in .NET MAUI ComboBox | Syncfusion®
-description: Learn about how to implement AI-powered smart search using Syncfusion® .NET MAUI ComboBox (SfComboBox) control.
+title: AI-powered smart searching in .NET MAUI ComboBox | Syncfusion®
+description: Learn how to implement AI-powered smart search using the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfCombobox
 documentation: ug
 ---
 
-# AI-Powered Smart Searching in .NET MAUI ComboBox 
+# AI-powered smart searching in .NET MAUI ComboBox
 
 This article walks you through the implementation of an advanced search experience in the Syncfusion [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control. The example uses Azure OpenAI to provide an intelligent, AI-driven search experience.
 
-## Integrating Azure AI for Smart Search
+## Integrating Azure AI for smart search
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
 
@@ -59,7 +59,7 @@ public async Task<string> GetResultsFromAI(string prompt, CancellationToken canc
 
 The [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control allows you to apply custom filter logic to suggest items based on your specific filter criteria by utilizing the [FilterBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_FilterBehavior) property, which is the entry point for our smart search logic.
 
-**Step 1:** Let’s create a new business model to search country names. Refer to the following code example.
+**Step 1:** Create a business model to search country names.
 
 {% tabs %}
 {% highlight c# %}
@@ -247,12 +247,12 @@ Apply custom filtering to the [ComboBox](https://help.syncfusion.com/cr/maui/Syn
 
 The following image demonstrates the output of the above AI-based search using a custom filtering sample.
 
-![.NET MAUI Combobox With AI Smart Search.](Images/AISearch/ai_smart_search.gif)
+![.NET MAUI ComboBox with AI smart search](Images/AISearch/ai_smart_search.gif)
 
 You can find the complete sample from this [link.](https://github.com/syncfusion/maui-demos/tree/master/MAUI/SmartDemos/SampleBrowser.Maui.SmartDemos/Samples/SmartDemos/ComboBoxGettingStarted)
 
 ## See also
 
-* [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started)
+* [Getting started](https://help.syncfusion.com/maui/combobox/getting-started)
 * [Filtering](https://help.syncfusion.com/maui/combobox/filtering)
 * [Searching](https://help.syncfusion.com/maui/combobox/searching)

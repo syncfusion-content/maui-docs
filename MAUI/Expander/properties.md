@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Expander control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI Expander (SfExpander) control.
+description: Learn about properties and events of the Syncfusion® .NET MAUI Expander control.
 platform: maui
 control: SfExpander
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Expander
+# API reference for .NET MAUI Expander
 
 ## Properties
 

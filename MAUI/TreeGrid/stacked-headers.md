@@ -9,7 +9,7 @@ appliesto: UI Component Suite
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegrid, .net maui tree grid, stacked header, maui treegrid stacked header, stacked column, multilevel header
 ---
 
-# Stacked Headers in .NET MAUI Tree Grid
+# Stacked headers in .NET MAUI Tree Grid
 
 The [.NET MAUI Tree Grid](https://www.syncfusion.com/maui-controls/maui-treegrid) supports displaying additional unbound, multiple or multilevel header rows known as [StackedHeaderRows]() that span across multiple TreeGrid columns. These headers can be used to group one or more related columns under a common category, providing better visual organization for complex hierarchical data.
 

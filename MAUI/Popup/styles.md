@@ -632,7 +632,7 @@ namespace GettingStarted
 
 ![Syncfusion .NET MAUI Popup Displaying with blur radius](Images/styles/maui-popup-with-blur-radius.png)
 
-## Changing the close button icon
+## Change the close button icon
 
 You can change the close button icon of the [SfPopup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html); see the following code example.
 
@@ -683,7 +683,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI Popup Displaying with close button icon](Images/styles/maui-popup-with-close-button-icon.png)
 
-## Setting shadow
+## Set the shadow
 
 The `SfPopup` allows you to add a shadow effect to the popup. Refer to the code example below.
 

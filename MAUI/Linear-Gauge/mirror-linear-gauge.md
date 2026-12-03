@@ -34,7 +34,7 @@ SfLinearGauge gauge = new SfLinearGauge();
 
 ![Mirror .NET MAUI Linear Gauge](images/mirrored/mirrored.PNG)
 
-## Comparison of Mirrored and Normal Gauge
+## Compare mirrored and normal gauges
 
 The following screenshot provides a comparison of the mirrored and normal Linear Gauge. In the image, the left side shows the normal gauge and the right side shows the mirrored gauge.
 

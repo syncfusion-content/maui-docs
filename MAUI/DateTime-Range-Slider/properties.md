@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties in .NET MAUI DateTime Range Slider | Syncfusion®
-description: Overview of properties and events for the .NET MAUI DateTime Range Slider control, including API details and usage.
+description: Learn about properties and events of the Syncfusion® .NET MAUI DateTime Range Slider control.
 platform: maui
 control: SfDateTimeRangeSlider
 documentation: ug
 ---
 
-# API Reference for .NET MAUI DateTime Range Slider
+# API reference for .NET MAUI DateTime Range Slider
 
 ## Properties
 

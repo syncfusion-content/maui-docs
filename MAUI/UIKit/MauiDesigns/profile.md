@@ -7,7 +7,7 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Profile Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI profile designs
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI Profile offers a collection of **5 screens**, designed to streamline your development process and elevate your application’s user experience.
 

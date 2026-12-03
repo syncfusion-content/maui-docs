@@ -8,9 +8,9 @@ documentation: UG
 keywords : .net maui switch, maui switch, .net maui switch rtl, maui switch flow direction.
 ---
 
-# Right-to-Left in .NET MAUI Switch
+# Right-to-left in .NET MAUI Switch
 
-The [.NET MAUI Switch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html) control supports a right-to-left (RTL) layout direction. Use the `FlowDirection` property to control the layout direction of the Switch. The following example sets `FlowDirection` directly on the Switch:
+The [.NET MAUI Switch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html) supports right-to-left (RTL) layout. Use `FlowDirection` to set the layout direction.
 
 {% tabs %}
 
@@ -31,11 +31,11 @@ this.Content = sfSwitch;
 
 {% endtabs %}
 
-The following image shows the Switch in RTL mode.
+The following image shows Switch in RTL mode.
 
 ![RTL flow direction](Images/RTL/RTL_Switch.png)
 
-## See Also
+## See also
 
 - [Customization in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/customization)
 - [States in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/states)

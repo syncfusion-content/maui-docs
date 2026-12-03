@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Migrating from Xamarin to .NET MAUI Switch | Syncfusion® 
-description: Learn about migrating from Syncfusion® Xamarin Switch to the Syncfusion® .NET MAUI Switch control, and more.
+title: Migrating from Xamarin to .NET MAUI Switch | Syncfusion®
+description: Learn how to migrate from Syncfusion® Xamarin Switch to .NET MAUI Switch.
 platform: MAUI
 control: SfSwitch
 documentation: UG
 ---  
 
-# Migrating from Xamarin Switch to .NET MAUI Switch
+# Migrate from Xamarin Switch to .NET MAUI Switch
 
-To facilitate easier migration from Xamarin SfSwitch to .NET MAUI SfSwitch, most of the APIs from Xamarin SfSwitch have been retained in MAUI SfSwitch. However, to maintain API naming consistency in MAUI SfSwitch, some APIs have been renamed. The changes in APIs from Xamarin SfSwitch to MAUI SfSwitch are detailed as follows:
+Most Xamarin `SfSwitch` APIs are retained in .NET MAUI `SfSwitch`. Some APIs were renamed for .NET MAUI naming consistency.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>

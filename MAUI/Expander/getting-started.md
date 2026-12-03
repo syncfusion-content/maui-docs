@@ -1,16 +1,16 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Expander control | Syncfusion®
+title: Getting started with .NET MAUI Expander control | Syncfusion®
 canonical_url: "https://www.syncfusion.com/maui-controls/maui-expander"
-description: Learn here all about how to get started with Syncfusion® .NET MAUI Expander (SfExpander) control, its elements and more.
+description: Learn how to set up and configure the Syncfusion® .NET MAUI Expander control.
 platform: MAUI
 control: SfExpander
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Expander
+# Getting started with .NET MAUI Expander
 
-This section guides you through setting up and configuring a [Expander](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html) in your .NET MAUI application. Follow the steps below to add a basic Expander to your project.
+This section explains how to set up and configure an [Expander](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html) in a .NET MAUI application.
 
 To quickly get started with the .NET MAUI Expander, watch this video:
 <style>#MAUIExpanderVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUIExpanderVideoTutorial' src='https://www.youtube.com/embed/zTVbps0m8i0'></iframe>
@@ -50,10 +50,10 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the Command Palette by pressing **Ctrl+Shift+P** and type **.NET:New Project** and press Enter.
+1. Open the Command Palette by pressing **Ctrl+Shift+P**, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
-3. Select the project location, type the project name and press Enter.
-4. Then choose **Create project**.
+3. Select the project location, type the project name, and press **Enter**.
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Expander NuGet package
 
@@ -75,15 +75,15 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Expander NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.Expander](https://www.nuget.org/packages/Syncfusion.Maui.Expander/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, open the Terminal in Rider and manually run: `dotnet restore`.
+3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
@@ -400,7 +400,7 @@ N> For better layout organization and future extensibility, it is recommended to
 {% endhighlight %}
 {% endtabs %}
 
-## Additional Configuration
+## Additional configuration
 
 For platform-specific configurations and advanced usage, refer to the following resources:
 
@@ -415,7 +415,7 @@ The following screenshot illustrates the result of the above code.
 
 ![Syncfusion .NET MAUI Expander Defining the Header and Content](Images/maui-expander-getting_started.png)
 
-N> You can download the Expander Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-.net-maui-expander).
+N> You can download the Expander getting started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-.net-maui-expander).
 
 N> You can refer to our [.NET MAUI Expander](https://www.syncfusion.com/maui-controls/maui-expander) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI Expander Example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Expander) that shows you how to render and configure the Expander in .NET MAUI.
 

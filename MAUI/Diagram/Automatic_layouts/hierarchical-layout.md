@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Hierarchical Tree in MAUI Diagram | Syncfusion®
+title: Hierarchical tree in .NET MAUI Diagram | Syncfusion®
 description: Render .NET MAUI Diagram hierarchical trees from nodes and connectors or a DataSource with auto parent-child layout.
 platform: maui
 control: SfDiagram 
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Diagram SDK
 ---
 
-# Hierarchical Tree in .NET MAUI Diagram
+# Hierarchical tree in .NET MAUI Diagram
 
 The hierarchical tree layout arranges nodes in a tree-like structure, where the nodes in the hierarchical layout may have multiple parents. There is no need to specify the layout root.
 

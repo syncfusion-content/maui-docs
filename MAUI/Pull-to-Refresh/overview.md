@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Overview about .NET MAUI Pull to Refresh control | Syncfusion®
-description: Learn about the introduction of Syncfusion® .NET MAUI Pull to Refresh (SfPullToRefresh) control, its elements and more.
+title: Overview of the .NET MAUI Pull to Refresh control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Pull to Refresh (SfPullToRefresh) control and its features.
 platform: MAUI
 control: SfPullToRefresh
 documentation: ug
@@ -27,14 +27,14 @@ The following properties are commonly used when working with `SfPullToRefresh`:
 | `PullingView` | Displays a custom view while the user is pulling. |
 | `RefreshingView` | Displays a custom view while a refresh operation is running. |
 
-## Business use cases
+## Use cases
 
 - Mobile applications that require refreshing list or grid data using pull gestures.
 - Social and content apps that update feeds, messages, or notifications dynamically.
 - Dashboard applications that update metrics, data points, or live information on demand.
 - Business and enterprise apps that allow users to reload data efficiently without navigating away from the screen.
 
-## Key features
+## Key capabilities
 
 ### Transition mode
 
@@ -92,10 +92,10 @@ For additional accessibility guidance, see the .NET MAUI accessibility documenta
 - [DataGrid](https://help.syncfusion.com/maui/datagrid/overview) for refreshing tabular data with grid-based views.
 - [Busy Indicator](https://help.syncfusion.com/maui/busy-indicator/overview) for showing loading feedback during refresh operations.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/pull-to-refresh/getting-started) shows a step-by-step guide to begin using the PullToRefresh control.
-- [MVVM Support](https://help.syncfusion.com/maui/pull-to-refresh/mvvm) explains how to use commands, data binding, and refresh state management.
+- [Getting started](https://help.syncfusion.com/maui/pull-to-refresh/getting-started): Set up and use the PullToRefresh control.
+- [MVVM support](https://help.syncfusion.com/maui/pull-to-refresh/mvvm): Use commands, data binding, and refresh state management.
 - [Customization](https://help.syncfusion.com/maui/pull-to-refresh/customization) explains how to customize appearance, templates, and interaction behavior.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.
 

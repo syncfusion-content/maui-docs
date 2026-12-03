@@ -1,7 +1,7 @@
 ---
 layout: post
-title: About .NET MAUI TreeView Control | Syncfusion®
-description: Learn here all about introduction of the Syncfusion® .NET MAUI TreeView (SfTreeView) control, its elements and more.
+title: About Syncfusion® .NET MAUI TreeView control | Syncfusion®
+description: Learn about the Syncfusion® .NET MAUI TreeView (SfTreeView) control.
 platform: MAUI
 control: TreeView
 documentation: ug
@@ -9,27 +9,27 @@ documentation: ug
 
 # Overview of .NET MAUI TreeView
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI TreeView](https://www.syncfusion.com/maui-controls/maui-treeview) is a data-oriented control that displays the hierarchical data,such as organizational structures and nested connections, within your application. It provides a user-friendly way to interact with complex data structures and navigate through different levels of information by allowing users to expand and collapse nodes to reveal or hide underlying information.
+Syncfusion<sup>&reg;</sup> [.NET MAUI TreeView](https://www.syncfusion.com/maui-controls/maui-treeview) displays hierarchical data such as organizational structures and nested connections. Users can expand and collapse nodes to navigate data relationships.
 
 ![Syncfusion .NET MAUI TreeView overview](Images/overview/treeview_overview.png)
- 
-## Business use cases
 
-- Applications that require displaying hierarchical data such as folders, organizational structures, or category trees.  
-- File Explorer and Document Management systems that support navigation through nested directories and items.  
-- Data-driven applications that organize related information into expandable and collapsible groups.  
-- Business applications that require intuitive navigation through multi-level structured data.  
+## Use cases
 
-## Key features
+- Applications that display folders, organizational structures, or category trees.
+- File and document management systems that navigate nested directories.
+- Data-driven applications that organize information into expandable groups.
+- Business applications that navigate multi-level structured data.
 
-- **Optimized performance** allows smooth rendering using efficient view reuse techniques.  
-- **Data binding** allows binding hierarchical data or manually creating unbound tree structures.  
-- **Selection** allows selecting nodes using multiple selection modes and keyboard navigation.  
-- **Item templating** allows customizing the appearance of each node for rich UI design.  
-- **Expand and collapse** allows revealing or hiding child nodes for better navigation.  
-- **Drag and drop** allows reordering or reorganizing nodes interactively.  
-- **Filtering** allows locating nodes quickly using built-in text matching or custom predicates.  
-- **Sorting** allows ordering nodes in ascending or descending order using one or more sort descriptors.  
+## Key capabilities
+
+- Optimized performance: Render nodes efficiently by reusing views.
+- Data binding: Bind hierarchical data or create unbound node structures.
+- Selection: Select nodes using multiple modes and keyboard navigation.
+- Item templating: Customize node appearance.
+- Expand and collapse: Reveal or hide child nodes.
+- Drag and drop: Reorder and reorganize nodes.
+- Filtering: Locate nodes using text matching or custom predicates.
+- Sorting: Order nodes using one or more sort descriptors.
 
 ## Globalization
 
@@ -42,7 +42,7 @@ The following table summarizes the globalization support available in this contr
 
 .legend{
   display: inline-flex !important;
-  flex-direction: row !important; 
+  flex-direction: row !important;
   gap: 16px !important;
 }
 </style>
@@ -51,7 +51,7 @@ The following table summarizes the globalization support available in this contr
 <span style="display: inline-flex; align-items: center; gap: 6px;">
 <img src="../Images/full-support.svg" width="16"> Full Support
 </span>
- 
+
 <span style="display: inline-flex; align-items: center; gap: 6px;">
 <img src="../Images/partial-support.svg" width="16"> Partial Support
 </span>
@@ -77,7 +77,7 @@ The following table summarizes the globalization support available in this contr
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/partial-support.svg" alt="partial-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
-</tr> 
+</tr>
 </table>
 
 ## Related controls
@@ -86,11 +86,11 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for displaying flat data collections.
 - [Accordion](https://help.syncfusion.com/maui/accordion/overview) for organizing grouped data into expandable and collapsible sections.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/treeview/getting-started) shows a step‑by‑step guide to begin using the TreeView control.  
-- [MVVM](https://help.syncfusion.com/maui/treeview/mvvm) explains how to bind hierarchical data and configure structure.  
-- [Customization](https://help.syncfusion.com/maui/treeview/appearance) helps customize node appearance and behavior.  
+- [Getting started](https://help.syncfusion.com/maui/treeview/getting-started) provides setup instructions.
+- [MVVM](https://help.syncfusion.com/maui/treeview/mvvm) explains hierarchical data binding.
+- [Customization](https://help.syncfusion.com/maui/treeview/appearance) explains node appearance and behavior.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Customize Tab Bar in .NET MAUI Tab View | Syncfusion®
-description: Learn all about custom header support in the Syncfusion® .NET MAUI Tab View (SfTabView) control and more.
+description: Learn how to customize the tab bar in the Syncfusion® .NET MAUI Tab View control.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---
 
-# Customize Tab Bar in .NET MAUI Tab View
+# Customize the tab bar in .NET MAUI Tab View
 
 The [.NET MAUI Tab View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html) control supports customizing the tab bar appearance and layout through the following properties:
 
@@ -449,7 +449,7 @@ SfTabView tabView = new SfTabView
 
 ![Tab width mode set to size-to-content with scrolling enabled](images/Tab-Width-Mode-SizeToFit.png)
 
-## Customize the TabBarSize
+## Customize TabBarSize
 
 The size of the tab bar can be customized by setting the [TabBarSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabBarSize) property. The property is of type `double` and the default size is `48`. The `TabBarSize` property controls the tab bar's height when `TabBarPlacement` is `Top` or `Bottom`, and its width when `TabBarPlacement` is `Left` or `Right`.
 
@@ -481,7 +481,7 @@ SfTabView tabView = new SfTabView
 
 {% endtabs %}
 
-## Customize the TabBarHeight
+## Customize TabBarHeight
 
 The height of the tab bar can be customized by setting the [TabBarHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabBarHeight) property. The default height is 48.
 
@@ -514,15 +514,15 @@ SfTabView tabView = new SfTabView
 {% endhighlight %}
 {% endtabs %}
 
-N> The `TabBarHeight` property is `obsolete` - use `TabBarSize` instead. When `TabBarPlacement` is Top or Bottom, `TabBarSize` controls the tab bar's height; when `TabBarPlacement` is Left or Right, `TabBarSize` controls the tab bar's width.
+N> The `TabBarHeight` property is obsolete. Use `TabBarSize` instead. When `TabBarPlacement` is `Top` or `Bottom`, `TabBarSize` controls the tab bar height. When `TabBarPlacement` is `Left` or `Right`, `TabBarSize` controls the tab bar width.
 
 ## Customize the tab header text alignment
 
 The horizontal text alignment of the tab header can be customized by setting the [HeaderHorizontalTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_HeaderHorizontalTextAlignment) property. The property is of type `TextAlignment` and the default value is `Center`. This property accepts the following values:
 
-- `Start` - Places the text at the starting position in the header tab.
-- `Center` - Places the text at the center of the header tab.
-- `End` - Places the text at the end of the header tab.
+- `Start`: Places the text at the starting position in the header tab.
+- `Center`: Places the text at the center of the header tab.
+- `End`: Places the text at the end of the header tab.
 
 {% tabs %}
 
@@ -553,7 +553,7 @@ SfTabView tabView = new SfTabView
 
 ![Tab header text aligned to the center](images/HorizontalTextAlignmentCenter.png)
 
-## Customize the HeaderItemSpacing
+## Customize HeaderItemSpacing
 
 Use the [HeaderItemSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_HeaderItemSpacing) property to set the spacing between tab items. The property is of type `double` and the default spacing is `36`.
 
@@ -589,7 +589,7 @@ SfTabView tabView = new SfTabView
 
 ![Header item spacing set to 100](images/HeaderItemSpacing.png)
 
-## AnimationEasing
+## Animation easing
 
 The animation of the tab item content and selection indicator can be customized by setting the [AnimationEasing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_AnimationEasing) property. The property is of type `Easing` and the default value is `Easing.Linear`. Common values include `Easing.Linear`, `Easing.CubicInOut`, `Easing.SpringOut`, and `Easing.BounceIn`.
 
@@ -709,9 +709,9 @@ SfTabView tabView = new SfTabView
 
 You can customize the border of the tab header area in .NET MAUI Tab View using the following properties:
 
-- [TabBarBorderColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabBarBorderColor) - Sets the border color.
-- [TabBarBorderThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabBarBorderThickness) - Sets the border thickness.
-- [TabBarCornerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabBarCornerRadius) - Sets the corner radius of the tab bar's border.
+- [TabBarBorderColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabBarBorderColor): Sets the border color.
+- [TabBarBorderThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabBarBorderThickness): Sets the border thickness.
+- [TabBarCornerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabBarCornerRadius): Sets the corner radius of the tab bar border.
 
 {% tabs %}
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Fixed Hint Position in .NET MAUI Text Input Layout | Syncfusion®
+title: Fixed hint position in .NET MAUI Text Input Layout | Syncfusion®
 description: Learn how to keep the hint label always at the top (always-floated) position in the Syncfusion® .NET MAUI Text Input Layout control.
 platform: maui
 control: SfTextInputLayout
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui textinputlayout ishintalwaysfloated, syncfusion text input layout fixed hint maui, sftextinputlayout always floated hint maui, .net maui text input layout hint position, sftextinputlayout hint floating maui
 ---
 
-# Fixed Hint Position in .NET MAUI Text Input Layout
+# Fixed hint position in .NET MAUI Text Input Layout
 
 By default, the hint label in [Text Input Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html) floats to the top of the input line only when the input view is focused or contains a value. When the input is empty and unfocused, the hint sits in the input line as a placeholder. Set the [IsHintAlwaysFloated](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_IsHintAlwaysFloated) property to `true` to keep the hint label permanently at the top, regardless of focus or value state.
 
@@ -20,7 +20,7 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
 ## Always-floated hint with Filled container
 
@@ -110,8 +110,8 @@ Content = inputLayout;
 
 ![None-container Text Input Layout with the hint label always floated at the top](images/FixedHintPosition/HintPositionNone.png)
 
-## See Also
+## See also
 
-- [Container Types](https://help.syncfusion.com/maui/textinputlayout/container-type)
+- [Container types](https://help.syncfusion.com/maui/textinputlayout/container-type)
 - [Assistive Labels](https://help.syncfusion.com/maui/textinputlayout/assistive-labels)
 - [Custom Font](https://help.syncfusion.com/maui/textinputlayout/custom-font)

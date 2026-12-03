@@ -9,7 +9,7 @@ documentation: ug
 
 ---
 
-# Appearance Customization in .NET MAUI Rating
+# Appearance customization in .NET MAUI Rating
 
 ## Prerequisites
 
@@ -33,12 +33,12 @@ Use [`RatingSettings`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Input
 * [`RatedStroke`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.RatingSettings.html#Syncfusion_Maui_Inputs_RatingSettings_RatedStroke) 
 * [`UnratedStroke`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.RatingSettings.html#Syncfusion_Maui_Inputs_RatingSettings_UnratedStroke)
 
-### Stroke Thickness
+### Stroke thickness
 
 * [`RatedStrokeThickness`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.RatingSettings.html#Syncfusion_Maui_Inputs_RatingSettings_RatedStrokeThickness)
 * [`UnratedStrokeThickness`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.RatingSettings.html#Syncfusion_Maui_Inputs_RatingSettings_UnratedStrokeThickness)
 
-## Set Fill Color
+## Set fill color
 
 [`SfRating`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html) supports setting the fill color for the rated and unrated items.
 
@@ -108,7 +108,7 @@ SfRating rating = new SfRating()
 
 ![Unrated item fill color](images/unrated-fill.png)
 
-## Set Stroke
+## Set stroke
 
 [`SfRating`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html) supports setting the stroke color for the rated and unrated items.
 
@@ -178,7 +178,7 @@ SfRating rating = new SfRating()
 
 ![Unrated item stroke](images/unrated-stroke.png)
 
-## Set Stroke Thickness
+## Set stroke thickness
 
 [`SfRating`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html) supports setting the stroke thickness for the rated and unrated items. The value is a `double` in device-independent units (DIU) and must be greater than or equal to zero.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About .NET MAUI ListView control | Syncfusion®
-description: Learn here all about introduction of Syncfusion® .NET MAUI ListView (SfListView) control, its elements and more.
+description: Learn about Syncfusion® .NET MAUI ListView (SfListView) control and its features.
 platform: MAUI
 control: ListView
 documentation: ug
@@ -9,30 +9,30 @@ documentation: ug
 
 # Overview of .NET MAUI ListView
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI ListView](https://www.syncfusion.com/maui-controls/maui-listview) renders set of data items using Maui views or custom templates. Data can easily be grouped, sorted, and filtered.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI ListView](https://www.syncfusion.com/maui-controls/maui-listview) renders data items using .NET MAUI views or custom templates. Data can be grouped, sorted, and filtered.
 
 ![Syncfusion .NET MAUI ListView overview ](images/overview/overview_listview.png)
  
-## Business use cases
+## Use cases
 
 - Data-driven applications that require efficient display of large collections using list or grid layouts.  
 - E-commerce and catalog apps that present products with rich templates and grouped categories.  
 - Messaging and social apps that display dynamic lists with real-time updates and infinite scrolling.  
 - Business applications that require sorting, grouping, and filtering of data in list-based views.  
 
-## Key features
+## Key capabilities
 
-- **Optimized performance support** allows smooth rendering using efficient view reuse techniques.  
-- **Item templating support** allows designing rich and customized UI layouts for each data item.  
-- **Dynamic template selection** allows using DataTemplateSelector to define different UI layouts based on item type.  
-- **Auto-fit item sizing** allows adjusting item size automatically based on content within the template.  
-- **Multiple layout support** allows displaying items in both linear and grid arrangements.  
-- **Orientation support** allows switching between horizontal and vertical list layouts.  
-- **Data operations support** allows sorting, grouping, and filtering data efficiently.  
-- **Group header customization** allows customizing group headers with sticky header support.  
-- **Selection support** allows choosing items using various selection modes and gestures.  
-- **Header and footer support** allows adding sticky headers and footers for better content organization.  
-- **Load more support** allows loading additional data automatically or manually when scrolling reaches the list boundaries.  
+- Optimized performance: Uses efficient view reuse techniques.
+- Item templates: Design customized layouts for each data item.
+- Dynamic template selection: Use `DataTemplateSelector` for item-specific layouts.
+- Auto-fit sizing: Adjust item size based on template content.
+- Layout options: Display items in linear or grid arrangements.
+- Orientation: Support horizontal or vertical lists.
+- Data operations: Sort, group, and filter data efficiently.
+- Group headers: Customize and pin group headers.
+- Selection: Choose items using selection modes and gestures.
+- Headers and footers: Add sticky content for better organization.
+- Load more: Load additional data automatically or manually.
 
 ## Globalization
 
@@ -89,12 +89,12 @@ The following table summarizes the globalization support available in this contr
 - [Cards](https://help.syncfusion.com/maui/cards/overview) for presenting content using card-based layouts.
 - [ComboBox](https://help.syncfusion.com/maui/combobox/overview) for displaying and selecting items from a dropdown list.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/listview/getting-started) shows a step‑by‑step guide to begin using the ListView control.  
-- [Layouts](https://help.syncfusion.com/maui/listview/layouts) explains how to configure list and grid layouts.  
-- [Grouping](https://help.syncfusion.com/maui/listview/grouping) helps implement grouping and data organization.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
+- [Getting started](https://help.syncfusion.com/maui/listview/getting-started): Set up and use the ListView control.
+- [Layouts](https://help.syncfusion.com/maui/listview/layouts): Configure list and grid layouts.
+- [Grouping](https://help.syncfusion.com/maui/listview/grouping): Organize items into groups.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and UI examples.
 
 ## Resources
 

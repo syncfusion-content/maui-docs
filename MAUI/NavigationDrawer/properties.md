@@ -7,7 +7,7 @@ control: SfNavigationDrawer
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Navigation Drawer
+# API reference for .NET MAUI Navigation Drawer
 
 ## Properties
 
@@ -99,7 +99,7 @@ documentation: ug
     </tr>
 </table>
 
-## DrawerSettings Properties
+## DrawerSettings properties
 
 <table>
     <tr>

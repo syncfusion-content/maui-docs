@@ -7,7 +7,7 @@ control: SfSmartDataGrid
 documentation: ug
 ---
 
-# API Reference for .NET MAUI SmartDataGrid
+# API reference for .NET MAUI SmartDataGrid
 
 ## Properties
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About Syncfusion .NET MAUI Kanban Board control | Syncfusion
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Kanban Board control and more details.
+description: Learn about Syncfusion® Essential Studio .NET MAUI Kanban Board control.
 platform: maui
 control: Kanban
 documentation: ug
@@ -14,19 +14,19 @@ The Syncfusion® [.NET MAUI Kanban](https://www.syncfusion.com/gantt-sdk/maui-ka
 
 ![.NET MAUI kanban overview ](images/overview/kanban-overview.png)
 
-## Business use cases
+## Use cases
 
-- **Project management** - applications that require visual tracking of tasks across multiple workflow stages.
-- **Agile development** - tools that support Kanban-based planning and task organization.
-- **Business workflow** - systems that manage process stages such as `Pending`, `In Progress`, and `Completed`.
-- **Team collaboration** - applications that require clear visibility of task status and progress.
+- Project management: Visual tracking of tasks across multiple workflow stages.
+- Agile development: Kanban-based planning and task organization.
+- Business workflow: Process stages such as `Pending`, `In Progress`, and `Completed`.
+- Team collaboration: Clear visibility of task status and progress.
 
-## Key features
+## Key capabilities
 
-- **Workflow visualization support** allows representing tasks across different stages for better visibility and tracking.  
-- **Work-in-progress (WIP) control** allows limiting the number of items in each stage to improve efficiency.  
-- **Workflow transition management** allows controlling how tasks move between different stages of the process.  
-- **High-level customization support** allows configuring layout, appearance, and behavior to match application needs.  
+- Workflow visualization: Represent tasks across stages for improved visibility and tracking.
+- Work-in-progress (WIP) control: Limit the number of items in each stage.
+- Workflow transitions: Control how tasks move between process stages.
+- Customization: Configure layout, appearance, and behavior.
 
 ## Globalization
 
@@ -79,11 +79,11 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for displaying task lists in scrollable layouts.
 - [Scheduler](https://help.syncfusion.com/scheduler-sdk/maui/schedule/overview) for managing timelines and scheduling tasks.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/kanban-board/getting-started) shows a step‑by‑step guide to begin using the Kanban Board control.  
-- [Columns](https://help.syncfusion.com/maui/kanban-board/column) explains how to configure workflow stages and columns.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
+- [Getting started](https://help.syncfusion.com/maui/kanban-board/getting-started): Set up and use the Kanban Board control.
+- [Columns](https://help.syncfusion.com/maui/kanban-board/column): Configure workflow stages and columns.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and ready-made UI examples.
 
 ## Resources
 

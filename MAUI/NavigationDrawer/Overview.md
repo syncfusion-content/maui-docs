@@ -1,31 +1,31 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Navigation Drawer Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Navigation Drawer control | Syncfusion®
 description: Learn about introduction of the Syncfusion® Essential Studio .NET MAUI Navigation Drawer control, its elements, and more.
 platform: MAUI
 control: SfNavigationDrawer
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI Navigation Drawer Control
+# About Syncfusion® .NET MAUI Navigation Drawer control
 
 The Syncfusion® [.NET MAUI Navigation Drawer](https://www.syncfusion.com/maui-controls/maui-navigationdrawer) is a simpler component for creating a navigation pane in your application. It consists of a content area and a sliding pane that extends from the edge of the page. The pane can be opened either by swiping from the screen edges or programmatically.
 
    ![.NET MAUI Navigation Drawer.](Images/overview/net-maui-navigationdrawer.png)
 
-## Business use cases
+## Use cases
 
 - Mobile and desktop applications that require side navigation menus for accessing multiple screens or modules.  
 - Business applications that organize navigation hierarchies in a structured and user-friendly layout.  
 - Dashboard applications that provide quick access to features through a collapsible navigation pane.  
 - Applications that require gesture-based navigation with smooth sliding transitions.  
 
-## Key features
+## Key capabilities
 
-- **Flexible pane positioning** allows displaying the navigation pane from left, right, top, or bottom edges.  
-- **Animated transition** allows opening and closing the pane using effects such as SlideOnTop, Push, and Reveal.  
-- **Gesture and programmatic control** allows opening and closing the navigation drawer through swipe interactions or API calls.  
-- **Content and navigation separation** allows maintaining a clear layout between the main content area and the navigation pane.  
+- Flexible pane positioning: Display the pane from the left, right, top, or bottom.
+- Animated transitions: Open and close the pane with SlideOnTop, Push, or Reveal effects.
+- Gesture and programmatic control: Open and close the drawer through swipe interactions or API calls.
+- Content separation: Maintain a clear layout between the main content and navigation pane.
 
 ## Globalization
 
@@ -78,12 +78,12 @@ The following table summarizes the globalization support available in this contr
 - [TreeView](https://help.syncfusion.com/maui/treeview/overview) for hierarchical navigation structures with expandable nodes.  
 - [Rotator](https://help.syncfusion.com/maui/rotator/overview) for cycling through content or images in a sliding view.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/navigationdrawer/getting-started) shows a step‑by‑step guide to begin using the Navigation Drawer control. 
-- [Setting Sliding Panel Content](https://help.syncfusion.com/maui/navigationdrawer/side-pane-content) explains how to configure and manage the side pane content.
-- [Animation](https://help.syncfusion.com/maui/navigationdrawer/duration) helps customize animation and transition effects.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
+- [Getting started](https://help.syncfusion.com/maui/navigationdrawer/getting-started): Set up and use the Navigation Drawer control.
+- [Side pane content](https://help.syncfusion.com/maui/navigationdrawer/side-pane-content): Configure and manage side pane content.
+- [Animation](https://help.syncfusion.com/maui/navigationdrawer/duration): Customize animation and transition effects.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and ready-made UI examples.
 
 ## Resources
 

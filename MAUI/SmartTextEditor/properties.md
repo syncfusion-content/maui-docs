@@ -7,7 +7,7 @@ control: SfSmartTextEditor
 documentation: ug
 ---
 
-# API Reference for .NET MAUI SfSmartTextEditor
+# API reference for .NET MAUI SfSmartTextEditor
 
 ## Properties
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Image Editor | Syncfusion®
+title: Getting started with .NET MAUI Image Editor | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Image Editor control. Explore setup, features, examples, and customization options.
 platform: MAUI
 control: SfImageEditor
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui imageEditor, .net maui image editing, image view maui.
 ---
 
-# Getting Started with .NET MAUI Image Editor
+# Getting started with .NET MAUI Image Editor
 
 This section explains the steps to create and load an image in the [.NET MAUI Image Editor (SfImageEditor)](https://www.syncfusion.com/maui-controls/maui-image-editor) control. Follow the steps below to add the .NET MAUI Image Editor control to your project.
 
@@ -51,10 +51,10 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the Command Palette by pressing **Ctrl+Shift+P** and type **.NET:New Project** and press Enter.
+1. Open the Command Palette by pressing **Ctrl+Shift+P**, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
-3. Select the project location, type the project name and press Enter.
-4. Then choose **Create project**
+3. Select the project location, type the project name, and press **Enter**.
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Image Editor NuGet package
 
@@ -76,15 +76,15 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Image Editor NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.ImageEditor](https://www.nuget.org/packages/Syncfusion.Maui.ImageEditor/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
@@ -245,6 +245,6 @@ imageEditor.Source = ImageSource.FromStream(() => new MemoryStream(imageBytes));
 {% endhighlight %}
 {% endtabs %}
 
-You can download the Image Editor Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/maui-image-editor-examples/tree/master/GettingStarted).
+You can download the Image Editor getting started sample from [GitHub](https://github.com/SyncfusionExamples/maui-image-editor-examples/tree/master/GettingStarted).
 
 N> You can also explore our [.NET MAUI Image Editor Example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/ImageEditor) that shows you how to render the Image Editor in .NET MAUI.

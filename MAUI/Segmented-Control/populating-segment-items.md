@@ -7,7 +7,7 @@ control: Segmented (SfSegmented) Control
 documentation: ug
 ---
  
-# Create Segment Content in .NET MAUI Segmented Control
+# Create segment content in .NET MAUI Segmented Control
 
 Depending on the application, different scenarios may require icons, text, or a combination of both for effective communication.
 
@@ -212,7 +212,7 @@ public class ViewModel
 
 ![Display image with text in .NET MAUI Segmented control.](images/populating-segment-items/image-text.png)
 
-## Custom Font with Text
+## Custom font with text
 Display custom font with text in the segmented items of the control.
 
 {% tabs %}

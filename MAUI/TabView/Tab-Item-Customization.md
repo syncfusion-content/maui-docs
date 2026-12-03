@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Customize Tab Item Appearance in .NET MAUI Tab View | Syncfusion®
-description: Learn all about the appearance customization of Tab Item in the Syncfusion® .NET MAUI Tab View control.
+description: Learn how to customize tab item appearance in the Syncfusion® .NET MAUI Tab View control.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---
 
-# Customize the Appearance of Tab Item in .NET MAUI Tab View
+# Customize the appearance of tab items in .NET MAUI Tab View
 
 A tab item in the [.NET MAUI Tab View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html) consists of various elements that can be customized to match your application's design requirements. The control provides extensive appearance customization options, including text color, font attributes, image position, badge appearance,and animation duration. These customization capabilities allow you to create visually appealing and interactive tab navigation experiences.
 
@@ -125,7 +125,7 @@ SfTabView tabView = new SfTabView
 
 ![Tab item with custom content](images/TabItem_Content.png)
 
-### Customizing tab header content
+### Customize tab header content
 
 The [HeaderContent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabItem.html#Syncfusion_Maui_TabView_SfTabItem_HeaderContent) property allows you to define a custom view for the tab header. When built-in view is not needed, it can be overridden by adding custom views to the header in tabs. The tab view header can be customized by adding different views such as image, button, and label inside the header content. The following code sample demonstrates how to customize the header content as needed.
 
@@ -210,7 +210,7 @@ The following image shows a tab item with custom header content:
 
 N> Ensure consistent sizing and alignment to achieve a visually balanced layout across all tabs in `HeaderContent`.
 
-## ImagePosition options
+## Image position options
 
 The .NET MAUI Tab View provides four options for determining how the image of the tab aligns relative to the text. The options are `Left`, `Top`, `Right`, and `Bottom`. These can be achieved using the [ImagePosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabItem.html#Syncfusion_Maui_TabView_SfTabItem_ImagePosition) property of [SfTabItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabItem.html). The property is of type `TabImagePosition` and the default value is `Left`.
 
@@ -341,7 +341,7 @@ SfTabView tabView = new SfTabView
 
 ![Image positioned to the right of the tab header text](images/Image-Position-Right.png)
 
-## ImageTextSpacing
+## Image text spacing
 
 The [ImageTextSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabItem.html#Syncfusion_Maui_TabView_SfTabItem_ImageTextSpacing) property in `SfTabItem` sets the spacing between the image and the text of the tab item. The property is of type `double`.
 
@@ -546,7 +546,7 @@ SfTabView tabView = new SfTabView
 
 In `SfTabItem`, badges notify users of new or unread messages, notifications, or the status of something.
 
-### BadgeText
+### Badge text
 
 The [BadgeText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabItem.html#Syncfusion_Maui_TabView_SfTabItem_BadgeText) property sets the text shown inside the badge view.
 

@@ -7,7 +7,7 @@ control: SfMaskedEntry
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Masked Entry
+# Liquid Glass effect in .NET MAUI Masked Entry
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible while maintaining readable contrast. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Masked Entry (SfMaskedEntry) control.
 
@@ -102,7 +102,7 @@ The following screenshot illustrates the `SfMaskedEntry` within an `SfGlassEffec
 
 ![Masked Entry with Liquid Glass support](MaskedEntry_Images/Maskedentry_liquidglass.png)
 
-## See Also
+## See also
 
 * [Basic Features](https://help.syncfusion.com/maui/masked-entry/basic-features)
 * [Mask Types](https://help.syncfusion.com/maui/masked-entry/mask-types)

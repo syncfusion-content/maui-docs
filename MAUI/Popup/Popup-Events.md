@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 --- 
 
-# Events and Commands in .NET MAUI Popup
+# Events and commands in .NET MAUI Popup
 
 The SfPopup control provides the following five built-in events:
 

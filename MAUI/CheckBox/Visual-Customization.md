@@ -7,7 +7,7 @@ control: SfCheckBox
 documentation: UG
 ---
 
-# Visual Customization in .NET MAUI CheckBox
+# Visual customization in .NET MAUI CheckBox
 
 This section covers the visual properties of [.NET MAUI CheckBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html) and how to customize them.
 
@@ -154,7 +154,7 @@ You can customize the appearance of the text in the [CheckBox](https://help.sync
 * [`TextColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_TextColor) : Changes the color of the text.
 * [`HorizontalTextAlignment`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_HorizontalTextAlignment) : Changes the horizontal alignment of the caption text.
 * [`FontFamily`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_FontFamily) : Changes the font family of the caption text.
-* [`FontAttributes`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_FontAttributes) : Sets font attributes(bold/italic/none) of the caption text.
+* [`FontAttributes`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_FontAttributes) : Sets font attributes (bold, italic, or none) of the caption text.
 * [`FontSize`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.ToggleButton.html#Syncfusion_Maui_Buttons_ToggleButton_FontSize) : Sets font size of the caption text.
 
 {% tabs %}
@@ -219,12 +219,12 @@ this.Content = checkBox;
 
 The [LineBreakMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html#Syncfusion_Maui_Buttons_SfCheckBox_LineBreakMode) property allows you to wrap or truncate the text. The default value is `NoWrap`, with other options available such as:
 
-*   `NoWrap` - Does not wrap the text.
-*   `WordWrap` - Wraps the text at word boundaries.
-*   `CharacterWrap` - Wraps the text at character boundaries.
-*   `HeadTruncation` - Truncates the text at the start.
-*   `MiddleTruncation` - Truncates the text in the middle.
-*   `TailTruncation` - Truncates the text at the end.
+* `NoWrap`: Does not wrap the text.
+* `WordWrap`: Wraps the text at word boundaries.
+* `CharacterWrap`: Wraps the text at character boundaries.
+* `HeadTruncation`: Truncates the text at the start.
+* `MiddleTruncation`: Truncates the text in the middle.
+* `TailTruncation`: Truncates the text at the end.
 
 {% tabs %}
 {% highlight xaml %}
@@ -322,14 +322,14 @@ The [ContentSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons
 {% tabs %}
 {% highlight xaml %}
 
-<syncfusion:SfCheckBox Text="Check Box" 
+<syncfusion:SfCheckBox Text="CheckBox"
                        ContentSpacing="25"/>
 
 {% endhighlight %}
 {% highlight c# %}
 
 SfCheckBox sfCheckBox = new SfCheckBox();
-sfCheckBox.Text = "Check Box";
+sfCheckBox.Text = "CheckBox";
 sfCheckBox.ContentSpacing = 25;
 this.Content = sfCheckBox;
 
@@ -338,7 +338,7 @@ this.Content = sfCheckBox;
 
 ![.NET MAUI CheckBox with custom ContentSpacing between the box and the caption](Images/Visual-Customization/contentspacing.png)
 
-## See Also
+## See also
 
 - [Visual states in .NET MAUI CheckBox](https://help.syncfusion.com/maui/checkbox/visual-states)
 - [Multiple choice with .NET MAUI CheckBox](https://help.syncfusion.com/maui/checkbox/multiple-choice)

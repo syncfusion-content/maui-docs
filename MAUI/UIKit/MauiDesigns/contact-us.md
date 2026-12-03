@@ -7,12 +7,12 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Contact-Us Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Contact Us designs
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI Contact-Us offers a collection of **1 screens**, designed to streamline your development process and elevate your application’s user experience. 
 
 
-## Contact Us	
+## Contact Us
 
 <style>
 .form-card {

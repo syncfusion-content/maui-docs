@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Assistive Labels in .NET MAUI Text Input Layout | Syncfusion®
+title: Assistive labels in .NET MAUI Text Input Layout | Syncfusion®
 description: Learn how to use assistive labels in Syncfusion® .NET MAUI Text Input Layout, including helper text, error text, counters, and toggles.
 platform: maui
 control: SfTextInputLayout
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui textinputlayout assistive labels, syncfusion text input layout helper text maui, sftextinputlayout error label maui, .net maui text input layout character counter, .net maui text input layout password toggle, sftextinputlayout reserve space maui
 ---
 
-# Assistive Labels in .NET MAUI Text Input Layout
+# Assistive labels in .NET MAUI Text Input Layout
 
 Assistive labels provide additional information about the text entered in the input view hosted by the [.NET MAUI Text Input Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html) control.
 
@@ -18,9 +18,7 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
-
-## Overview
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
 The following assistive labels are available:
 
@@ -281,8 +279,8 @@ Content = new VerticalStackLayout
 
 N> Set `ReserveSpaceForAssistiveLabels` to `false` only if the host page already provides a fixed area for assistive labels. Otherwise, controls below the input may shift when an error or counter appears.
 
-## See Also
+## See also
 
-- [Container Types](https://help.syncfusion.com/maui/textinputlayout/container-type)
+- [Container types](https://help.syncfusion.com/maui/textinputlayout/container-type)
 - [Custom Icons](https://help.syncfusion.com/maui/textinputlayout/custom-icons)
 - [Hint Position](https://help.syncfusion.com/maui/textinputlayout/fixed-hint-position)

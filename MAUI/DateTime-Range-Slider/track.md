@@ -9,7 +9,7 @@ documentation: ug
 
 # Track in .NET MAUI DateTime Range Slider
 
-This section helps to learn about how to customize the track in the DateTime Range Slider.
+This section explains how to customize the track in the DateTime Range Slider.
 
 ## Minimum
 
@@ -343,7 +343,7 @@ rangeSlider.MinorTicksPerInterval = 1;
 
 ![DateTime Range Slider orientation](images/getting-started/orientation.png)
 
-## Inverse the slider
+## Invert the slider
 
 Invert the DateTime Range Slider using the [IsInversed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_IsInversed) property. The default value of the IsInversed property is **False**.
 

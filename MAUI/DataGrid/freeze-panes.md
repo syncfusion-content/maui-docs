@@ -65,7 +65,7 @@ this.Content = dataGrid;
 
 ## Freeze footer columns
 
-You can freeze footer (rightmost) columns by setting the `FooterFrozenColumnCount` property to a non‑negative value. Footer frozen columns remain visible when scrolling horizontally and are useful for summary or action columns.
+You can freeze footer (rightmost) columns by setting the `FooterFrozenColumnCount` property to a non-negative value. Footer frozen columns remain visible when scrolling horizontally and are useful for summary or action columns.
 
 The following example shows how to freeze footer columns in the DataGrid:
 
@@ -121,7 +121,7 @@ this.Content = dataGrid;
 
 ## Freeze footer rows
 
-You can freeze footer (bottom) rows by setting the `FooterFrozenRowCount` property to a non‑negative value. Footer frozen rows remain visible when scrolling vertically and are useful for summary or total rows.
+You can freeze footer (bottom) rows by setting the `FooterFrozenRowCount` property to a non-negative value. Footer frozen rows remain visible when scrolling vertically and are useful for summary or total rows.
 
 The following example shows how to freeze footer rows in the DataGrid:
 

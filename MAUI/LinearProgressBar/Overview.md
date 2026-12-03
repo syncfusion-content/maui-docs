@@ -1,32 +1,32 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Linear Progress Bar Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Linear Progress Bar control and more details.
+title: About Syncfusion® .NET MAUI Linear Progress Bar control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Linear Progress Bar control.
 platform: MAUI
 control: SfLinearProgressBar
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Linear Progress Bar Control
+# About Syncfusion® .NET MAUI Linear Progress Bar control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Linear Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) shows the progress of a task with custom visuals. It displays progress as a rectangular bar in determinate and indeterminate states, supports segments, and includes smooth animation. You can also define ranges with different colors.
 
 ![Linear Progress Bar control for .NET MAUI.](images/overview/dotnet_maui_progressbar.png)
 
-## Business use cases
+## Use cases
 
 - Data-driven applications that require visual representation of progress for operations such as loading, uploading, or processing.
 - Dashboard applications that display progress indicators for tasks, goals, or performance metrics.  
 - Mobile apps that provide user feedback during background tasks or long-running operations.  
 - Business workflows that track step-based or staged progress using linear indicators.  
 
-## Key features
+## Key capabilities
 
-- **Multiple progress states support** allows visualizing determinate, indeterminate, and buffer progress scenarios.  
-- **Linear progress visualization** allows displaying progress in a rectangular bar format for clear readability.  
-- **Segmented progress support** allows dividing progress into multiple segments to represent gradual progression.  
-- **Color range customization** allows applying different colors to specific value ranges for better visibility.  
-- **Appearance customization** allows configuring track thickness, color, and corner radius styles. 
+- Progress states: Visualize determinate, indeterminate, and buffer progress.
+- Linear progress: Display progress in a rectangular bar.
+- Segmented progress: Divide progress into multiple sections.
+- Color ranges: Apply different colors to specific value ranges.
+- Appearance: Configure track thickness, color, and corner radius.
 
 ## Related controls
 
@@ -34,12 +34,12 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI Linear Progress Bar](https://www.syncf
 - [Busy Indicator](https://help.syncfusion.com/maui/busy-indicator/overview) for showing indeterminate loading states.
 - [Linear Gauge](https://help.syncfusion.com/maui/linear-gauge/overview) for visualizing values using a linear scale with markers and ranges.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/linearprogressbar/getting-started) shows a step‑by‑step guide to begin using the Linear Progress Bar control.  
-- [Appearance](https://help.syncfusion.com/maui/linearprogressbar/appearance) explains how to customize appearance and behavior.  
-- [States](https://help.syncfusion.com/maui/linearprogressbar/states) helps configure progress states and behavior.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
+- [Getting started](https://help.syncfusion.com/maui/linearprogressbar/getting-started): Set up and use the Linear Progress Bar control.
+- [Appearance](https://help.syncfusion.com/maui/linearprogressbar/appearance): Customize appearance and behavior.
+- [States](https://help.syncfusion.com/maui/linearprogressbar/states): Configure progress states and behavior.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and ready-made UI examples.
 
 ## Resources
 

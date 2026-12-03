@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Grid Splitter | Syncfusion®
-description: Learn how to customize panes in the Syncfusion® .NET MAUI Grid Splitter control, including content, background, sizing, and collapse behavior.
+title: Getting started with .NET MAUI Grid Splitter | Syncfusion®
+description: Learn how to set up and configure panes in the Syncfusion® .NET MAUI Grid Splitter control.
 platform: MAUI
 control: SfGridSplitter
 documentation: UG
 ---
 
-# Getting Started with .NET MAUI Grid Splitter
+# Getting started with .NET MAUI Grid Splitter
 
 This section guides you through setting up and configuring a [Grid Splitter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.GridSplitter.SfGridSplitter.html) in your .NET MAUI application. Follow the steps below to add a basic Grid Splitter and create resizable panes within your application.
 
@@ -47,7 +47,7 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the command palette by pressing `Ctrl+Shift+P` and type **.NET:New Project** and press Enter.
+1. Open the Command Palette by pressing `Ctrl+Shift+P`, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
 3. Select the project location, type the project name, and press **Enter**.
 4. Choose **Create Project**.
@@ -251,4 +251,4 @@ Content = gridSplitter;
 
 ![.NET MAUI Grid Splitter](Images/getting-started.png)
 
-You can download the Grid Splitter Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-the-.NET-MAUI-GridSplitter) link.
+You can download the Grid Splitter getting started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-the-.NET-MAUI-GridSplitter).

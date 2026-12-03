@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Visual States in .NET MAUI ComboBox | Syncfusion®
+title: Visual states in .NET MAUI ComboBox | Syncfusion®
 description: Learn about visual states support in the Syncfusion® .NET MAUI ComboBox control and how to customize each state.
 platform: maui
 control: SfComboBox
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu, .net maui combobox searching.
 ---
 
-# Visual States in .NET MAUI ComboBox
+# Visual states in .NET MAUI ComboBox
 
 Visual states let you change the appearance of [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) in response to user interaction. Use them to apply different colors, borders, or other properties for each state without writing code-behind handlers.
 
@@ -25,7 +25,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Defining visual states
 
@@ -186,8 +186,8 @@ public class SocialMedia
 ![.NET MAUI ComboBox in the Disabled visual state](Images/VisualStates/disabled-visual-state-combobox.png)
 
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/combobox/ui-customization)
 - [Selection](https://help.syncfusion.com/maui/combobox/selection)
-- [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started)
+- [Getting started](https://help.syncfusion.com/maui/combobox/getting-started)

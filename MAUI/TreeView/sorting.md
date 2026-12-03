@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Sorting in .NET MAUI TreeView Control | Syncfusion®
+title: Sorting in .NET MAUI TreeView | Syncfusion®
 description: Learn how to sort nodes in the Syncfusion® .NET MAUI TreeView (SfTreeView) control using built-in and custom sorting support.
 platform: MAUI
 control: SfTreeView

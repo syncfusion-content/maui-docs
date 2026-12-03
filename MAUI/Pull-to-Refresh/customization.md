@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Pull to Refresh control | Syncfusion®
-description: Learn here all about customization features support in Syncfusion® .NET MAUI Pull to Refresh (SfPullToRefresh) control and more.
+description: Learn how to customize the Syncfusion® .NET MAUI Pull to Refresh (SfPullToRefresh) control.
 platform: MAUI
 control: SfPullToRefresh
 documentation: ug
@@ -229,7 +229,7 @@ pullToRefresh.RefreshViewHeight = 50d;
 {% endtabs %}
 
 
-## Programmatic Support 
+## Programmatic support
 
 Use the programmatic API to start or stop the refresh indicator without user interaction. After the data has been refreshed, call `EndRefreshing()` (or set `IsRefreshing` to `false`) to hide the progress indicator.
 

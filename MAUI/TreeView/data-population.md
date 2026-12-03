@@ -1,30 +1,30 @@
 ---
 layout: post
-title: Data Population in .NET MAUI TreeView Control | Syncfusion®
-description: Learn here all about Data Population support in the Syncfusion® .NET MAUI TreeView (SfTreeView) control and more.
+title: Data population in .NET MAUI TreeView | Syncfusion®
+description: Learn how to populate nodes in bound and unbound .NET MAUI TreeView modes.
 platform: MAUI
 control: SfTreeView
 documentation: ug
 ---
 
-# Data Population in .NET MAUI TreeView
+# Data population in .NET MAUI TreeView
 
 TreeView can be populated either with the data source by using the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_ItemsSource) property or by creating and adding the [TreeViewNode](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html) in a hierarchical structure to the [Nodes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_Nodes) property.
 
-## Populating nodes by data binding - bound mode
- 
+## Populate nodes by data binding (bound mode)
+
 Populating nodes in bound mode includes the following steps:
 
 * [Create hierarchical data model](#create-data-model-for-treeview)
 * [Bind data model to TreeView](#bind-to-hierarchical-data-source)
 
-To reflect collection and property changes in the UI, set the [NotificationSubscriptionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_NotificationSubscriptionMode) property of the TreeView to `CollectionChange` or `PropertyChange`. 
+To reflect collection and property changes in the UI, set the [NotificationSubscriptionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_NotificationSubscriptionMode) property of the TreeView to `CollectionChange` or `PropertyChange`.
 The `NotificationSubscriptionMode` enum has the following members:
 * [CollectionChange](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Data.NotificationSubscriptionMode.html#Syncfusion_Maui_Data_NotificationSubscriptionMode_CollectionChange) - Updates its tree structure when the child items collection is changed. Use this mode when items can be added to or removed from the `SubFiles` collection at runtime.
 * [PropertyChange](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Data.NotificationSubscriptionMode.html#Syncfusion_Maui_Data_NotificationSubscriptionMode_PropertyChange) - Updates its child items when the associated collection property is changed. Use this mode when the whole child collection reference is reassigned.
 * [None](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Data.NotificationSubscriptionMode.html#Syncfusion_Maui_Data_NotificationSubscriptionMode_None) - This is the default mode and it does not reflect collection or property changes in the UI. Use this when the data source is static.
 
-To decide how to populate the nodes, set the [NodePopulationMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_NodePopulationMode) property of the TreeView. 
+To decide how to populate the nodes, set the [NodePopulationMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_NodePopulationMode) property of the TreeView.
 
 The `NodePopulationMode` enum has the following members:
 
@@ -64,9 +64,9 @@ public class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Create data model for treeview
+### Create a data model
 
-Create a simple data source as shown in the following code example in a new class file, and save it as `FileManager.cs` file: 
+Create a simple data source as shown in the following code example in a new class file, and save it as `FileManager.cs` file:
 
 {% tabs %}
 {% highlight c# tabtitle="FileManager.cs" %}
@@ -304,7 +304,7 @@ To display each node's content (such as the icon and item name), define an [Item
 
 ![Syncfusion .NET MAUI TreeView data population BoundMode](Images/getting-started/maui-treeView-boundMode.png)
 
-## Populating nodes without data binding - unbound mode
+## Populate nodes without data binding (unbound mode)
 
 You can create and manage the [TreeViewNode](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html) objects by yourself to display the data in a hierarchical view. Create the node hierarchy by adding one or more root nodes to the [Nodes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_Nodes) collection. Each `TreeViewNode` can then have more nodes added to its [ChildNodes](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html#Syncfusion_TreeView_Engine_TreeViewNode_ChildNodes) collection. You can nest the tree view nodes to any depth you need.
 
@@ -324,7 +324,7 @@ You can create and manage the [TreeViewNode](https://help.syncfusion.com/cr/maui
                         <treeviewengine:TreeViewNode Content="New South Wales">
                             <treeviewengine:TreeViewNode.ChildNodes>
                                 <treeviewengine:TreeViewNode Content="Sydney"/>
-                            </treeviewengine:TreeViewNode.ChildNodes>  
+                            </treeviewengine:TreeViewNode.ChildNodes>
                         </treeviewengine:TreeViewNode>
                     </treeviewengine:TreeViewNode.ChildNodes>
                 </treeviewengine:TreeViewNode>
@@ -364,7 +364,7 @@ namespace GettingStarted
             var sydney = new TreeViewNode() { Content = "Sydney" };
             australia.ChildNodes.Add(nsw);
             nsw.ChildNodes.Add(sydney);
- 
+
             var usa = new TreeViewNode() { Content = "United States of America" };
             var newYork = new TreeViewNode() { Content = "New York" };
             var california = new TreeViewNode() { Content = "California" };

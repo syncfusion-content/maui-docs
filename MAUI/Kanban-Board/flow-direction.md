@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Gantt SDK
 ---
 
-# Flow Direction in .NET MAUI Kanban Board
+# Flow direction in .NET MAUI Kanban Board
 
 The [SfKanban](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html) supports changing the flow direction of items rendering in the right-to-left order by setting the `FlowDirection` to `RightToLeft`.
 

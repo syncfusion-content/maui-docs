@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Radial Gauge Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Radial Gauge control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Radial Gauge control, including axes, pointers, ranges, annotations, and customization features.
 platform: maui
 control: SfRadialGauge
@@ -8,27 +8,27 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Radial Gauge Control
+# About Syncfusion® .NET MAUI Radial Gauge control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Radial Gauge](https://www.syncfusion.com/maui-controls/maui-radial-gauge) is a multi-purpose data visualization control, that displays numerical values on a circular scale. It has a rich set of features such as axes, ranges, pointers, and annotations that are fully customizable and extendable. Use it to create speedometers, temperature monitors, dashboards, meter gauges, multi axis clocks, watches, progress indicators, compasses, and more.
 
 ![MAUI Radial Gauge Control](images/overview/maui-radial-gauge-control.png)
 
-## Business use cases
+## Use cases
 
 - Dashboard applications that display key performance indicators using circular gauge visualization.  
 - Industrial and monitoring systems that require real-time tracking of values such as temperature, speed, or pressure.  
 - Automotive and IoT applications that use gauge visuals such as speedometers and meters.  
 - Business analytics apps that require intuitive representation of values and thresholds using radial layouts.  
 
-## Key features
+## Key capabilities
 
-- **Axis** allows displaying values along a circular scale with customizable labels, ticks, and axis lines.  
-- **Range** allows highlighting specific value intervals to represent thresholds and critical ranges.  
-- **Pointer** allows indicating values using needle, shape, content, and range pointers with full customization.  
-- **Pointer animation** allows smoothly animating value changes for better visual experience.  
-- **Pointer interaction** allows users to drag pointers to update values dynamically at runtime.  
-- **Annotation** allows adding text, images, or custom UI elements at specific positions on the gauge.  
+- Axis: Display values along a circular scale with customizable labels, ticks, and axis lines.
+- Ranges: Highlight value intervals that represent thresholds or critical ranges.
+- Pointers: Indicate values using needle, shape, content, and range pointers.
+- Pointer animation: Animate value changes smoothly.
+- Pointer interaction: Drag pointers to update values at runtime.
+- Annotations: Add text, images, or custom UI elements at gauge positions.
 
 ## Globalization
 
@@ -85,11 +85,11 @@ The following table summarizes the globalization support available in this contr
 - [Circular Charts](https://help.syncfusion.com/maui/circular-charts/overview) for visualizing proportional data using circular charts.   
 - [Digital Gauge](https://help.syncfusion.com/maui/digitalgauge/overview) for displaying numeric or character values using segmented digital display styles. 
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/radial-gauge/getting-started) shows a step‑by‑step guide to begin using the Radial Gauge control.  
-- [Pointers](https://help.syncfusion.com/maui/radial-gauge/pointers) explains how to configure different pointer types and behavior.  
-- [Annotation](https://help.syncfusion.com/maui/radial-gauge/annotation) helps add labels, shapes, or custom content inside the gauge for context.  
+- [Getting started](https://help.syncfusion.com/maui/radial-gauge/getting-started): Set up and use the Radial Gauge control.
+- [Pointers](https://help.syncfusion.com/maui/radial-gauge/pointers): Configure pointer types and behavior.
+- [Annotation](https://help.syncfusion.com/maui/radial-gauge/annotation): Add labels, shapes, or custom content inside the gauge.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

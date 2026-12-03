@@ -1,19 +1,19 @@
 ---
 layout: post
 title: Header Display Mode in .NET MAUI Tab View | Syncfusion®
-description: Learn all about header display mode support in the Syncfusion® .NET MAUI Tab View (SfTabView) control and more.
+description: Learn how to configure header display modes in the Syncfusion® .NET MAUI Tab View control.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---
 
-# Header Display Mode in .NET MAUI Tab View
+# Header display mode in .NET MAUI Tab View
 
 By default, the [.NET MAUI Tab View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html) control displays the title of each Tab Item. The header can be customized to display in any of the following modes defined by the [TabBarDisplayMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.TabBarDisplayMode.html) enum:
 
-* `Default` - Displays the title of each Tab Item. The tab header is rendered using the standard styling.
-* `Image` - Displays the `ImageSource` of each Tab Item instead of the header text.
-* `Text` - Displays only the header text of each Tab Item, even if an `ImageSource` is set.
+* `Default`: Displays the title of each Tab Item using standard styling.
+* `Image`: Displays the `ImageSource` of each Tab Item instead of the header text.
+* `Text`: Displays only the header text of each Tab Item.
 
 ![HeaderDisplayMode in Default mode showing the title of each Tab Item](images/Header-Display-Mode.png)
 

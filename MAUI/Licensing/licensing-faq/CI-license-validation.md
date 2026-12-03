@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Syncfusion® License Validation in CI Services | Syncfusion®
+title: Syncfusion® license validation in CI services | Syncfusion®
 description: Learn how to register a Syncfusion® license key for a Syncfusion® application for license validation.
 platform: MAUI
 control: Essential Studio®
@@ -16,12 +16,12 @@ margin-top: 1.5em;     margin-bottom: 1.5em;
 }
 </style>
 
-# Syncfusion® License Validation in CI Services
+# Syncfusion® license validation in CI services
 
 Syncfusion<sup>®</sup> license key validation in CI services ensures that Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> components are properly licensed during CI processes. Validating the license key at the CI level can prevent licensing errors during deployment. Configure the continuous integration pipeline to fail when the license key validation fails. If validation fails, re-verify the platform, version, and license key values to resolve the issue.
 
 > **Prerequisites**
-> - PowerShell 7+ (`pwsh`) must be available on the build agent. It is pre installed on `windows-latest` in Azure DevOps and GitHub Actions, but you must add an installation step for Linux or macOS agents.
+> - PowerShell 7+ (`pwsh`) must be available on the build agent. It is preinstalled on `windows-latest` in Azure DevOps and GitHub Actions, but you must add an installation step for Linux or macOS agents.
 > - The Syncfusion license key must be stored as a CI secret (Azure DevOps secret variable, GitHub Actions secret, or Jenkins credentials) rather than being hard-coded in scripts.
 > - The Syncfusion NuGet/assembly version referenced in the project must match the version passed to the validator.
 
@@ -51,7 +51,7 @@ Write-Host $result
   
   **Version:**  Change the value for `/version:` to the required version (e.g., `"34.1.29"`).
   
-  **License Key:** Replace the value for `/licensekey:` with your actual license key (e.g., `"Your License Key"`).
+  **License key:** Replace the value for `/licensekey:` with your actual license key (for example, `"Your License Key"`).
 
 ## Azure Pipelines (YAML)
 
@@ -73,7 +73,7 @@ steps:
     targetType: filePath
     filePath: $(LICENSE_VALIDATION) #Or the actual path to the LicenseKeyValidation.ps1 script.
   
-  displayName: Syncfusion<sup>®</sup> License Validation 
+  displayName: Syncfusion<sup>®</sup> license validation
 {% endhighlight %}
 {% endtabs %}
 
@@ -160,7 +160,7 @@ bool isValid = SyncfusionLicenseProvider.ValidateLicense(Platform.MAUI);
 
 * If the `ValidateLicense()` method returns `false`, invalid license errors will occur during deployment. This is typically caused by an invalid license key or by referencing Syncfusion<sup>®</sup> assemblies or NuGet packages whose version does not match the license key version. Ensure that all referenced Syncfusion<sup>®</sup> assemblies or NuGet packages use the same version as the license key before deploying.
 
-## Validate the license key by using the Unit Test project
+## Validate the license key by using the unit test project
 
 * To create a unit test project in Visual Studio, choose **File -> New -> Project** from the menu. Filter the project type by **Test**, or type **Test** in the search box, to find available unit test projects. Select the framework (such as MSTest, NUnit, or xUnit) that best suits your needs. The following example uses NUnit.
 

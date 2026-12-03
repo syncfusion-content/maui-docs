@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Switch control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI Switch (SfSwitch) control.
+description: Learn about properties and events of the Syncfusion® MAUI Switch (SfSwitch) control.
 platform: maui
 control: SfSwitch
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Switch
+# API reference for .NET MAUI Switch
 
 ## Properties
 
@@ -71,7 +71,7 @@ documentation: ug
 </tr>
 </table>
 
-## SwitchSettings Properties
+## SwitchSettings properties
 
 <table>
 <tr>

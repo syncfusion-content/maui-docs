@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Nodes in MAUI Diagram | Syncfusion®
+title: Nodes in .NET MAUI Diagram | Syncfusion®
 description: Learn how to create and customize nodes in the Syncfusion® .NET MAUI Diagram control with shapes, annotations, ports, position, size, and rotation.
 platform: maui
 control: SfDiagram
@@ -20,7 +20,7 @@ Refer to the [Getting started](https://help.syncfusion.com/maui/diagram/getting-
 
 ---
 
-## Create node
+## Create a node
 
 A node can be created and added to the Diagram programmatically. Nodes are stacked on the Diagram area from bottom to top in the order they are added. A node is created using the [Node](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Diagram.Node.html) class and added to the [SfDiagram.Nodes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Diagram.SfDiagram.html#Syncfusion_Maui_Diagram_SfDiagram_Nodes) collection.
 
@@ -73,7 +73,7 @@ node.OffsetY = 200;
 > **Note**
 >
 > - Increasing `OffsetX` moves the node toward the right and decreasing the `OffsetX` moves the node toward the left.
-> - Increasing `OffsetY` moves the node downward and decreasing `OffsetY` moves the node downward.
+> - Increasing `OffsetY` moves the node downward and decreasing `OffsetY` moves the node upward.
 
 ![Position](diagram_images\Node_dragging.gif)
 

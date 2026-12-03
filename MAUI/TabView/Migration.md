@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Migrating from Xamarin Tab View to .NET MAUI Tab View | Syncfusion®
-description: Learn all about migrating from Syncfusion® Xamarin Tab View to Syncfusion® .NET MAUI Tab View control and more.
+title: Migrate from Xamarin Tab View to .NET MAUI Tab View | Syncfusion®
+description: Learn how to migrate from Syncfusion® Xamarin Tab View to .NET MAUI Tab View.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---  
 
-# Migrating from Xamarin Tab View to .NET MAUI Tab View
+# Migrate from Xamarin Tab View to .NET MAUI Tab View
 
-To facilitate easier migration from Xamarin Tab View to .NET MAUI Tab View, we have retained most of the APIs from Xamarin Tab View in .NET MAUI Tab View. However, to maintain API naming consistency, some APIs have been renamed. The following details the changes in APIs from Xamarin Tab View to .NET MAUI Tab View.
+Most Xamarin Tab View APIs are retained in .NET MAUI Tab View. Some APIs were renamed for consistency.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -90,7 +90,7 @@ To facilitate easier migration from Xamarin Tab View to .NET MAUI Tab View, we h
 <td>Defines the width of each tab.</td></tr>
 </table>
 
-## Classes 
+## Classes
 
 <table>
 <tr>

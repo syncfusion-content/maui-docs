@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Effects in .NET MAUI Effects View | Syncfusion®
-description: Learn all about effects support in Syncfusion® .NET MAUI Effects View (SfEffectsView) control and more.
+description: Learn about effects support in the Syncfusion® .NET MAUI Effects View control.
 platform: MAUI
 control: SfEffectsView
 documentation: UG

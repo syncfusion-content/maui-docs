@@ -8,13 +8,13 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Radial Range in .NET MAUI Radial Gauge
+# Radial range in .NET MAUI Radial Gauge
 
 A radial range is a visual element that helps to quickly visualize where a value falls on the axis.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfRadialGauge** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/radial-gauge/getting-started)** guide.
 
-## Setting start and end values
+## Set start and end values
 
 The start and end values of a range are set by the [`StartValue`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_StartValue) and [`EndValue`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_EndValue) properties.
 
@@ -216,7 +216,7 @@ When [`WidthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.Ra
 
 When [`WidthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_WidthUnit) is set to [`SizeUnit.Factor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SizeUnit.html#Syncfusion_Maui_Gauges_SizeUnit_Factor), the factor value in the start width and end width is multiplied by the axis radius, and the calculated values are assigned to the range width. The factor value ranges from 0 to 1.
 
-### Setting a gradient brush to the range
+### Set a gradient brush for the range
 
 The [`GradientStops`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_GradientStops) property of the [`RadialRange`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html) allows you to apply a smooth color transition across the range by specifying different colors at specific axis values.
 
@@ -283,7 +283,7 @@ this.Content = sfRadialGauge;
 
 The range can be moved far or near to the axis line by using the [`RangeOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_RangeOffset) property. The [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_OffsetUnit) property of the range allows you to specify the [`RangeOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_RangeOffset) either in factor or pixels. The default value of [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_OffsetUnit) is [`SizeUnit.Pixel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SizeUnit.html#Syncfusion_Maui_Gauges_SizeUnit_Pixel).
 
-### Range offset in pixel
+### Range offset in pixels
 
 If [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_OffsetUnit) is set to [`SizeUnit.Pixel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SizeUnit.html#Syncfusion_Maui_Gauges_SizeUnit_Pixel), the range is moved away from the axis line by the provided pixel value.
 
@@ -326,7 +326,7 @@ this.Content = sfRadialGauge;
 
 ![Range Offset in Pixel in .NET MAUI Radial Gauge](images/range/maui-radial-gauge-range-offset-in-pixel.png)
 
-### Range offset in factor
+### Range offset as a factor
 
 If [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_OffsetUnit) is set to [`SizeUnit.Factor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SizeUnit.html#Syncfusion_Maui_Gauges_SizeUnit_Factor), the factor value in [`RangeOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_RangeOffset) is multiplied by the axis radius, and the range is moved from the axis line to the corresponding position.
 
@@ -371,7 +371,7 @@ this.Content = sfRadialGauge;
 
 ![Range Offset in Factor in .NET MAUI Radial Gauge](images/range/maui-radial-gauge-range-offset-in-factor.png)
 
-## Setting range color to axis elements
+## Set range colors for axis elements
 
 You can apply the range color to axis labels and ticks using the [`UseRangeColorForAxis`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_UseRangeColorForAxis) property of the axis.
 

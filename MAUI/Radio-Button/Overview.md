@@ -1,30 +1,30 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Radio Button Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Radio Button control | Syncfusion®
 platform: maui
 description: Learn about the introduction of the Syncfusion® Essential Studio .NET MAUI Radio Button control, its elements, and more.
 control: SfRadioButton
 ---
 
-# About Syncfusion® .NET MAUI Radio Button Control
+# About Syncfusion® .NET MAUI Radio Button control
 
 The Syncfusion<sup>®</sup> [.NET MAUI Radio Button](https://www.syncfusion.com/maui-controls/maui-radio-button) is a selection control that allows users to select one option from a set. The two states of the Radio Button are checked and unchecked.
 
    ![.NET MAUI Radio Button](Images/Getting-Started/radiobuttonoverview.png)
 
-## Business use cases
+## Use cases
 
 - Form-based applications that require single selection from multiple options such as gender, plan type, or preferences.  
 - Survey and questionnaire systems that collect user responses using exclusive selection inputs.  
 - Settings pages that allow users to choose one option from predefined configurations.  
 - Business applications that require clear and structured decision-based input controls.  
 
-## Key features
+## Key capabilities
 
-- **Single selection** allows choosing only one option from a group of radio buttons.  
-- **Tap interaction** allows users to select options easily through touch input.  
-- **Appearance customization** allows modifying color and label text to match application themes.  
-- **Grouped behavior** allows logically grouping radio buttons for exclusive selection scenarios.  
+- Single selection: Choose only one option from a group.
+- Tap interaction: Select options through touch input.
+- Appearance customization: Modify color and label text.
+- Grouped behavior: Enforce exclusive selection within a group.
 
 ## Globalization
 
@@ -77,11 +77,11 @@ The following table summarizes the globalization support available in this contr
 - [Switch](https://help.syncfusion.com/maui/switch/overview) for toggle-based on and off interactions.  
 - [Button](https://help.syncfusion.com/maui/button/overview) for triggering actions or commands with customizable styles. 
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/radio-button/getting-started) shows a step‑by‑step guide to begin using the Radio Button control.  
-- [Customization](https://help.syncfusion.com/maui/radio-button/visual-customization) explains how to customize appearance and behavior.  
-- [Grouping](https://help.syncfusion.com/maui/radio-button/grouping) helps configure grouping and selection logic.  
+- [Getting started](https://help.syncfusion.com/maui/radio-button/getting-started): Set up and use the Radio Button control.
+- [Customization](https://help.syncfusion.com/maui/radio-button/visual-customization): Customize appearance and behavior.
+- [Grouping](https://help.syncfusion.com/maui/radio-button/grouping): Configure grouping and selection logic.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
 
 ## Resources

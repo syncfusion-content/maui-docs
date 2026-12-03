@@ -9,7 +9,7 @@ documentation: ug
 
 ---
 
-# Rating Shape in .NET MAUI Rating
+# Rating shape in .NET MAUI Rating
 
 ## Prerequisites
 

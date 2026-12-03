@@ -1,30 +1,30 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI CheckBox Control | Syncfusion®
+title: About Syncfusion® .NET MAUI CheckBox control | Syncfusion®
 platform: MAUI
-description: Learn about introduction of the Syncfusion® Essential Studio .NET MAUI CheckBox control and more details.
+description: Learn about Syncfusion® .NET MAUI CheckBox control and its features.
 control: SfCheckBox
 ---
 
-# About Syncfusion® .NET MAUI CheckBox Control 
+# About Syncfusion® .NET MAUI CheckBox control
 
 The Syncfusion® [.NET MAUI CheckBox](https://www.syncfusion.com/maui-controls/maui-checkbox) is a selection control with UI customization features. It allows you to choose one or more options from a set and customize the appearance for different visual states using the Visual State Manager.
 
    ![.NET MAUI CheckBox](Images/Getting-Started/overviewimage.jpg) 
 
-## Business use cases
+## Use cases
 
-- Form-based applications that require multiple option selection such as preferences, filters, or settings. 
-- Survey and questionnaire applications that collect user responses through selectable choices. 
-- Settings pages that allow users to enable or disable features using simple selection controls. 
-- Task management and productivity apps that use checkboxes for checklists and to-do items.
+- Form applications that require preference or settings selection.
+- Survey and questionnaire applications that collect selectable responses.
+- Settings pages that enable or disable application features.
+- Task management and productivity applications that use checklists and to-do items.
 
-## Key features
+## Key capabilities
 
-- **Three-state support** allows handling checked, unchecked, and intermediate states for advanced selection scenarios.
-- **Tap interaction support** allows users to easily select or clear the checkbox using touch input.
-- **Appearance customization** allows configuring checkbox color, shape, and label text to match application design.
-- **Visual state customization** allows modifying appearance for different states such as selected, unselected, and disabled using the Visual State Manager.
+- Three-state support: Handle checked, unchecked, and indeterminate states.
+- Tap interaction: Select or clear the CheckBox using touch input.
+- Appearance customization: Configure the CheckBox color, shape, and caption text.
+- Visual state customization: Modify the appearance for checked, unchecked, and disabled states.
 
 ## Globalization
 
@@ -77,7 +77,7 @@ The following table summarizes the globalization support available in this contr
 - [Switch](https://help.syncfusion.com/maui/switch/overview) for toggle-based on and off interactions.
 - [Button](https://help.syncfusion.com/maui/button/overview) for triggering actions or commands with customizable styles.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/checkbox/getting-started) shows how to begin using the CheckBox control step by step.  
 - [Customization](https://help.syncfusion.com/maui/checkbox/visual-customization) shows how to customize appearance and behavior.  
@@ -219,7 +219,7 @@ The following table summarizes the globalization support available in this contr
     <div class="icon-circle">
         <span class="card-icon card-ai"></span>
     </div>
-    <h3 class="form-title">Feature Tour</h3>
+    <h3 class="form-title">Feature tour</h3>
 </div>
 <div class="form-description">Get a quick overview of key features and capabilities to kick start your journey.</div>
 <a href="https://www.syncfusion.com/maui-controls/maui-checkbox" class="explore-link">
@@ -235,10 +235,10 @@ Explore Features
     <div class="icon-circle">
     <span class="card-icon card-videos"></span>
     </div>
-    <h3 class="form-title">Tutorial Videos</h3>
+    <h3 class="form-title">Tutorial videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to quickly understand concepts and implementation.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/checkbox" class="explore-link">
     Watch now
@@ -253,13 +253,13 @@ Explore Features
     <div class="icon-circle">
     <span class="card-icon card-knowledge-base"></span>
     </div>
-    <h3 class="form-title">Knowledge Base</h3>
+    <h3 class="form-title">Knowledge base</h3>
 </div>
     <div class="form-description">
        Find practical solutions, troubleshooting tips and how‑to guides for common scenarios.
     </div>
     <a href="https://support.syncfusion.com/kb/cross-platforms/section/1287" class="explore-link">
-Search KB's
+Search KBs
   <span class="card-icon card-arrow"></span>
 </a>
   </div>
@@ -289,7 +289,7 @@ Read Blogs
     <div class="icon-circle">
     <span class="card-icon card-use"></span>
     </div>
-    <h3 class="form-title">Use Case Sample</h3>
+    <h3 class="form-title">Use case sample</h3>
 </div>
     <div class="form-description">
       Explore a real-world application that demonstrates the practical use of the CheckBox.

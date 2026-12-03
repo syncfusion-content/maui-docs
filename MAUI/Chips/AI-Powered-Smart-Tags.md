@@ -1,23 +1,23 @@
 ---
 layout: post
-title: AI-Powered Smart Tag Generation in .NET MAUI ChipGroup | Syncfusion®
+title: AI-powered smart tag generation in .NET MAUI ChipGroup | Syncfusion®
 description: Learn how to generate relevant tags from a text description with Azure OpenAI and the Syncfusion® .NET MAUI ChipGroup control.
 platform: maui
 control: SfChip
 documentation: ug
 ---
 
-# AI-Powered Smart Tag Generation in .NET MAUI ChipGroup
+# AI-powered smart tag generation in .NET MAUI ChipGroup
 
 This article demonstrates how to build an AI-powered tag generator with the Syncfusion® [.NET MAUI ChipGroup](https://help.syncfusion.com/maui/chips/overview) control and Azure OpenAI. The user enters a software feature description, Azure OpenAI proposes relevant tags from a curated vocabulary, and the app displays validated results as wrapping chips.
 
 The sample uses the Azure OpenAI .NET SDK, dependency injection (DI), and a ViewModel that owns the query, results, loading state, and errors. The page appends generated tags one at a time to create a staggered appearance.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrating Azure OpenAI with the .NET MAUI app
 
 Before implementing tag generation, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [ChipGroup getting started](https://help.syncfusion.com/maui/chips/getting-started) steps.
 
-## Implementing AI-Powered Smart Tag Generation
+## Implementing AI-powered smart tag generation
 
 **Step 1: Install the required packages**
 
@@ -338,7 +338,7 @@ private async void OnTagsReady(object? sender, IReadOnlyList<string> tags)
 {% endhighlight %}
 {% endtabs %}
 
-## How It Works
+## How it works
 
 1. The user enters a software feature description and selects **Generate tags**.
 2. The ViewModel sends the description to the injected Azure OpenAI service.
@@ -354,7 +354,7 @@ The generated tags appear as wrapping chips in the Syncfusion® .NET MAUI ChipGr
 
 You can find the complete sample in the [MAUI AI use-case demos repository](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/Chips/SmartTags/SmartAITags).
 
-## See Also
+## See also
 
 - [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites)
 - [ChipGroup getting started](https://help.syncfusion.com/maui/chips/getting-started)

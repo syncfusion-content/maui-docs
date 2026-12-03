@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Essential® UI Kit for .NET MAUI in Visual Studio | MAUI | Syncfusion®
-description: The Syncfusion® Essential® UI Kit for .NET MAUI extension provides the predefined design Screens for the MAUI Apps.
+title: Essential® UI Kit for .NET MAUI in Visual Studio | Syncfusion®
+description: Learn how to add prebuilt UI Kit templates to a .NET MAUI application in Visual Studio.
 platform: maui
 control: Syncfusion<sup>®</sup> Extensions
 documentation: ug
 ---
 
-# Essential® UI Kit for .NET MAUI Visual Studio
+# Essential® UI Kit for .NET MAUI in Visual Studio
 
 Essential<sup>®</sup> UI Kit for .NET MAUI comes with ready-to-use XAML templates, enabling you to effortlessly design user interfaces for cross-platform applications. It follows a clear separation of the View, ViewModel, and Model classes, making it easy to integrate your business logic and modify existing views.
 
-## Installation of Essential<sup>®</sup> UI Kit for .NET MAUI Extension
+## Install the Essential<sup>®</sup> UI Kit for .NET MAUI extension
 
 To get started with the Essential<sup>®</sup> UI Kit for .NET MAUI, first install the appropriate extension in Visual Studio by downloading it from the marketplace. This will allow you to access and use the Syncfusion<sup>®</sup> Extension directly from the Syncfusion<sup>®</sup> menu within your project.
 
@@ -57,7 +57,7 @@ Example: If you added Login With Social Icon Page,
 {% tabs %}
 {% highlight C# %}
 
-// For .NET 8, use the below code snippet.
+// For .NET 8, use the following code.
 
 MainPage = new LoginWithSocialIcon();
 
@@ -67,7 +67,7 @@ MainPage = new LoginWithSocialIcon();
 {% tabs %}
 {% highlight C# %}
 
-// For .NET 10 or later, use the below code snippet.
+// For .NET 10 or later, use the following code.
 
 protected override Window CreateWindow(IActivationState? activationState)
 {

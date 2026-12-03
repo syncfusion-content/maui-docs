@@ -9,7 +9,7 @@ documentation: ug
 
 # Labels in .NET MAUI DateTime Slider
 
-This section explains how to add the labels in the DateTime Slider.
+This section explains how to add labels to the DateTime Slider.
 
 ## Show labels
 

@@ -68,9 +68,9 @@ The animation behavior is common for all three pointer types in Linear Gauge - s
 
 All three pointer types have the following properties for the animation:
 
-*  [`EnableAnimation`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearPointer.html#Syncfusion_Maui_Gauges_LinearPointer_EnableAnimation) - Enable or disable the animation for pointer. The default value is `false`.
-*  [`AnimationDuration`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearPointer.html#Syncfusion_Maui_Gauges_LinearPointer_AnimationDuration) - Sets the animation duration. The default value is 1000 milliseconds.
-*  [`AnimationEasing`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearPointer.html#Syncfusion_Maui_Gauges_LinearPointer_AnimationEasing) - Sets the animation type. 
+* [`EnableAnimation`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearPointer.html#Syncfusion_Maui_Gauges_LinearPointer_EnableAnimation): Enables or disables pointer animation. The default value is `false`.
+* [`AnimationDuration`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearPointer.html#Syncfusion_Maui_Gauges_LinearPointer_AnimationDuration): Sets the animation duration. The default value is 1000 milliseconds.
+* [`AnimationEasing`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearPointer.html#Syncfusion_Maui_Gauges_LinearPointer_AnimationEasing): Sets the animation easing function.
 
 The [`AnimationEasing`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearPointer.html#Syncfusion_Maui_Gauges_LinearPointer_AnimationEasing) supports the following animations. The default animation type is `Easing.Linear`.
 
@@ -121,7 +121,7 @@ this.Content = gauge;
 
 {% endtabs %}
 
-### Animate marker pointers (Shape and Content Pointers)
+### Animate marker pointers (shape and content pointers)
 
 Both the shape and content marker pointers have the same set of properties and behave similarly for animation. 
 

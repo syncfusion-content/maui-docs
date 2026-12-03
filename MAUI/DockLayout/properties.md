@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI DockLayout control | Syncfusion®
-description: This section explains the properties and methods with Syncfusion® MAUI DockLayout (SfDockLayout) control.
+description: Learn about properties and methods of the Syncfusion® .NET MAUI DockLayout control.
 platform: maui
 control: SfDockLayout
 documentation: ug
 ---
 
-# API Reference for .NET MAUI DockLayout
+# API reference for .NET MAUI DockLayout
 
 ## Properties
 

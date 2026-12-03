@@ -363,7 +363,7 @@ this.Content = dataGrid;
 ## Over-Scroll Mode
 The `SfDataGrid` supports over-scroll behavior that controls the bounce effect when the user scrolls past the edges of its content. Use the `VerticalOverScrollMode` and `HorizontalOverScrollMode` properties to enable or disable bounce effects independently for each axis. Over-scroll behavior is platform-specific: iOS uses `Bounce` by default, while Android uses `None`.
 
-### Vertical Over-Scroll Mode
+### Vertical over-scroll Mode
 
 The [SfDataGrid.VerticalOverScrollMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_VerticalOverScrollMode) property customizes the vertical scrolling behavior in the data grid by controlling the bouncing effect when the user scrolls beyond the grid's boundaries. This property defines whether users experience a smooth, elastic pull effect or a strict stop when reaching the start or end of the scrollable content.
 
@@ -394,7 +394,7 @@ this.Content = dataGrid;
 
 <img alt="Vertical-OverScroll-Mode" src="Images\scrolling\maui-datagrid-verticaloverscrollMode.gif" width="404"/>
 
-### Horizontal Over-Scroll Mode
+### Horizontal over-scroll Mode
 
 The [SfDataGrid.HorizontalOverScrollMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_HorizontalOverScrollMode) property customizes the horizontal scrolling behavior of the data grid by controlling the bounce effect when users scroll past the left or right edges of the grid. This setting determines whether the grid provides an elastic over-scroll experience or stops strictly at the content boundary.
 

@@ -7,7 +7,7 @@ control: SfListView
 documentation: ug
 ---
 
-# API Reference for .NET MAUI ListView 
+# API reference for .NET MAUI ListView
 
 ## Properties
 

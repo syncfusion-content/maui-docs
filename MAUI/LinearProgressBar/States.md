@@ -13,7 +13,7 @@ Configure the states of the Linear Progress Bar control depending on the usage.
 
 ## Determinate
 
-This is the default state. Use it when the progress estimation is known.
+This is the default state. Use it when the progress value is known.
 
 ## Indeterminate
 
@@ -42,7 +42,7 @@ this.Content = linearProgressBar;
 
 ## Buffer
 
-The secondary task’s progress can be defined using the [`SecondaryProgress`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfLinearProgressBar.html#Syncfusion_Maui_ProgressBar_SfLinearProgressBar_SecondaryProgress) property as demonstrated in the following code sample.
+Define secondary or buffer progress using the [`SecondaryProgress`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfLinearProgressBar.html#Syncfusion_Maui_ProgressBar_SfLinearProgressBar_SecondaryProgress) property, as shown in the following example.
 
 {% tabs %}
 

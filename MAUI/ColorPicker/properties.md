@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Color Picker control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Color Picker (SfColorPicker) control.
+description: Learn about properties, methods, and events of the Syncfusion® .NET MAUI Color Picker control.
 platform: maui
 control: SfColorPicker
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Color Picker
+# API reference for .NET MAUI Color Picker
 
 ## Properties
 

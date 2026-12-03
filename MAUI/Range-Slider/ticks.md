@@ -7,7 +7,7 @@ control: SfRangeSlider
 documentation: ug
 ---
 
-# Ticks in .NET MAUI Range Slider control
+# Ticks in .NET MAUI Range Slider
 
 This section helps to learn about how to add major and minor ticks in the Range Slider.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion .NET MAUI Pyramid Chart Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Pyramid Chart control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Pyramid Chart control, including customization options, data labels, legends, and visualization features.
 platform: maui
 control: SfPyramidChart
@@ -8,25 +8,25 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Pyramid Chart Control
+# About Syncfusion® .NET MAUI Pyramid Chart control
 
-Syncfusion® [.NET MAUI Pyramid Chart](https://www.syncfusion.com/maui-controls/maui-pyramid-charts) is used to create the beautiful pyramid segments to visualize the proportions of a total in hierarchies, which are used in high-quality .NET MAUI applications. As a single series chart without an axis. Data is shown as percentages of a total (The sum of the parts makes up the whole).
+Syncfusion® [.NET MAUI Pyramid Chart](https://www.syncfusion.com/maui-controls/maui-pyramid-charts) visualizes hierarchical proportions as pyramid segments. It is a single-series chart without an axis, and each segment represents a proportion of the whole.
 
 ![.NET MAUI pyramid chart overview ](Overview_images/pyramid_overview.png)
 
-## Business use cases
+## Use cases
 
 - Business analytics applications that require visualizing hierarchical data such as stages or levels in a process.  
 - Sales and marketing dashboards that display conversion rates and drop-off analysis across stages.  
 - Reporting tools that present proportional distribution of values in a structured pyramid layout.  
 - Enterprise applications that require clear visualization of contribution percentages within a dataset.  
 
-## Key features
+## Key capabilities
 
-- **User interaction** allows enabling selection and tooltip features to explore data segments easily.  
-- **Interactive experience improvements** allow highlighting segments and displaying additional details through tooltips.  
-- **Legend** allows presenting information about each segment with scrolling for overflow content.  
-- **Rich customization** allows configuring chart elements such as titles, data labels, legends, and segment spacing.  
+- User interaction: Enable selection and tooltips to explore segments.
+- Segment highlighting: Emphasize segments and show details through tooltips.
+- Legend: Identify each segment and scroll when the legend exceeds the available space.
+- Rich customization: Configure titles, data labels, legends, and segment spacing.
 
 ## Globalization
 
@@ -87,11 +87,11 @@ The following table summarizes the globalization support available in this contr
 - [Circular Charts](https://help.syncfusion.com/maui/cartesian-charts/overview) for representing proportional data using pie and doughnut charts.  
 - [Cartesian Charts](https://help.syncfusion.com/maui/cartesian-charts/getting-started) for visualizing data trends and comparisons using axis-based charts.  
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/pyramid-charts/getting-started) shows a step‑by‑step guide to begin using the Pyramid Chart control.  
-- [Customization](https://help.syncfusion.com/maui/pyramid-charts/appearance) explains how to customize chart appearance and behavior.  
-- [Labels](https://help.syncfusion.com/maui/pyramid-charts/datalabels) helps configure data labels and segment details.  
+- [Getting started](https://help.syncfusion.com/maui/pyramid-charts/getting-started): Set up and use the Pyramid Chart control.
+- [Customization](https://help.syncfusion.com/maui/pyramid-charts/appearance): Customize chart appearance and behavior.
+- [Labels](https://help.syncfusion.com/maui/pyramid-charts/datalabels): Configure data labels and segment details.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

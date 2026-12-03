@@ -13,9 +13,9 @@ appliesto: UI Component Suite, Chart SDK
 
 The [SfDigitalGauge](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html) control provides events that notify when the text value changes, allowing you to perform custom actions.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfDigitalGauge** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/digitalgauge/getting-started)** guide.
+N> **Prerequisite:** Ensure that the NuGet package is installed and the **SfDigitalGauge** control is configured. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/digitalgauge/getting-started).
 
-## TextChanged
+## Text changed
 
 The [TextChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_TextChanged) event is triggered when the text is changed. The associated argument contains the following properties:
 

@@ -1,20 +1,20 @@
 ---
 layout: post
-title: Drill Down in .NET MAUI Sunburst Chart | Syncfusion®
-description: Drill Down in .NET MAUI Sunburst Chart enables interactive navigation through hierarchical data, allowing deeper exploration of chart segments and levels.
+title: Drill-down in .NET MAUI Sunburst Chart | Syncfusion®
+description: Drill-down in .NET MAUI Sunburst Chart enables interactive navigation through hierarchical data.
 platform: maui
 control: SfSunburstChart
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Drill Down in .NET MAUI Sunburst Chart
+# Drill-down in .NET MAUI Sunburst Chart
 
 Drill-down provides better visualization of hierarchical data by allowing large datasets to be visualized as simplified views. Users can drill down into each segment level. The Sunburst Chart provides animation along with drill-down support. Double-tapping (or double-clicking) a segment initiates the drill-down operation. A toolbar is enabled during drill-down, allowing zoom-back and reset operations.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Sunburst Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/sunburstchart/getting-started)** guide.
 
-## Enable Drill Down
+## Enable drill-down
 
 To enable this feature, set the [EnableDrillDown](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_EnableDrillDown) property to `true` in [SfSunburstChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html). Drill-down requires the chart to be bound to hierarchical data using the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_ItemsSource), [ValueMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_ValueMemberPath), and [Levels](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_Levels) properties. By default, the EnableDrillDown property is set to `false`.
 
@@ -41,7 +41,7 @@ this.Content = sunburst;
 
 ![Drill Down in MAUI Sunburst Chart.](drill_down_images/maui_drill_down.gif)
 
-## Toolbar Alignment
+## Toolbar alignment
 
 The vertical and horizontal alignments of the toolbar can be customized using the [VerticalAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstToolbarSettings.html#Syncfusion_Maui_SunburstChart_SunburstToolbarSettings_VerticalAlignment) and [HorizontalAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstToolbarSettings.html#Syncfusion_Maui_SunburstChart_SunburstToolbarSettings_HorizontalAlignment) properties of the [SunburstToolbarSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstToolbarSettings.html) class. The default value for both properties is `Start`.
 
@@ -84,7 +84,7 @@ this.Content = sunburst;
 
 ![Drill Down Toolbar Alignment in MAUI Sunburst Chart.](drill_down_images/maui_toolbar_alignment.png)
 
-## Toolbar Positioning
+## Toolbar positioning
 
 The toolbar's position within the Sunburst Chart can be adjusted both horizontally and vertically using the [OffsetX](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstToolbarSettings.html#Syncfusion_Maui_SunburstChart_SunburstToolbarSettings_OffsetX) and [OffsetY](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstToolbarSettings.html#Syncfusion_Maui_SunburstChart_SunburstToolbarSettings_OffsetY) properties of the [SunburstToolbarSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstToolbarSettings.html) class. Values are specified in pixels; negative `OffsetX` values move the toolbar to the left, and positive `OffsetY` values move it downward.
 
@@ -120,7 +120,7 @@ this.Content = sunburst;
 
 ![Drill Down Toolbar Positioning in MAUI Sunburst Chart.](drill_down_images/maui_toolbar_positioning.png)
 
-## Toolbar Customization
+## Toolbar customization
 
 The appearance of the drill-down toolbar in the Sunburst Chart can be customized using the following properties of the [SunburstToolbarSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstToolbarSettings.html) class:
 

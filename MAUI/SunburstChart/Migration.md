@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Migrate from Xamarin.Forms Sunburst Chart to .NET MAUI Sunburst Chart
 
-The SfSunburstChart was created from scratch using the upgraded APIs and performance of the .NET MAUI graphics library and framework layouts. However, to maintain API naming consistency in .NET MAUI SfSunburstChart, we renamed some of the APIs. The changes in APIs from Xamarin SfSunburstChart to .NET MAUI SfSunburstChart are detailed below.
+The SfSunburstChart was created from scratch using the upgraded APIs and performance of the .NET MAUI graphics library and framework layouts. However, to maintain API naming consistency in .NET MAUI SfSunburstChart, we renamed some of the APIs. The API changes from Xamarin SfSunburstChart to .NET MAUI SfSunburstChart are detailed below.
 
 
 ## Namespaces

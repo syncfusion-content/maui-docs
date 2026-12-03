@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About .NET MAUI DockLayout control | Syncfusion®
-description: Learn here all about the Syncfusion® .NET MAUI SfDockLayout control, its layout behavior, and key features for building structured UI.
+description: Learn about Syncfusion® .NET MAUI DockLayout control and its layout behavior.
 platform: MAUI
 control: SfDockLayout
 documentation: ug
@@ -13,18 +13,18 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI SfDockLayout](https://www.syncfusion.c
 
 ![Syncfusion .NET MAUI DockLayout](DockLayout-Images/maui-docklayout.png)
 
-## Business use cases
+## Use cases
 
-- Dashboard applications that require structured layout arrangement with header, footer, and side panels.  
-- Enterprise applications that use multi-region layouts for navigation, content, and action panels.  
-- Mobile and desktop applications that need responsive layout behavior across different screen sizes and orientations.  
-- Complex UI designs that require precise placement of elements in docked positions for better usability.  
+- Dashboards that use headers, footers, and side panels.
+- Applications that use navigation, content, and action regions.
+- Mobile and desktop layouts that adapt to screen size and orientation.
+- Interfaces that require precise dock positions.
 
-## Key features
+## Key capabilities
 
-- **Flexible docking support** allows placing child elements at top, bottom, left, right, or center positions within the layout.  
-- **Adaptive layout behavior** allows the layout to automatically adjusts based on screen size and orientation.  
-- **Custom spacing support** allows configuring horizontal and vertical spacing between docked elements for better layout control.
+- Flexible docking: Dock children to the top, bottom, left, right, or remaining center space.
+- Adaptive layout: Arrange children across screen sizes and orientations.
+- Custom spacing: Configure horizontal and vertical spacing.
 
 ## Globalization
 
@@ -77,10 +77,10 @@ The following table summarizes the globalization support available in this contr
 - [Accordion](https://help.syncfusion.com/maui/accordion/overview) for displaying vertically collapsible sections.
 - [Expander](https://help.syncfusion.com/maui/expander/overview) for creating single expandable/collapsible sections.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/docklayout/getting-started-docklayout) shows a step‑by‑step guide to begin using the DockLayout control.  
-- [Features](https://help.syncfusion.com/maui/docklayout/features) explains how to dock elements to any side or center for clean, flexible layouts.  
+- [Getting started](https://help.syncfusion.com/maui/docklayout/getting-started-docklayout) explains how to add the DockLayout control.
+- [Features](https://help.syncfusion.com/maui/docklayout/features) explains docking, spacing, and RTL behavior.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources
@@ -253,7 +253,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/docklayout" class="explore-link">
     Watch now

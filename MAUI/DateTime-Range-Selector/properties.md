@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI DateTime Range Selector control | Syncfusion®
-description: This section explains about the properties and events with Syncfusion® .NET MAUI DateTime Range Selector control and more.
+description: Learn about properties and events of the Syncfusion® .NET MAUI DateTime Range Selector control.
 platform: maui
 control: SfDateTimeRangeSelector
 documentation: ug
 ---
 
-# API Reference for .NET MAUI DateTime Range Selector
+# API reference for .NET MAUI DateTime Range Selector
 
 ## Properties
 

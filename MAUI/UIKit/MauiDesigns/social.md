@@ -7,9 +7,9 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Social Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI social designs
 
-The Essential<sup>®</sup> UI Kit for .NET MAUI Social offers a collection of **4 screens**, designed to streamline your development process and elevate your application’s user experience.  
+The Essential<sup>®</sup> UI Kit for .NET MAUI Social category provides **4 screens** for social interactions and profiles.
 
 ## Social
 

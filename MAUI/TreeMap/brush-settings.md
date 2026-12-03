@@ -1,18 +1,18 @@
 ---
 layout: post
-title: Brush Settings in .NET MAUI TreeMap | Syncfusion®
-description: Brush Settings in .NET MAUI TreeMap customize item colors using solid, gradient, and palette brushes, improving visual distinction and data presentation.
+title: Brush settings in .NET MAUI TreeMap | Syncfusion®
+description: Learn how to customize TreeMap item colors using uniform, range, desaturation, and palette brushes.
 platform: maui
 control: TreeMap (SfTreeMap)
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
  
-# Brush Settings in .NET MAUI TreeMap
+# Brush settings in .NET MAUI TreeMap
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **TreeMap** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/treemap/getting-started)** guide.
 
-## Leaf Item Brush Settings
+## Leaf item brush settings
 
 The brush settings are used to customize the fill colors for leaf items based on ranges or values, offering four brush settings: [UniformBrushSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.TreeMapUniformBrushSettings.html), [RangeBrushSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.TreeMapRangeBrushSettings.html), [DesaturationBrushSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.TreeMapDesaturationBrushSettings.html), and [PaletteBrushSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.TreeMapPaletteBrushSettings.html). Each setting provides unique options for defining and applying color schemes, enhancing the visualization of the TreeMap. By default, no `LeafItemBrushSettings` is set, and the leaf items are rendered with the default fill color.
 
@@ -456,7 +456,7 @@ public class PopulationViewModel
 
  ![Palette brush settings in .NET MAUI TreeMap](images/brush-settings/palatte-brush-settings.png)
 
-## Group Item Brush Settings
+## Group item brush settings
 
 Use the [GroupItemBrushSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_GroupItemBrushSettings) property of [SfTreeMap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html) to apply brush settings to group (level) items. Currently, only [TreeMapPaletteBrushSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.TreeMapPaletteBrushSettings.html) is supported for group items. Use its [Brushes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.TreeMapPaletteBrushSettings.html#Syncfusion_Maui_TreeMap_TreeMapPaletteBrushSettings_Brushes) property to specify the collection of brushes applied to group headers.
 

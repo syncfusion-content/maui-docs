@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Floating Label Layout in .NET MAUI DataForm | Syncfusion®
+title: Floating label layout in .NET MAUI DataForm | Syncfusion®
 description: Learn about floating label layout support in Syncfusion® .NET MAUI DataForm (SfDataForm) including assistive labels, icons, and layout options.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# Floating Label Layout in .NET MAUI DataForm
+# Floating label layout in .NET MAUI DataForm
 
 ## Overview
 
 The floating label layout is a powerful feature that enhances the user experience and makes it easier for users to interact with forms. The DataForm supports a floating label layout which includes assistive labels, leading and trailing icons, and a password toggle icon to show or hide a password. It offers three different containers, including filled, outlined, and none. Setting [LayoutType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.DataFormLayoutType.html) to [TextInputLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.DataFormLayoutType.html#Syncfusion_Maui_DataForm_DataFormLayoutType_TextInputLayout) enables a floating label layout.
 
-## Changing the layout type for the DataForm
+## Change the layout type
 By default, the DataForm arranges the editors and their labels corresponding to the fields in the layout. However, to enable the floating label layout for DataForm, set the [LayoutType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html#Syncfusion_Maui_DataForm_SfDataForm_LayoutType) property of the [SfDataForm](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html) or [DataFormItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.DataFormItem.html) to `TextInputLayout`.
 
 {% tabs %}
@@ -246,7 +246,7 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 
 ![None container type in .NET MAUI DataForm.](images/floating-label-layout/none-container-type.png)
 
-## Leading and Trailing view
+## Leading and trailing view
 
 **Leading view**
 
@@ -428,7 +428,7 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 
 ![Leading and Trailing view position in .NET MAUI DataForm.](images/floating-label-layout/view-position.png)
 
-## Enable password visibility toggle for password editor
+## Enable the password visibility toggle
 Password toggle visibility in a floating label layout is used to show or hide the visibility of characters in the dataform password editor. Enable this toggle by setting the [EnablePasswordVisibilityToggle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.DataFormPasswordItem.html#Syncfusion_Maui_DataForm_DataFormPasswordItem_EnablePasswordVisibilityToggle) property to `true` in the [DataFormItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.DataFormItem.html). The default value of the `EnablePasswordVisibilityToggle` is `true`.
 
 {% tabs %}
@@ -522,7 +522,7 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 
 The validation label displays the dataform validation messages such as valid or invalid data. Refer to the [validation](https://help.syncfusion.com/maui/dataform/validation) to learn more about the dataform validation.
 
-## Customize Assistive label using text style
+## Customize the assistive label using text style
 Customize the font of assistive labels by setting the `TextColor`, `FontFamily`, `FontSize`, and `FontAttributes` properties of the [DataFormTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.DataFormTextStyle.html) property.
 
 **Hint label style**

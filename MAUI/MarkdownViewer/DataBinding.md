@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Load Markdown Content in .NET MAUI Markdown Viewer | Syncfusion®
+title: Load Markdown content in .NET MAUI Markdown Viewer | Syncfusion®
 description: Learn how to load markdown content from strings, local files, embedded resources, and URLs in the Syncfusion® .NET MAUI Markdown Viewer control.
 platform: MAUI
 control: SfMarkdownViewer
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui markdownviewer load markdown, syncfusion markdownviewer source maui, sfmarkdownviewer load from url maui, .net maui markdown embedded resource, .net maui markdownviewer local file, markdown viewer binding maui
 ---
 
-# Load Markdown Content in .NET MAUI Markdown Viewer
+# Load Markdown content in .NET MAUI Markdown Viewer
 
 The [.NET MAUI Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) control supports flexible input sources, allowing developers to load markdown content from strings, local files, embedded resources, and external URLs.
 
@@ -20,18 +20,18 @@ Before using the [SfMarkdownViewer](https://help.syncfusion.com/cr/maui/Syncfusi
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/markdownviewer/gettingstarted) documentation.
 
-## Supported Source Types
+## Supported source types
 
 | Source | Use Case | Loading Type |
 |--------|----------|--------------|
-| Inline string | Short, hard-coded content; quick prototyping. | Synchronous assignment. |
-| Local file | On-device markdown files (e.g., sample docs shipped with the app). | Synchronous or asynchronous I/O. |
+| Inline string | Short, hard-coded content or quick prototyping. | Synchronous assignment. |
+| Local file | On-device Markdown files, such as sample documentation shipped with the app. | Synchronous or asynchronous I/O. |
 | Embedded resource | Markdown bundled with the app package. | Asynchronous I/O. |
 | URL | Remote documentation, release notes, or dynamic content. | Asynchronous fetch (with manual download). |
 
 N> The [Source](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html#Syncfusion_Maui_MarkdownViewer_SfMarkdownViewer_Source) property accepts the markdown text itself; URLs and file paths must be read by the developer and the resulting string assigned to `Source`.
 
-## From String
+## From a string
 
 Assign a markdown-formatted string to the [Source](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html#Syncfusion_Maui_MarkdownViewer_SfMarkdownViewer_Source) property of the [Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) control to render markdown content directly within your application.
 
@@ -76,7 +76,7 @@ markdownViewer.Source = markdownContent;
 {% endhighlight %}
 {% endtabs %}
 
-## From Local File
+## From a local file
 
 To load markdown content from a local `.md` file, read its contents using standard file I/O and assign the result to the [Source](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html#Syncfusion_Maui_MarkdownViewer_SfMarkdownViewer_Source) property of the `Markdown Viewer`. 
 
@@ -94,7 +94,7 @@ Content = markdownViewer;
 {% endhighlight %}
 {% endtabs %}
 
-## From Embedded Resource
+## From an embedded resource
 
 1. To load Markdown content from an embedded resource, place the `.md` file inside the `Resources` folder of your .NET MAUI project. 
 2. Use asynchronous file access to read and assign the content to the [Source](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html#Syncfusion_Maui_MarkdownViewer_SfMarkdownViewer_Source) property of the [Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) control.
@@ -120,7 +120,7 @@ private async Task LoadMarkdownAsync()
 {% endhighlight %}
 {% endtabs %}
 
-## From URL
+## From a URL
 
 Markdown content can be loaded directly from a publicly accessible URL. This is useful for displaying remote documentation, release notes, or any Markdown file hosted online.
 
@@ -140,7 +140,7 @@ Content = markdownViewer;
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 - [Retrieve Content](https://help.syncfusion.com/maui/markdownviewer/contentretrieval)
 - [Customize Appearance](https://help.syncfusion.com/maui/markdownviewer/appearance)
 - [Apply CSS Style Rules](https://help.syncfusion.com/maui/markdownviewer/overridingdefaultstyles)

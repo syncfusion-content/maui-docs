@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI DataPager | Syncfusion®
+title: Getting started with .NET MAUI DataPager | Syncfusion®
 description: Learn how to configure and use the Syncfusion® .NET MAUI DataPager control for efficient data pagination.
 platform: MAUI
 control: SfDataPager
@@ -8,9 +8,9 @@ documentation: UG
 keywords : maui datapager, datapager maui, maui paging, .net maui datapager, .net maui paging
 ---
 
-# Getting Started with .NET MAUI DataPager
+# Getting started with .NET MAUI DataPager
 
-This section provides a quick overview for working with the [SfDataPager](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html) for .NET MAUI. Follow the steps below to add a basic DataPager to your project.
+This section explains how to add and configure a basic [SfDataPager](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html) in a .NET MAUI project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -25,8 +25,8 @@ Before proceeding, ensure the following are set up:
 ## Step 1: Create a new .NET MAUI project
 
 1. Go to **File > New > Project** and choose the **.NET MAUI App** template.
-2. Name the project and choose a location. Then, click **Next.**
-3. Select the .NET framework version and click **Create.**
+2. Name the project, choose a location, and click **Next**.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI DataPager NuGet package
 
@@ -48,10 +48,10 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the command palette by pressing `Ctrl+Shift+P` and type **.NET:New Project** and enter.
+1. Open the command palette by pressing `Ctrl+Shift+P`, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
-3. Select the project location, type the project name and press **Enter.**
-4. Then choose **Create project.**
+3. Select the project location, type the project name, and press **Enter**.
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI DataPager NuGet package
 
@@ -74,15 +74,15 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI DataPager NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.DataPager](https://www.nuget.org/packages/Syncfusion.Maui.DataPager/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
@@ -120,7 +120,7 @@ using Syncfusion.Maui.DataPager;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Define Model and ViewModel
+## Step 5: Define the model and view model
 
 First, create a data model class and a repository to manage the data. Create a simple data model as shown in the following code example, and save it as `OrderInfo.cs` file:
 

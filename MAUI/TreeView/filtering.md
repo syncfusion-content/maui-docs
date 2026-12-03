@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Filtering in .NET MAUI TreeView Control | Syncfusion®
-description: Learn here about Filtering support in Syncfusion® .NET MAUI TreeView (SfTreeView) control, its elements, and more.
+title: Filtering in .NET MAUI TreeView | Syncfusion®
+description: Learn how to configure filtering in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
@@ -116,7 +116,7 @@ You can bind the `FilterText` property to a property in your ViewModel for MVVM 
 
 ## FilterPath and FilterPaths
 
-### Single field filtering with FilterPath
+### Filter a single field with FilterPath
 
 The [FilterPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_FilterPath) property specifies a single property name of the data model to use for filtering. If `FilterPath` is not set, filtering is applied to the default display member used in the ItemTemplate or the `ToString()` method.
 
@@ -140,7 +140,7 @@ treeView.FilterPath = "Name";
 {% endhighlight %}
 {% endtabs %}
 
-### Multi-field filtering with FilterPaths
+### Filter multiple fields with FilterPaths
 
 The [FilterPaths](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_FilterPaths) property allows filtering across multiple properties. When specified, the filter evaluates all properties and displays a node if any property matches the filter criteria.
 
@@ -169,7 +169,7 @@ treeView.FilterPaths = new List<string> { "ItemName", "FileSize", "Description" 
 {% endhighlight %}
 {% endtabs %}
 
-## Custom Predicate Filtering
+## Custom predicate filtering
 
 For advanced filtering scenarios, you can use `FilterMode.Custom` with the [FilterPredicate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_FilterPredicate) property. The predicate is a delegate that receives a data item and returns `true` if the item should be included in the filtered result, or `false` otherwise.
 
@@ -245,7 +245,7 @@ public class MainPage : ContentPage
 
 The [FilteredItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_FilteredItems) property returns a read-only snapshot of the currently filtered items. This is useful for diagnostics, UI logic, or displaying the count of filtered results.
 
-## Filtering Events
+## Filtering events
 
 ### Filtering event
 

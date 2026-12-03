@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Organizational Chart in MAUI Diagram | Syncfusion®
+title: Organizational chart in .NET MAUI Diagram | Syncfusion®
 description: Render .NET MAUI Diagram organizational charts from a DataSource or explicit nodes, with assistant and getLayoutInfo.
 platform: maui
 control: SfDiagram 
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Diagram SDK
 ---
 
-# Organizational Chart in .NET MAUI Diagram
+# Organizational chart in .NET MAUI Diagram
 
 An organizational chart is a diagram that displays the structure of an organization and relationships. To create an organizational chart, the [`Type`]() of layout should be set as an `OrganizationalChart`.
 
@@ -190,7 +190,7 @@ public partial class MainPage : ContentPage
 
 ![Organizational chart](../images//org-chart.png)
 
-## GetLayout info
+## Get layout info
 
 Organizational chart layout starts parsing from root and iterate through all its child elements. The [`GetLayoutInfo`]() method provides necessary information of a node’s children and the way to arrange (direction, orientation, offsets, etc.) them. The arrangements can be customized by overriding this function as explained.
 
@@ -225,7 +225,7 @@ The following table illustrates the different chart orientations and chart types
 |Vertical|Right|Arranges the children vertically at the right side of the parent.|![Vertical Right](../images//vright.JPG)|
 |Vertical|Alternate|Arranges the children vertically at both left and right sides of the parent.|![Vertical Alternate](../images//vAlternate.JPG)|
 
-### SubTree horizontal orientation
+### Subtree horizontal orientation
 
 The following example shows how to utilize the `GetLayoutInfo` function to customize the sub tree alignment in horizontal orientation.
 
@@ -308,7 +308,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### SubTree vertical orientation 
+### Subtree vertical orientation
 
 The following code example illustrates how to set the vertical arrangement to the leaf level trees.
 
