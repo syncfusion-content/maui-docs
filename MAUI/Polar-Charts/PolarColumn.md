@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Polar Column Chart in .NET MAUI Polar Chart | Syncfusion®
-description: Polar Column Chart in .NET MAUI Polar Chart displays data as radial columns in a polar coordinate system, enabling effective comparison of values.
+description: Polar Column Chart in .NET MAUI displays data as columns in a polar coordinate system for comparing values across categories.
 platform: maui
 control: SfPolarChart
 documentation: ug
@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Polar Column Chart in .NET MAUI Polar Chart
 
-## Polar Column Chart
+## Polar column chart
 
 To display a column series in a polar chart, instantiate the [PolarColumnSeries]() and include it in the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) collection property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html).
 

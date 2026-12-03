@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Polar Stacked Column Chart in .NET MAUI Polar Chart | Syncfusion®
-description: Polar Stacked Column Chart in .NET MAUI Polar Chart displays stacked radial columns in a polar coordinate system, enabling comparison of cumulative values.
+description: Polar Stacking Column Chart in .NET MAUI displays data as stacked columns in a polar coordinate system for comparing cumulative values across categories.
 platform: maui
 control: SfPolarChart
 documentation: ug
@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Polar Stacked Column Chart in .NET MAUI Polar Chart
 
-## Polar Stacked Column Chart
+## Polar stacked column chart
 
 To display a stacked column series in a polar chart, instantiate the [PolarStackingColumnSeries]() and include it in the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) collection property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html).
 
@@ -198,7 +198,7 @@ this.Content = chart;
 
 ![Polar width and spacing in .NET MAUI Polar Chart](Chart-types_images/MAUI_polar_stacked_column_chart_spacing_and_width.png)
 
-## Grouping Series
+## Grouping series
 
 Each series in a polar stacked chart with several series may be difficult to compare. To solve that problem, grouping is used.
 
@@ -239,12 +239,7 @@ N> If the [GroupingLabel]() is not provided, the polar stacked column will consi
 {% highlight c# %}
 
 SfPolarChart chart = new SfPolarChart();
-
-CategoryAxis primaryAxis = new CategoryAxis();
-chart.XAxes.Add(primaryAxis);
-
-NumericalAxis secondaryAxis = new NumericalAxis();
-chart.YAxes.Add(secondaryAxis);
+// code omitted for brevity
 
 PolarStackingColumnSeries seriesOne = new PolarStackingColumnSeries()
 {
