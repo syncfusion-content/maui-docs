@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 The Syncfusion® [.NET MAUI Surface Chart]() (`SfSurfaceChart`) plots x, y, and z data as a three-dimensional surface. The y value sets the height of each point, and the color of the surface follows the y value. The chart helps you see peaks, valleys, and trends across two input variables.
 
-![Overview of .NET MAUI Surface Chart.]()
+![Overview of .NET MAUI Surface Chart.](Images/overview_surface.png)
 
 ## Business use cases
 

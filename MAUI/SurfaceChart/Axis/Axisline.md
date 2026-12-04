@@ -30,7 +30,8 @@ The `SurfaceLineStyle` object has the following properties.
         <chart:SurfaceAxis>
             <chart:SurfaceAxis.AxisLineStyle>
                 <chart:SurfaceLineStyle Stroke="Red"
-                                        StrokeWidth="3" />
+                                        StrokeWidth="3"
+                                        StrokeDashArray="5,3" />
             </chart:SurfaceAxis.AxisLineStyle>
         </chart:SurfaceAxis>
     </chart:SfSurfaceChart.XAxis>
@@ -46,7 +47,8 @@ surfaceChart.XAxis = new SurfaceAxis
     AxisLineStyle = new SurfaceLineStyle
     {
         Stroke = Colors.Red,
-        StrokeWidth = 3
+        StrokeWidth = 3,
+        StrokeDashArray = new DoubleCollection { 5, 3 }
     }
 };
 
@@ -56,4 +58,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Axis line customization in .NET MAUI Surface Chart.]()
+![Axis line customization in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_Line_customization.png)

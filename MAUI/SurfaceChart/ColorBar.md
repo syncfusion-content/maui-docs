@@ -68,7 +68,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Color bar in .NET MAUI Surface Chart.]()
+![Color bar in .NET MAUI Surface Chart.](Images/ColorBar_Images/colorBar_bottom.png)
 
 ### Placement
 
@@ -82,7 +82,7 @@ The [Placement]() property sets the side of the chart where the color bar appear
 | `Right` | Places a vertical color bar on the right side of the chart. |
 | `Bottom` | Places a horizontal color bar at the bottom of the chart. |
 
-![Color bar placement in .NET MAUI Surface Chart.]()
+![Color bar placement in .NET MAUI Surface Chart.](Images/ColorBar_Images/colorBar_left.png)
 
 ### Labels
 
@@ -159,7 +159,7 @@ The [LabelStyle]() property customizes the labels of the color bar. The `LabelFo
         <chart:SurfaceColorBarSettings>
             <chart:SurfaceColorBarSettings.LabelStyle>
                 <chart:SurfaceColorBarLabelStyle TextColor="Red"
-                                                 FontSize="14"
+                                                 FontSize="16"
                                                  LabelFormat="0.0" />
             </chart:SurfaceColorBarSettings.LabelStyle>
         </chart:SurfaceColorBarSettings>
@@ -176,7 +176,7 @@ surfaceChart.ColorBarSettings = new SurfaceColorBarSettings
     LabelStyle = new SurfaceColorBarLabelStyle
     {
         TextColor = Colors.Red,
-        FontSize = 14,
+        FontSize = 16,
         LabelFormat = "0.0"
     }
 };
@@ -187,7 +187,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Color bar label style in .NET MAUI Surface Chart.]()
+![Color bar label style in .NET MAUI Surface Chart.](Images/ColorBar_Images/colorBar_labelStyle.png)
 
 ### Tick style
 
@@ -202,8 +202,8 @@ The [TickStyle]() property customizes the ticks of the color bar with a [Surface
         <chart:SurfaceColorBarSettings>
             <chart:SurfaceColorBarSettings.TickStyle>
                 <chart:SurfaceTickStyle Stroke="Red"
-                                        StrokeWidth="2"
-                                        TickSize="8" />
+                                        StrokeWidth="3"
+                                        TickSize="12" />
             </chart:SurfaceColorBarSettings.TickStyle>
         </chart:SurfaceColorBarSettings>
     </chart:SfSurfaceChart.ColorBarSettings>
@@ -219,8 +219,8 @@ surfaceChart.ColorBarSettings = new SurfaceColorBarSettings
     TickStyle = new SurfaceTickStyle
     {
         Stroke = Colors.Red,
-        StrokeWidth = 2,
-        TickSize = 8
+        StrokeWidth = 3,
+        TickSize = 12
     }
 };
 
@@ -229,6 +229,8 @@ this.Content = surfaceChart;
 {% endhighlight %}
 
 {% endtabs %}
+
+![Color bar tick style in .NET MAUI Surface Chart.](Images/ColorBar_Images/colorBar_tickStyle.png)
 
 ## Color mapping
 
@@ -270,7 +272,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Palette brushes in .NET MAUI Surface Chart.]()
+![Palette brushes in .NET MAUI Surface Chart.](Images/ColorBar_Images/paletteBrushes.png)
 
 ### Color minimum and maximum
 
@@ -305,11 +307,11 @@ The [ColorRanges]() collection maps bands of Y values to solid colors. Each [Sur
 
 {% highlight xaml %}
 
-<chart:SfSurfaceChart>
+<chart:SfSurfaceChart Title="Surface Chart - ColorRanges">
     <chart:SfSurfaceChart.ColorRanges>
-        <chart:SurfaceColorRange Start="-10" End="0" Color="Blue" />
-        <chart:SurfaceColorRange Start="0" End="5" Color="Green" />
-        <chart:SurfaceColorRange Start="5" End="10" Color="Red" />
+        <chart:SurfaceColorRange Start="-8" End="-3" Color="Blue" />
+        <chart:SurfaceColorRange Start="-3" End="2" Color="Green" />
+        <chart:SurfaceColorRange Start="2" End="8" Color="Red" />
     </chart:SfSurfaceChart.ColorRanges>
 </chart:SfSurfaceChart>
 
@@ -318,9 +320,10 @@ The [ColorRanges]() collection maps bands of Y values to solid colors. Each [Sur
 {% highlight c# %}
 
 SfSurfaceChart surfaceChart = new SfSurfaceChart();
-surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = -10, End = 0, Color = new SolidColorBrush(Colors.Blue) });
-surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = 0, End = 5, Color = new SolidColorBrush(Colors.Green) });
-surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = 5, End = 10, Color = new SolidColorBrush(Colors.Red) });
+surfaceChart.Title = "Surface Chart - ColorRanges";
+surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = -8, End = -3, Color = new SolidColorBrush(Colors.Blue) });
+surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = -3, End = 2, Color = new SolidColorBrush(Colors.Green) });
+surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = 2, End = 8, Color = new SolidColorBrush(Colors.Red) });
 
 this.Content = surfaceChart;
 
@@ -328,4 +331,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Color ranges in .NET MAUI Surface Chart.]()
+![Color ranges in .NET MAUI Surface Chart.](Images/ColorBar_Images/colorRanges.png)

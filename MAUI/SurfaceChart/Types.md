@@ -46,7 +46,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Surface type in .NET MAUI Surface Chart.]()
+![Surface type in .NET MAUI Surface Chart.](Images/Types_Images/surface.png)
 
 ## Wireframe surface
 
@@ -83,7 +83,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Wireframe surface type in .NET MAUI Surface Chart.]()
+![Wireframe surface type in .NET MAUI Surface Chart.](Images/Types_Images/wireframe_surface.png)
 
 ## Contour
 
@@ -116,7 +116,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Contour type in .NET MAUI Surface Chart.]()
+![Contour type in .NET MAUI Surface Chart.](Images/Types_Images/contour.png)
 
 ### Contour lines
 
@@ -151,7 +151,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Contour lines in .NET MAUI Surface Chart.]()
+![Contour lines in .NET MAUI Surface Chart.](Images/Types_Images/contourlines.png)
 
 ## Wireframe contour
 
@@ -184,7 +184,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Wireframe contour type in .NET MAUI Surface Chart.]()
+![Wireframe contour type in .NET MAUI Surface Chart.](Images/Types_Images/wireframe_contour.png)
 
 ## Lighting
 
@@ -219,4 +219,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Lighting in .NET MAUI Surface Chart.]()
+![Lighting in .NET MAUI Surface Chart.](Images/Types_Images/enable_lighting_false.png)

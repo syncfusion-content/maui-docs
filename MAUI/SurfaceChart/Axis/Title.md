@@ -45,7 +45,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Axis title in .NET MAUI Surface Chart.]()
+![Axis title in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_title.png)
 
 ## Title customization
 
@@ -98,4 +98,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Axis title customization in .NET MAUI Surface Chart.]()
+![Axis title customization in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_title_customization.png)

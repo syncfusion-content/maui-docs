@@ -62,7 +62,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Axis label customization in .NET MAUI Surface Chart.]()
+![Axis label customization in .NET MAUI Surface Chart.](../Images/Axis_Images/label_customization.png)
 
 ## Label format
 
@@ -98,4 +98,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Axis label format in .NET MAUI Surface Chart.]()
+![Axis label format in .NET MAUI Surface Chart.](../Images/Axis_Images/labelFormat_customization.png)

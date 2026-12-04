@@ -15,7 +15,7 @@ The Surface Chart is a three-dimensional chart, so you can view the data from di
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-![Rotation in .NET MAUI Surface Chart.]()
+![Rotation in .NET MAUI Surface Chart.](Images/rotation.gif)
 
 ## Rotate
 

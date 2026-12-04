@@ -25,7 +25,7 @@ The [Minimum]() and [Maximum]() properties set the start and end of the axis. Th
 
 <chart:SfSurfaceChart>
     <chart:SfSurfaceChart.XAxis>
-        <chart:SurfaceAxis Minimum="-3" Maximum="3" Interval="1.5" />
+        <chart:SurfaceAxis Minimum="-0.5" Maximum="2.5" Interval="0.5" />
     </chart:SfSurfaceChart.XAxis>
 </chart:SfSurfaceChart>
 
@@ -36,9 +36,9 @@ The [Minimum]() and [Maximum]() properties set the start and end of the axis. Th
 SfSurfaceChart surfaceChart = new SfSurfaceChart();
 surfaceChart.XAxis = new SurfaceAxis
 {
-    Minimum = -3,
-    Maximum = 3,
-    Interval = 1.5
+    Minimum = -0.5,
+    Maximum = 2.5,
+    Interval = 0.5
 };
 
 this.Content = surfaceChart;
@@ -47,7 +47,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Axis range in .NET MAUI Surface Chart.]()
+![Axis range in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_range_customization.png)
 
 ## Range padding
 
@@ -93,4 +93,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Axis range padding in .NET MAUI Surface Chart.]()
+![Axis range padding in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_range_padding.png)

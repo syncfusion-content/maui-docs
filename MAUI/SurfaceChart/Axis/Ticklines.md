@@ -60,7 +60,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Major tick style in .NET MAUI Surface Chart.]()
+![Major tick style in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_major_tickStyle.png)
 
 ## Minor ticks
 

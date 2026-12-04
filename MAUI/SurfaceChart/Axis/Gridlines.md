@@ -51,7 +51,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Minor grid lines in .NET MAUI Surface Chart.]()
+![Minor grid lines in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_minor_gridLine.png)
 
 ## Major grid line style
 
@@ -98,7 +98,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Major grid line style in .NET MAUI Surface Chart.]()
+![Major grid line style in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_major_gridLine.png)
 
 ## Minor grid line style
 
@@ -144,4 +144,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Minor grid line style in .NET MAUI Surface Chart.]()
+![Minor grid line style in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_minor_gridLine_style.png)
