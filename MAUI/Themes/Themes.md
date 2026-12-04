@@ -1,29 +1,29 @@
 ---
 layout: post
-title: Applying themes for Syncfusion® Controls
-description: This section explains theming in Syncfusion® controls and how to override key values for further customization.
+title: Applying themes in Syncfusion® controls
+description: Learn how to apply and customize themes in Syncfusion® controls.
 platform: MAUI
 control: General
 documentation: UG
 ---
 
-# Applying Themes in MAUI Controls
+# Applying themes in MAUI controls
 
-Syncfusion<sup>®</sup> themes allow you to apply colors across all the Syncfusion<sup>®</sup> controls, providing a uniform look and feel to your applications. This section covers the following topics:
+Syncfusion<sup>®</sup> themes apply a consistent color scheme across Syncfusion® controls. This section covers the following topics:
 
-* Applying light and dark themes
-* Overriding the default theme
-* Creating your own theme
+* Applying light and dark themes.
+* Overriding the default theme.
+* Creating a custom theme.
 
 ## Applying light and dark themes
 
-By default, Syncfusion<sup>®</sup> offers support for both light and dark themes through the inclusion of the [SyncfusionThemeResourceDictionary](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html).
+Syncfusion<sup>®</sup> provides light and dark themes through the [SyncfusionThemeResourceDictionary](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html).
 
-To apply themes to your application, merge the [SyncfusionThemeResourceDictionary](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html) item.
+To apply a theme, merge the [SyncfusionThemeResourceDictionary](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html) resource.
 
 #### Theme resource dictionary
 
-This resource dictionary includes keys and their corresponding color codes for all Syncfusion<sup>®</sup> controls. Additionally, it contains the [VisualTheme](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html#Syncfusion_Maui_Themes_SyncfusionThemeResourceDictionary_VisualTheme) property where we can declare the following four theme color values:
+The resource dictionary contains keys and color codes for all Syncfusion<sup>®</sup> controls. The [VisualTheme](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html#Syncfusion_Maui_Themes_SyncfusionThemeResourceDictionary_VisualTheme) property supports the following values:
 
 1. MaterialLight
 2. MaterialDark
@@ -32,9 +32,9 @@ This resource dictionary includes keys and their corresponding color codes for a
 
 #### Automatic merging
 
-When using multiple Syncfusion<sup>®</sup> controls in an application, to make the process easier for merging the control style dictionaries of the controls, the [SyncfusionThemeResourceDictionary](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html) class has been provided for automatic merging.
+When an application uses multiple Syncfusion<sup>®</sup> controls, [SyncfusionThemeResourceDictionary](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html) automatically merges the required control style dictionaries.
 
-##### Using Material Dark theme
+##### Using the MaterialDark theme
 
 {% highlight xaml %}
 
@@ -59,7 +59,7 @@ When using multiple Syncfusion<sup>®</sup> controls in an application, to make 
 
 ![DarkThemeImage](Images/DarkTheme.png)
 
-##### Using Cupertino Dark theme
+##### Using the CupertinoDark theme
 
 {% highlight xaml %}
 
@@ -86,13 +86,13 @@ When using multiple Syncfusion<sup>®</sup> controls in an application, to make 
 
 ## Overriding the default theme
 
-The theme resource dictionary contains a set of keys mapped to styles in control style dictionaries. The default appearance of themes can be customized by overriding the key values.
+The theme resource dictionary contains keys mapped to control style dictionaries. Override these key values to customize the default theme.
 
-The following section explains how to override the control specific keys.
+The following section explains how to override control-specific keys.
 
-### Overriding the control specific keys
+### Overriding control-specific keys
 
-In addition to the primary keys, the theme resource dictionary also contains the keys that are specific to each controls; these keys can also be overridden. You can find the keys and the UI elements to which they are mapped to all the controls in this [documentation](https://help.syncfusion.com/maui/themes/keys).
+The theme resource dictionary also contains keys specific to each control. Find all control keys and their mapped UI elements in [Theme keys](https://help.syncfusion.com/maui/themes/keys).
 
 {% highlight xaml %}
 
@@ -123,8 +123,9 @@ In addition to the primary keys, the theme resource dictionary also contains the
 
 ## Creating your own theme
 
-You can also create your own theme as an alternative approach to the above methods. To create your own theme, first, you need to merge the resource, whose key name should be "ControlName" + "Theme" based on the controls. For example, the SfChartTheme and SfTextInputLayoutTheme. You can find this key for each control in this [documentation](https://help.syncfusion.com/maui/themes/keys). After merging this resource, you need to merge the required color resources based on the UI elements that need to be customized. You can find the keys and the UI elements to which they are mapped to all the controls in this [documentation](https://help.syncfusion.com/maui/themes/keys).
-Using this approach, you can create your own theme for all the controls or specific controls you need.
+You can create a custom theme by merging the control theme resource, whose key name is `ControlNameTheme`, and then merging the required color resources. For example, use `SfChartTheme` or `SfTextInputLayoutTheme`. Find the theme key for each control in [Theme keys](https://help.syncfusion.com/maui/themes/keys).
+
+Use this approach to create a theme for all controls or only for selected controls.
 
 #### Customize MaterialDark theme
 

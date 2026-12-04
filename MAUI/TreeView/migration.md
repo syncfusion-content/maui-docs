@@ -1,20 +1,20 @@
 ---
 layout: post
 title: Migrate from Xamarin SfTreeView to .NET MAUI SfTreeView | Syncfusion®
-description: Learn here all about Migrating from Syncfusion® Xamarin TreeView to Syncfusion® .NET MAUI TreeView control and more.
+description: Learn how to migrate from Syncfusion® Xamarin TreeView to .NET MAUI TreeView.
 platform: MAUI
 control: SfTreeView
 documentation: ug
----  
+---
 
 # Migrate from Xamarin.Forms TreeView to .NET MAUI TreeView
 
 To make it easier to migrate from [Xamarin SfTreeView](https://www.syncfusion.com/xamarin-ui-controls/xamarin-treeview) to [.NET MAUI SfTreeView](https://www.syncfusion.com/maui-controls/maui-treeview), we retained most of the APIs from the Xamarin SfTreeView in the .NET MAUI SfTreeView. To keep API naming consistent in the .NET MAUI SfTreeView, however, we renamed some APIs. The APIs that have changed from the Xamarin SfTreeView to the .NET MAUI SfTreeView are detailed as follows.
 
-> **NOTE**  
+> **NOTE**
 > The tables below list only the APIs whose names changed. All other APIs from the Xamarin SfTreeView are retained in the .NET MAUI SfTreeView under the new namespace.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -35,7 +35,7 @@ To make it easier to migrate from [Xamarin SfTreeView](https://www.syncfusion.co
 
 The following table lists the properties whose names changed in the .NET MAUI SfTreeView:
 
-<table> 
+<table>
 <tr>
 <th>Xamarin SfTreeView</th>
 <th>.NET MAUI SfTreeView</th>
@@ -60,7 +60,7 @@ The following table lists the properties whose names changed in the .NET MAUI Sf
 <td>{{'[SelectionForeground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_SelectionForeground)'| markdownify }}</td>
 <td>Gets or sets the selected item's foreground color. Note: It is applicable in unbound mode only. The same restriction applies to the .NET MAUI SfTreeView — `SelectionForeground` is applied only in unbound mode.</td>
 </tr>
-</table> 
+</table>
 
 ## Enums
 
@@ -118,4 +118,4 @@ The only renamed event in the .NET MAUI SfTreeView is listed below. Its associat
 
 ## Methods, interfaces, and attached properties
 
-No public methods, interfaces, or bindable (attached) properties were renamed in the .NET MAUI SfTreeView. They are retained from the Xamarin SfTreeView under the new namespace. For any API not listed in the tables above, simply update its namespace from `Syncfusion.XForms.TreeView` to `Syncfusion.Maui.TreeView`. 
+No public methods, interfaces, or bindable (attached) properties were renamed in the .NET MAUI SfTreeView. They are retained from the Xamarin SfTreeView under the new namespace. For any API not listed in the tables above, simply update its namespace from `Syncfusion.XForms.TreeView` to `Syncfusion.Maui.TreeView`.

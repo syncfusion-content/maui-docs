@@ -9,7 +9,7 @@ keywords: .net maui maps, .net maui shape maps
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Custom Shapes in .NET MAUI Maps
+# Custom shapes in .NET MAUI Maps
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **.NET MAUI Maps** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/maps/getting-started)** guide.
 
@@ -59,7 +59,7 @@ The following properties are commonly used to customize the rendered custom shap
 * [`ShapeFill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapShapeLayer.html#Syncfusion_Maui_Maps_MapShapeLayer_ShapeFill) - Gets or sets the fill color of the shapes using a `Microsoft.Maui.Controls.Brush`. The default value is `LightGray`.
 * [`ShapeStroke`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapShapeLayer.html#Syncfusion_Maui_Maps_MapShapeLayer_ShapeStroke) - Gets or sets the stroke color of the shapes using a `Microsoft.Maui.Controls.Brush`. The default value is `DarkGray`.
 
-## See Also
+## See also
 
 * [Markers in .NET MAUI Maps](https://help.syncfusion.com/maui/maps/markers)
 * [Shape sublayer in .NET MAUI Maps](https://help.syncfusion.com/maui/maps/shape-sublayer)

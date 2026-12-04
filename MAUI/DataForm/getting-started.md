@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI DataForm | Syncfusion®
+title: Getting started with .NET MAUI DataForm | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI DataForm control. Explore setup, features, examples, and customization options
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI DataForm
+# Getting started with .NET MAUI DataForm
 
 This section provides a quick overview of how to get started with the [.NET MAUI DataForm(SfDataForm)](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.html) for .NET MAUI and a walk-through to configure the .NET MAUI DataForm control in a real-time scenario. Follow the steps below to add .NET MAUI DataForm control to your project.
 
@@ -46,10 +46,10 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the command palette by pressing `Ctrl+Shift+P` and type **.NET:New Project** and enter.
+1. Open the command palette by pressing `Ctrl+Shift+P`, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
-3. Select the project location, type the project name and press **Enter**.
-4. Then choose **Create project.**
+3. Select the project location, type the project name, and press **Enter**.
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI DataForm NuGet package
 
@@ -72,9 +72,9 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI DataForm NuGet package
 
@@ -103,7 +103,7 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Define Model and View Model
+## Step 4: Define the model and view model
 
 The [SfDataForm](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html) is a data edit control, so create a data object with details to create a DataForm based on your business requirement.
 
@@ -160,7 +160,7 @@ using Syncfusion.Maui.DataForm;
 
 ## Step 6: Add the DataForm component
 
-Create an instance and set it as the DataForm's `DataObject`. By default, the DataForm auto-generates the editors based on the primitive data type in the [DataObject](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html#Syncfusion_Maui_DataForm_SfDataForm_DataObject) property. Please refer the following code to set the [DataObject](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html#Syncfusion_Maui_DataForm_SfDataForm_DataObject) property.
+Create an instance and set it as the DataForm's `DataObject`. By default, the DataForm auto-generates the editors based on the primitive data type in the [DataObject](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html#Syncfusion_Maui_DataForm_SfDataForm_DataObject) property. Use the following code to set the [DataObject](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html#Syncfusion_Maui_DataForm_SfDataForm_DataObject) property.
 
 {% tabs %}
 {% highlight XAML %}
@@ -183,8 +183,8 @@ The following screenshot illustrates the result of the above code.
 
 ![DataForm control in .NET MAUI platform](images/getting-started/maui-dataform.png)
 
-You can download the DataForm Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/maui-dataform/tree/master/GettingStarted)
+You can download the DataForm getting started sample from [GitHub](https://github.com/SyncfusionExamples/maui-dataform/tree/master/GettingStarted).
 
 N> When publishing in AOT mode on iOS and macOS, ensure that `[Preserve(AllMembers = true)]` is added to the model class to maintain the binding between DataForm and DataObject.
 
-N> You can refer to our [.NET MAUI DataForm](https://www.syncfusion.com/maui-controls/maui-dataform) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI DataForm example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/DataForm) that shows you how to render and configure the DataForm.
+N> Explore [.NET MAUI DataForm examples](https://github.com/syncfusion/maui-demos/tree/master/MAUI/DataForm) to see DataForm configuration examples.

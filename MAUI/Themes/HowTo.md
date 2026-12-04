@@ -1,13 +1,13 @@
 ---
 layout: post
-title: How to Customize Theming in Syncfusion® Controls
-description: Learn how to switch between light and dark themes in Syncfusion® MAUI controls, along with additional details on this feature.
+title: Switch themes in Syncfusion® controls
+description: Learn how to switch between light and dark themes in Syncfusion® MAUI controls.
 platform: MAUI
 control: General
 documentation: UG
 ---
 
-# Switching Between Light Theme and Dark Theme
+# Switching between light and dark themes
 
 Refer to the following example code to switch between light and dark themes in Syncfusion<sup>®</sup> MAUI controls.
 
@@ -34,4 +34,4 @@ void UpdateTheme(object sender, System.EventArgs e)
 
 {% endhighlight %}
 
-The complete theme switch sample is available in this [link](https://github.com/SyncfusionExamples/Switching-between-light-and-dark-themes-in-.NET-Maui).
+Download the complete [theme switch sample](https://github.com/SyncfusionExamples/Switching-between-light-and-dark-themes-in-.NET-Maui).

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Maps Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Maps control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Maps control, including map layers, markers, legends, shapes, and geographic visualization features.
 platform: MAUI
 control: SfMaps
@@ -8,29 +8,29 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Maps Control
+# About Syncfusion® .NET MAUI Maps control
 
 The Syncfusion® [.NET MAUI Maps](https://www.syncfusion.com/maui-controls/maui-maps) control is a powerful data visualization component that displays statistical information for a geographical area. It has highly interactive and customizable features such as selection, tooltip, legends, markers, bubbles, and color mapping. Using the Maps control, you can generate maps for population density, sales, political boundaries, weather, elections, and routes.
 
 ![.NET MAUI Maps layer overview.](images/overview/net-maui-maps-overview.png)
 
-## Business use cases
+## Use cases
 
 - Analytics applications that require visualizing geographical data such as population density, sales distribution, or regional performance.  
 - Logistics and tracking systems that display locations, routes, and real-time movement on maps.  
 - Business intelligence dashboards that use map-based visualization for better decision-making insights.  
 - Applications that require location tagging and highlighting specific regions or points of interest. 
 
-## Key features
+## Key capabilities
 
-- **[Shape layer](https://help.syncfusion.com/maui/maps/shape)** allows visualizing geographical regions using GeoJSON or shapefile data.
-- **[Data labels](https://help.syncfusion.com/maui/maps/data-labels)** allows displaying names or information for map shapes with intelligent layout handling.
-- **[Markers](https://help.syncfusion.com/maui/maps/markers)** allows placing symbols or custom UI elements at specific latitude and longitude locations.
-- **[Bubbles](https://help.syncfusion.com/maui/maps/bubble)** allows representing data values using varying sizes and colors of bubbles.
-- **[Shape selection](https://help.syncfusion.com/maui/maps/selection)** allows highlighting specific regions and handling selection interactions.
-- **[Legend](https://help.syncfusion.com/maui/maps/legend)** allows explaining the data representation used in the map for better understanding.
-- **[Colors](https://help.syncfusion.com/maui/maps/shape#shape-color)** allows categorizing and styling regions based on underlying data values or ranges.
-- **[Tooltip](https://help.syncfusion.com/maui/maps/tooltip)** allows displaying additional information for shapes, markers, and bubbles interactively.
+- [Shape layer](https://help.syncfusion.com/maui/maps/shape): Visualize geographical regions using GeoJSON or shapefile data.
+- [Data labels](https://help.syncfusion.com/maui/maps/data-labels): Display names or information for map shapes.
+- [Markers](https://help.syncfusion.com/maui/maps/markers): Place symbols or custom UI elements at geographic coordinates.
+- [Bubbles](https://help.syncfusion.com/maui/maps/bubble): Represent data values by bubble size and color.
+- [Shape selection](https://help.syncfusion.com/maui/maps/selection): Highlight regions and handle selection interactions.
+- [Legend](https://help.syncfusion.com/maui/maps/legend): Explain the data representation used in the map.
+- [Colors](https://help.syncfusion.com/maui/maps/shape#shape-color): Style regions based on data values or ranges.
+- [Tooltips](https://help.syncfusion.com/maui/maps/tooltip): Display additional information for shapes, markers, and bubbles.
 
 ## Globalization
 
@@ -91,11 +91,11 @@ The following table summarizes the globalization support available in this contr
 - [DataGrid](https://help.syncfusion.com/maui/datagrid/overview) for managing and presenting location-based data in tabular format.
 - [Cartesian Charts](https://help.syncfusion.com/maui/cartesian-charts/overview) for visualizing geographical or statistical data trends using interactive charts.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/maps/getting-started) shows a step‑by‑step guide to begin using the Maps control.  
-- [Vector Layers](https://help.syncfusion.com/maui/maps/vector-layers/line-layer) lets you add line, polygon, or point layers to visualize geographic data clearly.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
+- [Getting started](https://help.syncfusion.com/maui/maps/getting-started): Set up and use the Maps control.
+- [Vector layers](https://help.syncfusion.com/maui/maps/vector-layers/line-layer): Add line, polygon, or point layers to visualize geographic data.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and ready-made UI examples.
 
 ## Resources
 

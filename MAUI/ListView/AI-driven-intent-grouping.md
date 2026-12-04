@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, ListView SDK
 ---
 
-# AI-Driven Intent Grouping in .NET MAUI ListView
+# AI-driven intent grouping in .NET MAUI ListView
 
 This document provides a comprehensive guide to implementing AI-driven intent grouping with the Syncfusion [.NET MAUI ListView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html). It demonstrates how to integrate Azure OpenAI services to analyze user-supplied text, identify the underlying intent of each entry, and automatically group the items by intent inside `SfListView` in real time.
 
-## Integrating AI-Driven Intent Grouping in .NET MAUI ListView
+## Integrate AI-driven intent grouping in .NET MAUI ListView
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
 
@@ -63,7 +63,7 @@ After completing the Azure OpenAI setup, use the `.NET MAUI ListView` control to
 
 Before proceeding, review the [.NET MAUI ListView overview](https://www.syncfusion.com/maui-controls/maui-listview).
 
-### Step 1: Create the ListView Layout
+### Step 1: Create the ListView layout
 
 Create an `SfListView` with a `GroupHeaderTemplate` and an `ItemTemplate`. The control is bound to the items collection that is updated by the AI intent classification. The `GroupHeaderTemplate` displays the AI-detected intent label, and the `ItemTemplate` renders the user-supplied text for each entry.
 
@@ -122,7 +122,7 @@ Create an `SfListView` with a `GroupHeaderTemplate` and an `ItemTemplate`. The c
 {% endhighlight %}
 {% endtabs %}
 
-### Step 2: Enable AI-Powered Intent Classification
+### Step 2: Enable AI-powered intent classification
 
 Create a method in the ViewModel that takes the user's text entries, builds a prompt describing the desired JSON schema, and sends the request to Azure OpenAI. The AI model analyzes each text entry, infers the most appropriate intent, and returns a JSON response. The response is deserialized, the intent is written back to each item, and the `SfListView` is grouped by intent using a `GroupDescriptor` with a `KeySelector`.
 
@@ -179,7 +179,7 @@ private async Task ClassifyIntentsAsync()
 {% endhighlight %}
 {% endtabs %}
 
-### Step 3: Group Items by AI-Detected Intent
+### Step 3: Group items by AI-detected intent
 
 After the AI returns the intent for each item, add a `GroupDescriptor` to the `SfListView.DataSource.GroupDescriptors` collection. Use a `KeySelector` that returns the `Intent` property of every item, so `SfListView` automatically rebuilds its groups and renders the appropriate group headers.
 
@@ -244,7 +244,7 @@ public class IntentGroupComparer : IComparer<object>
 {% endhighlight %}
 {% endtabs %}
 
-### Step 4: Display the Intent-Grouped Results
+### Step 4: Display the intent-grouped results
 
 Once grouping is applied, `SfListView` automatically renders an expandable group header for every distinct intent that the AI model returned. Items that share the same intent are clustered under that header, giving users an at-a-glance view of how their text entries are categorized.
 

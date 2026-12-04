@@ -7,7 +7,7 @@ control: SfRadioButton
 documentation: UG
 ---
 
-# Visual States in .NET MAUI Radio Button
+# Visual states in .NET MAUI Radio Button
 
 The visual appearance of the [.NET MAUI Radio Button] can be customized reactively using the `VisualStateManager` and `VisualState` types. The `Radio Button` control exposes the following two visual states:
 
@@ -24,7 +24,7 @@ Before using the [SfRadioButton](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/radio-button/getting-started) documentation.
 
-## Common Visual State Group
+## Common VisualStateGroup
 
 Both states are defined inside a single `VisualStateGroup` named `CommonStates`. The group is attached to `Radio Button` through the `VisualStateManager.VisualStateGroups` attached property (XAML) or the `VisualStateManager.SetVisualStateGroups` static method (C#). Inside each `VisualState.Setters` block you can change any bindable property of `Radio Button` - common targets include `TextColor`, `BackgroundColor`, `CheckedColor`, `UncheckedColor`, `StrokeThickness`, `FontAttributes`, and `FontSize`.
 
@@ -80,7 +80,7 @@ this.Content = radioButton;
 {% endhighlight %}
 {% endtabs %}
 
-### Checked State
+### Checked state
 
 The `Checked` state is applied when `IsChecked` is `true`. The setters in this state run whenever the button transitions into the checked state.
 
@@ -88,7 +88,7 @@ The `Checked` state is applied when `IsChecked` is `true`. The setters in this s
 
 ![Visual state of checked state](Images/VisualState/checkedvisualstate.png)
 
-### Unchecked State
+### Unchecked state
 
 The `Unchecked` state is applied when `IsChecked` is `false`. The setters in this state run whenever the button transitions into the unchecked state.
 
@@ -96,7 +96,7 @@ The `Unchecked` state is applied when `IsChecked` is `false`. The setters in thi
 
 ![Visual state of unchecked state](Images/VisualState/uncheckedvisualstate.png)
 
-## See Also
+## See also
 
 - [Visual customization in .NET MAUI Radio Button](https://help.syncfusion.com/maui/radio-button/visual-customization)
 - [Grouping .NET MAUI Radio Button](https://help.syncfusion.com/maui/radio-button/grouping)

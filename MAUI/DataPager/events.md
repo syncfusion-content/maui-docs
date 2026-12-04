@@ -12,7 +12,7 @@ keywords : maui datapager, datapager events, pagechanging, pagechanged, .net mau
 
 The DataPager control provides events that allow you to handle page changes and perform custom operations based on user interactions.
 
-## PageChanging
+## Page changing
 
 The [PageChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_PageChanging) event is triggered when the user navigation from one page to another page begins. [SfDataPager.PageChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.PageChangingEventArgs.html) contains the following members, which provide information for the `PageChanging` event:
 
@@ -69,7 +69,7 @@ private void DataPager_PageChanging(object sender, Syncfusion.Maui.DataPager.Pag
 {% endhighlight %}
 {% endtabs %}
 
-## PageChanged
+## Page changed
  
 The [PageChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_PageChanged) event is triggered when the user navigates from one page to another page. [SfDataPager.PageChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.PageChangedEventArgs.html) contains the following members, which provide information for the `PageChanged` event:
 

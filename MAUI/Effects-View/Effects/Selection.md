@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Selection Effect in .NET MAUI Effects View | Syncfusion®
+title: Selection effect in .NET MAUI Effects View | Syncfusion®
 description: Learn about the selection effect in the Syncfusion® .NET MAUI Effects View (SfEffectsView) control and more.
 platform: MAUI
 control: SfEffectsView
 documentation: UG
 ---
 
-# Selection Effect in .NET MAUI Effects View
+# Selection effect in .NET MAUI Effects View
 
 The [SfEffects.Selection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfEffects.html#Syncfusion_Maui_Core_SfEffects_Selection) effect applies a smooth color transition to the background of the `Effects View` to indicate the selected or unselected state. Use it to give users clear visual feedback when an item is chosen, for example in a list or grid.
 
 Unlike the `Highlight` effect, which is a transient response to a touch, the `Selection` effect reflects a persistent state that you set with the `IsSelected` property.
 
-## Setting the Selection Background
+## Set the selection background
 
 The example below applies a red background to the `Effects View` when the user long-presses it (and `IsSelected` is set to `true`).
 

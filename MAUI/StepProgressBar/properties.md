@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Properties of .NET MAUI Step ProgressBar control | Syncfusion®
+title: Properties of the .NET MAUI Step ProgressBar control | Syncfusion®
 description: This section explains the properties, events and methods with Syncfusion® MAUI Step ProgressBar (SfStepProgressBar) control.
 platform: maui
 control: SfStepProgressBar
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Step ProgressBar
+# API reference for .NET MAUI Step ProgressBar
 
 ## Properties
 

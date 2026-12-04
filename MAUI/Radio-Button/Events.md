@@ -137,7 +137,7 @@ private void OnStateChanging(object sender, StateChangingEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Visual customization in .NET MAUI Radio Button](https://help.syncfusion.com/maui/radio-button/visual-customization)
 - [Getting started with .NET MAUI Radio Button](https://help.syncfusion.com/maui/radio-button/getting-started)

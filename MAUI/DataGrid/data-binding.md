@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Data Binding in .NET MAUI Data Grid | Syncfusion®
-description: Learn all about data binding in Syncfusion® .NET MAUI Data Grid, including binding data sources, data updates, and customization options.
+title: Data binding in .NET MAUI Data Grid | Syncfusion®
+description: Learn how to bind data sources and update data in the Syncfusion® .NET MAUI Data Grid.
 platform: MAUI
 control: SfDataGrid
 documentation: UG
@@ -9,7 +9,7 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Data Binding in .NET MAUI Data Grid
+# Data binding in .NET MAUI Data Grid
 
 The [.NET MAUI Data Grid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html) Control is bound to an external data source to display the data in a tabular format. It supports data sources such as List, IEnumerable, and so on. The [SfDataGrid.ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_ItemsSourceProperty) property helps to bind this control with a collection of objects.
 
@@ -252,7 +252,7 @@ The SfDataGrid control provides support for binding complex properties such as i
 {% endhighlight %}
 {% endtabs %}
 
-### Limitations when binding complex property 
+### Limitations when binding complex property
 
 * SfDataGrid doesn’t support [LiveDataUpdateMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_LiveDataUpdateModeProperty) - `AllowDataShaping` and `AllowSummaryUpdate`.
 

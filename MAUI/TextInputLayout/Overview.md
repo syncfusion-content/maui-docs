@@ -1,34 +1,34 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Text Input Layout Control | Syncfusion®
-description: Learn here all about introduction of Syncfusion® Essential Studio .NET MAUI Text Input Layout (SfTextInputLayout) control, its elements and more.
+title: About Syncfusion® .NET MAUI Text Input Layout control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Text Input Layout (SfTextInputLayout) control.
 platform: maui
 control: SfTextInputLayout
 documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui, .net maui leading icon entry.
 ---
 
-# About Syncfusion® .NET MAUI Text Input Layout Control
+# About Syncfusion® .NET MAUI Text Input Layout control
 
-The Syncfusion® [.NET MAUI Text Input Layout](https://www.syncfusion.com/maui-controls/maui-textinputlayout)) adds decorative elements like floating labels, icons, and assistive labels on top of input views such as [`Entry`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/entry) and [`Editor`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/editor), [`SfAutocomplete`](https://help.syncfusion.com/maui/autocomplete/overview), [`SfComboBox`](https://help.syncfusion.com/maui/combobox/overview) controls.
+Syncfusion® [.NET MAUI Text Input Layout](https://www.syncfusion.com/maui-controls/maui-textinputlayout) adds floating labels, icons, and assistive labels to input views such as [`Entry`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/entry), [`Editor`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/editor), [`SfAutocomplete`](https://help.syncfusion.com/maui/autocomplete/overview), and [`SfComboBox`](https://help.syncfusion.com/maui/combobox/overview).
 
 ![The customizable text input layout control for .NET MAUI](images/Overview/net_maui_text_input_layout.gif)
 
-## Business use cases
+## Use cases
 
-- Form-based applications that require structured and visually enhanced input fields for better usability.  
-- Login and authentication screens that use floating labels and password visibility controls.  
-- Data entry applications that provide validation messages and guidance using assistive labels.  
-- Business applications that require consistent input styling across multiple form fields.  
+- Form-based applications that need structured and visually enhanced input fields.
+- Login and authentication screens that use floating labels and password visibility controls.
+- Data entry applications that provide validation messages and guidance.
+- Business applications that require consistent styling across input fields.
 
-## Key features
+## Key capabilities
 
-- **Floating label** allows displaying labels that move dynamically based on focus and input state.  
-- **Error label** allows showing validation messages for incorrect or missing input.  
-- **Container style** allows choosing between filled and outlined input styles.  
-- **Leading and trailing icon** allows adding icons to enhance visual clarity and usability.  
-- **Assistive label** allows displaying help or hint text below input fields.  
-- **Password visibility** allows toggling password input visibility for better user experience.  
+- Floating label: Move labels dynamically based on focus and input state.
+- Error label: Show validation messages for missing or invalid input.
+- Container style: Choose between filled and outlined input styles.
+- Leading and trailing icons: Add icons to improve usability.
+- Assistive labels: Display helper text, errors, and character counts.
+- Password visibility: Toggle password input visibility.
 
 ## Globalization
 
@@ -77,15 +77,15 @@ The following table summarizes the globalization support available in this contr
 
 ## Related controls
 
-- [Masked Entry](https://help.syncfusion.com/maui/masked-entry/overview) for formatted and validated text input.  
+- [Masked Entry](https://help.syncfusion.com/maui/masked-entry/overview) for formatted and validated text input.
 - [Numeric Entry](https://help.syncfusion.com/maui/numericentry/overview) for numeric data input with formatting support.
-- [ComboBox](https://help.syncfusion.com/maui/combobox/overview) for selection-based input with dropdown functionality.  
+- [ComboBox](https://help.syncfusion.com/maui/combobox/overview) for selection-based input with dropdown functionality.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) shows a step‑by‑step guide to begin using the Text Input Layout control.  
-- [Font Customization](https://help.syncfusion.com/maui/textinputlayout/custom-font) explains how to adjust fonts to match the app’s style.  
-- [States & Colors](https://help.syncfusion.com/maui/textinputlayout/states-and-colors) helps apply colors and states to give clear visual feedback.  
+- [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) provides setup instructions.
+- [Font customization](https://help.syncfusion.com/maui/textinputlayout/custom-font) explains how to adjust fonts.
+- [States and colors](https://help.syncfusion.com/maui/textinputlayout/states-and-colors) explains colors and states.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

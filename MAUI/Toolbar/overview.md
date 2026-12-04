@@ -1,38 +1,38 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Toolbar Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Toolbar control and more details.
+title: About Syncfusion® .NET MAUI Toolbar control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Toolbar control.
 platform: maui
 control: Toolbar (SfToolbar)
 documentation: ug
 ---
  
-# About Syncfusion® .NET MAUI Toolbar Control
+# About Syncfusion® .NET MAUI Toolbar control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Toolbar](https://www.syncfusion.com/maui-controls/maui-toolbar) control is a customizable UI control that provides quick access to actions or commands through buttons, icons, or menus, enhancing usability and efficiency. It offers a structured, customizable, and user-friendly layout that supports multiple orientations, item alignments, and overflow handling.
+Syncfusion<sup>&reg;</sup> [.NET MAUI Toolbar](https://www.syncfusion.com/maui-controls/maui-toolbar) provides quick access to actions through buttons, icons, or menus. It supports horizontal and vertical orientations, item alignment, and overflow handling.
 
 ![.NET MAUI Toolbar overview ](images/overview.png)
 
-## Business use cases
+## Use cases
 
-- Applications that require quick access to common actions such as save, edit, or navigation commands.  
-- Productivity and editor apps that provide Toolbar-based command execution for user tasks.  
-- Dashboard applications that expose frequently used actions in a compact and accessible UI.  
-- Business applications that require organized command layouts with support for overflow and responsiveness.  
+- Applications that require quick access to save, edit, or navigation commands.
+- Productivity and editor applications that execute user tasks.
+- Dashboards that expose frequently used actions in a compact UI.
+- Business applications that require responsive, organized command layouts.
 
-## Key features
+## Key capabilities
 
-- **Toolbar item** allows displaying icons, text, or custom views for flexible command representation.  
-- **Orientation** allows arranging Toolbar items in horizontal or vertical layouts.  
-- **Item alignment** allows positioning items at the start, center, or end of the Toolbar.  
-- **Overflow handling** allows managing extra items using scroll, navigation buttons, or a more options menu.  
-- **Overflow positioning** allows controlling the placement of overflow items based on available space.  
-- **Overlay Toolbar** allows displaying floating Toolbars that appear when needed.  
-- **Separator** allows visually dividing Toolbar items for better clarity and grouping.  
-- **Tooltip** allows showing additional information when interacting with Toolbar items.  
-- **Enable or disable** allows controlling the availability of individual Toolbar actions.  
-- **Interaction** allows selecting and highlighting Toolbar items for better usability.  
-- **Keyboard support** allows navigating and interacting with Toolbar items through keyboard shortcuts.  
+- Toolbar items: Display icons, text, or custom views.
+- Orientation: Arrange items horizontally or vertically.
+- Item alignment: Position items at the start, center, or end.
+- Overflow handling: Use scrolling, navigation buttons, or an overflow menu.
+- Overflow positioning: Control overflow placement based on available space.
+- Overlay Toolbar: Display floating Toolbars when needed.
+- Separator: Divide and group Toolbar items.
+- Tooltip: Show additional item information.
+- Enable or disable: Control item availability.
+- Interaction: Select and highlight Toolbar items.
+- Keyboard support: Navigate and interact using keyboard shortcuts.
 
 ## Globalization
 
@@ -85,11 +85,11 @@ The following table summarizes the globalization support available in this contr
 - [Tab View](https://help.syncfusion.com/maui/tabview/overview) for grouping content and actions within tabbed interfaces.
 - [Button](https://help.syncfusion.com/maui/button/overview) for triggering actions and commands.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/toolbar/getting-started) shows a step‑by‑step guide to begin using the Toolbar control.  
-- [Toolbar Items](https://help.syncfusion.com/maui/toolbar/toolbar-items) explains how to configure toolbar items and commands.  
-- [Customization](https://help.syncfusion.com/maui/toolbar/customization) helps customize layout and appearance.  
+- [Getting started](https://help.syncfusion.com/maui/toolbar/getting-started) provides setup instructions.
+- [Toolbar items](https://help.syncfusion.com/maui/toolbar/toolbar-items) explains item configuration and commands.
+- [Customization](https://help.syncfusion.com/maui/toolbar/customization) explains layout and appearance customization.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

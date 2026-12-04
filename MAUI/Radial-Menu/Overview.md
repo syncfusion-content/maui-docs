@@ -1,33 +1,33 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Radial Menu Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Radial Menu control | Syncfusion®
 description: Learn about the introduction of the Syncfusion® Essential Studio .NET MAUI Radial Menu (SfRadialMenu) control, its elements, and more.
 platform: MAUI
 control: SfRadialMenu
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI Radial Menu Control
+# About Syncfusion® .NET MAUI Radial Menu control
 
  The Syncfusion<sup>&reg;</sup> [.NET MAUI Radial Menu](https://www.syncfusion.com/maui-controls/maui-radial-menu) control displays a hierarchical menu in a circular layout, optimized for touch-enabled devices. It is typically used as a context menu and can expose more menu items in the same space than traditional menus.
 
  ![.NET MAUI Radial Menu](images/overview/maui-radialmenu-overview.png)
 
-## Business use cases
+## Use cases
 
 - Mobile applications that require compact and touch-friendly context menus for quick actions.  
 - Design and drawing tools that use radial menus for tool selection and commands.  
 - Productivity applications that provide shortcut actions in a circular layout for faster interaction.  
 - Applications with limited screen space that require efficient organization of multiple menu options.  
 
-## Key features
+## Key capabilities
 
-- **Drag** allows floating the radial menu over layouts to avoid blocking underlying content.  
-- **Rotation** allows rotating menu items for better visual arrangement and interaction.  
-- **Font icon** allows using vector-based icons to avoid rendering issues with images.  
-- **Custom view** allows embedding images or custom UI elements within menu items.  
-- **Segment customization** allows modifying colors, sizes, shapes, and positioning of menu segments.  
-- **Auto arrangement** allows automatically arranging menu items for better usability and layout consistency.
+- Drag: Float the menu over layouts without blocking underlying content.
+- Rotation: Rotate menu items for better visual arrangement.
+- Font icons: Use vector-based icons instead of images.
+- Custom views: Embed images or custom UI elements in menu items.
+- Segment customization: Modify segment colors, sizes, shapes, and positions.
+- Auto arrangement: Arrange menu items consistently.
 
 ## Globalization
 
@@ -80,11 +80,11 @@ The following table summarizes globalization and accessibility support available
 - [Navigation Drawer](https://help.syncfusion.com/maui/navigationdrawer/overview) for organizing navigation options in a sliding panel. 
 - [Tab View](https://help.syncfusion.com/maui/tabview/overview) for organizing multiple actions or views.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/radial-menu/getting-started) shows a step‑by‑step guide to begin using the Radial Menu control.  
-- [Customization](https://help.syncfusion.com/maui/radial-menu/sfradialmenuitem-customization) explains how to customize layout and appearance of menu items.  
-- [Center Button Customization](https://help.syncfusion.com/maui/radial-menu/centerbutton-customization) details how to style and configure the central button. 
+- [Getting started](https://help.syncfusion.com/maui/radial-menu/getting-started): Set up and use the Radial Menu control.
+- [Customization](https://help.syncfusion.com/maui/radial-menu/sfradialmenuitem-customization): Customize menu item layout and appearance.
+- [Center button customization](https://help.syncfusion.com/maui/radial-menu/centerbutton-customization): Style and configure the central button.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

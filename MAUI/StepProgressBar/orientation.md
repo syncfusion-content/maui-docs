@@ -9,7 +9,7 @@ documentation: ug
 
 # Orientation in .NET MAUI Step Progress Bar
 
-The StepProgressBar control provides options to change the default orientation, so a multi-step process can be visualized in horizontal or vertical orientation.
+The Step Progress Bar control provides horizontal and vertical orientations for multi-step processes.
 
 ## Horizontal
 
@@ -34,7 +34,7 @@ stepProgressBar.Orientation = StepProgressBarOrientation.Horizontal;
 
 ## Vertical
 
-To view the Step Progress Bar control in [Vertical](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.StepProgressBarOrientation.html#Syncfusion_Maui_ProgressBar_StepProgressBarOrientation_Vertical) orientation, define the vertical orientation as demonstrated in the following code example.
+To display the Step Progress Bar in [Vertical](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.StepProgressBarOrientation.html#Syncfusion_Maui_ProgressBar_StepProgressBarOrientation_Vertical) orientation, use the following example.
 
 {% tabs %}
 {% highlight XAML tabtitle="XAML" hl_lines="2" %}

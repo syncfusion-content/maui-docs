@@ -7,7 +7,7 @@ control: SfRadioButton
 documentation: UG
 ---  
 
-# Migrating from Xamarin Radio Button to .NET MAUI Radio Button
+# Migrate from Xamarin Radio Button to .NET MAUI Radio Button
 
 To facilitate an easier migration from Xamarin Radio Button to [.NET MAUI Radio Button](https://www.syncfusion.com/maui-controls/maui-radio-button), most APIs from Xamarin Radio Button have been retained in .NET MAUI Radio Button. However, to ensure consistency in API naming within .NET MAUI Radio Button, certain APIs have been renamed. The following table details the changes from Xamarin Radio Button to .NET MAUI Radio Button:
 

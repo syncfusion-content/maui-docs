@@ -1,14 +1,14 @@
 ---
 layout: post
-title: No Results Found in .NET MAUI ComboBox | Syncfusion®
-description: Learn about the No Results Found support in the Syncfusion® .NET MAUI ComboBox (SfComboBox) control and more here.
+title: No results found in .NET MAUI ComboBox | Syncfusion®
+description: Learn how to customize the no-results view in the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfComboBox
 documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu, .net maui combobox no results.
 ---
 
-# No Results Found in .NET MAUI ComboBox
+# No results found in .NET MAUI ComboBox
 
 When no items match the text typed into the editor, the [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control displays a message in the drop-down to inform the user that no results were found. Customize this message with the [NoResultsFoundText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_NoResultsFoundText) and [NoResultsFoundTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_NoResultsFoundTemplate) properties.
 
@@ -20,7 +20,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Customize the no results text
 
@@ -185,9 +185,9 @@ public class SocialMedia
 
 ![Custom No Results view in the .NET MAUI ComboBox drop-down](images/NoResultsFound/NoResultsFoundTemplate.png)
 
-## See Also
+## See also
 
-* [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started)
+* [Getting started](https://help.syncfusion.com/maui/combobox/getting-started)
 * [Editing](https://help.syncfusion.com/maui/combobox/editing)
 * [Filtering](https://help.syncfusion.com/maui/combobox/filtering)
 * [Selection](https://help.syncfusion.com/maui/combobox/selection)

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Overlay Toolbar in .NET MAUI Toolbar | Syncfusion®
-description: Learn about overlay Toolbar support in Syncfusion® .NET MAUI Toolbar (SfToolbar) for floating Toolbar UI.
+description: Learn how to configure an overlay Toolbar in Syncfusion® .NET MAUI Toolbar.
 platform: maui
 control: Toolbar (SfToolbar)
 documentation: ug
@@ -11,7 +11,7 @@ documentation: ug
 
 The Toolbar control supports displaying an overlay Toolbar in the view. You can add the [SfOverlayToolbar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfOverlayToolbar.html) to the [OverlayToolbar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_OverlayToolbar) property of [SfToolbarItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html). The [SfOverlayToolbar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfOverlayToolbar.html) includes a built-in back button, which can be used to close the overlay Toolbar.
 
-## How to display the overlay Toolbar
+## Display the overlay Toolbar
 
 To display an overlay Toolbar, define the `OverlayToolbar` property for a Toolbar item. When the Toolbar item is tapped, the overlay Toolbar will appear. The following example shows how to add an overlay Toolbar to a Toolbar item.
 

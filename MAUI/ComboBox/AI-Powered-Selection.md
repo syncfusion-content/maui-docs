@@ -1,23 +1,23 @@
 ---
 layout: post
-title: AI-Powered Selection in .NET MAUI MultiSelect ComboBox | Syncfusion®
+title: AI-powered selection in .NET MAUI MultiSelect ComboBox | Syncfusion®
 description: Learn how to select matching items in the Syncfusion® .NET MAUI MultiSelect ComboBox from a natural-language request with Azure OpenAI.
 platform: maui
 control: SfComboBox
 documentation: ug
 ---
 
-# AI-Powered Smart Selection in .NET MAUI MultiSelect ComboBox
+# AI-powered smart selection in .NET MAUI MultiSelect ComboBox
 
 This article demonstrates how to combine Azure OpenAI with the Syncfusion® [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) to select fruits from a natural-language request. For example, a user can ask for "low-sugar fruits that are good for immunity," and the app selects matching entries from its fruit menu.
 
 The sample uses the Azure OpenAI .NET SDK, dependency injection (DI), and a ViewModel that owns the request, selection, loading state, and errors. The page hosts the query field and MultiSelect ComboBox, and delegates selection changes to the ViewModel.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrating Azure OpenAI with the .NET MAUI app
 
 Before implementing the selection flow, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [ComboBox getting started](https://help.syncfusion.com/maui/combobox/getting-started) steps.
 
-## Implementing AI-Powered Multi-Selection
+## Implementing AI-powered multi-selection
 
 **Step 1: Install the required packages**
 
@@ -339,7 +339,7 @@ private void OnDropDownItemCheckBoxChanged(
 {% endhighlight %}
 {% endtabs %}
 
-## How It Works
+## How it works
 
 1. The user describes the fruit they want and submits the query with Enter or the search icon.
 2. The ViewModel sends the query together with the fruit menu and health tags to Azure OpenAI.
@@ -355,7 +355,7 @@ The selected fruits are displayed in the Syncfusion® .NET MAUI MultiSelect Comb
 
 You can find the complete sample in the [MAUI AI use-case demos repository](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/ComboBox/Multi%20Select%20ComboBox/SmartAIComboBox).
 
-## See Also
+## See also
 
 - [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites)
 - [ComboBox getting started](https://help.syncfusion.com/maui/combobox/getting-started)

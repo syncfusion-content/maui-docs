@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Chart SDK
 
 <br>
 
-# API Reference for .NET MAUI Circular Chart
+# API reference for .NET MAUI Circular Charts
 
 <br>
 

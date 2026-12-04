@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Column Sizing in .NET MAUI Data Grid | Syncfusion®
+title: Column sizing in .NET MAUI Data Grid | Syncfusion®
 description: Learn all about column sizing support in Syncfusion® .NET MAUI Data Grid, including auto-sizing modes, customization options, and usage examples.
 platform: maui
 control: SfDataGrid
@@ -9,7 +9,7 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Column Sizing in .NET MAUI Data Grid
+# Column sizing in .NET MAUI Data Grid
 
 The [.NET MAUI Data Grid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html) allows you to set the column widths based on certain logics using the [SfDataGrid.ColumnWidthMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_ColumnWidthMode) or [DataGridColumn.ColumnWidthMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DataGridColumn.html#Syncfusion_Maui_DataGrid_DataGridColumn_ColumnWidthMode) property. 
 

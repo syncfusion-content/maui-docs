@@ -7,17 +7,17 @@ control: Converters
 documentation: UG
 ---
 
-# Syncfusion<sup>®</sup> .NET MAUI Converters
+# Syncfusion<sup>®</sup> .NET MAUI converters
 
 Syncfusion<sup>®</sup> .NET MAUI provides a range of built-in value converters essential for developing applications with XAML. These converters play a crucial role in a cross-platform framework like .NET MAUI, which enables the creation of native mobile and desktop apps using C# and XAML.
 
-## Adding a Syncfusion<sup>®</sup> MAUI Core reference
+## Add a Syncfusion<sup>®</sup> MAUI Core reference
 
 Syncfusion<sup>®</sup> .NET MAUI Converters are available in [Nuget.org](https://www.nuget.org/). To add [Converters](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Converters.html?tabs=tabid-1) to your project, open the NuGet package manager in Visual Studio, search for [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core/) and then install it.
 
-**Adding a namespace**
+**Add a namespace**
 
-Step 1: Add the NuGet to the project as discussed in the above reference section. 
+Step 1: Add the NuGet package to the project.
 
 Step 2: Add the namespace as shown in the following code sample.
 
@@ -38,7 +38,7 @@ Step 2: Add the namespace as shown in the following code sample.
 
 {% endtabs %}
 
-## Bool To object converter
+## Bool to object converter
 
 The `BoolToObjectConverter` is designed to convert a Boolean value into an object. By specifying both a `TrueObject` and a `FalseObject`, the converter determines which object to use based on the binding value.
 
@@ -95,7 +95,7 @@ The following gif image illustrates the result of the above code.
 
 ![Bool To object converter sample](Converters-Images/BoolToObjectConverter.png)
 
-## Bool To opacity converter
+## Bool to opacity converter
 
 The `BoolToOpacityConverter` converts a Boolean value into an opacity value.
 
@@ -137,7 +137,7 @@ The following gif image illustrates the result of the above code.
 
 ![Bool To opacity converter sample](Converters-Images/BoolToOpacityConverter.png)
 
-## Brush To color converter
+## Brush to color converter
 
 The `BrushToColorConverter` is also a type converter. It converts any `Brush` into a `Color.` This converter has the ConvertBack method, so it also works in two-way binding mode.
 
@@ -183,7 +183,7 @@ The following screenshot illustrates the result of the above code.
 
 ![Brush To color sample](Converters-Images/BrushToColorConverter.png)
 
-## Color To brush converter
+## Color to brush converter
 
 The `ColorToBrushConverter` is a type converter. It converts any `Color` to a `Brush.` This converter has the `ConvertBack` method, so it also works in two-way binding mode.
 
@@ -228,7 +228,7 @@ The following screenshot illustrates the result of the above code.
 
 ![Color To brush sample](Converters-Images/ColorToBrushConverter.png)
 
-## Color to on color converter
+## Color to on-color converter
 
 The `ColorToOnColorConverter` can convert the text color to white or black based on its background color density.
 
@@ -513,7 +513,7 @@ The following gif image illustrates the result of the above code.
 
 ![Decimal value converter sample](Converters-Images/DecimalValueConverter.png)
 
-## Double to int converter
+## Double to integer converter
 
 The `DoubleToIntConverter` is a value converter that converts a double value into an integer value.
 

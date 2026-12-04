@@ -1,21 +1,21 @@
 ---
 layout: post
-title: Overview of Liquid Glass Effect UI in Syncfusion® MAUI Controls
-description: Learn how to enable and customize the Liquid Glass visual effect in Syncfusion® .NET MAUI controls for stunning UI.
+title: Overview of Liquid Glass effect UI in Syncfusion® MAUI controls
+description: Learn how to enable and customize the Liquid Glass visual effect in Syncfusion® .NET MAUI controls.
 platform: MAUI
 control: General
 documentation: UG
 ---
 
-# Liquid Glass UI for .NET MAUI Overview
+# Liquid Glass UI overview for .NET MAUI
 
-Syncfusion® provides support for the Liquid Glass visual effect across all .NET MAUI controls. This feature introduces a modern UI design with a visually appealing, translucent, glass-like appearance. It applies blurred backgrounds, adaptive color tinting, and light refraction to enhance the overall look and feel of your applications while maintaining readability and accessibility across platforms.
+Syncfusion® provides Liquid Glass visual effects across supported .NET MAUI controls. The effect applies blurred backgrounds, adaptive color tinting, and light refraction to create a translucent appearance while maintaining readability and accessibility.
 
 ![overview-liquid-glass-ui-in-.net-maui](images/Overview/overview-liquid-glass-ui-in-.net-maui.webp)
 
-## Key Features
+## Key capabilities
 
-* **Adaptive Blur & Reflection:** Applies background blur and reflects light for a glassy look.
-* **Edge Depth Effect:** Adds a subtle lens effect along edges for depth.
-* **Interaction:** Reacts to touch and hover instantly.
-* **Smooth Motion:** Provides fluid animations and seamless transitions.
+* Adaptive blur and reflection: Applies background blur and reflects light for a glass-like appearance.
+* Edge depth: Adds a subtle lens effect along edges.
+* Interaction: Responds to touch and hover interactions.
+* Smooth motion: Provides fluid animations and transitions.

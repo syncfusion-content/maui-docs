@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Working with MVVM in .NET MAUI TreeView Control | Syncfusion®
-description: Learn here about Working with MVVM support in Syncfusion® .NET MAUI TreeView (SfTreeView) Control and more.
+title: Working with MVVM in .NET MAUI TreeView | Syncfusion®
+description: Learn how to use MVVM with the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
@@ -13,7 +13,7 @@ This section explains about how to work with MVVM pattern in TreeView.
 
 ## Binding properties in MVVM pattern
 
-### Binding SelectedItem
+### Bind SelectedItem
 
 TreeView supports selecting the items through binding the [SelectedItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_SelectedItem) property from view model by implementing the `INotifyPropertyChanged` interface that gives the call back notification to UI.
 
@@ -22,7 +22,7 @@ TreeView supports selecting the items through binding the [SelectedItem](https:/
 <ContentPage.BindingContext>
     <local:CountriesViewModel x:Name="viewModel"/>
 </ContentPage.BindingContext>
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        SelectedItem="{Binding SelectedPlace}"
                        ChildPropertyName="States"
                        ItemsSource="{Binding CountriesInfo}" />
@@ -74,7 +74,7 @@ public class CountriesViewModel
         usa.States.Add(california);
         california.States = new ObservableCollection<Countries>();
         california.States.Add(losAngeles);
-         
+
         this.CountriesInfo = new ObservableCollection<Countries>();
         CountriesInfo.Add(australia);
         CountriesInfo.Add(usa);
@@ -88,7 +88,7 @@ public class CountriesViewModel
 
 ![Syncfusion .NET MAUI TreeView with selection](Images/selection/maui-treeView-BindingSelectedItem.png)
 
-### Binding SelectedItems
+### Bind SelectedItems
 
 The TreeView supports selecting multiple items by binding the [SelectedItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_SelectedItems) property from the view model with the `ObservableCollection<object>` type.
 
@@ -150,7 +150,7 @@ public class CountriesViewModel
         var california = new Countries() { Name = "California" };
         usa.States = new ObservableCollection<Countries>();
         usa.States.Add(california);
-      
+
         this.CountriesInfo = new ObservableCollection<Countries>();
         CountriesInfo.Add(australia);
         CountriesInfo.Add(usa);
@@ -221,7 +221,7 @@ public class CommandViewModel
 {% endhighlight %}
 {% endtabs %}
 
-### RightTapCommand
+### Right-tap command
 
 The [RightTapCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_RightTapCommand) will be triggered whenever you right tap the item and pass the [TreeViewNode](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html) as a parameter.
 
@@ -272,7 +272,7 @@ public class CommandViewModel
 {% endhighlight %}
 {% endtabs %}
 
-### LongPressCommand
+### Long-press command
 
 The [LongPressCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_LongPressCommand) will be triggered whenever an item is long pressed and passing the [TreeViewNode](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html) as command parameter.
 
@@ -375,7 +375,7 @@ public class CommandViewModel
     private void ExpandCommandAction(object obj)
     {
         App.Current.MainPage.DisplayAlert("Alert", ((obj as TreeViewNode).Content as FileManager).ItemName+ "  is Expanded","OK");
-    }   
+    }
 }
 {% endhighlight %}
 {% endtabs %}
@@ -507,7 +507,7 @@ public class CountriesViewModel : INotifyPropertyChanged
         var california = new Countries() { Name = "California" };
         usa.States = new ObservableCollection<Countries>();
         usa.States.Add(california);
-      
+
         this.CountriesInfo = new ObservableCollection<Countries>();
         CountriesInfo.Add(australia);
         CountriesInfo.Add(usa);

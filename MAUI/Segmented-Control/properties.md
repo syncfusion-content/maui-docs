@@ -7,7 +7,7 @@ control: SfSegmented
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Segmented
+# API reference for .NET MAUI Segmented Control
 
 ## Properties
 

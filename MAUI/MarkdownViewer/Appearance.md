@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Customize Appearance in .NET MAUI Markdown Viewer | Syncfusion®
+title: Customize appearance in .NET MAUI Markdown Viewer | Syncfusion®
 description: Learn how to style and customize the appearance of markdown content in the Syncfusion® .NET MAUI Markdown Viewer control.
 platform: MAUI
 control: SfMarkdownViewer
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui markdownviewer appearance, syncfusion markdownviewer styling maui, markdown viewer theme maui, sfmarkdownviewer style settings maui, .net maui markdown styling, markdownviewer css maui
 ---
 
-# Customize Appearance in .NET MAUI Markdown Viewer
+# Customize appearance in .NET MAUI Markdown Viewer
 
 The [.NET MAUI Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) control in .NET MAUI provides a powerful styling system through the [MarkdownStyleSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html) class. This allows developers to customize the visual presentation of markdown content with precision and flexibility.
 
@@ -20,21 +20,21 @@ Before using the [SfMarkdownViewer](https://help.syncfusion.com/cr/maui/Syncfusi
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/markdownviewer/gettingstarted) documentation.
 
-## Key Features
+## Key capabilities
 
 - **Granular styling**: Customize font sizes and colors for headings, body text, and tables.
 - **Custom CSS support**: Apply advanced styling using raw CSS rules.
 - **Two-layer styling system**: Merge base styles with custom CSS for full control.
 - **Reset functionality**: Revert all styles to default with a single method call.
 
-## Use Cases
+## Use cases
 
 - Matching markdown content appearance with your app's theme.
 - Improving readability with tailored font sizes and spacing.
 - Highlighting specific markdown elements like tables or code blocks.
 - Applying branding styles using custom CSS.
 
-## Customization with MarkdownStyleSettings
+## Customize with MarkdownStyleSettings
 
 The appearance of headings, body content, and tables in SfMarkdownViewer can be customized using the properties of the [MarkdownStyleSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html) class, which are listed below.
 
@@ -134,7 +134,7 @@ With [MarkdownStyleSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
 
 N> Always specify the font size with the "px" unit (e.g., H1FontSize="32px") to ensure consistent rendering across all platforms.
 
-## See Also
+## See also
 
 - [Content Retrieval](https://help.syncfusion.com/maui/markdownviewer/contentretrieval)
 - [Data Binding](https://help.syncfusion.com/maui/markdownviewer/databinding)

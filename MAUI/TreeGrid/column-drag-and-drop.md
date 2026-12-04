@@ -8,7 +8,7 @@ documentation: ug
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegrid, .net maui tree grid column drag and drop, maui treegrid column drag and drop, treegrid reorder columns
 ---
 
-# Column Drag and Drop in .NET MAUI Tree Grid
+# Column drag-and-drop in .NET MAUI Tree Grid
 
 The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) control allows you to reorder columns by dragging a column header and dropping it at a new position. To enable this feature, set the [AllowDraggingColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowDraggingColumn) property to `true`. A drag view is displayed while the column header is dragged, and a drop indicator line shows where the column will be placed. You can handle drag-and-drop operations based on your requirements by using the [QueryColumnDragging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_QueryColumnDragging) event.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Mind Map in MAUI Diagram | Syncfusion®
+title: Mind map in .NET MAUI Diagram | Syncfusion®
 description: Build a Mind Map in the Syncfusion® .NET MAUI Diagram by setting the layout type to MindMap, with Horizontal or Vertical orientation options.
 platform: maui
 control: SfDiagram
@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Diagram SDK
 ---
 
-# Mind Map in .NET MAUI Diagram
+# Mind map in .NET MAUI Diagram
 
 A mind map is a diagram that displays the nodes as a spider diagram organizes information around a central concept. To create mind map, the [`Type`]() of layout should be set as `MindMap`.
 
-## Mind Map Orientation
+## Mind map orientation
 
 An [`Orientation`]() of a `MindMapTreeLayout` is used to arrange the tree layout according to a specific direction. By default, the orientation is set to Horizontal. 
 
@@ -131,7 +131,7 @@ The following table outlines the various orientation types available:
 |Horizontal|Aligns the tree layout from left to right|
 |Vertical|Aligns the tree layout from top to bottom|
 
-## Mind Map branch
+## Mind map branch
 
 You can also decide the branch for mind map using [`GetBranch`]() method. The following code demonstrates how to set all branches on the right side for mind map layout using `GetBranch` method.
 

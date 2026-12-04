@@ -8,7 +8,7 @@ documentation: UG
 keywords : maui tree grid, maui treegrid, tree grid maui, maui gridview, grid in maui, .net maui treegrid, .net maui tree grid, .net grid maui, .net maui column types, maui column types, maui treegrid combobox column, maui treegrid picker column
 ---
 
-# Column Types in .NET MAUI Tree Grid
+# Column types in .NET MAUI Tree Grid
 
 The [.NET MAUI SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) supports a variety of column types, each designed to handle specific data formats and presentation requirements. By leveraging the appropriate column type, you can effectively display hierarchical data based on your application's needs.
 
@@ -133,7 +133,7 @@ public class DisplayBindingConverter : IValueConverter
 {% endhighlight %}
 {% endtabs %}
 
-### Width, Text alignment and Padding
+### Width, text alignment, and padding
 
 #### Setting manual column width
 
@@ -175,7 +175,7 @@ treeGrid.Columns.Add(new TreeGridTextColumn() { MappingName = "EmployeeID", Widt
 {% endhighlight %}
 {% endtabs %}
 
-#### TextAlignment
+#### Text alignment
 
 To configure the text alignment for header cells and data row cells, use the [TreeGridColumn.HeaderTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_HeaderTextAlignment) and [TreeGridColumn.CellTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_CellTextAlignment) properties. The default text alignment is based on the column type: numeric and date columns are right-aligned by default, while text columns are left-aligned.
 
@@ -200,7 +200,7 @@ employeeID.HeaderPadding = new Thickness(10, 0, 0, 0);
 {% endhighlight %}
 {% endtabs %}
 
-### Header Customization
+### Header customization
 #### HeaderText
 
 To customize the display content of the header cell, use the [TreeGridColumn.HeaderText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_HeaderText) property. It specifies the text displayed in the column header. If the header text is not defined, the `TreeGridColumn.MappingName` will be assigned to the header text and displayed as the column header.
@@ -439,7 +439,7 @@ The [TreeGridNumericColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.
 {% endhighlight %}
 {% endtabs %}
 
-### Formatting Numeric Values
+### Format numeric values
 
 Apply custom number formats to control how numeric values appear. The `Format` property accepts standard .NET numeric format strings:
 
@@ -471,7 +471,7 @@ The [TreeGridDateColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Tre
 {% endhighlight %}
 {% endtabs %}
 
-### Formatting Date Values
+### Format date values
 
 Control how dates render using the `Format` property with .NET date format patterns:
 

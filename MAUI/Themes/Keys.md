@@ -1,13 +1,13 @@
 ---
 layout: post
-title: About Keys for Syncfusion® Controls | Syncfusion®
-description: Explore the detailed mappings of the keys to the UI elements for all the controls in this comprehensive section.
+title: Keys for Syncfusion® controls | Syncfusion®
+description: Explore the mappings between theme keys and UI elements for Syncfusion® controls.
 platform: MAUI
 control: General
 documentation: UG
 ---
 
-# Keys of Syncfusion<sup>®</sup> Controls
+# Keys for Syncfusion<sup>®</sup> controls
 
 This page lists the keys associated with each control and the respective UI elements they map to across all controls.
 
@@ -2047,7 +2047,7 @@ This page lists the keys associated with each control and the respective UI elem
 	</tr>
 </table>
 
-## SfCartesian Chart
+## SfCartesianChart
 
 <table>
     <tr>
@@ -3305,7 +3305,7 @@ This page lists the keys associated with each control and the respective UI elem
     </tr>
 </table>
 
-## SfCircular Chart
+## SfCircularChart
  <table>
      <tr>
          <th>Theme Dictionary <br/> <br/> </th>        
@@ -5355,7 +5355,7 @@ This page lists the keys associated with each control and the respective UI elem
     </tr>
 </table>
 
-## SfFunnel Chart
+## SfFunnelChart
 
 <table>
      <tr>
@@ -13566,7 +13566,7 @@ This page lists the keys associated with each control and the respective UI elem
     </tr>
 </table>
 
-## SfPyramid Chart
+## SfPyramidChart
   <table>
       <tr>
           <th>Theme Dictionary <br/> <br/> </th>        
@@ -17246,7 +17246,7 @@ This page lists the keys associated with each control and the respective UI elem
 	</tr>
 </table>
 
-## SfSunburst Chart
+## SfSunburstChart
  <table>
      <tr>
          <th>Theme Dictionary <br/> <br/> </th>        

@@ -1,32 +1,32 @@
 ---
 layout: post
-title: About Syncfusion .NET MAUI Funnel Chart Control | Syncfusion®
-description: Learn about the overview of Syncfusion® .NET MAUI Funnel Chart control, including customization options, data labels, legends, and visualization features.
+title: About Syncfusion® .NET MAUI Funnel Chart control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Funnel Chart control and its features.
 platform: maui
 control: SfFunnelChart
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Funnel Chart Control
+# About Syncfusion® .NET MAUI Funnel Chart control
 
-Syncfusion® [.NET MAUI Funnel Chart](https://www.syncfusion.com/maui-controls/maui-funnel-charts) (SfFunnelChart) is used to create the beautiful funnel segments to analyze the various stages in a process, which are used in high-quality .NET MAUI applications.
+The Syncfusion® [.NET MAUI Funnel Chart](https://www.syncfusion.com/maui-controls/maui-funnel-charts) (SfFunnelChart) visualizes sequential stages in a process.
 
 ![.NET MAUI funnel chart overview ](Overview_images/funnel_chart_overview.png)
 
-## Business use cases
+## Use cases
 
-- Sales and marketing dashboards that require visualizing conversion rates across different funnel stages.  
-- Business analytics applications that track user journeys and process drop-offs.
-- Workflow and pipeline management systems that display progress through sequential stages.  
-- Reporting applications that require clear visualization of step-based data distribution.  
+- Sales and marketing dashboards that visualize conversion rates.
+- Analytics applications that track user journeys and drop-offs.
+- Pipeline management systems that display sequential progress.
+- Reports that compare step-based data.
 
-## Key features
+## Key capabilities
 
-- **User interaction support** allows enabling selection and tooltip features to improve data exploration and usability.  
-- **Interactive experience enhancements** allow highlighting segments and providing detailed information through tooltips.  
-- **Legend support** allows displaying additional information about funnel segments with scrolling for overflow content.  
-- **Rich customization options** allow configuring chart elements such as title, data labels, legends, and segment spacing.  
+- Selection and tooltip support: Explore funnel segments interactively.
+- Segment highlighting: Highlight segments during interaction.
+- Legends: Identify funnel segments and display overflow with scrolling.
+- Customization: Configure titles, data labels, legends, and segment spacing.
 
 ## Globalization
 
@@ -88,10 +88,10 @@ The following table summarizes the globalization support available in this contr
 - [TreeMap](https://help.syncfusion.com/maui/treemap/overview) for displaying hierarchical and comparative data. 
 - [Pyramid Charts](https://help.syncfusion.com/maui/pyramid-charts/overview) for hierarchical or comparative data representation.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/funnel-charts/getting-started) shows a step‑by‑step guide to begin using the Funnel Chart control.  
-- [Appearance](https://help.syncfusion.com/maui/funnel-charts/appearance) explains how to customize chart appearance and behavior.  
+- [Getting started](https://help.syncfusion.com/maui/funnel-charts/getting-started) explains how to add the Funnel Chart control.
+- [Appearance](https://help.syncfusion.com/maui/funnel-charts/appearance) explains chart appearance and behavior.
 - [Data Labels](https://help.syncfusion.com/maui/funnel-charts/datalabels) helps configure data labels and segment display.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
 
@@ -265,7 +265,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/funnel-pyramid-charts" class="explore-link">
     Watch now

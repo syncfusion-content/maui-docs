@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Events in .NET MAUI Color Picker | Syncfusion®
+title: Events and commands in .NET MAUI Color Picker | Syncfusion®
 description: Learn about events and commands support in the Syncfusion® .NET MAUI Color Picker (SfColorPicker) control.
 platform: MAUI
 control: SfColorPicker
@@ -8,14 +8,14 @@ documentation: UG
 keywords : .net maui color picker, maui color picker, .net maui color picker control, maui color picker control, color palette, spectrum, palette.
 ---
 
-# Events and Commands in .NET MAUI Color Picker
+# Events and commands in .NET MAUI Color Picker
 
 The [.NET MAUI Color Picker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html) control provides three events and one command that let you respond to color selection changes from XAML, code-behind, or a view model:
 
-* [ColorChanging](#colorchanging-event) - raised while the color is being changed (cancelable).
-* [ColorChanged](#colorchanged-event) - raised when the user commits a color.
-* [ColorSelected](#colorselected-event) - raised when the user clicks/taps the selected-color display area.
-* [ColorChangedCommand](#commands) - `ICommand` invoked when `SelectedColor` changes.
+* [ColorChanging](#colorchanging-event): Raised while the color is changing. It is cancelable.
+* [ColorChanged](#colorchanged-event): Raised when the user commits a color.
+* [ColorSelected](#colorselected-event): Raised when the user taps or clicks the selected-color display area.
+* [ColorChangedCommand](#commands): `ICommand` invoked when `SelectedColor` changes.
 
 ## Prerequisites
 
@@ -23,7 +23,7 @@ Before using the [SfColorPicker](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/colorpicker/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/colorpicker/getting-started).
 
 ## ColorChanging event
 
@@ -227,6 +227,6 @@ public class ColorPickerViewModel
 ## See also
 
 * [Customization in .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/customization)
-* [Mode and Value](https://help.syncfusion.com/maui/colorpicker/mode)
-* [Display View Customization](https://help.syncfusion.com/maui/colorpicker/display-view)
+* [Mode and value](https://help.syncfusion.com/maui/colorpicker/mode)
+* [Display view customization](https://help.syncfusion.com/maui/colorpicker/display-view)
 * [Inline Rendering](https://help.syncfusion.com/maui/colorpicker/inline-rendering)

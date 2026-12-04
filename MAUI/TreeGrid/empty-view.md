@@ -8,7 +8,7 @@ documentation: ug
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegrid, empty view, treegrid empty view, maui treegrid emptyview
 ---
 
-# Empty View in .NET MAUI Tree Grid
+# Empty view in .NET MAUI Tree Grid
 
 The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) provides options to display and customize an empty view when no data is available. The empty view is displayed below the header row when the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ItemsSource) is `null` or when no rows are available for display, such as when the collection is empty or a filter excludes all records. The empty view is automatically hidden as soon as at least one row becomes available.
 

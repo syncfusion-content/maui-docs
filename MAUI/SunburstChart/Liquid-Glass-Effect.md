@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Sunburst Chart | Syncfusion®
-description: Liquid Glass Effect in .NET MAUI Sunburst Chart applies a sleek glass-like visual style to chart segments, enhancing chart appearance and visual appeal.
+title: Liquid Glass effect in .NET MAUI Sunburst Chart | Syncfusion®
+description: The Liquid Glass effect adds a glass-like visual style to Sunburst Chart segments.
 platform: maui
 control: SfSunburstChart
 documentation: ug
@@ -9,7 +9,7 @@ keywords: .net maui chart, cupertino theme, glass effect, maui cupertino chart, 
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Liquid Glass Effect in .NET MAUI Sunburst Chart
+# Liquid Glass effect in .NET MAUI Sunburst Chart
 
 The liquid glass effect is a modern design style that provides a sleek, minimalist appearance with clean lines, subtle visual effects, and elegant styling. It features smooth rounded corners and sophisticated visual treatments that create a polished, professional look for your charts.
 
@@ -40,8 +40,8 @@ The following properties of [SfGlassEffectView](https://help.syncfusion.com/cr/m
 
 The [EffectType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html#Syncfusion_Maui_Core_SfGlassEffectView_EffectType) property uses the `GlassEffectType` enum with the following values:
 
-* `Regular` - Produces a more blurred, frosted-glass appearance.
-* `Clear` - Produces a crisper, glassy appearance.
+* `Regular`: Produces a more blurred, frosted-glass appearance.
+* `Clear`: Produces a crisper, glassy appearance.
 
 {% tabs %}
 

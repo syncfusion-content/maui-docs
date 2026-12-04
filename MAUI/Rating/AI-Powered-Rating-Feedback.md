@@ -7,15 +7,15 @@ control: SfRating
 documentation: ug
 ---
 
-# AI-Powered Rating Feedback in .NET MAUI Rating
+# AI-powered rating feedback in .NET MAUI Rating
 
 This sample uses Azure OpenAI to analyze customer support feedback and display a suggested satisfaction rating with the Syncfusion [.NET MAUI Rating](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html) control. As the user enters feedback, the app waits briefly before sending it for analysis and updates the read-only rating with the result.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrate Azure OpenAI with the .NET MAUI app
 
 Before implementing the rating flow, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [Rating getting started](https://help.syncfusion.com/maui/rating/getting-started) steps.
 
-## Implementing AI-Powered Rating Feedback
+## Implement AI-powered rating feedback
 
 **Step 1: Install the required packages**
 

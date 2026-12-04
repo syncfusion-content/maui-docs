@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Shape Annotations in .NET MAUI Image Editor | Syncfusion®
+title: Shape annotations in .NET MAUI Image Editor | Syncfusion®
 description: Shape annotations in the Syncfusion® .NET MAUI Image Editor enable adding and customizing shapes with various styles, colors, and size options.
 platform: MAUI
 control: SfImageEditor
 documentation: ug
 ---
 
-# Shape Annotations in .NET MAUI Image Editor
+# Shape annotations in .NET MAUI Image Editor
 
 The .NET MAUI Image Editor allows you to add various shapes with customizable settings.
 

@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Configure Chat Client with AI-Powered Components | Syncfusion®
-description: Learn how to implement a configure chat client with Syncfusion<sup>&reg;</sup> AI-Powered Components.
+title: Configure the chat client with AI-powered components | Syncfusion®
+description: Learn how to configure a chat client for Syncfusion<sup>&reg;</sup> AI-powered components.
 platform: maui
 control: SmartComponents
 documentation: ug
 ---
 
-# Configure Chat Client With Smart Components
+# Configure the chat client with Smart Components
 
-The Smart Components uses a chat inference service resolved from dependency injection to generate contextual suggestions. Register a compatible chat client and an inference adapter in `MauiProgram.cs`.
+Smart Components uses a chat inference service resolved from dependency injection to generate contextual suggestions. Register a compatible chat client and inference adapter in `MauiProgram.cs`.
 
 ### Azure OpenAI
 

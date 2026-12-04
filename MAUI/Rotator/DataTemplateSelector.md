@@ -13,7 +13,7 @@ The [.NET MAUI Rotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rota
 
 `DataTemplateSelector` exposes a single over ridable method, `OnSelectTemplate`, which is invoked by the `Rotator` once per item. The method receives the data object (`item`) and the parent `BindableObject` (`container`), and must return the `DataTemplate` to use for that item.
 
-## Creating the DataTemplateSelector
+## Create the DataTemplateSelector
 
 Define a class that derives from `DataTemplateSelector` and overrides `OnSelectTemplate` to return a template based on the data object:
 
@@ -46,7 +46,7 @@ public class DataTemplateViewModel : DataTemplateSelector
 
 {% endtabs %}
 
-## Applying the DataTemplateSelector
+## Apply the DataTemplateSelector
 
 The following examples show how to apply the `DataTemplateViewModel` selector to the `Rotator` and supply the `DefaultTemplate` / `SpecificTemplate` resources.
 
@@ -177,7 +177,7 @@ The following screenshot illustrates the output of the above code:
 
 ![DataTemplateSelector](Images/DataTemplateSelector.png)
 
-## See Also
+## See also
 
 - [Navigation Customization in .NET MAUI Rotator](https://help.syncfusion.com/maui/rotator/navigation-customization)
 - [Navigation Mode in .NET MAUI Rotator](https://help.syncfusion.com/maui/rotator/navigation-modes)

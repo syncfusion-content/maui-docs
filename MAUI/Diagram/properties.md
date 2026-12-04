@@ -1,14 +1,14 @@
 ---
 layout: post
 title: Properties of .NET MAUI Diagram control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Diagram(SfDiagram) control.
+description: Learn about properties, methods, and events of the Syncfusion® .NET MAUI Diagram control.
 platform: maui
 control: SfDiagram
 documentation: ug
 appliesto: UI Component Suite, Diagram SDK
 ---
 
-# API Reference for .NET MAUI Diagram
+# API reference for .NET MAUI Diagram
 
 ## Properties
 

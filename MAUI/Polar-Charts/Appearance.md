@@ -14,7 +14,7 @@ The appearance of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfPolarChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/polar-charts/getting-started)** guide.
 
-## Default PaletteBrushes for chart
+## Default PaletteBrushes for the chart
 
 By default, the chart applies a set of predefined brushes to the series in a specific order. The following screenshot displays the default appearance of multiple series.
 
@@ -101,7 +101,7 @@ this.Content = chart;
 
 ![Custom PaletteBrushes in .NET MAUI Polar Chart](Appearance_images/MAUI_polar_chart_custom_palette.png)
 
-## Applying Gradient
+## Apply a gradient
 
 The gradient for the chart can be set using the [PaletteBrushes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html#Syncfusion_Maui_Charts_ChartSeries_PaletteBrushes) property with the help of `LinearGradientBrush` or `RadialGradientBrush`.
 
@@ -179,7 +179,7 @@ public class ViewModel
 
 ![Gradient in .NET MAUI Polar Chart](Appearance_images/MAUI_polar_chart_gradient.png)
 
-## Point Color Path
+## Point color path
 
 The [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html) supports using the [PointColorPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html#Syncfusion_Maui_Charts_ChartSeries_PointColorPath) property to assign different colors to each data point. By binding this property to a color field in the data source, each segment can be dynamically styled with its own color.
 
@@ -261,7 +261,7 @@ N> The property is not applicable to the `PolarAreaSeries` type.
 
 N> The priority for color assignment is as follows: `Fill`>`PointColorPath`>`PaletteBrushes`.
 
-## Plotting Area Customization
+## Customize the plotting area
 
 [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html) allows you to add any view to the chart plot area, which is useful for adding any relevant data, a watermark, or a color gradient to the background of the chart.
 

@@ -11,7 +11,7 @@ documentation: ug
 
 Localization is the process of translating the application resources into different languages for specific cultures. The `SfPopup` can be localized by adding a `resource` file.
 
-## Setting CurrentUICulture to the application
+## Set CurrentUICulture for the application
 
 Application culture can be changed by setting the `CurrentUICulture` in the `App` constructor of the `App.xaml.cs` file.
 
@@ -42,7 +42,7 @@ public partial class App : Application
 
 N> Add the required `resx` files to the `Resources` folder, with the `Build Action` set to `EmbeddedResource`. The file name must contain the culture code.
 
-## Localize at the application level
+## Localize the application
 
 To localize the `Popup` based on the `CurrentUICulture` using the resource files, follow these steps.
 

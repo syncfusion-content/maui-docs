@@ -1,6 +1,6 @@
 ---
 layout: post
-title: AddNewRow in .NET MAUI Data Grid | Syncfusion®
+title: Add new row in .NET MAUI Data Grid | Syncfusion®
 description: Learn how to add new rows in the Syncfusion® .NET MAUI Data Grid with step-by-step guidance, examples, and customization options.
 platform: MAUI
 control: SfDataGrid
@@ -9,7 +9,7 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Add New Row in .NET MAUI Data Grid
+# Add new row in .NET MAUI Data Grid
 
 The [.NET MAUI Data Grid](https://www.syncfusion.com/maui-controls/maui-datagrid) provides a built-in row (called AddNewRow) that allows users to add new records to the underlying collection. The built-in add new row can be enabled or disabled by setting the [SfDataGrid.AddNewRowPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_AddNewRowPosition) property. The AddNewRowPosition property also denotes the position of the add new row in the DataGrid.
 
@@ -368,7 +368,7 @@ dataGrid.DefaultStyle = style;
 
 <img alt="addnewRow-ImplicitStyle" src="Images\addnewrow\maui-dataGrid-AddNewRow_ImplicitStyle.png" width="404"/>
 
-## AddNewRow support in Master-Details View
+## AddNewRow support in master-details View
 
 You can enable the AddNewRow in the child `DetailsViewDataGrid` by setting the [SfDataGrid.AddNewRowPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_AddNewRowPosition) property in [ViewDefinition.DataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.ViewDefinition.html). The same prerequisites (selection enabled, editing enabled, and navigation mode set to Cell) apply to details view grids.
 

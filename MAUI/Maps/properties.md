@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# API Reference for .NET MAUI Maps
+# API reference for .NET MAUI Maps
 
 ## Properties
 
@@ -55,7 +55,7 @@ appliesto: UI Component Suite, Chart SDK
 </tr>
 </table>
 
-## MapShapeLayer Properties
+## MapShapeLayer properties
 
 <table>
 <tr>

@@ -8,28 +8,21 @@ documentation: UG
 ---
 
 
-# Globalization Support in Syncfusion<sup>®</sup> .NET MAUI Controls
+# Globalization support in Syncfusion<sup>®</sup> .NET MAUI controls
 
-Syncfusion<sup>®</sup> .NET MAUI UI controls are built to deliver seamless experiences for global users by supporting essential globalization and accessibility features. These capabilities help developers create applications that are culturally adaptable, linguistically flexible, and accessible across diverse regions and user needs.
+Syncfusion<sup>®</sup> .NET MAUI controls support localization, right-to-left layout, time zones, and accessibility.
 
-## Key Globalization Features
+## Key globalization capabilities
 
-- **Localization**  
-  Enable multilingual applications by adapting UI text, formats, and content to different languages and cultures.
+- Localization: Adapt UI text, formats, and content for different languages and cultures.
 
-- **Right-To-Left (RTL) Layout**  
-  Built-in support for RTL languages, such as Arabic and Hebrew, ensures proper layout mirroring and usability.
+- Right-to-left layout: Mirror layouts for RTL languages such as Arabic and Hebrew.
 
-- **Time Zone Handling**  
-  Accurately manage and display date/time values across different geographical time zones.
+- Time zone handling: Display date and time values across geographical time zones.
 
-- **Accessibility Support**  
-  Improve usability for all users through:
+- Accessibility: Support screen readers and keyboard navigation.
 
-  - **Screen Reader**: Compatibility for visually impaired users  
-  - **Keyboard Navigation**: Improved interaction without the need for a mouse.
-
-## Globalization Support Across Controls
+## Globalization support across controls
 
 Below is a summary of globalization capabilities supported by Syncfusion<sup>®</sup> .NET MAUI controls:
 
@@ -97,7 +90,7 @@ Below is a summary of globalization capabilities supported by Syncfusion<sup>®<
 <tr>
   <th>Control</th>
   <th>Localization</th>
-  <th>Right To Left</th>
+  <th>Right-to-left</th>
   <th>Time zone</th>
   <th>Screen reader</th>
   <th>Keyboard navigation</th>
@@ -818,7 +811,7 @@ Below is a summary of globalization capabilities supported by Syncfusion<sup>®<
 </table>  
 
 
-## See Also
+## See also
 
 - [Syncfusion® Licensing in .NET MAUI](https://help.syncfusion.com/maui/licensing/overview)  
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Accessibility in .NET MAUI TreeView control | Syncfusion®
-description: Learn here all about Accessibility support in Syncfusion® .NET MAUI TreeView control, its elements and more.
+description: Learn how to configure accessibility support in Syncfusion® .NET MAUI TreeView.
 platform: MAUI
 control: SfTreeView
 documentation: ug
@@ -13,7 +13,7 @@ The .NET MAUI TreeView (SfTreeView) provides built-in accessibility support, exp
 
 The following tables list each element along with the value announced by screen readers and its interactive accessibility behavior.
 
-## TreeView Nodes
+## TreeView nodes
 
 The content of a node comes from your `ItemTemplate` (bound mode) or from the `Content` of the `TreeViewNode` (unbound mode). Screen readers read that content using the platform's default behavior. SfTreeView does not add an item index, level, or selected-state prefix to the node itself.
 
@@ -68,7 +68,7 @@ N> `[TreeView Description]` is the `SemanticProperties.Description` set on `SfTr
 
 N> The checked, unchecked, or indeterminate state is reported by the platform checkbox. In `Recursive` mode, a parent whose children are only partly checked is indeterminate.
 
-## Empty View
+## Empty view
 
 <table>
 <tr>
@@ -83,7 +83,7 @@ N> The checked, unchecked, or indeterminate state is reported by the platform ch
 
 N> Set `SemanticProperties.Description` inside `EmptyView` or `EmptyViewTemplate`, for example "No items available", so that screen reader users know the tree is empty.
 
-## Focus Border and Visual States
+## Focus border and visual states
 
 The keyboard focus border is drawn around the currently focused node. It is styled through theme resources, so it can be changed without code.
 
@@ -104,7 +104,7 @@ The keyboard focus border is drawn around the currently focused node. It is styl
 
 In `Multiple` and `Extended` selection modes, focus moves independently of selection, so the focus border and the selected background are drawn separately.
 
-## Enable Accessibility
+## Enable accessibility
 
 To enable accessibility and screen reader support on your device:
 
@@ -131,11 +131,11 @@ To enable accessibility and screen reader support on your device:
 </tr>
 </table>
 
-## Keyboard Navigation
+## Keyboard navigation
 
 `SfTreeView` implements keyboard interaction support on desktop and tablet environments (Windows, macOS, and physical keyboards connected to Android or iPadOS). Only visible nodes take part in navigation; the children of a collapsed node are skipped.
 
-### Navigation, Expand/Collapse and Selection Keys
+### Navigation, expand/collapse, and selection keys
 
 <table>
 <tr>
@@ -206,7 +206,7 @@ To enable accessibility and screen reader support on your device:
 
 N> <kbd>Enter</kbd> is not handled by `SfTreeView`. Use <kbd>Right Arrow</kbd> and <kbd>Left Arrow</kbd> to expand and collapse nodes, and <kbd>Space</kbd> to select them. To handle other keys, use the `KeyDown` event.
 
-### Selection Modes and Keyboard Behavior
+### Selection modes and keyboard behavior
 
 <table>
 <tr>
@@ -235,7 +235,7 @@ N> <kbd>Enter</kbd> is not handled by `SfTreeView`. Use <kbd>Right Arrow</kbd> a
 </tr>
 </table>
 
-## Screen Reader Gesture Navigation
+## Screen reader gesture navigation
 
 ### Android (TalkBack)
 
@@ -310,7 +310,7 @@ N> <kbd>Enter</kbd> is not handled by `SfTreeView`. Use <kbd>Right Arrow</kbd> a
 
 N> NVDA and JAWS read the UI Automation tree that .NET MAUI exposes on Windows, so announcements can differ from Narrator. Verify the behavior with your templates.
 
-## Semantic Properties in ItemTemplate
+## Semantic properties in ItemTemplate
 
 When creating custom item templates, you can use .NET MAUI `SemanticProperties` on the tree and on template elements to customize the announcement for assistive technologies:
 
@@ -392,7 +392,7 @@ N> To announce the level of a node, expose it from your data model and include i
 
 N> `ItemIndex` is the index in the visible tree, so it changes when other nodes are expanded or collapsed. Set a unique `AutomationId` on each `SfTreeView`.
 
-### Accessing TreeView Elements
+### Accessing TreeView elements
 
 ```
 public void SfTreeView_ExpandAndCheck()
@@ -405,7 +405,7 @@ public void SfTreeView_ExpandAndCheck()
 }
 ```
 
-## Right-to-Left (RTL) Support
+## Right-to-left support
 
 The `SfTreeView` mirrors its layout, including indentation and expander position, when placed in a Right-to-Left context (`FlowDirection="RightToLeft"`). Verify that the expand and collapse keys behave as expected for your users in RTL locales.
 

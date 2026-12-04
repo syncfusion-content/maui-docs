@@ -1,28 +1,28 @@
 ---
 layout: post
-title: Liquid Glass Support in .NET MAUI Color Picker | Syncfusion®
-description: Learn about providing Liquid Glass support for the Syncfusion® .NET MAUI Color Picker (SfColorPicker) control and more.
+title: Liquid glass support in .NET MAUI Color Picker | Syncfusion®
+description: Learn how to enable the Liquid Glass effect in the Syncfusion® .NET MAUI Color Picker.
 platform: MAUI
 control: SfColorPicker
 documentation: UG
 keywords : .net maui color picker, maui color picker, liquid glass, glass effect, acrylic, glass morphism, EnableLiquidGlassEffect
 ---
 
-# Liquid Glass Support in .NET MAUI Color Picker
+# Liquid glass support in .NET MAUI Color Picker
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the [.NET MAUI Color Picker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html) control.
 
 ## Prerequisites
 
-Before using the [SfColorPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html), Install the [Syncfusion.Maui.Inputs](https://www.nuget.org/packages/Syncfusion.Maui.Inputs) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
+Before using the [SfColorPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html), install the [Syncfusion.Maui.Inputs](https://www.nuget.org/packages/Syncfusion.Maui.Inputs) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package provides the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass effect.
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/colorpicker/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/colorpicker/getting-started).
 
 N>
 * The Liquid Glass Effect is supported only on **.NET 10** targeting **macOS 26 or higher** and **iOS 26 or higher**.
 * It is not supported on Android or Windows.
 
-## Enable Liquid Glass
+## Enable Liquid Glass effect
 
 Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html#Syncfusion_Maui_Inputs_SfColorPicker_EnableLiquidGlassEffect) property to `true` to apply the effect. Place the picker over visually rich content (an image, a gradient, or a color block) so the effect is visible.
 
@@ -83,5 +83,5 @@ this.Content = grid;
 ## See also
 
 * [Customization in .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/customization)
-* [Mode and Value](https://help.syncfusion.com/maui/colorpicker/mode)
-* [Display View Customization](https://help.syncfusion.com/maui/colorpicker/display-view)
+* [Mode and value](https://help.syncfusion.com/maui/colorpicker/mode)
+* [Display view customization](https://help.syncfusion.com/maui/colorpicker/display-view)

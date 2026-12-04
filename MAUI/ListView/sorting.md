@@ -140,7 +140,7 @@ You can download the entire sample code from the [github](https://github.com/Syn
 
 ![Syncfusion .NET MAUI ListView custom sorting](Images/sorting/net-maui-listview-custom-sorting.jpg)
 
-## Sorting items when the header is tapped
+## Sort items when the header is tapped
 
 To apply sorting when the header is tapped, handle the [ItemTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ItemTapped) event of the `SfListView`. The handler receives an [ItemTappedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.ItemTappedEventArgs.html) whose [ItemType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.ItemTappedEventArgs.html#Syncfusion_Maui_ListView_ItemTappedEventArgs_ItemType) property indicates which item was tapped (`Header`, `Footer`, `GroupHeader`, `LoadMore`, or `Record`).
 

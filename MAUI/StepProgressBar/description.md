@@ -370,7 +370,7 @@ public class ViewModel
 
 ![Customization using image in .NET MAUI SfStepProgressBar.](images/description/maui-stepprogressbar-custom-image.png){:width="500" height="127"}
 
-### Customization using Font icon
+### Customization using a font icon
 
 You can add the images with font icons to the [ImageSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.StepProgressBarItem.html#Syncfusion_Maui_ProgressBar_StepProgressBarItem_ImageSource) property in `SfStepProgressBar` control. The following code example explains how to set an image in a step view.
 

@@ -17,7 +17,7 @@ Enable the major ticks on the track. It is a shape used to represent the major i
 
 For example, if the [`Minimum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfSlider.html#Syncfusion_Maui_Sliders_SfSlider_Minimum) is 0.0, the [`Maximum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfSlider.html#Syncfusion_Maui_Sliders_SfSlider_Maximum) is 10.0, and [`Interval`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_Interval) is 2.0, the Slider will render the major ticks at 0.0, 2.0, 4.0, and so on.
 
-### Without Interval
+### Without interval
 
 {% tabs %}
 
@@ -40,7 +40,7 @@ SfSlider slider = new SfSlider()
 
 ![Slider ticks](images/ticks/show-ticks-without-interval.png)
 
-### With Interval
+### With interval
 
 {% tabs %}
 
@@ -69,7 +69,7 @@ SfSlider slider = new SfSlider()
 
 It is used to represent the number of smaller ticks between two major ticks. For example, if the [`Minimum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfSlider.html#Syncfusion_Maui_Sliders_SfSlider_Minimum) is 0.0, the [`Maximum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfSlider.html#Syncfusion_Maui_Sliders_SfSlider_Maximum) is 10.0, and [`Interval`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_Interval) is 2.0, the Slider will render the major ticks at 0.0, 2.0, 4.0, and so on. If the [`MinorTicksPerInterval`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_MinorTicksPerInterval) is 1, then smaller ticks will be rendered on 1.0 and 3.0 and so on. The default value of the [`MinorTicksPerInterval`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_MinorTicksPerInterval) property is 0.
 
-### Without Interval
+### Without interval
 
 {% tabs %}
 
@@ -94,7 +94,7 @@ SfSlider slider = new SfSlider()
 
 ![Slider minor ticks](images/ticks/show-minorticks-without-interval.png)
 
-### With Interval
+### With interval
 
 {% tabs %}
 

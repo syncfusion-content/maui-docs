@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Drag and drop in .NET MAUI TreeView Control | Syncfusion®
-description: Learn here all about Drag and drop support in the Syncfusion® .NET MAUI TreeView (SfTreeView) control and more.
+title: Drag-and-drop in .NET MAUI TreeView | Syncfusion®
+description: Learn how to configure drag-and-drop support in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
 ---
 
-# Drag and Drop in .NET MAUI TreeView
+# Drag-and-drop in .NET MAUI TreeView
 
 The [SfTreeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html) allows items to be dragged and dropped within the TreeView control by setting the [AllowDragging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_AllowDragging) property to `true`.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        ItemsSource="{Binding Folders}"
                        AllowDragging="True" />
 {% endhighlight %}
@@ -47,7 +47,7 @@ N> The drag-and-drop operation is not supported when Load on Demand is enabled.
 
 {% tabs %}
 {% highlight xaml hl_lines="3 4" %}
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        ItemsSource="{Binding Folders}"
                        SelectionMode="Multiple"
                        AllowDragging="True" />
@@ -80,7 +80,7 @@ By defining the [DragItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusio
 <ContentPage.BindingContext>
     <local:FileManagerViewModel x:Name="viewModel"/>
 </ContentPage.BindingContext>
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        ItemsSource="{Binding Folders}"
                        AllowDragging="True" >
     <syncfusion:SfTreeView.DragItemTemplate>
@@ -291,7 +291,7 @@ To enable auto-expanding of nodes when dragging items over them, set the [CanAut
 
 {% tabs %}
 {% highlight xaml hl_lines="5" %}
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        ItemsSource="{Binding Folders}"
                        AllowDragging="True">
     <syncfusion:SfTreeView.DragAndDropController>
@@ -326,11 +326,11 @@ To set the delay for auto-expanding nodes, use the [AutoExpandDelay](https://hel
 
 {% tabs %}
 {% highlight xaml hl_lines="6" %}
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        ItemsSource="{Binding Folders}"
                        AllowDragging="True">
     <syncfusion:SfTreeView.DragAndDropController>
-        <treeviewengine:DragAndDropController CanAutoExpand="True" 
+        <treeviewengine:DragAndDropController CanAutoExpand="True"
                                               AutoExpandDelay="0:0:1"/>
     </syncfusion:SfTreeView.DragAndDropController>
 </syncfusion:SfTreeView>

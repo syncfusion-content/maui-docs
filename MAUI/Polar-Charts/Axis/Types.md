@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Types of Axis in .NET MAUI Polar Chart
+# Types of axes in .NET MAUI Polar Chart
 
 Polar chart supports the following types of chart axis:
 
@@ -98,7 +98,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-### Customizing the Range
+### Customize the range
 
 The [Maximum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html#Syncfusion_Maui_Charts_NumericalAxis_Maximum) and [Minimum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html#Syncfusion_Maui_Charts_NumericalAxis_Minimum) properties of the axis are used to set the maximum and minimum values of the axis range, respectively.
 
@@ -280,7 +280,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-### Customizing the range
+### Customize the range
 
 The [Minimum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeAxis.html#Syncfusion_Maui_Charts_DateTimeAxis_Minimum) and [Maximum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DateTimeAxis.html#Syncfusion_Maui_Charts_DateTimeAxis_Maximum) properties behave the same way as in [NumericalAxis](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html) except that date time values are used instead of numerical values.
 

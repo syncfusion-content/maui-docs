@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Value Formatting in .NET MAUI Numeric Entry
+# Value formatting in .NET MAUI Numeric Entry
 
 This section explains how to change the value format of the [Numeric Entry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html) control using the [CustomFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_CustomFormat) property and the related formatting options (`Culture`, `PercentDisplayMode`, `MaximumNumberDecimalDigits`).
 
@@ -328,7 +328,7 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![.NET MAUI Numeric Entry MaximumNumberDecimalDigits](GettingStarted_images/maximumnumberdecimaldigits.png)
 
-## See Also
+## See also
 
 * [Basic Features](https://help.syncfusion.com/maui/numericentry/basic-features)
 * [Restriction](https://help.syncfusion.com/maui/numericentry/restriction)

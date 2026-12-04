@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Sunburst Chart | Syncfusion®
+title: Getting started with .NET MAUI Sunburst Chart | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Sunburst Chart control. Explore setup, drill-down, customization, and data visualization features.
 platform: maui
 control: SfSunburstChart
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Sunburst Chart
+# Getting started with .NET MAUI Sunburst Chart
 
 This section explains how to populate the sunburst chart with data, a title, data labels, a legend, and a tooltip, as well as the essential aspects of getting started with the [Sunburst Chart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html).
 
@@ -67,13 +67,13 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+3. Install and configure the MAUI workloads as described in the [JetBrains Rider setup guide](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution.** Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select .NET (C#), and choose the .NET MAUI App template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Sunburst Chart package
 
@@ -120,7 +120,7 @@ public static class MauiProgram
 
 N> The `ConfigureSyncfusionCore()` call registers all Syncfusion controls, including `SfSunburstChart`. No separate Sunburst-specific registration is required.
 
-## Step 4: Create the Model and ViewModel
+## Step 4: Create the model and view model
 
 Now, let us define a simple data Model and ViewModel that represents a data point in the sunburst chart.
 

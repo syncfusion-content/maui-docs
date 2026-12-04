@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Numeric Entry
+# Liquid Glass effect in .NET MAUI Numeric Entry
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® [.NET MAUI Numeric Entry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html) control.
 
@@ -21,7 +21,7 @@ N>
 * The Liquid Glass Effect is supported only on **.NET 10** targeting **macOS 26 or higher** and **iOS 26 or higher**.
 * It is not supported on Android or Windows.
 
-## Apply the Liquid Glass Effect
+## Apply the Liquid Glass effect
 
 Follow these steps to enable and configure the Liquid Glass Effect in the `Numeric Entry` control:
 
@@ -29,7 +29,7 @@ Follow these steps to enable and configure the Liquid Glass Effect in the `Numer
 2. Wrap the `SfNumericEntry` control inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
 3. Set the `Background` property of the `Numeric Entry` to `Transparent` so the glass-like effect is preserved across the control.
 
-For more information about the Liquid Glass Effect, refer to the [Liquid Glass Getting Started documentation](https://helpstaging.syncfusion.com/maui/liquid-glass-ui/getting-started).
+For more information, refer to the [Liquid Glass getting started documentation](https://helpstaging.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
 ## Configure the SfGlassEffectView properties
 
@@ -107,7 +107,7 @@ The following screenshot illustrates the `Numeric Entry` rendered inside a Liqui
 
 ![.NET MAUI Numeric Entry with the Liquid Glass Effect](GettingStarted_images/NumericEntry_liquidGlass.png)
 
-## See Also
+## See also
 
 * [Basic Features](https://help.syncfusion.com/maui/numericentry/basic-features)
 * [Formatting](https://help.syncfusion.com/maui/numericentry/formatting)

@@ -11,7 +11,7 @@ documentation: ug
 
 The DataForm validates the data and user input to update the correct value in the underlying data object. In invalid data, the error message is shown at the bottom of the editor.
 
-## Built in validations
+## Built-in validation
 
 The supported built in validations are as follows:
 
@@ -31,7 +31,7 @@ public string Name { get; set; }
 {% endhighlight %}
 {% endtabs %}
 
-Refer [here](https://help.syncfusion.com/maui/dataform/data-annotations) to know more about data annotations in DataForm.
+For more information, refer to [Data annotations](https://help.syncfusion.com/maui/dataform/data-annotations).
 
 **Date range attribute**
 
@@ -47,7 +47,7 @@ public DateTime JoinDate { get; set; }
 {% endhighlight %}
 {% endtabs %}
 
-Refer [here](https://help.syncfusion.com/maui/dataform/data-annotations#dateformdaterange-attribute) to know more about date range attribute in DataForm.
+For more information, refer to [DateFormDateRange](https://help.syncfusion.com/maui/dataform/data-annotations#dateformdaterange-attribute).
 
 ## Validation mode
 
@@ -193,7 +193,7 @@ private void OnDataFormValidateProperty(object sender, DataFormValidatePropertyE
 {% endhighlight %}
 {% endtabs %}
 
-## Show or Hide Validation Label
+## Show or hide the validation label
 
 **Show or Hide Error Message Label**
 

@@ -7,7 +7,7 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Notification Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI notification designs
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI Notification offers a collection of **3 screens**, designed to streamline your development process and elevate your application’s user experience.
 

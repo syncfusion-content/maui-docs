@@ -7,7 +7,7 @@ control: SfSlider
 documentation: ug
 ---
 
-# Thumb and Overlay in .NET MAUI Slider
+# Thumb and overlay in .NET MAUI Slider
 
 This section helps to learn about how to customize the thumb and thumb overlay in the Slider.
 

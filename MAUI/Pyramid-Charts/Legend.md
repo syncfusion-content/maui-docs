@@ -15,7 +15,7 @@ The [Legend](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartBas
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Pyramid Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/pyramid-charts/getting-started)** guide.
 
-## Defining the legend
+## Define the legend
 
 To define the legend in the chart, initialize the [ChartLegend](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartLegend.html) class and assign it to the [Legend](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartBase.html#Syncfusion_Maui_Charts_ChartBase_Legend) property.
 
@@ -87,7 +87,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Customizing labels
+## Customize labels
 
 The appearance of the legend label can be customized using the [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartLegend.html#Syncfusion_Maui_Charts_ChartLegend_LabelStyle) property. 
 
@@ -217,11 +217,11 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Legend Title
+## Legend title
 
 The legend title can be displayed above the legend items using the  [Title](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartLegend.html#Syncfusion_Maui_Charts_ChartLegend_Title) property in the `ChartLegend` class. The `Title` property accepts either a `string` or a custom `View`.
 
-### Legend title as String
+### Legend title as a string
 
 {% tabs %}
 
@@ -253,7 +253,7 @@ this.Content = chart;
 
 ![Legend Title Support as string in .NET MAUI Pyramid Chart](Legend-images/legend_title_as_string.png)
 
-### Legend title as Custom view
+### Legend title as a custom view
 
 A custom `View` can be assigned to the `Title` property to display customized content, such as a layout containing a CheckBox and label, as the legend header.
 

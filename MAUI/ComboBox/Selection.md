@@ -18,7 +18,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Single selection
 
@@ -474,7 +474,7 @@ public class SocialMedia
 
 The [ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) raises events before and after the selection changes. The following sections describe each event and its arguments.
 
-### SelectionChanging
+### Selection changing
 
 The [SelectionChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_SelectionChanging) event fires before the selection changes. Use this event to cancel or modify the selection based on predefined criteria.
 
@@ -572,7 +572,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox SelectionChanging event](Images/Selection/net-maui-combobox-selection-changing-notification.gif)
 
-### SelectionChanged
+### Selection changed
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_SelectionChanged) event fires after the selection changes. The [SelectionChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SelectionChangedEventArgs.html) provides the following members:
 
@@ -974,7 +974,7 @@ comboBox.Clear();
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 * [Editing](https://help.syncfusion.com/maui/combobox/editing)
 * [Filtering](https://help.syncfusion.com/maui/combobox/filtering)

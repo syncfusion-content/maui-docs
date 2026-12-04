@@ -7,7 +7,7 @@ control: SfSlider
 documentation: ug
 ---
 
-# Value Selection in .NET MAUI Slider
+# Value selection in .NET MAUI Slider
 
 This section helps to learn about the value selection in the Slider.
 

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Thumb and Overlay in .NET MAUI DateTime Range Selector | Syncfusion®
-description: Learn here all about the Thumb and Thumb Overlay features of Syncfusion® .NET MAUI Range Selector control, customization options and more.
+title: Thumb and overlay in .NET MAUI DateTime Range Selector | Syncfusion®
+description: Learn how to customize the thumb and thumb overlay in the Syncfusion® .NET MAUI DateTime Range Selector.
 platform: maui
 control: SfDateTimeRangeSelector
 documentation: ug
 ---
 
-# Thumb and Overlay in .NET MAUI DateTime Range Selector
+# Thumb and overlay in .NET MAUI DateTime Range Selector
 
 This section helps to learn about how to customize the thumb and thumb overlay in the DateTime Range Selector.
 

@@ -325,7 +325,7 @@ slider.MinorTicksPerInterval = 1;
 
 ![Slider orientation](images/getting-started/orientation.png)
 
-## Inverse the slider
+## Invert the slider
 
 Invert the Slider using the [IsInversed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_IsInversed) property. The default value of the [IsInversed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_IsInversed) property is **False**.
 

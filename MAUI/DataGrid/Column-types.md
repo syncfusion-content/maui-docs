@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Column Types in .NET MAUI Data Grid | Syncfusion®
+title: Column types in .NET MAUI Data Grid | Syncfusion®
 description: Learn all about column types in Syncfusion® .NET MAUI Data Grid, including supported column types, customization options, and usage examples.
 platform: MAUI
 control: SfDataGrid
@@ -9,7 +9,7 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Column Types in .NET MAUI Data Grid
+# Column types in .NET MAUI Data Grid
 
 The [.NET MAUI Data Grid](https://www.syncfusion.com/maui-controls/maui-datagrid) contains different types of columns. Each column type serves a specific purpose and provides specialized functionality. Any of the columns can be used depending on the requirements.
 
@@ -274,7 +274,7 @@ public class CustomCellTemplateSelector : DataTemplateSelector
 
 <img alt="CellTemplate" src="Images\column-types\maui-datagrid-column-CellTemplateSelector.png" width="404"/>
 
-#### Reuse DataTemplate for multiple columns 
+#### Reuse DataTemplate for multiple columns
 
 To reuse a single `DataTemplate` across multiple columns, set the [DataGridColumn.SetCellBoundValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DataGridColumn.html#Syncfusion_Maui_DataGrid_DataGridColumn_SetCellBoundValue) property to `true`. This changes the BindingContext to a helper object with `Value` (column's mapped value) and `Record` (original data object) properties.
 
@@ -493,7 +493,7 @@ dataGrid.Columns.Add(new DataGridTextColumn() { MappingName = "OrderID" ,Width =
 {% endhighlight %}
 {% endtabs %}
 
-### Hiding a column 
+### Hiding a column
 
 To hide a particular column, use the `DataGridColumn.Visible` property. The default value of the `Visible` property is `True`. 
 
@@ -2110,7 +2110,7 @@ By default, the currency symbol is displayed based on the current culture. You c
     <syncfusion:SfDataGrid.Columns>
         <syncfusion:DataGridCurrencyColumn HeaderText="Unit Price"
                                            MappingName="UnitPrice"
-                                           CurrencySymbol="€" />
+                                           CurrencySymbol="â‚¬" />
     </syncfusion:SfDataGrid.Columns>
 </syncfusion:SfDataGrid>
 {% endhighlight %}
@@ -2122,7 +2122,7 @@ DataGridCurrencyColumn currencyColumn = new DataGridCurrencyColumn()
 {
     MappingName = "UnitPrice",
     HeaderText = "Unit Price",
-    CurrencySymbol = "€"
+    CurrencySymbol = "â‚¬"
 };
 dataGrid.Columns.Add(currencyColumn);
 {% endhighlight %}

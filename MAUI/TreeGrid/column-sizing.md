@@ -8,7 +8,7 @@ documentation: ug
 keywords : maui treegrid, maui tree grid, .net maui treegrid, .net maui tree grid, maui hierarchical grid, maui tree view grid, maui sizing, .net maui sizing, treegrid sizing, maui treegrid column sizing
 ---
 
-# Column Sizing in .NET MAUI Tree Grid
+# Column sizing in .NET MAUI Tree Grid
 
 The [.NET MAUI Tree Grid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) allows you to set the column widths based on certain logics using the [SfTreeGrid.ColumnWidthMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ColumnWidthMode) or [TreeGridColumn.ColumnWidthMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_ColumnWidthMode) property.
 

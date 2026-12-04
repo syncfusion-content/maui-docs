@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Download and Installation of .NET MAUI Extension | Syncfusion®
-description: Check out the documentation for download and installation of Syncfusion® .NET MAUI Extension for Visual Studio.
+title: Download and install the .NET MAUI extension | Syncfusion®
+description: Learn how to download and install the Syncfusion® .NET MAUI extension for Visual Studio.
 platform: MAUI
 component: Syncfusion<sup>®</sup> Extensions
 documentation: ug
 ---
 
-# Download and Installation
+# Download and installation
 
 Syncfusion<sup>®</sup> publishes the Visual Studio extension at the Visual Studio Marketplace link below. You can either install it directly from Visual Studio or download and install it from the Visual Studio Marketplace.
 
@@ -23,15 +23,15 @@ The following software prerequisites must be installed to use the Syncfusion<sup
 * [.NET 10.0 or later](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 
 
-## Install through the Visual Studio Manage Extensions
+## Install through Manage Extensions in Visual Studio
 
-The following steps will guide you on how to install the Syncfusion<sup>®</sup> .NET MAUI extensions using **Visual Studio Manage Extensions**.
+Follow these steps to install the Syncfusion<sup>®</sup> .NET MAUI extension using **Manage Extensions**.
 
 1. Open Visual Studio 2022 or later.
 
-2. Navigate to **Extensions > Manage Extensions** and open the Manage Extensions.
+2. Navigate to **Extensions > Manage Extensions**.
 
-3. Click on the **Online** tab located on the left and enter **"Syncfusion<sup>®</sup> .NET MAUI"** into the **search box**.             
+3. On the **Online** tab, search for **Syncfusion<sup>®</sup> .NET MAUI**.
 
      ![Online-Manage-Extension-window](images/OnlineExtension.png)
 
@@ -53,7 +53,7 @@ The following steps will guide you on how to install the Syncfusion<sup>®</sup>
 
 The following steps illustrate how to download and install the Syncfusion<sup>®</sup> .NET MAUI extension from the Visual Studio Marketplace.
 
-1. Download the Syncfusion<sup>®</sup> .NET MAUI Extensions from the below Visual Studio Marketplace.
+1. Download the Syncfusion<sup>®</sup> .NET MAUI extension from the Visual Studio Marketplace.
 
    [Visual Studio 2022 or later](https://marketplace.visualstudio.com/items?itemName=SyncfusionInc.MAUIVSExtension)
 

@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Linear Progress Bar | Syncfusion®
+title: Liquid Glass effect in .NET MAUI Linear Progress Bar | Syncfusion®
 description: Learn about enabling and customizing the liquid glass effect in Syncfusion® .NET MAUI Linear Progress Bar (SfLinearProgressBar) control.
 platform: MAUI
 control: SfLinearProgressBar
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Linear Progress Bar
+# Liquid Glass effect in .NET MAUI Linear Progress Bar
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Linear Progress Bar (SfLinearProgressBar) control.
+The Liquid Glass Effect introduces a translucent design with adaptive color tinting and light refraction. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Linear Progress Bar (SfLinearProgressBar) control.
 
 ## Apply the liquid glass effect
 

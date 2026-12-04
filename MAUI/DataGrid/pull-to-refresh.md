@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Pull To Refresh in .NET MAUI Data Grid | Syncfusion®
-description: Learn how to enable and customize Pull To Refresh in Syncfusion® .NET MAUI Data Grid  to refresh data through intuitive touch gestures.
+title: Pull to refresh in .NET MAUI Data Grid | Syncfusion®
+description: Learn how to enable and customize pull-to-refresh in the Syncfusion® .NET MAUI Data Grid.
 platform: MAUI
 control: SfDataGrid
 documentation: UG
@@ -9,9 +9,9 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Pull To Refresh in .NET MAUI Data Grid
+# Pull to refresh in .NET MAUI Data Grid
 
-## Pull To Refresh
+## Pull to refresh
 
 To enable the pull-to-refresh option in the data grid, set the [SfDataGrid.AllowPullToRefresh](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_AllowPullToRefresh) property to `true`. This allows the control to refresh the data source at runtime when the pull-to-refresh gesture is performed.
 
@@ -59,11 +59,11 @@ public partial class MainPage : ContentPage
 
 <img alt="Pull To Refresh" src="Images\pull-to-refresh\net-maui-pull-to-refresh-slide-on-top.gif" width="404"/>
 
-### Transition Type
+### Transition type
 
 To customize the progress view animation, adjust the [SfDataGrid.TransitionType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_TransitionType) property. By default, the transition type is set to `SlideOnTop`.
 
-**Available Transition Types:**
+**Available transition types:**
 - **SlideOnTop** (default): Draws the refresh indicator on top of the data grid
 - **Push**: Moves only the scrollable content while the header remains fixed
 
@@ -164,11 +164,11 @@ public partial class MainPage : ContentPage
 
 For more customization options of SfPullToRefresh, refer to the [PullToRefresh customization documentation](https://help.syncfusion.com/maui/pull-to-refresh/customization).
 
-##  Host .NET MAUI Data Grid as pullable content
+## Host .NET MAUI Data Grid as pullable content
 The `SfPullToRefresh` control supports wrapping any custom control (including DataGrid) as pullable content. This approach provides more flexibility for refresh behavior and visual customization compared to the built-in approach.
 <ol>
-    <li> <strong>Add Assembly References:</strong> Ensure both DataGrid and PullToRefresh assemblies are referenced in your project.</li>
-    <li> <strong>Import Namespaces:</strong> Add the required namespaces to your XAML page as follows.</li>
+    <li> <strong>Add assembly references:</strong> Ensure that both DataGrid and PullToRefresh assemblies are referenced in your project.</li>
+    <li> <strong>Import namespaces:</strong> Add the required namespaces to your XAML page as follows.</li>
     <br/>
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -182,9 +182,9 @@ using Syncfusion.Maui.PullToRefresh;
 {% endtabs %}
 
     <br/>
-    <li> <strong>Define the DataGrid as PullableContent:</strong> Wrap the DataGrid inside SfPullToRefresh.PullableContent.</li> 
-    <li> <strong>Handle Refresh Events:</strong> Subscribe to the Refreshing event to update data when pull-to-refresh is triggered.</li> 
-    <li> <strong>Customize Properties:</strong> Configure DataGrid and PullToRefresh properties as needed.</li>
+    <li> <strong>Define the DataGrid as PullableContent:</strong> Wrap the DataGrid in `SfPullToRefresh.PullableContent`.</li>
+    <li> <strong>Handle refresh events:</strong> Subscribe to the `Refreshing` event to update data when pull-to-refresh is triggered.</li>
+    <li> <strong>Customize properties:</strong> Configure the DataGrid and PullToRefresh properties as needed.</li>
 </ol>
 
 Here is the complete implementation for hosting a DataGrid control as pullable content:

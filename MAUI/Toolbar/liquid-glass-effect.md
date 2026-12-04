@@ -1,27 +1,27 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Toolbar | Syncfusion®
+title: Liquid Glass effect in .NET MAUI Toolbar | Syncfusion®
 description: Learn how to apply liquid glass effect in Syncfusion® .NET MAUI Toolbar (SfToolbar) for a modern, translucent design.
 platform: maui
 control: Toolbar (SfToolbar)
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Toolbar
+# Liquid Glass effect in .NET MAUI Toolbar
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Toolbar (SfToolbar) control.
+The Liquid Glass effect provides a translucent design with adaptive color tinting and light refraction. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Toolbar (`SfToolbar`) control.
 
 ## Apply liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in the Toolbar control:
+Follow these steps to enable and configure the Liquid Glass effect in the Toolbar control:
 
 ### Step 1: Enable the liquid glass effect on Toolbar
 
-Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_EnableLiquidGlassEffect) property to `true` in the [SfToolbar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html) control to apply the Liquid Glass Effect. When enabled, the effect is also applied to its dependent controls and provides responsive interaction for a smooth and engaging user experience.
+Set [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_EnableLiquidGlassEffect) to `true` in [SfToolbar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html) to apply the Liquid Glass effect.
 
 ### Step 2: Customize the background
 
-To achieve a glass like background in the Toolbar, set the `Background` property to `Transparent`. The background will then be treated as a tinted color, ensuring a consistent glass effect across the controls.
+To achieve a glass-like background in the Toolbar, set `Background` to `Transparent`. The background is then treated as a tinted color.
 
 The following code snippet demonstrates how to apply the Liquid Glass Effect to the [SfToolbar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html) control:
 
@@ -183,9 +183,9 @@ this.Content = mainGrid;
 
 ![Liquid glass effect in .NET MAUI Toolbar](images/toolbar-liquid-glass.webp)
 
-## Toolbar Grouping layout
+## Toolbar grouping layout
 
-When the Liquid Glass Effect is enabled, the Toolbar automatically arrange items into groups. Each group appears as its own rounded rectangle with the glass effect applied. Separator items define where one group ends and the next begins, helping keep the Toolbar visually organized.
+When the Liquid Glass effect is enabled, the Toolbar automatically arranges items into groups. Each group appears as a rounded rectangle with the glass effect applied. Separator items define group boundaries.
 
 ### Understanding grouping behavior
 

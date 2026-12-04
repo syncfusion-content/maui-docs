@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Range Pointer in .NET MAUI Radial Gauge
+# Range pointer in .NET MAUI Radial Gauge
 
 A range pointer is an accenting line or shaded background range that can be placed on a gauge to mark the current value.
 
@@ -102,7 +102,7 @@ this.Content = sfRadialGauge;
 
  The default value of [`WidthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RangePointer.html#Syncfusion_Maui_Gauges_RangePointer_WidthUnit) and [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RangePointer.html#Syncfusion_Maui_Gauges_RangePointer_OffsetUnit) is [`SizeUnit.Pixel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SizeUnit.html#Syncfusion_Maui_Gauges_SizeUnit_Pixel).
  
-## Setting a gradient brush to the pointer
+## Set a gradient brush for the pointer
 
 The [`GradientStops`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RangePointer.html#Syncfusion_Maui_Gauges_RangePointer_GradientStops) property of the range pointer allows you to apply a smooth color transition by specifying different colors at specific axis values.
 

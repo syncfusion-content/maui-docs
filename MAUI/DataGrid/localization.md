@@ -51,7 +51,7 @@ To localize the `DataGrid` based on `CurrentUICulture` using resource files, fol
    2. **Create culture-specific resource files:**
       - Right-click on the `Resources` folder, select `Add` and then `New Item`.
       - In the Add New Item dialog, select the Resource File option and name the filename as `SfDataGrid.<culture name>.resx`. For example, use `SfDataGrid.fr-FR.resx` for French (France). The culture name format is `language-country` (e.g., `fr-FR`, `es-ES`).
-      - Right-click the newly created file → select `Properties` → set `Build Action` to `EmbeddedResource`.
+      - Right-click the newly created file â†’ select `Properties` â†’ set `Build Action` to `EmbeddedResource`.
 
       <img alt="Resources folder structure in project" src="Images\localization\maui-datagrid-localization-create-resource-file.png" width="404"/>
 

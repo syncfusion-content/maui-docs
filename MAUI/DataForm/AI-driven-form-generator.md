@@ -1,6 +1,6 @@
 ---
 layout: post
-title: AI-Driven Form Generation in .NET MAUI DataForm | Syncfusion
+title: AI-driven form generation in .NET MAUI DataForm | Syncfusion
 description: Learn how to use Azure OpenAI with Syncfusion® .NET MAUI DataForm to generate education forms from natural language prompts.
 platform: MAUI
 control: SfDataForm
@@ -8,13 +8,13 @@ documentation: ug
 appliesto: UI Component Suite
 ---
 
-# AI-Driven Form Generation in .NET MAUI DataForm
+# AI-driven form generation in .NET MAUI DataForm
 
 This document provides a comprehensive guide to implementing AI-driven form generation with the Syncfusion [.NET MAUI DataForm](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html). It demonstrates how to integrate Azure OpenAI services to interpret a natural language description of a form, generate the appropriate field list, and render the result as a fully editable [SfDataForm](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html) that users can review, edit, and submit.
 
 The sample focuses on the education domain. A user types a request such as *"Create a student enrollment form"* or *"Create a course feedback form with rating and comments"*, Azure OpenAI returns a JSON description of the fields, and the application dynamically maps each field to the best matching `DataFormItem` type so that the form is rendered inside `SfDataForm` in real time.
 
-## Integrating AI-Driven Form Generation in .NET MAUI DataForm
+## Integrating AI-driven form generation in .NET MAUI DataForm
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
 
@@ -65,7 +65,7 @@ After completing the Azure OpenAI setup, use the `.NET MAUI DataForm` control to
 
 Before proceeding, review the [.NET MAUI DataForm overview](https://www.syncfusion.com/maui-controls/maui-dataform).
 
-### Step 1: Create the DataForm Layout
+### Step 1: Create the DataForm layout
 
 Create a layout that lets the user describe the form they want, trigger AI generation, and display the resulting form. The page contains a prompt editor at the top, an action button that sends the prompt to Azure OpenAI, a busy indicator for visual feedback, and an `SfDataForm` that renders the generated fields.
 
@@ -116,7 +116,7 @@ Create a layout that lets the user describe the form they want, trigger AI gener
 {% endhighlight %}
 {% endtabs %}
 
-### Step 2: Generate Form Fields Using AI
+### Step 2: Generate form fields using AI
 
 When the user taps **Generate Form**, the prompt is sent to Azure OpenAI with explicit instructions on the required JSON schema. The AI responds with a JSON object whose keys are the field names and whose values are the recommended `DataForm` item types (for example, `DataFormTextItem`, `DataFormNumericItem`, `DataFormDateItem`, `DataFormPickerItem`, `DataFormCheckBoxItem`). The JSON is cleaned of any wrapping markdown fences and deserialized before being mapped to `DataFormViewItem` objects.
 
@@ -170,7 +170,7 @@ private async void OnGenerateButtonClicked(object? sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-### Step 3: Populate the Generated Fields in SfDataForm
+### Step 3: Populate the generated fields in SfDataForm
 
 The deserialized dictionary is iterated, and each entry is converted into a `DataFormItem` using the type name returned by the AI. The resulting collection is assigned to the `SfDataForm.Items` property, which causes `SfDataForm` to render the generated fields live.
 
@@ -229,7 +229,7 @@ Because `SfDataForm` is bound to the resulting `DataFormItem` collection, the co
 - Applies the `TextInputLayout` style so every field is displayed with a floating label and helper text, matching the modern MAUI design language.
 - Activates `PropertyChanged` validation, so user input is validated the moment a value is entered.
 
-### Step 4: Review and Edit Generated Form Data
+### Step 4: Review and edit generated form data
 
 Once the form is generated, the user can interact with it directly. Each generated field can be edited, the validation indicators appear live, and the entered values are accessible through the underlying `SfDataForm.DataObject`. The user can correct any field that the AI placed in a sub-optimal category by editing the value, or refine the entire form by re-issuing a new prompt to regenerate the fields.
 

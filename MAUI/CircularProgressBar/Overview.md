@@ -1,34 +1,34 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Circular ProgressBar Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Circular Progress Bar control and more details.
+title: About Syncfusion® .NET MAUI Circular Progress Bar control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Circular Progress Bar control and its features.
 platform: MAUI
 control: SfCircularProgressBar
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Circular Progress Bar Control
+# About Syncfusion® .NET MAUI Circular Progress Bar control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) shows the progress of a task with customizable visuals. It displays progress in a circular shape, supports determinate and indeterminate states, segments, smooth animation, and customizable content. You can also define ranges with different colors.
 
 ![Circular Progress Bar control for .NET MAUI.](images/overview/dotnet_maui_progressbar.png)
 
-## Business use cases
+## Use cases
 
-- Data-driven applications that require visual representation of task completion or processing progress.  
-- Dashboard applications that display progress metrics and performance indicators in circular form.  
-- Mobile apps that provide loading feedback using animated circular progress indicators.  
-- Business workflows that need step-based or segmented progress tracking for better user clarity.  
+- Applications that display task completion or processing progress.
+- Dashboards that show progress metrics and performance indicators.
+- Mobile applications that provide loading feedback.
+- Workflows that track progress across multiple steps or segments.
 
-## Key features
+## Key capabilities
 
-- **Progress states support** allows visualizing both determinate and indeterminate progress scenarios.  
-- **Circular visualization** enables presenting progress in a circular shape for compact and intuitive UI design.  
-- **Segmented progress** allows dividing progress into multiple segments to represent gradual progression.  
-- **Color range customization** allows defining different colors for specific value ranges to enhance visibility.  
-- **Appearance customization** allows configuring track thickness, color, and corner radius styles.  
-- **Custom content support** allows displaying custom UI elements or text at the center of the progress indicator.  
-- **Angle customization** allows adjusting start and end angles for flexible circular layouts. 
+- Progress states: Display determinate or indeterminate progress.
+- Circular visualization: Present progress in a compact circular layout.
+- Segmented progress: Divide progress into multiple segments.
+- Range colors: Apply different colors to value ranges.
+- Appearance customization: Configure thickness, track color, and corner styles.
+- Custom content: Display text or views at the center.
+- Angle customization: Adjust the start and end angles.
 
 ## Related controls
 
@@ -36,11 +36,11 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI Circular Progress Bar](https://www.syn
 - [Step Progress Bar](https://help.syncfusion.com/maui/stepprogressbar/overview) for displaying progress across multiple steps or stages, perfect for guided processes.
 - [Busy Indicator](https://help.syncfusion.com/maui/busy-indicator/overview) for displaying indeterminate loading states during operations.   
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/circularprogressbar/getting-started) shows a step‑by‑step guide to begin using the Circular Progress Bar control.  
-- [States](https://help.syncfusion.com/maui/circularprogressbar/states) explains determinate, indeterminate, and buffer modes to show progress clearly.  
-- [Customization](https://help.syncfusion.com/maui/circularprogressbar/appearance) lets you tweak colors, thickness, and styles to match your design.  
+- [Getting started](https://help.syncfusion.com/maui/circularprogressbar/getting-started) explains how to add and configure the Circular Progress Bar.
+- [States](https://help.syncfusion.com/maui/circularprogressbar/states) explains determinate and indeterminate states.
+- [Appearance](https://help.syncfusion.com/maui/circularprogressbar/appearance) explains how to customize colors, thickness, and styles.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources
@@ -213,7 +213,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/circular-progressbar" class="explore-link">
     Watch now

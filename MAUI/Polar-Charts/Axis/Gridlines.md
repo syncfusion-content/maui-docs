@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Grid Lines in .NET MAUI Polar Chart
+# Grid lines in .NET MAUI Polar Chart
 
 ## Major grid lines
 
@@ -50,7 +50,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-### Customization
+### Customize
 
 The [MajorGridLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxis.html#Syncfusion_Maui_Charts_ChartAxis_MajorGridLineStyle) property in the chart axis is used to customize the appearance of major gridlines.
 

@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 ---
 
-# Layout Customizations in MAUI Popup
+# Layout customizations in .NET MAUI Popup
 
 ## Footer button appearance mode
 
@@ -247,7 +247,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI Popup with close icon](Images/layout-customizations/maui-popup-with-close-icon.png)
 
-## Customizing popup header
+## Customize the popup header
 
 Any view can be added as the header content using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html#Syncfusion_Maui_Popup_SfPopup_HeaderTemplate) property. Refer to the following code example in which a label is added as a header content.
 
@@ -396,7 +396,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Customizing popup footer
+## Customize the popup footer
 
 Any view can be added as the footer content using the [FooterTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html#Syncfusion_Maui_Popup_SfPopup_FooterTemplate) property. Refer to the following code example in which a label is added as a footer content.
 
@@ -550,7 +550,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Customizing popup content
+## Customize the popup content
 
 Any view can be added as popup content by using the [ContentTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html#Syncfusion_Maui_Popup_SfPopup_ContentTemplate) property. Refer to the following code example in which a label is added as a popup content.
 
@@ -657,7 +657,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Load template view in the popup body
+## Load a template view in the popup body
 
 Any view can be added as popup content by using the [ContentTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html#Syncfusion_Maui_Popup_SfPopup_ContentTemplate) property to refresh it. Refer to the following code example in which a label is added as popup content.
 

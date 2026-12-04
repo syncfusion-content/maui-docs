@@ -1,36 +1,34 @@
 ---
 layout: post
-title: Overview in .NET MAUI DateTime Range Slider | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI DateTime Range Slider control and more details.
+title: About Syncfusion® .NET MAUI DateTime Range Slider control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI DateTime Range Slider control and its features.
 platform: maui
 control: SfDateTimeRangeSlider
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI DateTime Range Slider Control
+# About Syncfusion® .NET MAUI DateTime Range Slider control
 
-- The Syncfusion<sup>®</sup> .NET MAUI DateTime Range Slider ([SfDateTimeRangeSlider](https://www.syncfusion.com/maui-controls/maui-range-slider)) is an interactive control that makes selecting a range of dates or times simple and intuitive.
-
-- Instead of manually entering values, users can drag two thumbs across a timeline to define both the start and end points.
+The Syncfusion<sup>®</sup> .NET MAUI DateTime Range Slider ([SfDateTimeRangeSlider](https://www.syncfusion.com/maui-controls/maui-range-slider)) lets users select a date or time range by dragging two thumbs across a timeline.
 
 ![.NET MAUI datetime range slider overview ](images/overview/datetime_range_slider_overview.png)
 
 
-## Business use cases
+## Use cases
 
-- Data analytics applications that require filtering datasets using a selected date and time range.
-- Financial and reporting applications that depend on range-based exploration of time-series data.
-- Dashboard applications that integrate interactive sliders with charts and visual components.
-- Booking and scheduling systems that require selection of start and end date-time values within constraints.
+- Analytics applications that filter datasets by date or time range.
+- Financial and reporting applications that explore time-series data.
+- Dashboards that integrate range sliders with charts.
+- Booking and scheduling systems that select start and end date-time values.
 
-## Key features
+## Key capabilities
 
-- **DateTime range selection support** allows selecting start and end values within a configurable range.
-- **Orientation support** allows displaying the slider in horizontal or vertical layouts based on UI requirements.
-- **Customizable labels support** allows rendering values with formatting based on application needs.
-- **Ticks and dividers support** allows clearly indicating intervals using major and minor ticks.
-- **Discrete mode support** allows moving slider thumbs in fixed steps based on defined interval values.
-- **Tooltip support** allows displaying selected values clearly with customizable text formatting.
+- Date-time range selection: Select start and end values within a configurable range.
+- Orientation: Display the slider horizontally or vertically.
+- Labels: Format displayed date and time values.
+- Ticks and dividers: Indicate intervals using major and minor ticks.
+- Discrete selection: Move thumbs in fixed steps.
+- Tooltips: Display selected values with custom formatting.
 
 ## Globalization
 
@@ -87,10 +85,10 @@ The following table summarizes the globalization support available in this contr
 - [Date Picker](https://help.syncfusion.com/maui/datepicker/overview) for selecting single date values.
 - [Date Time Slider](https://help.syncfusion.com/maui/datetime-slider/overview) for selecting date or time values interactively with a slider.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/datetime-range-slider/getting-started) shows a step‑by‑step guide to begin using the DateTime Range Slider control.
-- [Divider](https://help.syncfusion.com/maui/datetime-range-slider/divider) adds visual markers between ticks to make ranges easier to read and understand.
+- [Getting started](https://help.syncfusion.com/maui/datetime-range-slider/getting-started) explains how to add the DateTime Range Slider control.
+- [Dividers](https://help.syncfusion.com/maui/datetime-range-slider/divider) add visual markers between ticks.
 - [Labels](https://help.syncfusion.com/maui/datetime-range-slider/labels) explains how to configure label formatting and intervals.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
@@ -264,7 +262,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/date-picker" class="explore-link">
     Watch now

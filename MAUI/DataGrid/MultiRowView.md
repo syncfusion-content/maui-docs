@@ -14,7 +14,7 @@ The [SfDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.Sf
 
 The Multi-Row View is useful when displaying a large number of fields, improving readability by organizing data into multiple rows and columns.
 
-## Enabling Multi-Row View
+## Enabling multi-row View
 
 You can enable Multi-Row View by defining a `DataGridMultiRowViewDefinition` in the `SfDataGrid.MultiRowViewDefinition` property. The [RowsCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DataGridMultiRowViewDefinition.html#Syncfusion_Maui_DataGrid_DataGridMultiRowViewDefinition_RowsCount) and [ColumnsCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DataGridMultiRowViewDefinition.html#Syncfusion_Maui_DataGrid_DataGridMultiRowViewDefinition_ColumnsCount) properties specify the number of rows and columns in the layout. The available cell space is divided based on these values.
 

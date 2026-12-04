@@ -23,7 +23,7 @@ To make the migration from the [Xamarin SfTreeMap](https://www.syncfusion.com/xa
 <td>Syncfusion.Maui.TreeMap</td></tr>
 </table>
 
-## Initialize Control
+## Initialize the control
 
 To initialize the control, import the treeMap control namespace and initialize the [SfTreeMap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html) as shown in the following code sample.
 
@@ -79,7 +79,7 @@ this.Content = treeMap;
 </td></tr>
 </table>
 
-## Classes 
+## Classes
 
 <table>
 <tr>

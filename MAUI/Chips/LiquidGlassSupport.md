@@ -1,28 +1,28 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Chips | Syncfusion®
-description: Learn how to enable and customize the Liquid Glass Effect in the Syncfusion® .NET MAUI Chips (SfChip) control.
+title: Liquid glass effect in .NET MAUI Chips | Syncfusion®
+description: Learn how to enable and customize the Liquid Glass effect in the Syncfusion® .NET MAUI Chips control.
 platform: MAUI
 control: chips
 documentation: ug
 keywords: .net maui sfchipgroup liquid glass effect, syncfusion chips glass effect maui, sfchipgroup enableliquidglasseffect maui, .net maui sfchip translucent background, sfchipgroup ios 26 macos 26 maui
 ---
 
-# Liquid Glass Effect in .NET MAUI Chips
+# Liquid glass effect in .NET MAUI Chips
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This page explains how to enable and customize the effect in the Syncfusion® .NET MAUI Chips (SfChip) control.
 
 ## Prerequisites
 
- Before using the [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) and [SfChipGroup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html), Install the [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
+Before using the [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) and [SfChipGroup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html), install the [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet package in your .NET MAUI project. The package provides the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass effect.
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
 
 N>
 * The Liquid Glass Effect is supported only on **.NET 10** targeting **macOS 26 or higher** and **iOS 26 or higher**.
 * It is not supported on Android or Windows.
 
-## Apply the Liquid Glass Effect
+## Apply the Liquid Glass effect
 
 Follow these steps to enable and configure the Liquid Glass Effect in the `SfChipGroup`:
 
@@ -40,7 +40,7 @@ The effect relies on the pixels behind the control. Place the `Chip Group` over 
 
 ## Example
 
-The following example shows an `Chip Group` with the Liquid Glass Effect enabled, placed over a wallpaper image.
+The following example shows a `Chip Group` with the Liquid Glass effect enabled, placed over a wallpaper image.
 
 {% tabs %}
 {% highlight xaml %}
@@ -88,11 +88,11 @@ Content = grid;
 {% endhighlight %}
 {% endtabs %}
 
-The following screenshot illustrates `Chip Group` with the Liquid Glass Effect enabled via `EnableLiquidGlassEffect`, displayed over a wallpaper background.
+The following screenshot illustrates `Chip Group` with the Liquid Glass effect enabled through `EnableLiquidGlassEffect` and displayed over a wallpaper background.
 
 ![SfChipGroup with the Liquid Glass Effect enabled, displayed over a wallpaper background](images/customization-images/Chip_liquidglass.png)
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/chips/customization)
 - [Chip Types](https://help.syncfusion.com/maui/chips/chips-types)

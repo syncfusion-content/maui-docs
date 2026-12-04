@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion .NET MAUI Polar Chart Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Polar Chart control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Polar Chart control, including axis customization, data labels, legends, and visualization features.
 platform: maui
 control: SfPolarChart
@@ -8,26 +8,26 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Polar Chart Control
+# About Syncfusion® .NET MAUI Polar Chart control
 
 The Syncfusion® [.NET MAUI Polar Chart](https://www.syncfusion.com/maui-controls/maui-polar-charts) allows for the creation of visually stunning polar series for data visualization in high-quality applications. This chart type, commonly known as a radar or spider chart, effectively represents data in terms of values and angles.
 
 ![.NET MAUI polar chart overview ](Overview_Images/polar_chart_overview.png)
 
-## Business use cases
+## Use cases
 
 - Analytical applications that require comparison of multiple data points across categories using radar or spider charts.  
 - Performance dashboards that display multidimensional data such as KPIs, scores, or metrics.  
 - Financial and business applications that track relative values and distribution using angular visualization.  
 - Scientific and research applications that require visualizing cyclic or angular data patterns.  
 
-## Key features
+## Key capabilities
 
-- **Polar series visualization** allows displaying data using line and area series in a radial layout.  
-- **Multiple series** allows comparing different datasets simultaneously within a single chart.  
-- **Axis angle customization** allows adjusting polar axis positions to angles such as 0, 90, 180, and 270 degrees.  
-- **Gridline customization** allows switching between circular and polygon grid styles for different chart representations.  
-- **Rich customization** allows configuring chart elements such as axes, titles, data labels, markers, and tooltips.  
+- Polar series: Display line and area series in a radial layout.
+- Multiple series: Compare datasets in a single chart.
+- Axis angles: Set polar axis positions to angles such as 0, 90, 180, and 270 degrees.
+- Gridlines: Use circular or polygon grid styles.
+- Rich customization: Configure axes, titles, data labels, markers, and tooltips.
 
 ## Globalization
 
@@ -88,11 +88,11 @@ The following table summarizes the globalization support available in this contr
 - [Circular Charts](https://help.syncfusion.com/maui/circular-charts/overview) for representing proportional data using pie and doughnut charts.  
 - [Funnel Charts](https://help.syncfusion.com/maui/funnel-charts/overview) for visualizing process stages and conversion flows.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/polar-charts/getting-started) shows a step‑by‑step guide to begin using the Polar Chart control.  
-- [Chart Types](https://help.syncfusion.com/maui/polar-charts/polararea) explores different polar chart types.  
-- [Customization](https://help.syncfusion.com/maui/polar-charts/appearance) explains how to customize appearance and interaction settings.  
+- [Getting started](https://help.syncfusion.com/maui/polar-charts/getting-started): Set up and use the Polar Chart control.
+- [Chart types](https://help.syncfusion.com/maui/polar-charts/polararea): Explore different polar chart types.
+- [Customization](https://help.syncfusion.com/maui/polar-charts/appearance): Customize appearance and interaction settings.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

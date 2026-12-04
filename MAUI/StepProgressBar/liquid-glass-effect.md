@@ -1,23 +1,23 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Step Progress Bar | Syncfusion®
+title: Liquid Glass effect in .NET MAUI Step Progress Bar | Syncfusion®
 description: Learn how to apply liquid glass effect in Syncfusion® .NET MAUI Step Progress Bar (SfStepProgressBar) control.
 platform: maui
 control: SfStepProgressBar
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Step Progress Bar
+# Liquid Glass effect in .NET MAUI Step Progress Bar
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Step Progress Bar (SfStepProgressBar) control.
+The Liquid Glass effect provides a translucent design with adaptive color tinting and light refraction. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Step Progress Bar (`SfStepProgressBar`) control.
 
 ## Apply liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in the Step Progress Bar control:
+Follow these steps to enable and configure the Liquid Glass effect in the Step Progress Bar control:
 
-### Step 1: Wrap the control inside glass effect view
+### Step 1: Wrap the control inside the glass effect view
 
-To apply the Liquid Glass Effect to the Syncfusion® .NET MAUI [StepProgressBar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfStepProgressBar.html) control, wrap the control inside the `SfGlassEffectView` class.
+To apply the Liquid Glass effect to the Syncfusion® .NET MAUI [StepProgressBar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfStepProgressBar.html) control, wrap the control inside the `SfGlassEffectView` class.
 
 For more details, refer to the `Liquid Glass Getting Started documentation`.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Scrolling in .NET MAUI TreeView Control | Syncfusion®
-description: Learn here all about Scrolling support in Syncfusion® .NET MAUI TreeView (SfTreeView) Control and more.
+title: Scrolling in .NET MAUI TreeView | Syncfusion®
+description: Learn how to configure scrolling in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
@@ -126,13 +126,13 @@ private void BringIntoView_Clicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## Horizontal scrolling 
+## Horizontal scrolling
 
 The TreeView allows you to enable horizontal scrolling based on the content by setting the [EnableHorizontalScrolling](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_EnableHorizontalScrolling) property to `True`. By default, this property is set to `False`. Horizontal scrolling engages when the content width exceeds the visible viewport width.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        EnableHorizontalScrolling="True" />
 {% endhighlight %}
 {% highlight c# hl_lines="10" %}
@@ -161,8 +161,8 @@ The TreeView allows showing or hiding the scrollbars using the [VerticalScrollBa
 
 {% tabs %}
 {% highlight xaml hl_lines="2 3" %}
-<syncfusion:SfTreeView x:Name="treeView" 
-                       VerticalScrollBarVisibility="Always" 
+<syncfusion:SfTreeView x:Name="treeView"
+                       VerticalScrollBarVisibility="Always"
                        HorizontalScrollBarVisibility="Always" />
 {% endhighlight %}
 {% highlight c# hl_lines="10 11" %}

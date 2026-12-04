@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui sfchipgroup datatemplateselector, syncfusion chips template selector maui, sfchipgroup itemtemplate maui, .net maui datatemplate selector, sfchipgroup template binding maui, .net maui chip data template
 ---
 
-# DataTemplateSelector in .NET MAUI Chips
+# DataTemplate selector in .NET MAUI Chips
 
 Use a [DataTemplateSelector](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplateselector) to choose a different `DataTemplate` for each item rendered by [Chip Group](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html). This is useful when each chip needs to render different visuals based on the underlying data.
 
@@ -18,7 +18,7 @@ Before using the [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Co
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
 
 ## Create the model and view model
 
@@ -193,7 +193,7 @@ Content = chipGroup;
 
 ![SfChipGroup with two chip templates selectable and non selectable chosen by DataTemplateSelector](images/customization-images/datatemplateselector.png)
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/chips/customization)
 - [Chip Types](https://help.syncfusion.com/maui/chips/chips-types)

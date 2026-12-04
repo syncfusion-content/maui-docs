@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Filtering in .NET MAUI ComboBox | Syncfusion®
-description: Learn here all about filtering options in Syncfusion® .NET MAUI ComboBox (SfComboBox) control and more.
+description: Learn how to configure filtering options in the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfComboBox
 documentation: ug
@@ -18,7 +18,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Enable filtering
 
@@ -460,9 +460,9 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox filter the items based on custom filtering logic](Images/Filtering/maui_custom_filtering.gif)
 
-## See Also
+## See also
 
-* [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started)
+* [Getting started](https://help.syncfusion.com/maui/combobox/getting-started)
 * [Editing](https://help.syncfusion.com/maui/combobox/editing)
 * [Selection](https://help.syncfusion.com/maui/combobox/selection)
 * [Searching](https://help.syncfusion.com/maui/combobox/searching)

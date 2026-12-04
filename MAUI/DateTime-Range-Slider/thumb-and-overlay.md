@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Thumb and Overlay in .NET MAUI DateTime Range Slider | Syncfusion®
+title: Thumb and thumb overlay in .NET MAUI DateTime Range Slider | Syncfusion®
 description: Learn how to customize the thumb and thumb overlay in the .NET MAUI DateTime Range Slider, including size, color, stroke, and disabled states.
 platform: maui
 control: SfDateTimeRangeSlider
 documentation: ug
 ---
 
-# Thumb and Thumb Overlay in .NET MAUI DateTime Range Slider
+# Thumb and thumb overlay in .NET MAUI DateTime Range Slider
 
-This section helps to learn about how to customize the thumb and thumb overlay in the DateTime Range Slider.
+This section explains how to customize the thumb and thumb overlay in the DateTime Range Slider.
 
 * Thumb - It is one of the slider elements that can be used to drag and change the selected value of the range slider.
 * Thumb overlay - It is rendered around the thumbs while interacting with them.

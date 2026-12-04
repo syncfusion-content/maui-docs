@@ -11,7 +11,7 @@ documentation: ug
 
 `Localization` is the process of translating the application resources into different languages for specific cultures. The [SfListView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Listview.SfListView.html) can be localized by adding a `resource` file.
 
-## Setting CurrentUICulture to the application
+## Set CurrentUICulture for the application
 
 Application culture can be changed by setting the `CurrentUICulture` in the `App.xaml.cs` file.
 

@@ -53,7 +53,7 @@ listView.DataSource.GroupDescriptors.Add(new GroupDescriptor()
 
 ListView supports grouping the items based on custom logic for each [GroupDescriptor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataSource.GroupDescriptor.html) by using [KeySelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataSource.GroupDescriptor.html#Syncfusion_Maui_DataSource_GroupDescriptor_KeySelector). The following topics explain how to achieve different custom grouping use cases with code examples.
 
-### Grouping based on first character
+### Group based on the first character
 
 The SfListView supports grouping the items based on first character of the value assigned to the property name in [GroupDescriptor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataSource.GroupDescriptor.html) by using [KeySelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataSource.GroupDescriptor.html#Syncfusion_Maui_DataSource_GroupDescriptor_KeySelector). 
 
@@ -89,7 +89,7 @@ The following screenshot shows the output when grouping based on first character
 
 ![Syncfusion .NET MAUI ListView grouping based on first character](Images/grouping/net-maui-listview-grouping-based-on-first-character.jpg)
 
-### Grouping based on more than one property in the data object
+### Group based on more than one property in the data object
 
 Group the items by binding multiple properties to the property name of `GroupDescriptor` by using `KeySelector`, in which the group header items can be created with multiple data model objects effectively.
 
@@ -111,7 +111,7 @@ The following screenshot shows the output when grouping based on more than one p
 
 ![Syncfusion .NET MAUI ListView grouping based on more than one property](Images/grouping/net-maui-listview-grouping-based-on-more-than-one-property.jpg)
 
-### Grouping by ignoring case-sensitivity
+### Group while ignoring case sensitivity
 
 Group the items by ignoring case sensitivity using the `KeySelector` property in the `GroupDescriptor`. When returning the `KeySelector`, convert the required property name in the data model to either upper or lower case. The items will be grouped based on the `KeySelector` with the returned value (case-insensitive).
 
@@ -187,7 +187,7 @@ public class CustomGroupComparer : IComparer<GroupResult>
 {% endhighlight %}
 {% endtabs %}
 
-### Sorting the items within group
+### Sort the items within a group
 
 Add [DataSource.GroupDescriptors](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataSource.DataSource.html#Syncfusion_Maui_DataSource_DataSource_GroupDescriptors) and [DataSource.SortDescriptors](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataSource.DataSource.html#Syncfusion_Maui_DataSource_DataSource_SortDescriptors) with required properties to group and sort the items of the underlying collection.
 
@@ -596,7 +596,7 @@ listView.DataSource.AutoExpandGroups = true;
  
 ### Events
 
-### GroupExpanding Event
+### GroupExpanding event
 
 The [SfListView.GroupExpanding](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_GroupExpanding) event occurs when the group is expanded.
  
@@ -631,7 +631,7 @@ private void ListView_GroupExpanding(object sender, GroupExpandCollapseChangingE
 {% endhighlight %}
 {% endtabs %}
 
-### GroupExpanded Event
+### GroupExpanded event
 
 The [SfListView.GroupExpanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_GroupExpanded) event occurs after expanding the group.
 
@@ -639,7 +639,7 @@ The [GroupExpandCollapseChangedEventArgs](https://help.syncfusion.com/cr/maui/Sy
 
 [Groups](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.GroupExpandCollapseChangedEventArgs.html#Syncfusion_Maui_ListView_GroupExpandCollapseChangedEventArgs_Groups): Gets a list of expanded groups.
 
-### GroupCollapsing Event 
+### GroupCollapsing event
 
 The [SfListView.GroupCollapsing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_GroupCollapsing) event occurs when the group is collapsed.
 
@@ -670,7 +670,7 @@ private void ListView_GroupCollapsing(object sender, GroupExpandCollapseChanging
 {% endhighlight %}
 {% endtabs %}
 
-### GroupCollapsed Event
+### GroupCollapsed event
  
 The [SfListView.GroupCollapsed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_GroupCollapsed) event occurs after the group is collapsed.
  
@@ -744,7 +744,7 @@ The following screenshot shows the output when the groups header appearance is c
 
 ![Syncfusion .NET MAUI ListView appearence customization](Images/grouping/net-maui-listview-appearence-customization.jpg)
 
-### Expand and collapse icon in group header
+### Expand and collapse icon in the group header
 
 Expand and collapse the group when tapping icon in the group header item by customizing the [SfListView.GroupHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_GroupHeaderTemplate) with the help of converter.
 
@@ -867,7 +867,7 @@ listView.GroupHeaderSize = 60;
 
 N> For Vertical orientation, the group header size is considered as height and for Horizontal orientation, it will be considered as width.
 
-### CheckBox in group header
+### CheckBox in the group header
 
 ListView supports selecting each group and items in the group like a CheckBox selection by customizing the [SfListView.GroupHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_GroupHeaderTemplate) and the [ItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ItemTemplate) respectively. The CheckBox state will be updated by using a converter.
 
@@ -1115,7 +1115,7 @@ N> The binding context for `GroupHeaderTemplate` is `GroupResult`.
 
 ![Syncfusion .NET MAUI ListView changing group header appearence when expanding](Images/grouping/net-maui-listview-changing-group-header-appearence-when-expanding.jpg)
 
-### Providing Indentation for GroupHeader items
+### Provide indentation for group header items
 
 ListView allows you to provide space between the group header items by using the [Margin](https://learn.microsoft.com/en-us/dotnet/api/xamarin.forms.view.margin?view=xamarin-forms) property of parent view in the [GroupHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_GroupHeaderTemplate) property. For example, in the following code snippet, StackLayout is considered as parent view and spacing is provided by setting its margin.
 

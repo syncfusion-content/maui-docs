@@ -146,7 +146,7 @@ Here, the editor will display the original value as `DateTime`. While committing
 
 N> [View sample in GitHub](https://github.com/SyncfusionExamples/maui-dataform/tree/master/ConvertersSample)
 
-## Read only mode
+## Read-only mode
 
 The `DataForm` can be disabled by setting the [IsReadOnly](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html#Syncfusion_Maui_DataForm_SfDataForm_IsReadOnly) property of the DataForm.
 

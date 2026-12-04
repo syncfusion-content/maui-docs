@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Switch | Syncfusion®
-description: Learn about the customization support in the Syncfusion® .NET MAUI Switch (SfSwitch) control, and more.
+description: Learn how to customize appearance, colors, sizing, and icons in the Syncfusion® .NET MAUI Switch control.
 platform: MAUI
 control: SfSwitch
 documentation: UG
@@ -10,7 +10,7 @@ keywords : .net maui switch, maui switch, .net maui switch customize, maui switc
 
 # Customization in .NET MAUI Switch
 
-The [.NET MAUI Switch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html) control provides options to customize its appearance, including color, sizing, and the thumb icon, across the `On`, `Off`, and `Indeterminate` states. This section describe how to customize the .NET MAUI Switch control.
+The [.NET MAUI Switch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html) control provides options to customize its appearance, including color, sizing, and the thumb icon, across the `On`, `Off`, and `Indeterminate` states. This section explains how to customize the Switch appearance.
 
 ## Prerequisites
 
@@ -237,7 +237,7 @@ this.Content = sfSwitch;
 
 ![Sizing](images/customization/Sizing.png)
 
-## Custom Path
+## Custom path
 
 The .NET MAUI Switch control lets you customize the thumb's icon using the following properties:
 
@@ -359,7 +359,7 @@ this.Content = sfSwitch;
 
 N> Keep the size of the [CustomPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SwitchSettings.html#Syncfusion_Maui_Buttons_SwitchSettings_CustomPath) within the dimensions of the thumb.
 
-## See Also
+## See also
 
 - [How to customize the .NET MAUI Switch control visual?](https://support.syncfusion.com/kb/article/16855/how-to-customize-the-net-maui-switch-control-visual)
 - [States in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/states)

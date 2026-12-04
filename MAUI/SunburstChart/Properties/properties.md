@@ -9,7 +9,7 @@ appliesto: UI Component Suite, Chart SDK
 ---
 <br>
 
-# API Reference for .NET MAUI Sunburst Chart
+# API reference for .NET MAUI Sunburst Chart
 
 <br>
 

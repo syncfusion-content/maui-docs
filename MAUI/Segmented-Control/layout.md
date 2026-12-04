@@ -56,7 +56,7 @@ public partial class MainPage : ContentPage
 
 ![Change the segment width in .NET MAUI Segmented Control.](images/layout/segment-width.png)
 
-### Change the each segment item width
+### Change each segment item width
 You can change the width of each segment item using the [Width](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentItem.html#Syncfusion_Maui_Buttons_SfSegmentItem_Width) property of [SfSegmentItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentItem.html).
 
 {% tabs %}

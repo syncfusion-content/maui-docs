@@ -193,7 +193,7 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 
 N> [View sample in GitHub](https://github.com/SyncfusionExamples/maui-dataform/tree/master/LabelIconSample)
 
-## Changing order of the editors
+## Change the editor order
 
 The order of the DataForm editors can be changed by using attributes or by handling the [GenerateDataFormItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html#Syncfusion_Maui_DataForm_SfDataForm_GenerateDataFormItem) event.
 

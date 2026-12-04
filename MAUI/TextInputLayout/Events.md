@@ -18,9 +18,9 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
-## Supported Events
+## Supported events
 
 | Event | Trigger | EventArgs |
 |-------|---------|-----------|
@@ -32,7 +32,7 @@ N> The `PasswordVisibilityToggled` event fires only when [EnablePasswordVisibili
 
 The `PasswordVisibilityToggled` event fires when the user taps the password visibility toggle icon. 
 
-### Event Arguments
+### Event arguments
 
 | Property | Type | Description |
 |----------|------|-------------|
@@ -88,8 +88,8 @@ void OnPasswordVisibilityToggled(object? sender, PasswordVisibilityToggledEventA
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Assistive Labels](https://help.syncfusion.com/maui/textinputlayout/assistive-labels)
-- [Container Types](https://help.syncfusion.com/maui/textinputlayout/container-type)
+- [Container types](https://help.syncfusion.com/maui/textinputlayout/container-type)
 - [Custom Icons](https://help.syncfusion.com/maui/textinputlayout/custom-icons)

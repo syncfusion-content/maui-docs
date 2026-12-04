@@ -7,7 +7,7 @@ control: Rotator
 documentation: ug
 ---
 
-# Sliding Direction in .NET MAUI Rotator
+# Sliding direction in .NET MAUI Rotator
 
 The [`NavigationDirection`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Rotator.NavigationDirection.html) property controls the direction in which [.NET MAUI Rotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html) items are navigated. The property is of type `NavigationDirection` and the default value is `Horizontal`. When `EnableAutoPlay` is `true`, the rotator advances through the items in the selected direction.
 
@@ -28,7 +28,7 @@ Before using the [SfRotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/rotator/getting-started) documentation.
 
-## Set the Sliding Direction
+## Set the sliding direction
 
 Use the [`NavigationDirection`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html#Syncfusion_Maui_Rotator_SfRotator_NavigationDirection) property to set the sliding direction of `Rotator`. The following example sets the direction to `BottomToTop`.
 
@@ -110,7 +110,7 @@ public class RotatorViewModel
 
 ![NavigationStripPosition gif](images/NavigationStripPosition.gif)
 
-## See Also
+## See also
 
 - [Navigation Customization in .NET MAUI Rotator](https://help.syncfusion.com/maui/rotator/navigation-customization)
 - [Navigation Mode in .NET MAUI Rotator](https://help.syncfusion.com/maui/rotator/navigation-modes)

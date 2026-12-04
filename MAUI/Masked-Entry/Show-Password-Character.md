@@ -7,7 +7,7 @@ control: SfMaskedEntry
 documentation: ug
 ---
 
-# Show Password Character in .NET MAUI Masked Entry
+# Show password characters in .NET MAUI Masked Entry
 
 The .NET MAUI Masked Entry control can be used as a password text box by setting a character for the [PasswordChar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_PasswordChar) property. To improve the user experience, the most-recently typed character can remain visible briefly before being masked by using the [PasswordDelayDuration](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_PasswordDelayDuration) property.
 
@@ -19,7 +19,7 @@ Before using the [SfMaskedEntry](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started) documentation.
 
-## Password Char
+## PasswordChar
 
 The [PasswordChar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_PasswordChar) property of type `char` defines the character that is displayed in place of each typed character. The default value is `'\0'`, which means the typed characters are shown normally. When set to any other value (for example, `*` or `•`), all typed characters are masked with that character, making the control behave like a password text box.
 
@@ -46,7 +46,7 @@ maskedEntry.PasswordChar = '*';
 
 ![Password Character](MaskedEntry_Images/MaskedEntry_PasswordChar.png)
 
-## Password Delay Duration
+## PasswordDelayDuration
 
 The [PasswordDelayDuration](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_PasswordDelayDuration) property of type `int` controls how long (in milliseconds) the most-recently typed character remains visible before being replaced by the [PasswordChar](#password-char). This provides brief visual confirmation to the user while preserving password privacy. The default value is `0`, which masks the character immediately. Set the value to a positive number to enable the delay.
 
@@ -83,7 +83,7 @@ The following GIF demonstrates the password delay behavior: each typed character
 
 ![Password Delay Duration](MaskedEntry_Images/PasswordDelayDuration.gif)
 
-## See Also
+## See also
 
 * [Basic Features](https://help.syncfusion.com/maui/masked-entry/basic-features)
 * [Mask Types](https://help.syncfusion.com/maui/masked-entry/mask-types)

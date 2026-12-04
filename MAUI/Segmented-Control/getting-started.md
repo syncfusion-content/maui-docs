@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Segmented Control | Syncfusion®
+title: Getting started with .NET MAUI Segmented Control | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Segmented Control. Explore setup, features, examples, and customization options.
 platform: maui
 control: Segmented (SfSegmented) Control
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Segmented Control
+# Getting started with .NET MAUI Segmented Control
 
 This section provides a quick overview of how to get started with the [.NET MAUI Segmented control (SfSegmentedControl)](https://www.syncfusion.com/maui-controls/maui-segmented-control) for .NET MAUI and a walk-through to configure the .NET MAUI Segmented Control in a real-time scenario. Follow the steps below to add .NET MAUI Segmented Control to your project.
 
-To get start quickly with our .NET MAUI Segment, you can check the below video.
+To get started quickly with .NET MAUI Segmented Control, watch the following video.
 
 <style>#MAUISegmentedControlVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUISegmentedControlVideoTutorial' src='https://www.youtube.com/embed/CVFBv5eE_RY'></iframe>
 
@@ -71,17 +71,17 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+3. Make sure the MAUI workloads are installed and configured as described in the [Rider documentation](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Buttons NuGet package
 
-1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
+1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.Buttons](https://www.nuget.org/packages/Syncfusion.Maui.Buttons/) and install the latest version.
 3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
 

@@ -1,20 +1,20 @@
 ---
 layout: post
-title: Selection and Highlights in .NET MAUI TreeMap | Syncfusion®
-description: Selection and Highlights in .NET MAUI TreeMap allow TreeMap items to be selected and highlighted, improving data analysis and visual exploration.
+title: Selection and highlights in .NET MAUI TreeMap | Syncfusion®
+description: Learn how to select and highlight items in .NET MAUI TreeMap.
 platform: maui
 control: TreeMap (SfTreeMap)
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
  
-# Selection and Highlights in .NET MAUI TreeMap
+# Selection and highlights in .NET MAUI TreeMap
 
 The TreeMap control enables users to select specific groups or items for distinction, with the tooltip feature providing additional information during interaction. However, when the [SelectionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_SelectionMode) is set to [None](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SelectionMode.html#Syncfusion_Maui_TreeMap_SelectionMode_None), interaction with treemap items is disabled.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **TreeMap** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/treemap/getting-started)** guide.
 
-## Selection Mode
+## Selection mode
 
 The selection mode in the TreeMap control determines the interactivity level, enabling users to choose specific items. The default value of [SelectionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_SelectionMode) is [Single](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SelectionMode.html#Syncfusion_Maui_TreeMap_SelectionMode_Single).
 

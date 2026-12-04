@@ -1,37 +1,37 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Step Progress Bar Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Step Progress Bar control and more details.
+title: About Syncfusion® .NET MAUI Step Progress Bar control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Step Progress Bar control.
 platform: maui
 control: SfStepProgressBar
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Step Progress Bar Control
+# About Syncfusion® .NET MAUI Step Progress Bar control
 
-The Syncfusion® [.NET MAUI Step Progress Bar](https://www.syncfusion.com/maui-controls/maui-stepprogressbar) (SfStepProgressBar) control allows you to display progress through multiple steps in a process, such as order tracking or a user registration form. It is customizable, with options for step shape, content, progress bar color, and more.
+Syncfusion® [.NET MAUI Step Progress Bar](https://www.syncfusion.com/maui-controls/maui-stepprogressbar) (`SfStepProgressBar`) allows you to display progress through multiple steps in a process, such as order tracking or a user registration form. It is customizable, with options for step shape, content, progress bar color, and more.
 
 ![Overview of .NET MAUI StepProgressBar](images/overview/maui-stepprogressbar-overview.gif)
 
-## Business use cases
+## Use cases
 
-- E-commerce applications that display order tracking stages such as placed, shipped, and delivered.  
-- Form-based applications that guide users through multi-step processes such as registration or checkout flows.  
-- Workflow systems that represent progress through defined sequential stages.  
-- Business applications that require clear visualization of task completion status across steps.  
+- E-commerce applications that track stages such as placed, shipped, and delivered.
+- Form-based applications that guide users through registration or checkout.
+- Workflow systems that represent sequential stages.
+- Business applications that visualize task completion across steps.
 
-## Key features
+## Key capabilities
 
-- **Orientation** allows displaying the Step Progress Bar in horizontal or vertical layouts.  
-- **Progress status** allows representing steps using states such as completed, in progress, and not started.  
-- **Status text** allows displaying primary and secondary text to describe each step clearly.  
-- **Formatted text** allows customizing the appearance and style of step descriptions.  
-- **Flexible label positioning** allows placing labels at start, end, top, or bottom positions.  
-- **Active step control** allows setting and updating the current step index programmatically.  
-- **Content customization** allows displaying indicators such as tick, cross, dot, or custom content.  
-- **Shape customization** allows configuring step shapes such as circle or square.  
-- **Image support** allows displaying images within step indicators for enhanced visualization.  
-- **Appearance customization** allows modifying colors, sizes, animations, and layout for better UI consistency. 
+- Orientation: Display the control horizontally or vertically.
+- Progress status: Represent completed, in-progress, and not-started steps.
+- Status text: Display primary and secondary text for each step.
+- Formatted text: Customize the appearance of step descriptions.
+- Label positioning: Place labels at the start, end, top, or bottom.
+- Active step control: Set and update the current step index.
+- Content customization: Display ticks, crosses, dots, or custom content.
+- Shape customization: Configure circle or square step shapes.
+- Image support: Display images in step indicators.
+- Appearance customization: Modify colors, sizes, animations, and layout.
 
 ## Globalization
 
@@ -84,11 +84,11 @@ The following table summarizes the globalization support available in this contr
 - [Circular Progress Bar](https://help.syncfusion.com/maui/circularprogressbar/overview) for representing progress using circular visuals. 
 - [Tab View](https://help.syncfusion.com/maui/tabview/overview) for guiding users through multiple steps or stages using a structured, step-by-step interface.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/stepprogressbar/getting-started) shows a step‑by‑step guide to begin using the Step Progress Bar control.  
-- [Customization](https://help.syncfusion.com/maui/stepprogressbar/customization) explains how to customize appearance and step configuration.  
-- [Tooltip](https://help.syncfusion.com/maui/stepprogressbar/tooltip) helps show helpful hints when hovering.  
+- [Getting Started](https://help.syncfusion.com/maui/stepprogressbar/getting-started) provides a step-by-step setup guide.
+- [Customization](https://help.syncfusion.com/maui/stepprogressbar/customization) explains how to customize appearance and step configuration.
+- [Tooltip](https://help.syncfusion.com/maui/stepprogressbar/tooltip) explains how to show additional step information.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
 
 ## Resources

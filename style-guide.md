@@ -1,4 +1,4 @@
-## Style Guide
+## Style guide
 
 ### General guidelines
 * Remember that no documentation is better than poor quality documentation.

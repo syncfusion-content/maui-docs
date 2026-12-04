@@ -7,7 +7,7 @@ control: Segmented (SfSegmented) Control
 documentation: ug
 ---
  
-# Appearance Customization in .NET MAUI Segmented Control
+# Appearance customization in .NET MAUI Segmented Control
 The .NET MAUI Segmented Control allows you to customize the background, text color, selection style, and more.
 
 ## Customize the border color
@@ -352,7 +352,7 @@ public partial class MainPage : ContentPage
 
 ![Segment item background customization in .NET MAUI Segmented Control.](images/customization/segment-item-background.png)
 
-## Separator Visibility Change to Show or Hide Separator
+## Show or hide the separator
 
 The [ShowSeparator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentedControl.html#Syncfusion_Maui_Buttons_SfSegmentedControl_ShowSeparator) property is used to control the visibility of the separator line that appears between the segments in the [SfSegmentedControl](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentedControl.html?tabs=tabid-34%2Ctabid-30%2Ctabid-19%2Ctabid-16%2Ctabid-37%2Ctabid-3%2Ctabid-24%2Ctabid-32%2Ctabid-8%2Ctabid-36%2Ctabid-10%2Ctabid-6%2Ctabid-14%2Ctabid-26%2Ctabid-28%2Ctabid-22%2Ctabid-12%2Ctabid-1). By default, the separator is visible, and setting this property to false hides the separator line.
 
@@ -402,7 +402,7 @@ public partial class MainPage : ContentPage
 
 ![Hide Seperator line in .NET MAUI Segmented Control.](images/customization/segmented-control-show-separator.png)
 
-## Customize segment items appearance using DataTemplate
+## Customize segment item appearance using a DataTemplate
 
 Use the [SegmentTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentedControl.html#Syncfusion_Maui_Buttons_SfSegmentedControl_SegmentTemplate) property of [SfSegmentedControl](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentedControl.html) to create custom Segmented Control. The following example code shows how to create a custom Segmented Control using a data template.
 
@@ -437,7 +437,7 @@ Use the [SegmentTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Bu
 
 ![Appearance customization using DataTemplate in .NET MAUI Segmented Control.](images/customization/segment-template.png)
 
-## Customize selected segment item appearance using DataTemplate
+## Customize selected segment appearance using a DataTemplate
 
 Use the [IsSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentItem.html#Syncfusion_Maui_Buttons_SfSegmentItem_IsSelected) property of [SfSegmentItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SegmentTappedEventArgs.html#Syncfusion_Maui_Buttons_SegmentTappedEventArgs_SegmentItem) to customize the selected segment item appearance. The following example code shows how to create a custom Segmented Control using a data template.
 

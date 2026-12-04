@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Migrate Xamarin.Forms SfChart to .NET MAUI Funnel Chart | Syncfusion®
+title: Migrating from Xamarin.Forms SfChart to .NET MAUI Funnel Chart | Syncfusion®
 description: Migrate from Xamarin.Forms SfChart to .NET MAUI Funnel Chart with updated APIs, improved performance, and modern funnel visualization features.
 platform: MAUI
 control: SfFunnelChart
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Migrate from Xamarin.Forms SfChart to .NET MAUI Funnel Chart
+# Migrating from Xamarin.Forms SfChart to .NET MAUI Funnel Chart
 
 The Funnel Chart was created from scratch using the upgraded APIs and performance of the .NET MAUI graphics library and framework layouts. However, minor code changes are required. Additionally, the single [SfChart](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfChart.XForms.SfChart.html) control has been split into five specialized chart controls in .NET MAUI for improved user experience and clarity.
 
@@ -342,7 +342,7 @@ this.Content = chart;
 </tr>
 </table>
 
-### Data Label
+### Data label
 
 To customize the data label appearance, create an instance of the [ChartDataMarker](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfChart.XForms.ChartDataMarker.html) class and add it to the [DataMarker](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfChart.XForms.ChartSeries.html#Syncfusion_SfChart_XForms_ChartSeries_DataMarker) of [Series](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfChart.XForms.ChartSeries.html). For [SfFunnelChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfFunnelChart.html), set the [FunnelDataLabelSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.FunnelDataLabelSettings.html) instance to the [DataLabelSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfFunnelChart.html#Syncfusion_Maui_Charts_SfFunnelChart_DataLabelSettings) property, as shown below.
 

@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Tab View control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI Tab View (SfTabView) control.
+description: Learn about the properties and events of the Syncfusion® MAUI Tab View (SfTabView) control.
 platform: maui
 control: SfTabView
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Tab View
+# API reference for .NET MAUI Tab View
 
 ## Properties
 

@@ -9,7 +9,7 @@ documentation: ug
 
 # Tooltip in .NET MAUI DateTime Slider
 
-This section helps to learn about how to add tooltip in the DateTime Slider.
+This section explains how to add tooltips to the DateTime Slider.
 
 ## Enable tooltip
 

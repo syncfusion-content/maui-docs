@@ -1,24 +1,24 @@
 ---
 layout: post
-title: DeepSeek AI for AI-Powered Components | Syncfusion®
-description: Learn how to integrate the DeepSeek AI services with Syncfusion<sup>&reg;</sup> AI-Powered Components.
+title: DeepSeek AI for AI-powered components | Syncfusion®
+description: Learn how to integrate DeepSeek AI with Syncfusion<sup>&reg;</sup> AI-powered components.
 platform: maui
 control: SmartComponents
 documentation: ug
 ---
 
-# DeepSeek AI Integration with .NET MAUI Smart Components
+# DeepSeek AI integration with .NET MAUI Smart Components
 
 The Syncfusion .NET MAUI AI-powered components can enhance applications with intelligent capabilities. You can integrate DeepSeek using the `IChatInferenceService` interface, which standardizes communication between the editor and your custom AI service.
 
-## Setting Up DeepSeek
+## Set up DeepSeek
 
 1. **Obtain a DeepSeek API Key**  
    Create an account at [DeepSeek Platform](https://platform.deepseek.com), sign in, and navigate to [API Keys](https://platform.deepseek.com/api_keys) to generate an API key.
 2. **Review Model Specifications**  
    Refer to [DeepSeek Models Documentation](https://api-docs.deepseek.com/quick_start/pricing) for details on available models (e.g., `deepseek-chat`).
 
-## Define Request and Response Models
+## Define request and response models
 
 Create a file named `DeepSeekModels.cs` in the Services folder and add:
 
@@ -51,7 +51,7 @@ public class DeepSeekChoice
 {% endhighlight %}
 {% endtabs %}
 
-## Create a DeepSeek AI Service
+## Create a DeepSeek AI service
 
 This service manages requests to the `DeepSeek` Chat Completions endpoint and returns the generated text.
 
@@ -155,7 +155,7 @@ public class DeepSeekInferenceService : IChatInferenceService
 {% endhighlight %}
 {% endtabs %}
 
-## Register Services in MAUI
+## Register services in .NET MAUI
 
 Update `MauiProgram.cs`:
 

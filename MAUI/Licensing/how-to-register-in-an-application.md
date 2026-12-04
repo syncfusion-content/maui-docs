@@ -8,11 +8,11 @@ documentation: UG
 ---
 
 
-# License Key Registration
+# License key registration
 
 To ensure proper use of Syncfusion<sup>®</sup> controls, the generated license key needs to be registered before initiating any control. Use the following code snippet to register the license:
 
-**Registering a single license key**
+**Register a single license key**
 
 {% tabs %}
 {% highlight c# %}
@@ -20,7 +20,7 @@ Syncfusion.Licensing.SyncfusionLicenseProvider.RegisterLicense("YOUR LICENSE KEY
 {% endhighlight %}
 {% endtabs %}
 
-**Registering multiple license keys**
+**Register multiple license keys**
 
 You can register multiple license keys using either a comma (,) or a semicolon (;) as the separator between keys.
 
@@ -47,7 +47,7 @@ I> Syncfusion<sup>®</sup> license keys can be validated during the Continuous I
 
 ## .NET MAUI
 
-### 1. Registering license key in App.xaml.cs
+### 1. Register the license key in App.xaml.cs
 
 You can register the license key in **App.xaml.cs** constructor before `InitializeComponent()`. If the `App()` constructor is not available in **App.xaml.cs**, create the `App()` constructor in **App.xaml.cs** and register the license key inside the constructor.
 
@@ -67,7 +67,7 @@ public App()
 {% endtabs %}
 
 
-### 2. Registering license key in MauiProgram.cs
+### 2. Register the license key in MauiProgram.cs
 
 Register the license key in **MauiProgram.cs** when initializing or registering any Syncfusion<sup>®</sup> controls within this file. This ensures that all controls are fully licensed and functional from the moment the application starts. Add the license registration code inside the **CreateMauiApp** method in **MauiProgram.cs**.
 

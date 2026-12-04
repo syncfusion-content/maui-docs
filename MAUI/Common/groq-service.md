@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Groq AI Integration with AI-Powered Components | Syncfusion®
-description: Learn how to implement a custom AI service using the Groq API with Syncfusion<sup>&reg;</sup> AI-Powered Components.
+title: Groq AI integration with AI-powered components | Syncfusion®
+description: Learn how to implement a custom AI service using the Groq API with Syncfusion<sup>&reg;</sup> AI-powered components.
 platform: maui
 control: SmartComponents
 documentation: ug
 ---
 
-# Groq AI Integration with .NET MAUI Smart Components
+# Groq AI integration with .NET MAUI Smart Components
 
 The Syncfusion .NET MAUI AI-powered components can enhance applications with intelligent capabilities. You can integrate `Groq` by implementing the `IChatInferenceService` interface and leveraging Groq’s OpenAI-compatible Chat Completions API to deliver fast, low-latency results.
 
-## Setting Up Groq
+## Set up Groq
 
 1. **Create a Groq account & API key**  
    Visit [Groq Cloud Console](https://console.groq.com), and create an API key. Use the Authorization: Bearer {GROQ_API_KEY} header when calling the API
@@ -20,7 +20,7 @@ The Syncfusion .NET MAUI AI-powered components can enhance applications with int
 3. **Choose a Model**  
    Refer to [Groq Models Documentation](https://console.groq.com/docs/models) for details on available models (e.g., `llama3-8b-8192`).
 
-## Define Request and Response Models
+## Define request and response models
 
 Create a file named `GroqModels.cs` in the Services folder and add:
 
@@ -54,7 +54,7 @@ public class GroqResponseObject
 {% endhighlight %}
 {% endtabs %}
 
-## Create a Groq AI Service
+## Create a Groq AI service
 
 This service calls Groq’s Chat Completions endpoint and returns the first assistant message. It keeps your code simple and OpenAI‑compatible.
 
@@ -159,7 +159,7 @@ public class GroqInferenceService : IChatInferenceService
 {% endhighlight %}
 {% endtabs %}
 
-## Register Services in MAUI
+## Register services in .NET MAUI
 
 Update `MauiProgram.cs`:
 

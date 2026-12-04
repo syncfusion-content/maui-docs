@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Properties of .NET MAUI Linear ProgressBar control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI Linear ProgressBar (SfLinearProgressBar) control.
+title: Properties of the .NET MAUI Linear ProgressBar control | Syncfusion®
+description: Learn about properties, events, and methods of the Syncfusion® .NET MAUI Linear ProgressBar (SfLinearProgressBar) control.
 platform: maui
 control: SfLinearProgressBar
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Linear ProgressBar
+# API reference for .NET MAUI Linear ProgressBar
 
 ## Properties
 

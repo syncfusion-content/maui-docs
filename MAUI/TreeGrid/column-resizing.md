@@ -8,7 +8,7 @@ documentation: ug
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegrid, .net maui tree grid column resizing, maui treegrid column resizing, treegrid resize columns
 ---
 
-# Column Resizing in .NET MAUI Tree Grid
+# Column resizing in .NET MAUI Tree Grid
 
 The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) allows you to resize the columns by tapping and dragging the right border of the column headers. Resizing can be enabled or disabled by setting the [AllowResizingColumns](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowResizingColumns) property. The default value is `false`. A resizing indicator is displayed while resizing a column.
 
@@ -35,7 +35,7 @@ this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
-## Width Constraints
+## Width constraints
 
 Resizing respects the [TreeGridColumn.MinimumWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_MinimumWidth) and [TreeGridColumn.MaximumWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_MaximumWidth) properties. The column will not resize beyond these constraints. By default, both properties are `double.NaN`, which means that the columns have no minimum or maximum width limits.
 
@@ -69,7 +69,7 @@ treeGrid.Columns[1].MinimumWidth = 60;
 
 The expander column is resized in the same way as the other columns. While resizing interactively, the width of the expander column is restricted to the minimum width that is required for the expander icon and the indentation area of the nodes, so the expander icon is never hidden by a drag. Assigning the `Width` of the column programmatically is not restricted by this minimum.
 
-## Resizing Modes
+## Resizing modes
 
 The `SfTreeGrid` allows two modes of resizing by setting the [ColumnResizeMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ColumnResizeMode) property. The default value is `OnTouchUp`. The resizing modes of the [TreeGridColumnResizeMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumnResizeMode.html) enum are as follows:
 

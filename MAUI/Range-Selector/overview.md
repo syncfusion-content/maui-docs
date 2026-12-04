@@ -1,33 +1,33 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Range Selector Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Range Selector control and more details.
+title: About Syncfusion® .NET MAUI Range Selector control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Range Selector control.
 platform: maui
 control: SfRangeSelector
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Range Selector Control
+# About Syncfusion® .NET MAUI Range Selector control
 
-The Syncfusion<sup>®</sup> .NET MAUI Range Selector ([SfRangeSelector](https://www.syncfusion.com/maui-controls/maui-range-selector)) is a highly interactive UI control, allowing users to select a range values within a minimum and maximum limit. It provides rich features, such as track, labels, ticks, dividers, and tooltip.
+The Syncfusion<sup>®</sup> .NET MAUI Range Selector ([SfRangeSelector](https://www.syncfusion.com/maui-controls/maui-range-selector)) allows users to select values within a defined minimum and maximum range. It provides track, label, tick, divider, and tooltip support.
 
 ![.NET MAUI Range Selector overview ](images/overview/range_selector_overview.png)
 
-## Business use cases
+## Use cases
 
 - Data analytics applications that require filtering datasets based on numeric ranges such as price, quantity, or duration.  
 - Dashboard applications that allow users to adjust value ranges dynamically for data visualization.
 - Financial and reporting systems that use range selection for comparing metrics across intervals.  
 - Configuration panels that require user-defined range inputs for values like thresholds and limits.  
 
-## Key features
+## Key capabilities
 
-- **Numeric range selection** allows selecting values between a defined minimum and maximum range.  
-- **Content integration** allows embedding custom UI elements or controls such as [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts) inside the range selector.  
-- **Customizable label** allows displaying values with formatting based on application needs.  
-- **Ticks and dividers** allows indicating intervals clearly using major and minor tick marks.  
-- **Discrete mode** allows moving selection thumbs in fixed steps using defined intervals.  
-- **Tooltip** allows displaying selected values clearly with customizable text formatting.  
+- Numeric range selection: Select values between minimum and maximum limits.
+- Content integration: Embed controls such as [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts).
+- Customizable labels: Format displayed values for application needs.
+- Ticks and dividers: Indicate intervals with major and minor tick marks.
+- Discrete mode: Move thumbs in fixed steps using defined intervals.
+- Tooltips: Display selected values with customizable text formatting.
 
 ## Globalization
 
@@ -84,11 +84,11 @@ The following table summarizes the globalization support available in the contro
 - [Cartesian Charts](https://help.syncfusion.com/maui/cartesian-charts/overview) for visualizing filtered data using charts.
 - [Numeric Entry](https://help.syncfusion.com/maui/numericentry/overview) for precise numeric input and value modification.  
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/range-selector/getting-started) shows a step‑by‑step guide to begin using the Range Selector control.  
-- [Thumb & Overlay](https://help.syncfusion.com/maui/range-selector/thumb-and-overlay) explains how to customize the thumb and its overlay for clear, user‑friendly selection.  
-- [Labels](https://help.syncfusion.com/maui/range-selector/labels) helps configure label formatting and interval display.  
+- [Getting started](https://help.syncfusion.com/maui/range-selector/getting-started): Set up and use the Range Selector control.
+- [Thumb and overlay](https://help.syncfusion.com/maui/range-selector/thumb-and-overlay): Customize the thumb and overlay.
+- [Labels](https://help.syncfusion.com/maui/range-selector/labels): Configure label formatting and interval display.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Set Stroke Thickness in .NET MAUI Text Input Layout | Syncfusion®
+title: Set stroke thickness in .NET MAUI Text Input Layout | Syncfusion®
 description: Learn how to customize the focused and unfocused stroke thickness of the Syncfusion® .NET MAUI Text Input Layout control for each container type.
 platform: maui
 control: SfTextInputLayout
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui textinputlayout stroke thickness, syncfusion text input layout focused stroke maui, sftextinputlayout unfocused stroke thickness maui, .net maui text input layout border width, sftextinputlayout outlined stroke maui
 ---
 
-# How to Customize Stroke Thickness in .NET MAUI Text Input Layout
+# Customize stroke thickness in .NET MAUI Text Input Layout
 
 The stroke thickness of the [Text Input Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html) container changes based on the focus state of the input view. Use the [FocusedStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_FocusedStrokeThickness) and [UnfocusedStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_UnfocusedStrokeThickness) properties to control the thickness in each state.
 
@@ -18,9 +18,9 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
-## Property Reference
+## Property reference
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
@@ -73,8 +73,8 @@ Content = new VerticalStackLayout
 
 ![Outlined Text Input Layout with a 4-unit focused stroke and a 2-unit unfocused stroke](images/HowTo/StrokeThickness.png)
 
-## See Also
+## See also
 
-- [Container Types](https://help.syncfusion.com/maui/textinputlayout/container-type)
+- [Container types](https://help.syncfusion.com/maui/textinputlayout/container-type)
 - [Assistive Label](https://help.syncfusion.com/maui/textinputlayout/assistive-labels)
 - [Custom Icons](https://help.syncfusion.com/maui/textinputlayout/custom-icons)

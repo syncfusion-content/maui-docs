@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Radial Bar Chart in .NET MAUI Circular Chart | Syncfusion®
+title: Radial bar chart in .NET MAUI Circular Charts | Syncfusion®
 description: Radial Bar Chart in .NET MAUI Circular Chart visualizes values as radial bars in a circular layout, making it easy to compare and track data effectively.
 platform: maui
 control: SfCircularChart
@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Radial Bar Chart in .NET MAUI Circular Chart
+# Radial bar chart in .NET MAUI Circular Charts
 
 [RadialBarSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.RadialBarSeries.html) is a type of doughnut chart that represents each segment as a separate circle. It is used to compare values between various categories. To render a [RadialBarSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.RadialBarSeries.html) in circular chart, create an instance of the [RadialBarSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.RadialBarSeries.html) and add it to the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html#Syncfusion_Maui_Charts_SfCircularChart_Series) collection property of [SfCircularChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html).
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/circular-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/circular-charts/getting-started).
 
 N> The circular chart has [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html#Syncfusion_Maui_Charts_SfCircularChart_Series) as its default content.
 
@@ -272,11 +272,11 @@ this.Content = chart;
 
 ![.NET MAUI Radial bar chart track customization](Chart-Types_images/maui_trackfill.png)
 
-## CenterView
+## Center view
 
  Any view can be added to the center of the radial bar chart using the [CenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.RadialBarSeries.html#Syncfusion_Maui_Charts_RadialBarSeries_CenterView) property of [RadialBarSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.RadialBarSeries.html). The view placed in the center of the radial bar chart is useful for displaying additional information about the radial bar chart. The binding context of the [CenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.RadialBarSeries.html#Syncfusion_Maui_Charts_RadialBarSeries_CenterView) will be the respective radial bar series.
 
-### CenterHoleSize
+### Center hole size
 
 The [CenterHoleSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.RadialBarSeries.html#Syncfusion_Maui_Charts_RadialBarSeries_CenterHoleSize) property of RadialBarSeries is used to get the diameter value (in px) of the center hole. Using the CenterHoleSize, we can protect the view in the radial bar center from overlapping with the series.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Data Validation in .NET MAUI Data Grid | Syncfusion®
+title: Data validation in .NET MAUI Data Grid | Syncfusion®
 description: Learn all about data validation in Syncfusion® .NET MAUI Data Grid, including validation rules, error handling, and data input customization.
 platform: MAUI
 control: SfDataGrid
@@ -647,7 +647,7 @@ public class ErrorTipTemplateSelector : Microsoft.Maui.Controls.DataTemplateSele
 
 <img alt="data-validation-error-tip-template-selector" src="Images\data-validation\maui-datagrid-datavalidation-errortiptemplateselector.gif" width="464"/>
 
-## Data Validation with Master-Details View
+## Data Validation with master-details View
 
 Data validation in master-details grids works using the same built-in validation methods (IDataErrorInfo, INotifyDataErrorInfo, and Data Annotations) as well as custom event-based validation. Enable validation by setting the [ValidationMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_ValidationMode) property on [DataGridViewDefinition.DataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DataGridViewDefinition.html).
 

@@ -6,7 +6,7 @@ platform: maui
 control: Essential<sup>®</sup> UI Kit for .NET MAUI Catalog
 documentation: ug
 ---
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Catalog Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI catalog designs
 The Essential<sup>®</sup> UI Kit for .NET MAUI Catalog offers a collection of **9 screens**, designed to streamline your development process and elevate your application’s user experience.
 ## Catalog
 <style>

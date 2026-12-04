@@ -7,7 +7,7 @@ control: SfRangeSlider
 documentation: ug
 ---
 
-# Inverse and Orientation in .NET MAUI Range Slider
+# Inverse and orientation in .NET MAUI Range Slider
 
 ## Inverse the slider
 

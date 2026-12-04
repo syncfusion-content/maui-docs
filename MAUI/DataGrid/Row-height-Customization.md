@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Row Height Customization in .NET MAUI Data Grid | Syncfusion®
+title: Row height customization in .NET MAUI Data Grid | Syncfusion®
 description: Learn how to customize row heights in Syncfusion® .NET MAUI Data Grid, including fixed, dynamic, and content-based row sizing options.
 platform: MAUI
 control: SfDataGrid
@@ -9,7 +9,7 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Row Height Customization in .NET MAUI Data Grid
+# Row height customization in .NET MAUI Data Grid
 
 The [.NET MAUI Data Grid](https://www.syncfusion.com/maui-controls/maui-datagrid) provides an option to customize the header row height and the row height of all the grids or a particular row. To achieve this customization, see the following sections:
 
@@ -17,7 +17,7 @@ To get start quickly with customize the row height in .NET MAUI Data Grid, you c
 
 <style>#MAUIDataGridVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUIDataGridVideoTutorial' src="https://www.youtube.com/embed/vtMmQIWyipU?start=76"></iframe>
 
-## Customize the header row height 
+## Customize the header row height
 
 The DataGrid allows you to customize the height of the header row by setting the [SfDataGrid.HeaderRowHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_HeaderRowHeight) property. The default value of this property is 55. This property responds to runtime changes and can be customized dynamically. Setting `SfDatagrid.HeaderRowHeight` to zero will collapse the header row in the view.
 

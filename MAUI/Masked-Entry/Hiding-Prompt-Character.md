@@ -7,7 +7,7 @@ control: SfMaskedEntry
 documentation: ug
 ---
 
-# Hiding Prompt Characters in .NET MAUI Masked Entry
+# Hide prompt characters in .NET MAUI Masked Entry
 
 ## Prerequisites
 
@@ -17,7 +17,7 @@ Before using the [SfMaskedEntry](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started) documentation.
 
-## Setting HidePromptOnLeave
+## Set HidePromptOnLeave
 
 The [HidePromptOnLeave](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_HidePromptOnLeave) property of type `bool` controls whether unfilled prompt positions are displayed when the control does not have focus. The default value is `false`, which means prompt characters are always shown. When set to `true`, prompt characters are hidden when the control loses focus and restored when the control regains focus.
 
@@ -54,7 +54,7 @@ The following GIF shows the `HidePromptOnLeave` behavior: prompt characters are 
 
 ![HidePromptOnLeave](MaskedEntry_Images/maui_masked_entry_HidePromptOnLeave.gif)
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started)
 * [Basic Features](https://help.syncfusion.com/maui/masked-entry/basic-features)

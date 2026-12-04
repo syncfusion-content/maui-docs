@@ -16,7 +16,7 @@ Keyboard navigation is enabled by default; no additional configuration is requir
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **TreeMap** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/treemap/getting-started)** guide.
 
-## Keyboard shortcuts in .NET MAUI TreeMap (SfTreeMap)
+## Keyboard shortcuts in .NET MAUI TreeMap
 
 The following table lists the keyboard shortcuts supported by the [Syncfusion .NET MAUI TreeMap](https://www.syncfusion.com/maui-controls/maui-tree-map) and their associated actions. Only `Tab` and `Shift + Tab` are supported; arrow-key navigation is not available.
 

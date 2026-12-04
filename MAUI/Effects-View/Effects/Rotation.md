@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Rotation Effect in .NET MAUI Effects View | Syncfusion®
+title: Rotation effect in .NET MAUI Effects View | Syncfusion®
 description: Learn about the rotation effect in the Syncfusion® .NET MAUI Effects View (SfEffectsView) control and more.
 platform: MAUI
 control: SfEffectsView
 documentation: UG
 ---
 
-# Rotation Effect in .NET MAUI Effects View
+# Rotation effect in .NET MAUI Effects View
 
 The [SfEffects.Rotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfEffects.html#Syncfusion_Maui_Core_SfEffects_Rotation) effect rotates the `Effects View` around its center by the specified [Angle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfEffectsView.html#Syncfusion_Maui_Core_SfEffectsView_Angle). Positive angles rotate clockwise; negative angles rotate counter-clockwise.
 
-## Adding a Basic Rotation
+## Add a basic rotation
 
 The example below rotates the `Effects View` by 180 degrees when the user presses it.
 
@@ -102,7 +102,7 @@ this.Content = border;
 
 ![Rotation effect rotating the view 180 degrees](Effects_images/net_maui_rotation_animation.gif)
 
-## Customizing the Duration
+## Customize the duration
 
 The example below slows the rotation to 800 milliseconds.
 
@@ -193,7 +193,7 @@ this.Content = border;
 
 {% endtabs %}
 
-## Combining with Other Effects
+## Combine with other effects
 
 `Rotation` cannot share a trigger property with other effects. Place another effect on a different trigger property so the two effects can play independently.
 

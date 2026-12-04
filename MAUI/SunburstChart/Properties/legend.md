@@ -1,6 +1,6 @@
 ---
 layout: post
-title: ChartLegend in .NET MAUI Sunburst Chart | Syncfusion®
+title: Chart legend in .NET MAUI Sunburst Chart | Syncfusion®
 description: Customize legends, labels, and related styles in .NET MAUI Sunburst Chart to improve data interpretation and readability.
 platform: maui
 control: SfSunburstChart

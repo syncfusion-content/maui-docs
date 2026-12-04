@@ -9,11 +9,11 @@ keywords: .net maui funnel chart, data labels, label customization, label placem
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Data Labels in .NET MAUI Funnel Chart
+# Data labels in .NET MAUI Funnel Chart
 
 Data labels are used to display values related to a chart segment. Values from data points (x, y) or other custom properties from a data source can be displayed.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Funnel Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/funnel-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Funnel Chart** control is configured. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/funnel-charts/getting-started).
 
 ## Enable data labels
 

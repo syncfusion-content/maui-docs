@@ -7,12 +7,12 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Error And Empty Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI error and empty designs
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI Error and Empty offers a collection of **11 screens**, designed to streamline your development process and elevate your application’s user experience. 
 
 
-## Error and Empty	
+## Error and empty
 
 <style>
 .form-card {

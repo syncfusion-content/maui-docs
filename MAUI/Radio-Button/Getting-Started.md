@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Radio Button | Syncfusion®
+title: Getting started with .NET MAUI Radio Button | Syncfusion®
 description: Learn how to get started with Syncfusion® .NET MAUI Radio Button (SfRadioButton) control, its elements, and more.
 platform: MAUI
 control: SfRadioButton
@@ -8,7 +8,7 @@ documentation: UG
 keywords : .net maui radio button, maui radio button, maui radio button group, maui radio button state.
 ---
 
-# Getting Started with .NET MAUI Radio Button
+# Getting started with .NET MAUI Radio Button
 
 This section guides you through setting up and configuring a [SfRadioButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfRadioButton.html) in your .NET MAUI application. Follow the steps below to add a basic Radio Button to your project.
 
@@ -75,8 +75,8 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution**, Select .NET (C#), and choose the **.NET MAUI App** template.
-2. Enter the Project Name, Solution Name, and Location.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
 3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Buttons NuGet package

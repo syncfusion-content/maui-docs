@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Properties of .NET MAUI Interactive Viewer control | Syncfusion®
+title: Properties of the .NET MAUI Interactive Viewer control | Syncfusion®
 description: This section explains the properties, events, and methods with Syncfusion® MAUI InteractiveViewer(SfInteractiveViewer) control.
 platform: maui
 control: SfInteractiveViewer
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Interactive Viewer
+# API reference for .NET MAUI Interactive Viewer
 
 ## Properties
 

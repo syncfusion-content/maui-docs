@@ -9,7 +9,7 @@ keywords: maui datagrid context menu, maui grid context menu, .net maui datagrid
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Context Menu in .NET MAUI Data Grid
+# Context menu in .NET MAUI Data Grid
 
 ## Overview
 

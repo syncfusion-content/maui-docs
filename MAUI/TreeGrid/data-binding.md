@@ -8,7 +8,7 @@ documentation: UG
 keywords : maui tree grid, maui treegrid, maui hierarchical grid, treegrid maui, .net maui treegrid, .net maui tree grid, .net maui data binding, maui hierarchical data binding, tree node expand collapse
 ---
 
-# Data Binding in .NET MAUI Tree Grid
+# Data binding in .NET MAUI Tree Grid
 
 The [.NET MAUI Tree Grid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) is designed primarily to display self-relational and hierarchical data in a tree structure with columns. The [SfTreeGrid.ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ItemsSource) property helps bind this control with a collection of objects, and the [ChildPropertyName](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ChildPropertyName) property establishes the hierarchical relationship.
 
@@ -27,7 +27,7 @@ The `SfTreeGrid` supports binding self-relational data by setting the [ParentPro
 
 Data objects which have unique values in `ParentPropertyName` or values matching the [SelfRelationRootValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_SelfRelationRootValue) are treated as root nodes.
 
-### Creating Model class for Self-Relational Collection
+### Create a model class for a self-relational collection
 
 Create a data model class with properties for the parent ID and child reference:
 
@@ -88,7 +88,7 @@ public class EmployeeInfo : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-### Creating ViewModel with Self-Relational Data
+### Create a view model with self-relational data
 
 Create a ViewModel class that populates the self-relational employee data:
 
@@ -147,7 +147,7 @@ public class EmployeeViewModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-### Binding Self-Relational Data to TreeGrid
+### Bind self-relational data to TreeGrid
 
 To bind self-relational data to the TreeGrid, set the `ItemsSource` property to the collection and specify the `ParentPropertyName` (ID) and `ChildPropertyName` (ReportsTo) properties. Set `SelfRelationRootValue` to identify root nodes:
 
@@ -176,11 +176,11 @@ treeGrid.AutoExpandMode = TreeGridExpandMode.RootNodesExpanded;
 {% endhighlight %}
 {% endtabs %}
 
-## Binding nested collection with SfTreeGrid
+## Bind nested collections
 
 The TreeGrid supports binding nested or hierarchical collections where each data object contains a property that holds its child collection. This approach is commonly used for organizational hierarchies or folder structures.
 
-### Creating Data Model for Nested Collection
+### Create a data model for a nested collection
 
 Create a data model class with a `Children` property that holds the nested collection:
 
@@ -234,7 +234,7 @@ public class PersonInfo : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-### Creating ViewModel with Nested Collection Data
+### Create a view model with nested collection data
 
 Create a ViewModel class that populates the hierarchical employee data:
 
@@ -291,7 +291,7 @@ public class EmployeeViewModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-### Binding Nested Collection Data to TreeGrid
+### Bind nested collection data to TreeGrid
 
 To bind a nested collection to the TreeGrid, set the `ItemsSource` property to the root collection and specify the `ChildPropertyName` property that contains the child items:
 
@@ -316,11 +316,11 @@ treeGrid.ChildPropertyName = "Children";
 {% endhighlight %}
 {% endtabs %}
 
-## Binding with dynamic data object
+## Bind dynamic data objects
 
 The `SfTreeGrid` supports binding to [dynamic data objects](https://learn.microsoft.com/en-us/dotnet/api/system.dynamic.dynamicobject) such as [ExpandoObject](https://learn.microsoft.com/en-us/dotnet/api/system.dynamic.expandoobject). The hierarchy is formed by the `ChildPropertyName` property, which refers to a member of the dynamic object that holds its child collection. The properties of the dynamic object are read and written through the public `TreeGridDynamicPropertiesProvider`, which the TreeGrid uses automatically when the data source is dynamic.
 
-### Example: ViewModel with dynamic objects
+### ViewModel with dynamic objects
 
 {% tabs %}
 {% highlight c# %}
@@ -411,7 +411,7 @@ Verification Required – the combination of dynamic data with filtering, search
 | `TreeGridDynamicPropertiesProvider` | Reads and writes the values of dynamic objects. It derives from `TreeGridPropertiesProvider` and exposes `GetValue` and `SetValue` overloads. |
 | `TreeGridView.GetPropertyAccessProvider()` | Returns the provider used by the view, which is `TreeGridDynamicPropertiesProvider` for dynamic data. |
 
-## Binding with IEnumerable
+## Bind with IEnumerable
 
 The `SfTreeGrid` control supports binding any collection that implements the [IEnumerable](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=net-6.0) interface. All the data operations such as sorting and filtering are supported when the binding collection is derived from `IEnumerable`. The hierarchical structure is maintained through the `ChildPropertyName` property, which specifies where child data is located.
 
@@ -438,7 +438,7 @@ treeGrid.AutoExpandMode = TreeGridExpandMode.AllNodesExpanded;
 {% endhighlight %}
 {% endtabs %}
 
-## Expanding a tree node
+## Expand a tree node
 
 You can expand a node based on its level or programmatically. The TreeGrid provides multiple methods to expand nodes at runtime:
 
@@ -450,7 +450,7 @@ You can expand a node based on its level or programmatically. The TreeGrid provi
 | [ExpandNode(int rowIndex)](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ExpandNode_System_Int32_) | Expands the node in particular level |
 | [ExpandNode(TreeNode node)](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ExpandNode_Syncfusion_Maui_TreeGrid_TreeNode_) | Expands the particular node |
 
-### Expand all the nodes
+#### Expand all nodes
 
 You can expand all the nodes programmatically at runtime by using the [ExpandAllNodes()](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ExpandAllNodes) method:
 
@@ -469,7 +469,7 @@ treeGrid.ExpandAllNodes(node);
 {% endhighlight %}
 {% endtabs %}
 
-### Expand nodes based on level
+#### Expand nodes based on level
 
 You can expand all nodes at a specific level by using the [ExpandAllNode(int level)](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ExpandAllNodes_System_Int32_) method. Level 0 represents the root level.
 
@@ -483,7 +483,7 @@ treeGrid.ExpandAllNode(1);
 {% endhighlight %}
 {% endtabs %}
 
-### Expand a specific node
+#### Expand a specific node
 
 You can expand a specific node by passing the corresponding data object to the [ExpandNode(TreeNode node)](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ExpandNode_Syncfusion_Maui_TreeGrid_TreeNode_) method:
 
@@ -520,7 +520,7 @@ treeGrid.ExpandNode(node);
 {% endhighlight %}
 {% endtabs %}
 
-### NodeExpanding Event
+### NodeExpanding event
 
 The [NodeExpanding](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_NodeExpanding) event is triggered before a node is expanded. This is a cancelable event, allowing you to prevent specific nodes from expanding based on your business logic.
 
@@ -559,7 +559,7 @@ private void treeGrid_NodeExpanding(object sender, TreeGridNodeExpandingEventArg
 {% endhighlight %}
 {% endtabs %}
 
-### NodeExpanded Event
+### NodeExpanded event
 
 The [NodeExpanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_NodeExpanded) event is triggered after a node has been successfully expanded. This event is useful for performing actions after a node expansion completes.
 
@@ -586,7 +586,7 @@ private void treeGrid_NodeExpanded(object sender, TreeGridNodeExpandedEventArgs 
 {% endhighlight %}
 {% endtabs %}
 
-## Collapsing a tree node
+## Collapse a tree node
 
 You can collapse a node or all nodes in the TreeGrid. The TreeGrid provides multiple methods to collapse nodes at runtime:
 
@@ -656,7 +656,7 @@ treeGrid.CollapseNode(node);
 {% endhighlight %}
 {% endtabs %}
 
-### NodeCollapsing Event
+### NodeCollapsing event
 
 The [NodeCollapsing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_NodeCollapsing) event is triggered before a node is collapsed. This is a cancelable event, allowing you to prevent specific nodes from collapsing.
 
@@ -695,7 +695,7 @@ private void treeGrid_NodeCollapsing(object sender, TreeGridNodeCollapsingEventA
 {% endhighlight %}
 {% endtabs %}
 
-### NodeCollapsed Event
+### NodeCollapsed event
 
 The [NodeCollapsed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_NodeCollapsed) event is triggered after a node has been successfully collapsed. This event is useful for performing actions after a node collapse completes.
 
@@ -772,7 +772,7 @@ N>
 
 ## Events
 
-### ItemsSourceChanged Event
+### ItemsSourceChanged event
 
 The [ItemsSourceChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ItemsSourceChanged) event occurs when the data source is changed by using the `ItemsSource` property. This event receives two arguments: sender (the TreeGrid control) and [TreeGridItemsSourceChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridItemsSourceChangedEventArgs.html).
 

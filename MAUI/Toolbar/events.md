@@ -47,7 +47,7 @@ private void OnToolbarTapped(object? sender, ToolbarTappedEventArgs e)
 
 {% endtabs %}
 
-## Item Touch Interaction
+## Item touch interaction
 
 An [ItemTouchInteraction](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemTouchInteraction) event occurs when the Toolbar item is touch or pointer action.
 
@@ -83,7 +83,7 @@ private void OnToolbarItemTouchInteraction(object? sender, ToolbarItemTouchInter
 
 {% endtabs %}
 
-## Item Long Pressed 
+## Item long pressed
 
 An [ItemLongPressed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemLongPressed) event occurs when the toolbar item is long pressed.
 
@@ -117,7 +117,7 @@ private void OnToolbarItemLongPressed(object? sender, ToolbarItemLongPressedEven
 
 {% endtabs %}
 
-## More Items Changed 
+## More items changed
 
 An [MoreItemsChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreItemsChanged) event invokes on more items changed.
 
@@ -151,7 +151,7 @@ private void OnMoreItemsChanged(object? sender, ToolbarMoreItemsChangedEventArgs
 
 {% endtabs %}
 
-## More Button Tapped 
+## More button tapped
 
 An [MoreButtonTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreButtonTapped) event invokes on [MoreButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarItemOverflowMode.html#Syncfusion_Maui_Toolbar_ToolbarItemOverflowMode_MoreButton) tapped.
 
@@ -185,7 +185,7 @@ private void OnMoreButtonTapped(object? sender, ToolbarMoreButtonTappedEventArgs
 
 {% endtabs %}
 
-## Selection Changed
+## Selection changed
 
 A [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_SelectionChanged) event occurs, each time a toolbar item is selected.
 
@@ -223,9 +223,9 @@ private void OnToolbarSelectionChanged(object? sender, ToolbarSelectionChangedEv
 
 ## Commands
 
-Toolbar commands allows to map [Tapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_Tapped) event, [ItemTouchInteraction](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemTouchInteraction) event, [ItemLongPressed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemLongPressed) event, [MoreItemsChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreItemsChanged) event, [MoreButtonTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreButtonTapped) and [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_SelectionChanged) event to `Commands` which supports the MVVM (Model-View-ViewModel) pattern.
+Toolbar commands map the [Tapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_Tapped), [ItemTouchInteraction](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemTouchInteraction), [ItemLongPressed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemLongPressed), [MoreItemsChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreItemsChanged), [MoreButtonTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreButtonTapped), and [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_SelectionChanged) events to `ICommand`, supporting the MVVM pattern.
 
-### Tapped Command
+### Tapped command
 
 The [TappedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_TappedCommand) will be triggered when you tap the toolbar item and pass the [ToolbarItemTappedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarTappedEventArgs.html#properties) as parameter.
 
@@ -303,7 +303,7 @@ public class ToolbarInteractionViewModel
 
 {% endtabs %}
 
-### Item Touch Interaction Command
+### Item touch interaction command
 
 The [ItemTouchInteractionCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemTouchInteractionCommand) will be triggered when you touch the Toolbar item and pass the [ToolbarItemTouchInteractionEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarItemTouchInteractionEventArgs.html) as parameter.
 
@@ -381,7 +381,7 @@ public class ToolbarInteractionViewModel
 
 {% endtabs %}
 
-### Item Long Pressed Command
+### Item long pressed command
 
 The [ItemLongPressedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemLongPressedCommand) will be triggered when you long press the Toolbar item and pass the [ToolbarItemLongPressedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarItemLongPressedEventArgs.html) as parameter.
 
@@ -457,7 +457,7 @@ public class ToolbarInteractionViewModel
 
 {% endtabs %}
 
-### More Button Tapped Command
+### More button tapped command
 
 The [MoreButtonTappedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreButtonTappedCommand) will be triggered when you tap the more button and pass the [ToolbarMoreButtonTappedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarMoreButtonTappedEventArgs.html) as parameter.
 
@@ -557,7 +557,7 @@ public class ToolbarInteractionViewModel
 
 {% endtabs %}
 
-### More Items Changed Command
+### More items changed command
 
 The [MoreItemsChangedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_MoreItemsChangedCommand) will be triggered when the more items are changed and pass the [ToolbarMoreItemsChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarMoreItemsChangedEventArgs.html) as parameter.
 
@@ -657,7 +657,7 @@ public class ToolbarInteractionViewModel
 
 {% endtabs %}
 
-### SelectionChanged Command
+### SelectionChanged command
 
 The [SelectionChangedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_SelectionChangedCommand) will be triggered when you select the Toolbar items and pass the [ToolbarSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarSelectionChangedEventArgs.html#properties) as parameter.
 

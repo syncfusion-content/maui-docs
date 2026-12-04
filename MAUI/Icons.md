@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Material Icons in .NET MAUI - Syncfusion®
-description: Learn how to use and integrate icon from the MauiMaterialAssets.ttf file in Syncfusion® .NET MAUI components.
+description: Learn how to use icons from the MauiMaterialAssets.ttf file in Syncfusion® .NET MAUI components.
 platform: MAUI
 component: Common
 documentation: UG
@@ -11,9 +11,9 @@ documentation: UG
 
 The Syncfusion<sup style="font-size:70%">&reg;</sup> .NET MAUI provides a comprehensive set of icons bundled in the `MauiMaterialAssets.ttf` file. These icons are readily available for use in .NET MAUI applications once the Syncfusion<sup style="font-size:70%">&reg;</sup> MAUI package is installed.
 
-## Getting started with icon integration
+## Get started with icon integration
 
-To start using the icons, first ensure that the font is registered in your application. Here is a walkthrough on setting up the `MauiMaterialAssets.ttf:`
+To use the icons, register `MauiMaterialAssets.ttf` in your application.
 
 ### Step 1: Install the Syncfusion<sup style="font-size:70%">&reg;</sup> MAUI package
 
@@ -21,7 +21,7 @@ When you install [Syncfusion MAUI packages](https://www.nuget.org/packages?q=Syn
 
 ### Step 2: Register the font
 
-Modify your `MauiProgram.cs` to register the font icon. Here is an example:
+Modify `MauiProgram.cs` to register the font:
 
 {% tabs %}
 {% highlight c# tabtitle="MauiProgram.cs" hl_lines="4 20" %}
@@ -45,7 +45,7 @@ public static class MauiProgram
 {% endhighlight %}
 {% endtabs %}
 
-### Step 3: Using icons in the project
+### Step 3: Use icons in the project
 
 To use icons in your MAUI project, simply refer to them using the designated font family. Below is an example of how you might integrate an icon into a Label.
 
@@ -71,12 +71,12 @@ Label label = new Label
 {% endhighlight %}
 {% endtabs %}
 
-The following image illustrates the result of the above code.
+The following image shows the result.
 
 ![Delete icon](Material-Icons/images/delete_icon.png)
 
 ## Material icons list
 
-The below list represents the wide variety of icons available in the `MauiMaterialAssets.ttf` file. These icons can be adapted to suit the UI needs of any application, providing consistent and visually pleasing interface elements.
+The following list shows the icons available in `MauiMaterialAssets.ttf`. These icons provide consistent interface elements across applications.
 
 <iframe src="Material-Icons/fonts/demo.html" style="height:1000px;width:100%;"></iframe>

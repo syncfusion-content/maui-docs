@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Ripple Effect in .NET MAUI Effects View | Syncfusion®
+title: Ripple effect in .NET MAUI Effects View | Syncfusion®
 description: Learn about the ripple effect in the Syncfusion® .NET MAUI Effects View (SfEffectsView) control and more.
 platform: MAUI
 control: SfEffectsView
 documentation: UG
 ---
 
-# Ripple Effect in .NET MAUI Effects View
+# Ripple effect in .NET MAUI Effects View
 
 The [SfEffects.Ripple](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfEffects.html#Syncfusion_Maui_Core_SfEffects_Ripple) is an expandable circle that originates at the touch point and grows until the entire `Effects View` is filled. Use it to provide Material-style touch feedback on any view.
 
 The size of the ripple at the start of the animation is controlled by the [InitialRippleFactor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfEffectsView.html#Syncfusion_Maui_Core_SfEffectsView_InitialRippleFactor) property. The ripple is drawn inside the bounds of the `Effects View`, not the parent layout.
 
-## Adding a Basic Ripple
+## Add a basic ripple
 
 The example below applies a ripple to the `Effects View` while the user is touching it.
 
@@ -137,7 +137,7 @@ this.Content = border;
 
 ![Ripple effect expanding from the touch point](Effects_images/net_maui_ripple_effect.gif)
 
-## Customizing the Ripple
+## Customize the ripple
 
 The example below sets a custom ripple color and an initial factor of `0.25` (one quarter of the view's smaller dimension).
 

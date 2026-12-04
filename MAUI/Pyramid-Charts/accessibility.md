@@ -12,7 +12,7 @@ appliesto: UI Component Suite, Chart SDK
 
 Enhance .NET MAUI Pyramid Charts' accessibility with user-friendly design, ensuring inclusive features for seamless navigation and usability for all users. Pyramid chart segments are fully accessible with individual focus and screen reader announcements.
 
-## Pyramid Chart Elements and Announcements
+## Pyramid Chart elements and announcements
 
 <table>
 <tr>
@@ -37,7 +37,7 @@ Enhance .NET MAUI Pyramid Charts' accessibility with user-friendly design, ensur
 </tr>
 </table>
 
-## Enable Accessibility
+## Enable accessibility
 To enable accessibility support on your device:
 <table>
 <tr>
@@ -62,7 +62,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Keyboard Navigation
+## Keyboard navigation
 
 ### Windows (Narrator)
 
@@ -110,7 +110,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Gesture Navigation
+## Gesture navigation
 
 ### Android (TalkBack)
 
@@ -162,6 +162,6 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Related Documentation
+## Related documentation
 
 - [Syncfusion MAUI Cartesian Charts Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Right-to-Left in .NET MAUI Text Input Layout | Syncfusion®
+title: Right-to-left in .NET MAUI Text Input Layout | Syncfusion®
 description: Learn how to enable right-to-left (RTL) text flow in the Syncfusion® .NET MAUI Text Input Layout control, including app-level setup and platform notes.
 platform: maui
 control: SfTextInputLayout
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui textinputlayout right to left, syncfusion text input layout rtl maui, sftextinputlayout flowdirection maui, .net maui rtl localization, .net maui text input layout arabic hebrew, sftextinputlayout bidi maui
 ---
 
-# Right-to-Left in .NET MAUI Text Input Layout
+# Right-to-left in .NET MAUI Text Input Layout
 
 [.NET MAUI Text Input Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html) supports to changing the flow of text to the right-to-left direction by setting the [FlowDirection](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.device.flowdirection?view=net-maui-7.0) to `RightToLeft`.
 
@@ -18,9 +18,9 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
-## FlowDirection Values
+## FlowDirection values
 
 | Value | Description |
 |-------|-------------|
@@ -69,8 +69,8 @@ Content = new VerticalStackLayout
 
 ![.NET MAUI Text Input Layout with right to left](images/RightToLeft/RTL.png)
 
-## See Also
+## See also
 
-- [Container Types](https://help.syncfusion.com/maui/textinputlayout/container-type)
+- [Container types](https://help.syncfusion.com/maui/textinputlayout/container-type)
 - [Custom Icons](https://help.syncfusion.com/maui/textinputlayout/custom-icons)
 - [Assistive Labels](https://help.syncfusion.com/maui/textinputlayout/assistive-labels)

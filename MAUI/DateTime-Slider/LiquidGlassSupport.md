@@ -1,25 +1,25 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI DateTime Slider | Syncfusion®
+title: Liquid glass effect in .NET MAUI DateTime Slider | Syncfusion®
 description: Learn how to enable and customize the liquid glass effect in the Syncfusion® .NET MAUI DateTime Slider control.
 platform: maui
 control: SfDateTimeSlider
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI DateTime Slider
+# Liquid glass effect in .NET MAUI DateTime Slider
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI DateTime Slider (SfDateTimeSlider) control.
+The Liquid Glass effect uses a translucent design with adaptive color tinting and light refraction. This section explains how to enable the effect in the Syncfusion® .NET MAUI DateTime Slider control.
 
 ## Apply liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in the DateTime Slider control:
+Follow these steps to enable and configure the Liquid Glass effect:
 
-### Step 1: Enable the liquid glass effect on DateTime Slider
+### Step 1: Enable the liquid glass effect on the DateTime Slider
 
-Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_EnableLiquidGlassEffect) property to `true` in the [SfDateTimeSlider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfDateTimeSlider.html) control to apply the Liquid Glass Effect. When enabled,it provides responsive interaction for a smooth and engaging user experience.
+Set [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_EnableLiquidGlassEffect) to `true` on [SfDateTimeSlider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfDateTimeSlider.html).
 
-The following code snippet demonstrates how to apply the Liquid Glass Effect to the `SfDateTimeSlider` control:
+The following code example demonstrates how to apply the Liquid Glass effect to `SfDateTimeSlider`:
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}

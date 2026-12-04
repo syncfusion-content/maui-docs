@@ -2,18 +2,18 @@
 layout: post
 title: Getting started with .NET MAUI DockLayout control | Syncfusion®
 canonical_url: "https://www.syncfusion.com/maui-controls/maui-docklayout"
-description: Learn here all about how to get started with Syncfusion® .NET MAUI DockLayout (SfDockLayout) control and more
+description: Learn how to set up and configure the Syncfusion® .NET MAUI DockLayout control.
 platform: MAUI
 control: SfDockLayout
 documentation: ug
 keywords: .net maui docklayout, syncfusion docklayout maui, dock layout .net maui, .net maui layout panels, sfdocklayout example maui, .net maui layout control, layout docking .net maui, multi-region layout .net maui, .net maui docking layout
 ---
 
-# Getting Started with .NET MAUI DockLayout
+# Getting started with .NET MAUI DockLayout
 
-This guide details the initial setup and basic usage of the [SfDockLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html) control, offering insight into the layout's capability to arrange views using different docking positions such as top, bottom, left, right, and none.
+This guide explains how to add a [SfDockLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html) and arrange child views using top, bottom, left, right, and remaining-space positions.
 
-To get start quickly with our [.NET MAUI DockLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html), you can check the below video.
+To quickly get started with [.NET MAUI DockLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html), watch this video.
 
 <style>#MAUIDockLayoutVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUIDockLayoutVideoTutorial' src='https://www.youtube.com/embed/g2NU8b_9aAg'></iframe>
 
@@ -52,10 +52,10 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the Command Palette by pressing **Ctrl+Shift+P** and type **.NET:New Project** and press Enter.
+1. Open the Command Palette by pressing **Ctrl+Shift+P**, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
-3. Select the project location, type the project name and press Enter.
-4. Then choose **Create project**.
+3. Select the project location, type the project name, and press **Enter**.
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Core NuGet package
 
@@ -77,15 +77,15 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Core NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
@@ -125,9 +125,9 @@ using Syncfusion.Maui.Core;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Create a DockLayout with Dock Position for Child Views
+## Step 5: Create a DockLayout with dock positions for child views
 
-Initialize the [SfDockLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html) control and arrange the child views using [Dock](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html#Syncfusion_Maui_Core_SfDockLayout_DockProperty) property. This property allows to dock elements to specific edges- `Top`, `Bottom`, `Left`, `Right`, or set to `None` to leave the element non-docked and allowing it to fill the remaining space.
+Initialize [SfDockLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html) and arrange child views using the [Dock](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfDockLayout.html#Syncfusion_Maui_Core_SfDockLayout_DockProperty) property. Dock a child to `Top`, `Bottom`, `Left`, or `Right`. Set `None` to place a child in the remaining space.
 
 {% tabs %}
 
@@ -157,4 +157,4 @@ The following screenshot illustrates the result of the above code.
 
 ![Syncfusion .NET MAUI DockLayout View](DockLayout-Images/maui-docklayout-getting-started.png)
 
-You can download the DockLayout Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/GettingStarted_DockLayout_MAUI).
+You can download the DockLayout getting started sample from [GitHub](https://github.com/SyncfusionExamples/GettingStarted_DockLayout_MAUI).

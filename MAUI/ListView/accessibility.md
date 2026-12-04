@@ -13,7 +13,7 @@ The .NET MAUI ListView (SfListView) provides built-in accessibility support, exp
 
 The following tables list each element along with the value announced by screen readers and its interactive accessibility behavior.
 
-## List Items
+## List items
 
 The content of an item comes from your `ItemTemplate`. Screen readers read that content using the platform's default behavior, followed by the position of the item in the list.
 
@@ -34,7 +34,7 @@ The content of an item comes from your `ItemTemplate`. Screen readers read that 
 
 N> When defining custom content in `ItemTemplate`, configure semantic descriptions on child views (such as `SemanticProperties.Description` and `SemanticProperties.Hint`) to ensure screen readers announce specific item fields accurately.
 
-## Group Header
+## Group header
 
 <table>
 <tr>
@@ -53,7 +53,7 @@ N> When defining custom content in `ItemTemplate`, configure semantic descriptio
 
 N> When `AllowGroupExpandCollapse` is set to `true`, group header elements provide state announcements indicating whether the group is currently expanded or collapsed. A group is expanded or collapsed by tap, click, or the screen reader's double tap. There is no dedicated keyboard shortcut; use the `KeyDown` event if you need one.
 
-## Header and Footer
+## Header and footer
 
 <table>
 <tr>
@@ -72,7 +72,7 @@ N> When `AllowGroupExpandCollapse` is set to `true`, group header elements provi
 
 N> The content comes from `HeaderTemplate` and `FooterTemplate`.
 
-## Load More
+## Load more
 
 <table>
 <tr>
@@ -87,7 +87,7 @@ N> The content comes from `HeaderTemplate` and `FooterTemplate`.
 
 N> With `LoadMoreOption` set to `Manual`, the Load More item can be reached with the arrow keys. When it has focus, pressing <kbd>Enter</kbd> executes the `LoadMoreCommand` if its `CanExecute` returns `true`. The content comes from `LoadMoreTemplate`.
 
-## Empty View
+## Empty view
 
 <table>
 <tr>
@@ -102,7 +102,7 @@ N> With `LoadMoreOption` set to `Manual`, the Load More item can be reached with
 
 N> The content comes from `EmptyView` or `EmptyViewTemplate`. The empty view does not respond to tap, double tap, or long press gestures.
 
-## Swipe Actions
+## Swipe actions
 
 <table>
 <tr>
@@ -121,7 +121,7 @@ N> The content comes from `EmptyView` or `EmptyViewTemplate`. The empty view doe
 
 N> The content comes from `StartSwipeTemplate` and `EndSwipeTemplate`, and swiping requires `AllowSwiping` to be `true`. Keyboard navigation is ignored while an item is being swiped. Provide an alternative way to perform each swipe action, for example a button inside the item template, for users who cannot swipe.
 
-## Focus Border and Visual States
+## Focus border and visual states
 
 The keyboard focus border is drawn around the currently focused item. It is styled through theme resources, so it can be changed without code.
 
@@ -142,7 +142,7 @@ The keyboard focus border is drawn around the currently focused item. It is styl
 
 In `Multiple` and `Extended` selection modes, focus can move independently of selection, so the focus border and the selected background are drawn separately.
 
-## Enable Accessibility
+## Enable accessibility
 
 To enable accessibility and screen reader support on your device:
 
@@ -169,11 +169,11 @@ To enable accessibility and screen reader support on your device:
 </tr>
 </table>
 
-## Keyboard Navigation
+## Keyboard navigation
 
 `SfListView` implements keyboard interaction support on desktop and tablet environments (Windows, macOS, and physical keyboards connected to Android or iPadOS). Keyboard handling is not active when `SelectionMode` is `None`.
 
-### Navigation and Selection Keys
+### Navigation and selection keys
 
 <table>
 <tr>
@@ -240,7 +240,7 @@ To enable accessibility and screen reader support on your device:
 
 N> <kbd>Enter</kbd> does not select items or toggle group expansion. To handle other keys, use the `KeyDown` event.
 
-### Selection Modes and Keyboard Behavior
+### Selection modes and keyboard behavior
 
 <table>
 <tr>
@@ -269,7 +269,7 @@ N> <kbd>Enter</kbd> does not select items or toggle group expansion. To handle o
 </tr>
 </table>
 
-## Screen Reader Gesture Navigation
+## Screen reader gesture navigation
 
 ### Android (TalkBack)
 
@@ -344,7 +344,7 @@ N> <kbd>Enter</kbd> does not select items or toggle group expansion. To handle o
 
 N> NVDA and JAWS read the UI Automation tree that .NET MAUI exposes on Windows, so announcements can differ from Narrator. Verify the behavior with your templates.
 
-## Semantic Properties in ItemTemplate
+## Semantic properties in ItemTemplate
 
 When creating custom item templates, you can use .NET MAUI `SemanticProperties` on the list and on template elements to customize the announcement for assistive technologies:
 ```
@@ -430,7 +430,7 @@ The following properties are supported:
 
 N> Bind `AutomationId` to a stable value from your data and not to the item index. The list is virtualized, and the index changes when items are sorted, filtered, grouped, or collapsed.
 
-### Accessing ListView Elements
+### Accessing ListView elements
 
 ```
 public void SfListView_FindItem()
@@ -444,6 +444,6 @@ public void SfListView_FindItem()
 }
 ```
 
-## Right-to-Left (RTL) Support
+## Right-to-left (RTL) support
 
 The `SfListView` automatically mirrors its layout and inverts directional keyboard navigation (for example, the Left and Right arrow keys) when placed in a Right-to-Left context (`FlowDirection="RightToLeft"`), ensuring consistent spatial navigation for users who use screen readers in RTL locales.

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Swiping in .NET MAUI Tab View | Syncfusion®
-description: Learn all about enabling swipe support in Syncfusion® .NET MAUI Tab View (SfTabView) control and more.
+description: Learn how to enable swipe navigation in the Syncfusion® .NET MAUI Tab View control.
 platform: MAUI
 control: SfTabView
 documentation: UG
@@ -89,7 +89,7 @@ SfTabView tabView = new SfTabView
 
 * **Interference between child controls and Tab View swiping:** When a child control within a Tab View supports horizontal swiping or interaction (e.g., a horizontal ScrollView, a custom swipe-enabled control, or a carousel), it can interfere with the Tab View's touch gesture. This may result in unintended behavior, such as the Tab View swiping when the child control is meant to handle the gesture, or vice versa. The overlapping gestures can cause confusion and disrupt the expected user experience, leading to a less intuitive interface.
 
-## Swiping Sensitivity
+## Swiping sensitivity
 
 The [SwipingSensitivity](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_SwipingSensitivity) property of the Tab View allows developers to control how sensitive the swipe gesture is when navigating between tabs. This helps prevent accidental tab changes during horizontal scrolling and enables a more consistent swipe experience across different devices and application scenarios. The default value of `SwipingSensitivity` is 5.
 

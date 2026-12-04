@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Chips | Syncfusion®
-description: Learn here about getting started with Syncfusion® Essential Studio .NET MAUI Chips control, its elements and more.
+title: Getting started with .NET MAUI Chips | Syncfusion®
+description: Learn how to set up and configure the Syncfusion® .NET MAUI Chips control.
 platform: maui
 control: Chips
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Chips
+# Getting started with .NET MAUI Chips
 
 This section guides you through setting up and configuring a [Chips](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) in your .NET MAUI application. Follow the steps below to add a basic Chips to your project.
 
@@ -107,9 +107,9 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Define Model and View Model
+## Step 4: Define model and view model
 
-Now, define a simple data model of person with the name properties.
+Now, define a simple person data model with a name property.
 
 {% tabs %}
 {% highlight c# %}
@@ -137,7 +137,7 @@ public class ViewModel : INotifyPropertyChanged
 	public ObservableCollection<Person> Employees 
 	{
 		get { return employees; } 
-		set { Employees = value; OnPropertyChanged("Employees"); }
+		set { employees = value; OnPropertyChanged("Employees"); }
 	}
 
 	public ViewModel()
@@ -179,7 +179,7 @@ using Syncfusion.Maui.Core;
 
 ## Step 6: Add the Chips component
 
-Create an instance for the Chips control. Create an instance of ViewModel class,and then set it as the `BindingContext`. Bind the `ItemsSource` property with a collection, and then set the `DisplayMemberPath` property:
+Create a Chips control and a `ViewModel` instance, then set it as the `BindingContext`. Bind the `ItemsSource` property to a collection and set the `DisplayMemberPath` property.
 
 {% tabs %}
 

@@ -6,7 +6,7 @@ platform: maui
 control: Essential<sup>®</sup> UI Kit for .NET MAUI Forms
 documentation: ug
 ---
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Forms Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI forms designs
 The Essential<sup>®</sup> UI Kit for .NET MAUI Forms offers a collection of **9 screens**, designed to streamline your development process and elevate your application’s user experience.
 ## Forms
 <style>

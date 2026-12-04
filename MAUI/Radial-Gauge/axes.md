@@ -187,7 +187,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Background in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-background.png)
 
-### Setting axis minimum and maximum
+### Set axis minimum and maximum
 
 The [`Minimum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_Minimum) and [`Maximum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_Maximum) properties of an axis can be used to customize the axis scale range. The default value of [`Minimum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_Minimum) is 0 and [`Maximum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_Maximum) is 100.
 
@@ -253,7 +253,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Label Interval in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-label-interval.png)
 
-### Angle customization
+### Customize axis angles
 
 The start and end angles of radial axis can be customized using the [`StartAngle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_StartAngle) and [`EndAngle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_EndAngle) properties.
 
@@ -287,7 +287,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Angle in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-with-axis-angle.png)
 
-### Radius customization
+### Customize axis radius
 
 The radius of the radial axis can be customized using the [`RadiusFactor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_RadiusFactor) property. The default value of the [`RadiusFactor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_RadiusFactor) is 0.8. The value of [`RadiusFactor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_RadiusFactor) ranges from 0 to 1. For example, When the [`RadiusFactor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_RadiusFactor) value is 1, the full radius will be considered for rendering the axis and when the [`RadiusFactor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_RadiusFactor) value is 0.5, then half of the radius value will be considered for rendering the axis circle.
 
@@ -323,7 +323,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Radius in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-with-axis-radius.png)
 
-### Positioning axis based on its angle
+### Position the axis based on its angle
 
 The [`CanScaleToFit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_CanScaleToFit) property of radial axis is used to fit the axis position on available size based on the provided [`StartAngle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_StartAngle) and [`EndAngle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_EndAngle). By default, the [`CanScaleToFit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_CanScaleToFit) is true.
 
@@ -369,7 +369,7 @@ this.Content = layout;
 ![Axis Fit to Scale in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-with-axis-fit-to-scale.png)
 
 
-### Axis label rotation
+### Rotate axis labels
 
 The axis label can be rotated based on its current angle using the [`CanRotateLabels`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_CanRotateLabels) property. The default value of [`CanRotateLabels`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_CanRotateLabels) is false.
 
@@ -401,7 +401,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Label Rotation in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-label-rotation.png)
 
-### Edge label customization
+### Customize edge labels
 
 The visibility of the first and last labels of an axis can be customized using the [`ShowFirstLabel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_ShowFirstLabel) and [`ShowLastLabel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_ShowLastLabel) properties. 
 
@@ -448,7 +448,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Edge Label in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-edge-label.png)
 
-### Axis direction customization
+### Customize axis direction
 
 The direction of radial axis can be customized by its [`IsInversed`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_IsInversed) property. 
 
@@ -523,7 +523,7 @@ The radial axis line can be customized using the [`AxisLineStyle`](https://help.
 * [`Fill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_Fill), of type `Brush`, customizes the color of the axis line.
 * [`GradientStops`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_GradientStops), of type `ObservableCollection<GaugeGradientStop>`, allows you to apply a gradient brush to the axis line.
 
-### Axis line width in pixel
+### Axis line width in pixels
 
 If the [`ThicknessUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_ThicknessUnit) is set as a pixel, the axis line will be rendered based on the pixel values given in [`Thickness`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_Thickness).
 
@@ -560,7 +560,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Line Width in Pixel in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-line-width-in-pixel.png)
 
-### Axis line width in factor
+### Axis line width as a factor
 
 If the [`ThicknessUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_ThicknessUnit) is set to factor, the given factor value in the [`Thickness`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_Thickness) is multiplied by the axis radius. The value of the factor ranges from 0 to 1.
 
@@ -597,7 +597,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Line Width in Factor in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-line-width-in-factor.png)
 
-### Setting axis line fill brush
+### Set the axis line fill brush
 
 To apply a brush to the axis line, use the [`Fill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_Fill) property of [`RadialLineStyle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html).
 
@@ -637,7 +637,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Line Fill color in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-line-stroke-color.png)
 
-### Setting gradient brush to axis line
+### Set a gradient brush for the axis line
 
 The [`GradientStops`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_GradientStops) property of radial axis allows you to specify the gradient brush to the axis line by specifying the different colors based on provided axis value.
 
@@ -873,11 +873,11 @@ this.Content = sfRadialGauge;
 
 ![Axis Label Placement in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-label-placement.png)
 
-### Label position customization
+### Customize label position
 
 The [`LabelOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_LabelOffset) property allows to adjust the distance between the axis line and the labels. The [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) property of axis allows to specify the label offset either in factor or pixels. By default, the value of the label offset is `double.NaN`.
 
-#### Label offset in pixel
+#### Label offset in pixels
 
 If the [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) is set as a pixel, the axis labels will be moved based on the pixel values given in [`LabelOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_LabelOffset).
 
@@ -911,7 +911,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Label Offset in Pixel in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-label-offset-pixel.png)
 
-#### Label offset in factor
+#### Label offset as a factor
 
 If the [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) is set as a factor, then the provided factor value in the [`LabelOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_LabelOffset) is multiplied by the axis radius. The factor value ranges from 0 to 1.
 
@@ -961,7 +961,7 @@ The major and minor tick lines of an axis can be customized using the [`MajorTic
 
 * [`StrokeDashArray`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeTickStyle.html#Syncfusion_Maui_Gauges_GaugeTickStyle_StrokeDashArray), of type `DoubleCollection`, specifies the dash array for the tick line.
 
-### Tick length in pixel
+### Tick length in pixels
 
 If the [`LengthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialTickStyle.html#Syncfusion_Maui_Gauges_RadialTickStyle_LengthUnit) is set as a pixel, the tick lines will be rendered based on the pixel values given in [`Length`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeTickStyle.html#Syncfusion_Maui_Gauges_GaugeTickStyle_Length).
 
@@ -1003,7 +1003,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Tick Length in Pixel in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-tick-length-in-pixel.png)
 
-### Tick length in factor
+### Tick length as a factor
 
 If the [`LengthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialTickStyle.html#Syncfusion_Maui_Gauges_RadialTickStyle_LengthUnit) is set as a factor, the provided factor value in the [`Length`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeTickStyle.html#Syncfusion_Maui_Gauges_GaugeTickStyle_Length) is multiplied by the axis radius, respectively. The factor value ranges from 0 to 1.
 
@@ -1104,7 +1104,7 @@ this.Content = sfRadialGauge;
 
 ![Customized Tick Lines in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-customized-tick-lines.png)
 
-### Setting minor ticks count
+### Set the minor tick count
 
 The major ticks are generated based on the [`Interval`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_Interval) property. Like major ticks, the minor ticks are generated using the [`MinorTicksPerInterval`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_MinorTicksPerInterval) property of axis. By default, the count value of this property is 1.
 
@@ -1200,11 +1200,11 @@ this.Content = sfRadialGauge;
 
 ![Tick Placement in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-tick-placement.png)
 
-### Tick position customization
+### Customize tick position
 
 The [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) property of axis allows you to specify the [`TickOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_TickOffset) either in factor or pixels and the default value of [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) and [`TickOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_TickOffset) is pixel and `double.NaN`.
 
-#### Tick offset in pixel
+#### Tick offset in pixels
 
 If the [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) is set as a pixel, the axis ticks will be moved based on the pixel values given in [`TickOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_TickOffset).
 
@@ -1236,7 +1236,7 @@ this.Content = sfRadialGauge;
 
 ![Axis Tick Offset in Pixel in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-tick-offset-pixel.png)
 
-#### Tick offset in factor
+#### Tick offset as a factor
 
 If the [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) is set as a factor, the provided factor value in the [`TickOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_TickOffset) is multiplied by the axis radius. The factor value ranges from 0 to 1.
 

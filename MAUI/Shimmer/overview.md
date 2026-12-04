@@ -1,32 +1,30 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Shimmer Control | Syncfusion®
-description: Learn about introduction of Syncfusion® .NET MAUI Shimmer control with its features and capabilities for loading placeholders and animations.
+title: About Syncfusion® .NET MAUI Shimmer control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Shimmer control and its loading placeholders and animation capabilities.
 platform: maui
 control: SfShimmer
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Shimmer Control
+# About Syncfusion® .NET MAUI Shimmer control
 
-Syncfusion<sup>&reg;</sup> .NET MAUI Shimmer ([SfShimmer](https://www.syncfusion.com/maui-controls/maui-shimmer)) control can increase an application's responsiveness by displaying a Shimmer effect while the content is loading or processing in the background.
+The Syncfusion<sup>&reg;</sup> .NET MAUI Shimmer ([SfShimmer](https://www.syncfusion.com/maui-controls/maui-shimmer)) control indicates loading or background processing with an animated placeholder.
 
 ![Multiple Shimmer View in .NET MAUI.](images/overview/maui-multiple-shimmer-views.gif)
 
-## Business use cases
+## Use cases
 
 - Mobile applications that require loading placeholders for lists, cards, or content-heavy screens.  
 - Data-driven applications that display temporary UI while data is fetched from services or APIs.  
 - Dashboard applications that provide visual feedback during data refresh or processing operations.  
 - Content-driven apps that require smooth transition between loading and loaded states.  
 
-## Key features
+## Key capabilities
 
-- **Multiple Shimmer view types** allows displaying predefined layouts such as persona or content placeholders for different scenarios.
-
-- **Wave direction customization** allows controlling animation flow direction for enhanced visual effects. 
-
-- **Custom Shimmer view** allows defining custom shapes using different shape types such as rectangle or circle.
+- Multiple shimmer types: Display predefined persona and content placeholders.
+- Wave direction: Control the animation flow direction.
+- Custom shimmer views: Define placeholders with custom shapes and layouts.
 
 ## Related controls
 
@@ -34,11 +32,11 @@ Syncfusion<sup>&reg;</sup> .NET MAUI Shimmer ([SfShimmer](https://www.syncfusion
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for presenting data with loading placeholders.  
 - [Cards](https://help.syncfusion.com/maui/cards/overview) for designing content layouts that integrate Shimmer effects.  
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/shimmer/getting-started) shows a step‑by‑step guide to begin using the Shimmer control.  
-- [Customization](https://help.syncfusion.com/maui/shimmer/customization) explains how to customize Shimmer appearance and animations.  
-- [Views](https://help.syncfusion.com/maui/shimmer/built-in-views) explores different Shimmer view types and layouts.  
+- [Getting started](https://help.syncfusion.com/maui/shimmer/getting-started): Set up and use the Shimmer control.
+- [Customization](https://help.syncfusion.com/maui/shimmer/customization): Customize Shimmer appearance and animations.
+- [Views](https://help.syncfusion.com/maui/shimmer/built-in-views): Explore built-in Shimmer view types and layouts.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

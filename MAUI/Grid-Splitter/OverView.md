@@ -1,21 +1,21 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Grid Splitter Control | Syncfusion®
-description: Learn all about the Syncfusion® .NET MAUI Grid Splitter control, its features, use cases, and customization options.
+title: About Syncfusion® .NET MAUI Grid Splitter control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Grid Splitter control and its features.
 platform: maui
 control: SfGridSplitter
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Grid Splitter Control
+# About Syncfusion® .NET MAUI Grid Splitter control
 
-The Syncfusion® [.NET MAUI Grid Splitter](https://www.syncfusion.com/maui-controls/maui-gridsplitter) is a layout control that enables users lapse, and expand content panes at runtime. It provides an intuitive way to create flexible and responsive user interfaces by separating content into multiple resizable panes with interactive splitter separators.
+The Syncfusion® [.NET MAUI Grid Splitter](https://www.syncfusion.com/maui-controls/maui-gridsplitter) enables users to resize, collapse, and expand content panes at runtime.
 
 The control supports both horizontal and vertical layouts, allowing developers to build dashboard-style interfaces, workspace layouts, editors, and business applications with adjustable content regions.
 
 ![.NET MAUI grid splitter overview ](images/overview/grid-splitter.png)
 
-## Business use cases
+## Use cases
 
 - Dashboard applications that require dynamically resizable panels.
 - Workspace and IDE-style applications with adjustable editor and navigation areas.
@@ -24,7 +24,7 @@ The control supports both horizontal and vertical layouts, allowing developers t
 - Data entry and business applications with collapsible side panels.
 - Applications that need flexible screen space allocation across different devices.
 
-## Key features
+## Key capabilities
 
 - **Resizable panes** allow users to resize adjacent content regions using drag interactions.
 - **Collapsible panes** allow users to expand or collapse panes through built-in expand and collapse icons.
@@ -33,7 +33,7 @@ The control supports both horizontal and vertical layouts, allowing developers t
 - **Runtime pane management** allows adding, removing, collapsing, and expanding panes programmatically.
 - **Customizable separators** allow changing separator size, color, resize icon, and icon templates.
 - **RTL support** provides seamless right-to-left layout behavior.
-- **Cross-platform consistency** provides uniform behavior across Android, iOS, Windows, and macOS.
+- Cross-platform consistency: Provides uniform behavior across Android, iOS, Windows, and macOS.
 
 ## Globalization
 
@@ -95,11 +95,11 @@ The following table summarizes the globalization support available in this contr
 - [Navigation Drawer](https://help.syncfusion.com/maui/navigationdrawer/overview) for side navigation layouts.
 - [Tab View](https://help.syncfusion.com/maui/tabview/overview) for tab-based content organization.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/grid-splitter/getting-started) provides a step-by-step guide to begin using the Grid Splitter control.
-- [Splitter Panes](https://help.syncfusion.com/maui/grid-splitter/splitter-panes) explains how to create, configure, and manage panes within the Grid Splitter control.
-- [Splitter Customization](https://help.syncfusion.com/maui/grid-splitter/splitter-customization) explains how to customize the splitter layout, separator appearance, resize icons, expand/collapse icons, and pane behavior.
+- [Getting started](https://help.syncfusion.com/maui/grid-splitter/getting-started) explains how to add the Grid Splitter control.
+- [Splitter panes](https://help.syncfusion.com/maui/grid-splitter/splitter-panes) explains how to create and manage panes.
+- [Splitter customization](https://help.syncfusion.com/maui/grid-splitter/splitter-customization) explains separator, icon, and pane customization.
 
 ## Resources
 

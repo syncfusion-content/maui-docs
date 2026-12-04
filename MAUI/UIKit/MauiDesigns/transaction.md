@@ -7,7 +7,7 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Transaction Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI transaction designs
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI Transaction offers a collection of **4 screens**, designed to streamline your development process and elevate your application’s user experience. 
 

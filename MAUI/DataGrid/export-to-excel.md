@@ -9,7 +9,7 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Export To Excel in .NET MAUI Data Grid
+# Export to Excel in .NET MAUI Data Grid
 
 The [SfDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html) enables data export to Excel, offering several customization options such as custom styling, exclusion of specific columns or headers, adjustment of custom row height and column width, and more.
 
@@ -760,7 +760,7 @@ option.ExcelVersion = Syncfusion.XlsIO.ExcelVersion.Excel2013;
 {% endhighlight %}
 {% endtabs %}
 
-### Exporting the grid from a specified row and column index 
+### Exporting the grid from a specified row and column index
 
 #### StartColumnIndex
 
@@ -925,7 +925,7 @@ option.RecordStyle = new DataGridExportCellStyle()
 
 <img alt="Export DataGrid to Excel format with styling for record cells" src="Images\export-to-excel\maui-datagrid-record-style.png" width="689"/>
 
-#### GroupSummaryStyle 
+#### GroupSummaryStyle
 
 The `SfDataGrid` allows exporting the `GroupSummary` rows with custom style by using the [DataGridExcelExportingOption.GroupSummaryStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.Exporting.DataGridExcelExportingOption.html#Syncfusion_Maui_DataGrid_Exporting_DataGridExcelExportingOption_GroupSummaryStyle) property.
 
@@ -947,7 +947,7 @@ option.GroupSummaryStyle = new DataGridExportCellStyle()
 
 <img alt="Export DataGrid to Excel format with styling applied for group summary rows" src="Images\export-to-excel\maui-datagrid-group-summary-style.png" width="689"/>
 
-## Row Height and Column Width customization
+## Row height and column width customization
 
 ### DefaultColumnWidth
 
@@ -1167,7 +1167,7 @@ saveService.SaveAndView(OutputFilename, "application/vnd.openxmlformats-officedo
 
 <img alt="MergedCells Exporting" src="Images/export-to-excel/maui-datagrid-MergedCell.png" Width="404"/>
 
-## Exporting Multi-Row View
+## Exporting multi-row View
 
 The SfDataGrid can export records using the layout defined by its Multi-Row View. Enable this support by setting the [DataGridExcelExportingOption.CanExportMultiRowView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.Exporting.DataGridExcelExportingOption.html#Syncfusion_Maui_DataGrid_Exporting_DataGridExcelExportingOption_CanExportMultiRowView) property to `true` before calling `ExportToExcel`.
 

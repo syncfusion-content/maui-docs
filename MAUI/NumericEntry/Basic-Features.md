@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Basic Features in .NET MAUI Numeric Entry
+# Basic features in .NET MAUI Numeric Entry
 
 ## Prerequisites
 
@@ -17,7 +17,7 @@ Before using the [SfNumericEntry](https://help.syncfusion.com/cr/maui/Syncfusion
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/numericentry/getting-started) documentation.
 
-## Setting Placeholder Text
+## Set placeholder text
 
 Use the [Placeholder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_Placeholder) property to display a hint when the control has no value. The placeholder text is shown only when the value of the [AllowNull](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_AllowNull) property is **true** and the `Value` is **null**. The default value of the `Placeholder` property is `string.Empty` - no placeholder is displayed.
 
@@ -120,7 +120,7 @@ private void sfNumericEntry_ValueChanged(object sender, NumericEntryValueChanged
 {% endhighlight %}
 {% endtabs %}
 
-## Value Change Mode
+## Value change mode
 
 The [ValueChangeMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_ValueChangeMode) property determines when the value is updated. The supported modes are:
 
@@ -199,7 +199,7 @@ private void NumericEntry_ValueChanged(object sender, NumericEntryValueChangedEv
 
 ![.NET MAUI NumericEntry with ValueChange Mode](GettingStarted_images/valuechangemode.gif)
 
-## Completed Event
+## Completed event
 
 The [Completed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_Completed) event is raised when the user finalizes the text in the [Numeric Entry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html) in editable mode by pressing the Return key on the keyboard. The handler is a generic event handler that takes the `sender` and `EventArgs`.
 
@@ -239,7 +239,7 @@ private async void numericEntry_Completed(object sender, EventArgs e)
 {% endtabs %}
 
 
-## ClearButtonClicked Event
+## ClearButtonClicked event
 
 The [ClearButtonClicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_ClearButtonClicked) event is raised when the user activates the clear button in the `Numeric Entry` by tapping it. The handler is a generic event handler that takes the `sender` and `EventArgs`.
 
@@ -454,7 +454,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI Numeric Entry ClearButtonPath](GettingStarted_images/clearbuttoncustomization.png)
 
-## Return Command and Return Command Parameter
+## Return command and return command parameter
 
 - `ReturnCommand`, of type `ICommand`, defines the command that is executed when the Return key is pressed.
 - `ReturnCommandParameter`, of type `object`, specifies the parameter passed to the `ReturnCommand`.
@@ -514,7 +514,7 @@ The following screenshot illustrates the `AutomationId`s of the inner elements:
 
 ![.NET MAUI Numeric Entry AutomationId demonstration](GettingStarted_images/NumericEntry_AutomationID.png)
 
-## See Also
+## See also
 
 * [Formatting](https://help.syncfusion.com/maui/numericentry/formatting)
 * [Restriction](https://help.syncfusion.com/maui/numericentry/restriction)

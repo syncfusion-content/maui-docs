@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Events and Commands in .NET MAUI DateTime Slider | Syncfusion®
+title: Events and commands in .NET MAUI DateTime Slider | Syncfusion®
 description: Learn how to add and customize events and commands for the Syncfusion® .NET MAUI DateTime Slider control.
 platform: maui
 control: SfDateTimeSlider
 documentation: ug
 ---
 
-# Events and Commands in .NET MAUI DateTime Slider
+# Events and commands in .NET MAUI DateTime Slider
 
 This section explains how to add the events and commands for DateTime Slider.
 
@@ -196,7 +196,7 @@ private void OnTooltipLabelCreated(object sender, SliderTooltipLabelCreatedEvent
 
 ![Slider custom tooltip](images/tooltip/custom-tooltip.png)
 
-## Commands and its parameter
+## Commands and parameters
 
 ### Drag started command
 

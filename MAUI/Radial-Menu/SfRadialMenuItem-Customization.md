@@ -7,7 +7,7 @@ control: SfRadialMenu
 documentation: UG
 ---
 
-# Radial Menu Item Customization in .NET MAUI Radial Menu
+# Radial Menu item customization in .NET MAUI Radial Menu
 
 The [SfRadialMenuItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.RadialMenu.SfRadialMenuItem.html) class provides various options to customize items with `Custom Views`, `FontIcons`, and `Images`. You can add Radial Menu items by hierarchy. To add a `SfRadialMenuItem` to a `SfRadialMenu`, create an instance of `SfRadialMenuItem`, and add it to the `Items` property.
 

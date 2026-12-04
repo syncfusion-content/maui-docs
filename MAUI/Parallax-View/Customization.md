@@ -9,7 +9,7 @@ documentation: ug
 
 # Customization in .NET MAUI Parallax View
 
-## Speed Customization
+## Speed customization
 
 The [`Speed`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ParallaxView.SfParallaxView.html#Syncfusion_Maui_ParallaxView_SfParallaxView_Speed) property determines the scrolling speed of the [`Content`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ParallaxView.SfParallaxView.html#Syncfusion_Maui_ParallaxView_SfParallaxView_Content) added as a background view. Based on the speed value, the background view will scroll along with the foreground view.
 

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Z-Ordering in .NET MAUI Image Editor | Syncfusion®
+title: Z-ordering in .NET MAUI Image Editor | Syncfusion®
 description: Learn about Z-ordering support to arrange annotations in Syncfusion® .NET MAUI Image Editor control.
 platform: MAUI
 control: SfImageEditor
 documentation: ug
 ---
 
-# Z-Ordering in .NET MAUI Image Editor
+# Z-ordering in .NET MAUI Image Editor
 
 The .NET MAUI Image Editor allows you to change the position of annotations arranged over the image. This can be achieved using the following methods:
 
@@ -128,4 +128,4 @@ private void OnSendBackwardClicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-![Z-Ordering in .NET MAUI Image Editor](images/z-ordering/imageeditor-z-ordering.gif)
+![Z-ordering in .NET MAUI Image Editor](images/z-ordering/imageeditor-z-ordering.gif)

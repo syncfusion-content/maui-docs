@@ -9,7 +9,7 @@ documentation: ug
 
 # Working with .NET MAUI ListView
 
-## Interacting with ListView Items
+## Interact with ListView items
 
 ### Loaded event
 

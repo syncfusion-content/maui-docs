@@ -1,6 +1,6 @@
 ---
 layout: post
-title: API Reference in .NET MAUI TreeMap | Syncfusion®
+title: API reference for .NET MAUI TreeMap | Syncfusion®
 description: API Reference in .NET MAUI TreeMap provides detailed information about classes, methods, properties, events, and namespaces available in the control.
 platform: maui
 control: SfTreeMap
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# API Reference for .NET MAUI TreeMap
+# API reference for .NET MAUI TreeMap
 
 ## Properties
 

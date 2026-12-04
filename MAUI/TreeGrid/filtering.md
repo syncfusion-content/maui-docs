@@ -3,7 +3,7 @@ layout: post
 title: Filtering in .NET MAUI Tree Grid | Syncfusion®
 description: Learn how to filter data in Syncfusion® .NET MAUI Tree Grid, including built-in filtering options, custom filters, and filter customization.
 platform: MAUI
-control: STreeGrid
+control: SfTreeGrid
 documentation: UG
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, maui gridview, grid in maui, .net maui treegrid, .net maui grid, .net grid maui, .net maui filtering, maui filtering
 ---
@@ -12,7 +12,7 @@ keywords : maui tree grid, maui treegrid, maui grid, grid maui, maui gridview, g
 
 Filtering is the process of retrieving values from a collection that satisfy specified conditions. The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) provides programmatic filtering through predicates.
 
-## Filter Level
+## Filter level
 
 You can filter nodes by level using the [SfTreeGrid.FilterLevel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_FilterLevel) property.
 
@@ -53,11 +53,11 @@ Filtering is applied based on the node hierarchy. If a node matches the filter c
 
 > **Note:** You can change the `FilterLevel` at run time.
 
-## Programmatic Filtering
+## Programmatic filtering
 
 Programmatic filtering allows you to apply custom filter predicates directly in code. This approach is useful when you need dynamic filtering logic or want to filter based on complex conditions that are not available in the UI.
 
-### View Filtering
+### View filtering
 
 The `SfTreeGrid` supports filtering records by setting the [SfTreeGrid.View.Filter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridView.html#Syncfusion_Maui_TreeGrid_TreeGridView_Filter) property to a filter predicate.
 
@@ -89,7 +89,7 @@ public bool FilterRecords(object record)
  
 ### Custom condition-based filtering
 
-### Condition-Based Filtering
+### Condition-based filtering
 
 In addition to simple predicates, you can implement condition-based filtering where records are filtered based on user-defined logic. For example, records can be filtered to include specific values (Contains, Equals) or exclude values (Does Not Equal). Custom condition-based filtering can be applied to all columns or to individual columns.
 
@@ -242,7 +242,7 @@ The following code example illustrates how to create a [Picker](https://learn.mi
 {% endhighlight %}
 {% endtabs %}
 
-### Clearing Filters
+### Clear filters
 
 To remove all applied filters and display the complete dataset:
 

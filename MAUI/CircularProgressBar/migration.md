@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Migration to .NET MAUI Circular Progress Bar | Syncfusion®
-description: Learn about migration from Syncfusion® Xamarin Circular Progress Bar to .NET MAUI Circular Progress Bar with API comparisons.
+title: Migrating to .NET MAUI Circular Progress Bar | Syncfusion®
+description: Learn how to migrate from Syncfusion® Xamarin Circular Progress Bar to .NET MAUI Circular Progress Bar.
 platform: MAUI
 control: SfCircularProgressBar
 documentation: ug
 ---  
 
-# Migration to .NET MAUI Circular Progress Bar
+# Migrating to .NET MAUI Circular Progress Bar
 
-To make the migration from the [Xamarin Circular Progress Bar](https://www.syncfusion.com/xamarin-ui-controls/xamarin-progressbar) to [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) easier, most of the APIs from the Xamarin Circular Progress Bar were kept in the .NET MAUI Circular Progress Bar. However, to maintain the consistency of API naming in the .NET MAUI Circular Progress Bar, some of the APIs have been renamed. Please find the difference in the following topics.
+Most APIs from the Xamarin [Circular Progress Bar](https://www.syncfusion.com/xamarin-ui-controls/xamarin-progressbar) are available in [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar). Some APIs have been renamed for consistency with .NET MAUI naming conventions. The namespace, property, and event changes are listed in the following sections.
 
 ## Initialize the control
 
@@ -368,4 +368,4 @@ private void CircularProgressBar_ProgressCompleted(object sender, ProgressValueE
 
 ## Unsupported features from Xamarin.Forms
 
-* The [ShowProgressValue](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.ProgressBar.SfCircularProgressBar.html#Syncfusion_XForms_ProgressBar_SfCircularProgressBar_ShowProgressValue) is not supported in the SfCircularProgressBar. Instead, you can achieve it using the [Content](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_ProgressBar_SfCircularProgressBar_Content) property. For more details, refer to the [Custom Content](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.view?view=net-maui-10.0) page.
+* The Xamarin [ShowProgressValue](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.ProgressBar.SfCircularProgressBar.html#Syncfusion_XForms_ProgressBar_SfCircularProgressBar_ShowProgressValue) property is not supported in `SfCircularProgressBar`. Display the progress value using the [.NET MAUI Circular Progress Bar content](https://help.syncfusion.com/maui/circularprogressbar/custom-content).

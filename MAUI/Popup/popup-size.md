@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 ---
 
-# Sizing the .NET MAUI Popup
+# Size the .NET MAUI Popup
 
 The SfPopup allows you to display the popup at any desired width and height by setting the `SfPopup.WidthRequest` and `SfPopup.HeightRequest`. The popup size can also be changed by setting the width request and height request to the views loaded inside the templates of the popup.
 

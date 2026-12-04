@@ -21,8 +21,8 @@ The `Pulling` event is raised whenever the swipe gesture starts. It continues to
 
 The [Pulling](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_PullToRefresh_SfPullToRefresh_Pulling) event is raised whenever you start pulling down on the [PullableContent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_PullToRefresh_SfPullToRefresh_PullableContent). The handler receives [PullingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.PullingEventArgs.html), which exposes the following members:
 
-* [Cancel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.PullingEventArgs.html#Syncfusion_Maui_PullToRefresh_PullingEventArgs_Cancel) - Set to `true` to cancel the pulling action based on the `Progress` value.
-* [Progress](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.PullingEventArgs.html#Syncfusion_Maui_PullToRefresh_PullingEventArgs_Progress) - Gets the progress completion value (a value between 0 and 1).
+* [Cancel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.PullingEventArgs.html#Syncfusion_Maui_PullToRefresh_PullingEventArgs_Cancel): Set to `true` to cancel the pulling action based on the `Progress` value.
+* [Progress](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.PullingEventArgs.html#Syncfusion_Maui_PullToRefresh_PullingEventArgs_Progress): Gets the progress completion value between 0 and 1.
 
 The following sample wires up the `Pulling` event from XAML and reads the `Progress` value inside the handler:
 

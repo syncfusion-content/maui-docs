@@ -1,14 +1,15 @@
 ---
 layout: post
-title: Auto Sizing in .NET MAUI ComboBox | Syncfusion®
-description: Learn about auto sizing support in Syncfusion® .NET MAUI ComboBox (SfComboBox) control and more here.
+title: Auto sizing in .NET MAUI ComboBox | Syncfusion®
+description: Learn how to configure auto sizing in the Syncfusion® .NET MAUI ComboBox control.
+description: Learn how to configure auto sizing in the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfComboBox
 documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu.
 ---
 
-# Auto Sizing in .NET MAUI ComboBox
+# Auto sizing in .NET MAUI ComboBox
 
 ## Prerequisites
 
@@ -16,9 +17,9 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
-## EnableAutoSize
+## Enable auto size
 
 The [EnableAutoSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_EnableAutoSize) property in the [ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control automatically adjusts the editor height to fit the selected tokens, so the control grows to display all wrapped tokens without scrolling. It is a `bool` property and the default value is `false`.
 
@@ -102,7 +103,7 @@ public class SocialMedia
 
 N> If `EnableAutoSize` is set to `true` without `SelectionMode` as `Multiple` or `TokensWrapMode` as `Wrap`, the AutoSizing behavior is ignored and the editor height remains fixed.
 
-## See Also
+## See also
 
 * [Getting started](https://help.syncfusion.com/maui/combobox/getting-started)
 * [Editing](https://help.syncfusion.com/maui/combobox/editing)

@@ -115,7 +115,7 @@ this.Content = dataGrid;
 {% endhighlight %}
 {% endtabs %}
 
-### Customize Auto-generated Columns
+### Customize auto-generated Columns
 
 Auto-generated columns can be customized by handling the [AutoGeneratingColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_AutoGeneratingColumn) event, which is raised when each column is auto-generated.
 
@@ -265,7 +265,7 @@ The OrderID and Customer column rearranged based on specified order.
 
 <img alt="Changing Columns Order in MAUI Data Grid" src="Images\columns\maui-datagrid-order.png" width="404"/>
 
-#### Make Columns Read-Only
+#### Make Columns read-only
 
 You can prevent editing of a column by applying the `ReadOnly` attribute.
 

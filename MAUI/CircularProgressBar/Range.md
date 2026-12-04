@@ -39,4 +39,4 @@ this.Content = circularProgressBar;
 
 ![.NET MAUI Circular Progress Bar with range customization](images/define-range/range.png)
 
-N> Refer to our [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) feature tour page for its groundbreaking feature representations. Also explore our [.NET MAUI Circular Progress Bar example](https://github.com/syncfusion/maui-demos/) that shows how to configure a SfCircularProgressBar in .NET MAUI.
+N> Explore the [.NET MAUI Circular Progress Bar demos](https://github.com/syncfusion/maui-demos/) for examples of configuring `SfCircularProgressBar`.

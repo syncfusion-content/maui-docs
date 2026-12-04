@@ -1,33 +1,32 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Digital Gauge Control | Syncfusion®
-description: Learn about the overview of Syncfusion® .NET MAUI Digital Gauge control, including character displays, customization options, events, and key features.
+title: About Syncfusion® .NET MAUI Digital Gauge control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Digital Gauge control and its character display options.
 platform: maui
 control: DigitalGauge
 documentation: ug
 keywords: .net maui, .net maui digital gauge, digital gauge, character segments, digital character, character types, character display types
 appliesto: UI Component Suite, Chart SDK
 ---
-# About Syncfusion® .NET MAUI Digital Gauge Control
+# About Syncfusion® .NET MAUI Digital Gauge control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI DigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge) control is used to display alphanumeric characters in digital (LED display) mode. This control displays a range of values that use characters in combination with numbers.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Digital Gauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge) control displays alphanumeric characters in a digital LED-style format.
 
 ![.NET MAUI digital gauge overview ](Images/digitalgauge_overview.png)
 
-## Business use cases
+## Use cases
 
-- Dashboard applications that display numeric values such as counters, timers, or measurements in LED format.  
-- Industrial and monitoring systems that require digital-style displays for real-time data representation.  
-- IoT and device interfaces that present sensor values or status indicators using segment-based displays.  
-- Entertainment or media applications that use stylized digital text for clocks, scoreboards, or indicators.  
+- Dashboards that display counters, timers, or measurements.
+- Industrial systems that show real-time monitoring values.
+- IoT interfaces that display sensor values or status indicators.
+- Clocks, scoreboards, and other digital text displays.
 
-## Key features
+## Key capabilities
 
-- **Multiple segment types support** allows displaying characters using 7-segment, 14-segment, 16-segment, and 8x8 dot matrix formats.  
-- **7-segment display support** is optimized for rendering numeric values using a simple and clear digital format.  
-- **14-segment display support** allows displaying both numeric and alphabetical characters for extended representation.  
-- **16-segment display support** provides improved clarity for alphanumeric characters with enhanced segment detail.  
-- **8x8 dot matrix display support** allows rendering numbers, characters, and symbols using dot-based matrix patterns.  
+- Segment types: Display characters using seven-, fourteen-, sixteen-segment, or 8x8 dot matrix formats.
+- Numeric display: Render numbers using seven-segment characters.
+- Alphanumeric display: Use fourteen- or sixteen-segment characters.
+- Dot matrix display: Render numbers, letters, and symbols.
 
 ## Globalization
 
@@ -84,11 +83,11 @@ The following table summarizes the globalization support available in this contr
 - [Linear Gauge](https://help.syncfusion.com/maui/linear-gauge/overview) for representing values using gauge-based visualization.  
 - [Radial Gauge](https://help.syncfusion.com/maui/radial-gauge/overview) for displaying progress values in a circular style.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/digitalgauge/getting-started) shows a step‑by‑step guide to begin using the Digital Gauge control.  
-- [Segments Types](https://help.syncfusion.com/maui/digitalgauge/character-segment-types) helps you understand different segment types and configurations.  
-- [Customization](https://help.syncfusion.com/maui/digitalgauge/customization) explains how to customize appearance and behavior of the control.  
+- [Getting started](https://help.syncfusion.com/maui/digitalgauge/getting-started) explains how to add the Digital Gauge control.
+- [Character segment types](https://help.syncfusion.com/maui/digitalgauge/character-segment-types) explains available segment formats.
+- [Customization](https://help.syncfusion.com/maui/digitalgauge/customization) explains appearance and behavior settings.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources
@@ -261,7 +260,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/digital-gauge" class="explore-link">
     Watch now

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Populating Items in .NET MAUI Chips | Syncfusion®
+title: Populating items in .NET MAUI Chips | Syncfusion®
 description: Learn how to populate the Syncfusion® .NET MAUI SfChipGroup control with business objects (via ItemsSource) or with SfChip instances (via Items).
 platform: maui
 control: SfChip
@@ -8,14 +8,14 @@ documentation: ug
 keywords: .net maui sfchipgroup populating items, syncfusion chips itemssource maui, sfchipgroup items maui, .net maui sfchip list binding, .net maui chip displaymemberpath, sfchipgroup chip type maui
 ---
 
-# Populating Items in .NET MAUI Chips
+# Populating items in .NET MAUI Chips
 
 [Chip Group](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html) supports two ways to populate its items:
 
 - **Business objects** - bind a collection to the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_ItemsSource) property.
 - **SfChip instances** - add [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) controls to the [Items](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_Items) collection.
 
-This section explain how to populate the chips control with business objects and SfChip.
+This section explains how to populate the Chips control with business objects or `SfChip` instances.
 
 ## Prerequisites
 
@@ -23,7 +23,7 @@ Before using the [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Co
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
 
 ## Populate with business objects
 
@@ -35,7 +35,7 @@ The following example uses a simple `Employee` model and list of employees expos
 {% highlight xaml %}
 
 <chip:SfChipGroup x:Name="chipGroup"
-                  Type="Action"
+                  ChipType="Action"
                   DisplayMemberPath="Name"
                   ItemsSource="{Binding Employees}">
     <chip:SfChipGroup.BindingContext>
@@ -128,8 +128,8 @@ Content = chipGroup;
 
 ![Chip Group populated with five SfChip instances using the Action chip type](images/items/chips_items.png)
 
-## See Also
+## See also
 
-- [Getting Started with .NET MAUI Chips](https://help.syncfusion.com/maui/chips/getting-started)
-- [Chip Types](https://help.syncfusion.com/maui/chips/chips-types)
+- [Getting started with .NET MAUI Chips](https://help.syncfusion.com/maui/chips/getting-started)
+- [Chip types](https://help.syncfusion.com/maui/chips/chips-types)
 - [Customization](https://help.syncfusion.com/maui/chips/customization)

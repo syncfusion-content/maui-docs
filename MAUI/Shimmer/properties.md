@@ -7,7 +7,7 @@ control: SfShimmer
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Shimmer
+# API reference for .NET MAUI Shimmer
 
 ## Properties
 

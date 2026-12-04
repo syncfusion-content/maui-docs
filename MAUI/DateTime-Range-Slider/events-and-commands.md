@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Events and Commands in .NET MAUI DateTime Range Slider | Syncfusion®
+title: Events and commands in .NET MAUI DateTime Range Slider | Syncfusion®
 description: Learn how to handle events and commands in Syncfusion® .NET MAUI DateTime Range Slider and customize interactions effectively.
 platform: maui
 control: SfDateTimeRangeSlider
 documentation: ug
 ---
 
-# Events and Commands in .NET MAUI DateTime Range Slider
+# Events and commands in .NET MAUI DateTime Range Slider
 
 This section explains how to add the events and commands for the DateTime Range Slider.
 
@@ -203,7 +203,7 @@ Format or change the whole tooltip label text using the [`TooltipLabelCreated`](
 
 ![Range Slider custom tooltip](images/tooltip/custom-tooltip.png)
 
-## Commands and their parameter
+## Commands and parameters
 
 ### Drag started command
 

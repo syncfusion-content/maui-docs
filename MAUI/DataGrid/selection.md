@@ -127,7 +127,7 @@ var selectedCellInfo = this.dataGrid.GetSelectedCellInfo(new RowColumnIndex(1,2)
 {% endhighlight %}
 {% endtabs %}
 
-## CurrentRow vs SelectedRow 
+## CurrentRow vs SelectedRow
 Both the `SelectedRow` and `CurrentRow` returns the same data object when the selection mode is single. When multiple selection is enabled, the initially selected record will be maintained in the `SelectedRow`, and the currently selected record will be maintained in the `CurrentRow`.
 
 ## Programmatic selection

@@ -7,7 +7,7 @@ control: SfMaskedEntry
 documentation: ug
 ---
 
-# Formatting Value in .NET MAUI Masked Entry
+# Format values in .NET MAUI Masked Entry
 
 The [Masked Entry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html) control allows you to format input values with prompt and literal characters defined in the mask expression by setting the [ValueMaskFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ValueMaskFormat) property. The default value of `ValueMaskFormat` is `MaskedEntryMaskFormat.IncludePromptAndLiterals`, which means the [Value](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_Value) property of the control includes the characters typed by the user and any prompt or literal characters in the input.
 
@@ -157,7 +157,7 @@ SfMaskedEntry maskedEntry = new SfMaskedEntry
 
 ![IncludePromptAndLiterals](MaskedEntry_Images/maui_masked_entry_include_prompts-and_literals.png)
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started)
 * [Basic Features](https://help.syncfusion.com/maui/masked-entry/basic-features)

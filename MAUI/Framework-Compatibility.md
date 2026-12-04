@@ -8,13 +8,13 @@ documentation: UG
 
 ---
 
-# .NET Framework Compatibility
+# .NET framework compatibility
 
-Syncfusion® MAUI Controls are always compatible latest .NET Framework versions.
+Syncfusion® MAUI controls support the latest compatible .NET runtime versions.
 
-## Version Compatibility
+## Version compatibility
 
-Below table represents the supported Syncfusion® Essential Studio® version for .NET Framework versions .
+The following table lists the Syncfusion® Essential Studio® versions supported for each .NET runtime.
 
 <table>
 <tr>

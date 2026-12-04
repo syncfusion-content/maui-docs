@@ -1,25 +1,25 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI DateTime Range Slider | Syncfusion®
-description: Learn how to enable and customize the Liquid Glass Effect in Syncfusion® .NET MAUI DateTime Range Slider for a modern, translucent experience.
+title: Liquid glass effect in .NET MAUI DateTime Range Slider | Syncfusion®
+description: Learn how to enable and customize the Liquid Glass effect in the Syncfusion® .NET MAUI DateTime Range Slider.
 platform: maui
 control: SfDateTimeRangeSlider
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI DateTime Range Slider
+# Liquid glass effect in .NET MAUI DateTime Range Slider
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI DateTime RangeSlider (SfDateTimeRangeSlider) control.
+The Liquid Glass effect uses a translucent design with adaptive color tinting and light refraction. This section explains how to enable the effect in the Syncfusion® .NET MAUI DateTime Range Slider control.
 
 ## Apply liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in the DateTime Range Slider control:
+Follow these steps to enable and configure the Liquid Glass effect:
 
-### Step 1: Enable the liquid glass effect on DateTime Range Slider
+### Step 1: Enable the liquid glass effect on the DateTime Range Slider
 
-Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_EnableLiquidGlassEffect) property to `true` in the [SfDateTimeRangeSlider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfDateTimeRangeSlider.html) control to apply the Liquid Glass Effect. When enabled,it provides responsive interaction for a smooth and engaging user experience.
+Set [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeView-1.html#Syncfusion_Maui_Sliders_RangeView_1_EnableLiquidGlassEffect) to `true` on [SfDateTimeRangeSlider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfDateTimeRangeSlider.html).
 
-The following code snippet demonstrates how to apply the Liquid Glass Effect to the `SfDateTimeRangeSlider` control:
+The following code example demonstrates how to apply the Liquid Glass effect to `SfDateTimeRangeSlider`:
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="8" %}

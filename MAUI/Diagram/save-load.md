@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Save and Load in MAUI Diagram | Syncfusion®
+title: Save and load in .NET MAUI Diagram | Syncfusion®
 description: Learn how to save and restore diagram state in the Syncfusion® .NET MAUI Diagram control, including nodes, connectors, ports, and annotations.
 platform: maui
 control: SfDiagram

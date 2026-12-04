@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Text Input Layout control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI Text Input Layout (SfTextInputLayout) control.
+description: Learn about the properties, events, and methods of the Syncfusion® MAUI Text Input Layout (SfTextInputLayout) control.
 platform: maui
 control: SfTextInputLayout
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Text Input Layout
+# API reference for .NET MAUI Text Input Layout
 
 ## Properties
 

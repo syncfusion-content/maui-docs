@@ -17,7 +17,7 @@ It provides customizable swipe templates for swiping on the left and right sides
 
 N> When tapping a swiped item, the [SelectionChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_SelectionChanging) and [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_SelectionChanged) events will not occur since the swiped item is reset when tapped.
 
-## Assigning start and end swipe templates
+## Assign start and end swipe templates
 
 The User Interface (UI) for swiping can be customized by using swipe templates [SfListView.StartSwipeTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_StartSwipeTemplate) when swiping towards the right and [SfListView.EndSwipeTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_EndSwipeTemplate) when swiping towards the left. The contents inside the swipe template are arranged based on the offset values when swiping an item. You can reset the swiping item or swiped item by calling the [SfListView.ResetSwipeItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_ResetSwipeItem_System_Boolean_) method.
 
@@ -78,7 +78,7 @@ Download the entire source code from GitHub [here](https://github.com/Syncfusion
 
 N> Customize the appearance of each swipe item with different templates based on specific constraints by using the `DataTemplateSelector`. 
 
-## Working with multiple views in Swipe template
+## Work with multiple views in the Swipe template
 
 The swipe templates allow customizing with custom actions such as deleting the data, adding the data, editing the data, etc. by loading multiple views.
 
@@ -222,7 +222,7 @@ private void rightImage_BindingContextChanged(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## Performing swipe delete operation
+## Perform swipe delete operations
 
 To delete an item while swiping the item from one extent to another, use the [SfListView.SwipeEnded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_SwipeEnded) event. Set the [SfListView.SwipeOffset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ListView.SfListView.html#Syncfusion_Maui_ListView_SfListView_SwipeOffset) to the view's width/height to swipe the item to the end.
 

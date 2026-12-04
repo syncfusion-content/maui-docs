@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Annotations in MAUI Diagram | Syncfusion®
+title: Annotations in .NET MAUI Diagram | Syncfusion®
 description: Learn how to add and customize node and connector annotations in the Syncfusion® .NET MAUI Diagram control using ShapeAnnotation, PathAnnotation, and TextStyle.
 platform: maui
 control: SfDiagram
@@ -52,7 +52,7 @@ node.Annotations.Add(
 ```
 ![Node_annotation](diagram_images/Node_annotations.png)
 
-### Multiple annotation
+### Multiple annotations
 
 A node can contain multiple annotations:
 
@@ -162,7 +162,7 @@ node.Annotations.Add(
 
 ## Positioning
 
-### Node annotation 
+### Node annotation
 
 For [ShapeAnnotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Diagram.ShapeAnnotation.html), the [Offset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Diagram.ShapeAnnotation.html#Syncfusion_Maui_Diagram_ShapeAnnotation_Offset) value uses node-relative coordinates.
 
@@ -188,7 +188,7 @@ node.Annotations.Add(
 ```
 ![Node_annotation_positioning](diagram_images/Annotation_node_position.png)
 
-### Connector annotation 
+### Connector annotation
 
 For [PathAnnotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Diagram.PathAnnotation.html), the [Offset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Diagram.PathAnnotation.html#Syncfusion_Maui_Diagram_PathAnnotation_Offset) value specifies the relative position of the annotation along the connector path. The value is normalized from `0` to `1`, where:
 

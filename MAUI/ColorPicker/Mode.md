@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Mode and Value in .NET MAUI Color Picker | Syncfusion®
-description: Learn about mode and value support in the Syncfusion® .NET MAUI Color Picker (SfColorPicker) control and more.
+title: Mode and value in .NET MAUI Color Picker | Syncfusion®
+description: Learn how to configure palette and spectrum modes in the Syncfusion® .NET MAUI Color Picker control.
 platform: MAUI
 control: SfColorPicker
 documentation: UG
 keywords : .net maui color picker, maui color picker, .net maui color picker control, maui color picker control
 ---
 
-# Mode and Value in .NET MAUI Color Picker
+# Mode and value in .NET MAUI Color Picker
 
 The [.NET MAUI Color Picker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html) control exposes its color editor in one of two visual modes - **Palette** or **Spectrum** - and lets you choose which mode the user sees first. You can also show or hide the mode switcher so that the user cannot change the mode at runtime.
 
@@ -23,11 +23,11 @@ Before using the [SfColorPicker](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/colorpicker/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/colorpicker/getting-started).
 
 ## Rendering palette at initial load
 
-To display the Color Picker in palette mode, Set the [ColorMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html#Syncfusion_Maui_Inputs_SfColorPicker_ColorMode) property to `Palette`. By default, it is configured as `Spectrum`.
+To display the Color Picker in palette mode, set the [ColorMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html#Syncfusion_Maui_Inputs_SfColorPicker_ColorMode) property to `Palette`. The default value is `Spectrum`.
 
 {% tabs %}
 
@@ -82,5 +82,5 @@ this.Content = colorPicker;
 ![Color mode switcher hidden](Images/Customization/HideSwitchColorMode.png)
 
 * [Customization in .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/customization)
-* [Display View Customization](https://help.syncfusion.com/maui/colorpicker/display-view)
+* [Display view customization](https://help.syncfusion.com/maui/colorpicker/display-view)
 * [Inline Rendering](https://help.syncfusion.com/maui/colorpicker/inline-rendering)

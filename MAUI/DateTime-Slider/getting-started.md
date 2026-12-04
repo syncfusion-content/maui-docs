@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI DateTime Slider | Syncfusion®
+title: Getting started with .NET MAUI DateTime Slider | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI DateTime Slider control. Explore setup, features, examples, and customization options.
 platform: maui
 control: SfDateTimeSlider
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI DateTime Slider
+# Getting started with .NET MAUI DateTime Slider
 
 This section guides you through setting up and configuring a [DateTime Slider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.SfDateTimeSlider.html?tabs=tabid-2) in your .NET MAUI application. Follow the steps below to add a basic DateTime Slider to your project.
 
@@ -51,12 +51,12 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the Command Palette by pressing **Ctrl+Shift+P** and type **.NET:New Project** and press Enter.
+1. Open the Command Palette by pressing **Ctrl+Shift+P**, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
-3. Select the project location, type the project name and press Enter.
-4. Then choose **Create project**
+3. Select the project location, type the project name, and press **Enter**.
+4. Choose **Create project**.
 
-## Step 2: Install the Syncfusion<sup>®</sup>.NET MAUI Sliders NuGet package
+## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Sliders NuGet package
 
 1. Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (backtick) to open the integrated terminal in Visual Studio Code.
 2. Ensure you're in the project root directory where your .csproj file is located.
@@ -77,15 +77,15 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup>.NET MAUI Sliders NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
 2. Search for [Syncfusion.Maui.Sliders](https://www.nuget.org/packages/Syncfusion.Maui.Sliders/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
@@ -162,4 +162,4 @@ SfDateTimeSlider slider = new SfDateTimeSlider()
 
 ![Slider ticks](images/getting-started/ticks.png)
 
-You can download the DateTime Slider Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-the-dotnet-maui-datetime-slider).
+You can download the DateTime Slider getting started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-the-dotnet-maui-datetime-slider).

@@ -9,18 +9,16 @@ documentation: ug
 
 # Events in .NET MAUI Smart Text Editor
 
-The AI-Powered Text Editor provides the `TextChanged` event, which is triggered whenever the text in the Smart Text Editor changes.
+The AI-powered Text Editor provides the `TextChanged` event, which is triggered whenever the text in the Smart Text Editor changes.
 
 ## TextChanged
 
 The [TextChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html#Syncfusion_Maui_SmartComponents_SfSmartTextEditor_TextChanged) event is triggered whenever the text in the Smart Text Editor changes.
 
-* `Sender`: This contains the `SfSmartTextEditor` object.
-
-* `EventArgs`: The event uses [TextChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.TextChangedEventArgs.html), which provides details about the text change.
-
-    * [NewTextValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.TextChangedEventArgs.html#Syncfusion_Maui_SmartComponents_TextChangedEventArgs_NewTextValue) : Returns the new text. 
-    * [OldTextValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.TextChangedEventArgs.html#Syncfusion_Maui_SmartComponents_TextChangedEventArgs_OldTextValue) : Returns the previous text.
+- `Sender`: Contains the `SfSmartTextEditor` object.
+- `EventArgs`: Uses [TextChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.TextChangedEventArgs.html), which provides details about the text change.
+  - [NewTextValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.TextChangedEventArgs.html#Syncfusion_Maui_SmartComponents_TextChangedEventArgs_NewTextValue): Returns the new text.
+  - [OldTextValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.TextChangedEventArgs.html#Syncfusion_Maui_SmartComponents_TextChangedEventArgs_OldTextValue): Returns the previous text.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -42,15 +40,15 @@ private void OnTextChanged(object sender, Syncfusion.Maui.SmartComponents.TextCh
 {% endhighlight %}
 {% endtabs %}
 
-### TextChangedCommand
+### TextChanged command
 
-The [SfSmartTextEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html) includes a built-in property called `TextChangedCommand`, which is triggered whenever the text in the Smart Text Editor changes. This event can be invoked through the [TextChangedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html#Syncfusion_Maui_SmartComponents_SfSmartTextEditor_TextChangedCommand).
+The [SfSmartTextEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartTextEditor.html) includes a `TextChangedCommand` property that is invoked whenever the text changes.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <smarttexteditor:SfSmartTextEditor x:Name="smarttexteditor"
-                    TextChangedCommand="TextChangedCommand">
+                    TextChangedCommand="{Binding TextChangedCommand}">
 <ContentPage.BindingContext>
     <local:SmartTextEditorViewModel/>
 </ContentPage.BindingContext>

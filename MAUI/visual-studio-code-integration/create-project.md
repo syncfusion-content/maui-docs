@@ -1,39 +1,39 @@
 ---
 layout: post
-title: Create Projects using Project Templates via Extensions | Syncfusion®
-description: Learn here about how to create syncfusion® .NET MAUI application using Syncfusion® .NET MAUI Extension for Visual Studio Code.
+title: Create projects using templates in Visual Studio Code | Syncfusion®
+description: Learn how to create a Syncfusion® .NET MAUI application using the Visual Studio Code extension.
 platform: MAUI
 component: Common
 documentation: ug
 ---
 
-# Creating a Syncfusion<sup>®</sup> .NET MAUI application
+# Create a Syncfusion<sup>®</sup> .NET MAUI application
 
 Syncfusion<sup>®</sup> provides a .NET MAUI Project Template for building applications with Syncfusion<sup>®</sup> components in Visual Studio Code. This template includes all the necessary components, NuGet references, namespaces, and code snippets needed for development. It also features a project wizard that streamlines the process of creating .NET MAUI applications using Syncfusion<sup>®</sup> components.
 
 N> Syncfusion<sup>®</sup> Visual Studio Code project templates now support .NET MAUI project templates starting from `v25.1.35`.
 
-The following steps below will assist you to create your **Syncfusion<sup>®</sup> .NET MAUI Application** through **Visual Studio Code:**
+Follow these steps to create a **Syncfusion<sup>®</sup> .NET MAUI application** in **Visual Studio Code**:
 
-1.	To create a Syncfusion<sup>®</sup> .NET MAUI application in Visual Studio Code, open the command palette by pressing **Ctrl+Shift+P**. Then, search for **Syncfusion<sup>®</sup>** in the Visual Studio Code palette to access the templates provided by Syncfusion<sup>®</sup>.
+1.	To create a Syncfusion<sup>®</sup> .NET MAUI application, open the Command Palette by pressing **Ctrl+Shift+P**, and search for **Syncfusion<sup>®</sup>**.
 
     ![CreateProjectPalette](images/CreateProjectPalette.png)
 
-2.	Select **Syncfusion<sup>®</sup> .NET MAUI Template Studio: Launch** and press **Enter**. This will open the Template Studio wizard for configuring your Syncfusion<sup>®</sup> .NET MAUI application. Enter a unique **Project Name** to identify your app, then specify the **Project Location**—the directory where your project files will be saved. Make sure the selected location meets your project requirements.
+2.	Select **Syncfusion<sup>®</sup> .NET MAUI Template Studio: Launch** and press **Enter**. Enter a unique **Project Name** and **Project Location** in the Template Studio wizard.
 
     ![TemplateStudioWizard](images/TemplateStudioWizard.png)
 
-3.	To select a component, click the **Next** button or the **Components** tab. From there, you can add the desired Syncfusion<sup>®</sup> .NET MAUI components to your application. Simply choose the necessary Syncfusion<sup>®</sup> .NET MAUI components for your project.
+3.	Click **Next** or open the **Components** tab, and select the required Syncfusion<sup>®</sup> .NET MAUI components.
 
     ![SelectComponents](images/MAUIControlSelection.gif)
 
     Select the required component(s) by clicking on the corresponding checkbox.
 
-    To unselect the added component(s), use either one of the following options:
+    To unselect a component, use either option:
 
     **Option 1:** Click the corresponding selected component checkbox.
 
-    **Option 2:** Click **‘x’** button for the corresponding component in the component list from **Components Selected**.
+    **Option 2:** Click the **X** button for the corresponding component in the **Components Selected** list.
 
     N> **Note:** Select at least one control to enable the **Features** tab.
 

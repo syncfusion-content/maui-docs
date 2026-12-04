@@ -46,7 +46,7 @@ public class OrderInfoRepository
 
 ## Prompt
 
-The [Prompt](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.DataGridAssistViewSettings.html#Syncfusion_Maui_SmartComponents_DataGridAssistViewSettings_Prompt) property in [DataGridAssistViewSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.DataGridAssistViewSettings.html) defines an initial command automatically executed when the AssistView opens for the first time. The prompt uses the same syntax as user-entered commands (see [AI-Powered Features](ai-powered-features.md) for supported commands).
+The [Prompt](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.DataGridAssistViewSettings.html#Syncfusion_Maui_SmartComponents_DataGridAssistViewSettings_Prompt) property in [DataGridAssistViewSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.DataGridAssistViewSettings.html) defines an initial command that is automatically executed when the AssistView opens for the first time. The prompt uses the same syntax as user-entered commands (see [AI-powered features](ai-powered-features.md) for supported commands).
 
 > **Note:** The prompt is only executed once on first open. Invalid or unsupported prompts are silently ignored with no error notification.
 
@@ -82,11 +82,11 @@ SmartGrid.AssistViewSettings.EnableSmartActions = true;
 {% endhighlight %}
 {% endtabs %}
 
-## Programmatic AssistView Control
+## Programmatic AssistView control
 
 Use the [ShowAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartDataGrid.html#Syncfusion_Maui_SmartComponents_SfSmartDataGrid_ShowAssistView_Microsoft_Maui_Controls_View_) and [CloseAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartDataGrid.html#Syncfusion_Maui_SmartComponents_SfSmartDataGrid_CloseAssistView) methods on the [SfSmartDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartDataGrid.html) instance to display or hide the AssistView popup programmatically. By default, `ShowAssistView()` opens the popup anchored to the default AssistView button. Optionally pass a View object to anchor the popup to a different UI element (e.g., a custom button).
 
-**Return Types:** 
+**Return types:**
 - `ShowAssistView()`: `void`
 - `CloseAssistView()`: `void`
 
@@ -105,16 +105,16 @@ SmartGrid.CloseAssistView();
 {% endhighlight %}
 {% endtabs %}
 
-## Apply Smart Actions Programmatically
+## Apply smart actions programmatically
 
 The [GetResponseAsync](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartDataGrid.html#Syncfusion_Maui_SmartComponents_SfSmartDataGrid_GetResponseAsync_System_String_) method on the [SfSmartDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartComponents.SfSmartDataGrid.html) instance executes AI commands programmatically without displaying the AssistView UI. Pass a prompt string using the same syntax as user-entered commands. This is useful for background processing, API automation, or custom UI integration.
 
-**Method Signature:**
+**Method signature:**
 ```csharp
 public async Task<bool> GetResponseAsync(string prompt)
 ```
 
-**Return Value:** `Task<bool>` — Returns `true` if the command executed successfully; `false` if invalid or unsupported.
+**Return value:** `Task<bool>` — Returns `true` if the command executed successfully and `false` if it was invalid or unsupported.
 
 {% tabs %}
 {% highlight c# %}
@@ -137,7 +137,7 @@ else
 
 Events allow you to intercept and customize behavior at specific points in the AssistView life cycle. All events support cancellation through a `Cancel` property to prevent default actions.
 
-**Event Execution Order:**
+**Event execution order:**
 1. `AssistViewOpening` — Before popup displays
 2. `AssistViewRequest` — When user sends a command
 3. `AssistViewClosing` — Before popup closes

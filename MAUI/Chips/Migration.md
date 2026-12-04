@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Migrating from Xamarin to .NET MAUI Chips | Syncfusion®
-description: Learn all about Migrating from Syncfusion® Xamarin Chips to Syncfusion® .NET MAUI Chips control and more here.
+description: Learn how to migrate from Syncfusion® Xamarin Chips to .NET MAUI Chips.
 platform: maui
 control: SfChips
 documentation: ug
@@ -9,9 +9,9 @@ documentation: ug
 
 # Migrating from Xamarin Chips to .NET MAUI Chips
 
-To migrate easier from Xamarin Chips to [.NET MAUI Chips](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html), we kept most of the APIs from Xamarin Chips in .NET MAUI SChips. However, to maintain the consistency of API naming in MAUI Chips, we renamed some of the APIs. The APIs changed in .NET MAUI Chips from Xamarin Chips are detailed as follows:
+To migrate from Xamarin Chips to [.NET MAUI Chips](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html), most APIs remain available. Some APIs have been renamed for consistency with .NET MAUI naming conventions. The following sections list the namespace, property, and event changes.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>

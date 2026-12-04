@@ -8,9 +8,9 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Polar Line Chart in .NET MAUI Polar Chart
+# Polar line chart in .NET MAUI Polar Chart
 
-## Polar Line Chart
+## Polar line chart
 
 To display a line series in a polar chart, instantiate the [PolarLineSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarLineSeries.html) and include it in the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) collection property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html).
 
@@ -62,7 +62,7 @@ this.Content = chart;
 
 ![Polar line chart type in .NET MAUI Polar Chart](Chart-types_images/MAUI_polar_line_chart.png)
 
-## Customizing Line Appearance
+## Customize line appearance
 
 You can customize the polar line series appearance using the following properties:
 
@@ -107,7 +107,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Closed Series
+## Closed series
 
 The [IsClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarSeries.html#Syncfusion_Maui_Charts_PolarSeries_IsClosed) property is used to render the series with or without closed path. The default value of [IsClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarSeries.html#Syncfusion_Maui_Charts_PolarSeries_IsClosed) is `true`.
 

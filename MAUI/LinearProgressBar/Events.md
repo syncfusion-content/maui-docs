@@ -9,11 +9,11 @@ documentation: ug
 
 # Events in .NET MAUI Linear Progress Bar
 
-## ProgressChanged
+## Progress changed
 
 This event is triggered when the progress value is changed. This event contains the following argument.
 
-* [`Progress:`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressValueEventArgs.html#Syncfusion_Maui_ProgressBar_ProgressValueEventArgs_Progress) Represents the progress value.
+* [`Progress`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressValueEventArgs.html#Syncfusion_Maui_ProgressBar_ProgressValueEventArgs_Progress): Represents the progress value.
 
 The following code sample demonstrates how to customize the color of a progress indicator based on progress using this event.
 
@@ -47,11 +47,11 @@ private void OnProgressChanged(object sender, ProgressValueEventArgs e)
 
 {% endtabs %}
 
-## ProgressCompleted
+## Progress completed
 
 This event is triggered when the [`Progress`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_ProgressBar_ProgressBarBase_Progress) reaches the [`Maximum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_ProgressBar_ProgressBarBase_Maximum) value. This event contains the following argument.
 
-* [`Progress:`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressValueEventArgs.html#Syncfusion_Maui_ProgressBar_ProgressValueEventArgs_Progress) Represents the progress value.
+* [`Progress`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressValueEventArgs.html#Syncfusion_Maui_ProgressBar_ProgressValueEventArgs_Progress): Represents the progress value.
 
 The following code sample demonstrates how to customize the progress bar when the progress reaches the maximum using this event.
 

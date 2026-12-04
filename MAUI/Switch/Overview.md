@@ -1,33 +1,33 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Switch Control | Syncfusion®
-description: Learn about introduction of the Syncfusion® Essential Studio .NET MAUI Switch control, its elements, and more.
+title: About Syncfusion® .NET MAUI Switch control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Switch control and its elements.
 platform: MAUI
 control: SfSwitch
 documentation: UG
 keywords : .net maui switch, maui switch, .net maui switch control, maui switch control.
 ---
 
-# About Syncfusion® .NET MAUI Switch Control
+# About Syncfusion® .NET MAUI Switch control
 
-The Syncfusion® [.NET MAUI Switch](https://www.syncfusion.com/maui-controls/maui-switch)) control provides an efficient way to toggle between states based on the selected value.
+Syncfusion® [.NET MAUI Switch](https://www.syncfusion.com/maui-controls/maui-switch) enables users to toggle between states based on the selected value.
 
    ![.NET MAUI Switch](Images/overview/net-maui-overview.png)
 
-## Business use cases
+## Use cases
 
-- Settings screens that allow users to enable or disable application features using toggle switches.  
-- Mobile and desktop applications that require quick on and off interactions for preferences or options.  
-- Forms and configuration panels that manage boolean inputs such as notifications, permissions, or visibility.  
-- Business applications that require clear and immediate state changes for user-driven actions.  
+- Settings screens that enable or disable application features.
+- Mobile and desktop applications that toggle preferences or options.
+- Forms and configuration panels that manage Boolean inputs.
+- Business applications that require clear state changes.
 
-## Key features
+## Key capabilities
 
-- **Binary state** allows toggling between on and off values with visual feedback.  
-- **Indeterminate state** allows representing intermediate or undefined states when needed.  
-- **Theme customization** allows applying styles such as Material, Cupertino, and Fluent for consistent UI design.  
-- **Visual state management** allows controlling appearance changes based on different interaction states.  
-- **Thumb customization** allows modifying the thumb content and visual appearance for enhanced UI flexibility.
+- Binary state: Toggle on and off values.
+- Indeterminate state: Represent intermediate or undefined states.
+- Theme customization: Apply Material, Cupertino, and Fluent styles.
+- Visual state management: Control appearance for interaction states.
+- Thumb customization: Modify thumb content and appearance.
 
 ## Globalization
 
@@ -80,11 +80,11 @@ The following table summarizes the globalization support available in this contr
 - [CheckBox](https://help.syncfusion.com/maui/checkbox/overview) for handling multiple selection inputs.  
 - [Segmented Control](https://help.syncfusion.com/maui/segmented-control/overview) for grouped button-based selection.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/switch/getting-started) shows a step‑by‑step guide to begin using the Switch control.  
-- [Customization](https://help.syncfusion.com/maui/switch/customization) explains how to customize appearance and themes.  
-- [States](https://help.syncfusion.com/maui/switch/states) helps configure states and behavior.  
+- [Getting started](https://help.syncfusion.com/maui/switch/getting-started) provides setup instructions.
+- [Customization](https://help.syncfusion.com/maui/switch/customization) explains how to customize appearance and themes.
+- [States](https://help.syncfusion.com/maui/switch/states) explains available states and behavior.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

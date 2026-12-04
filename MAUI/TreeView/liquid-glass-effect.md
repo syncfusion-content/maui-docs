@@ -1,21 +1,21 @@
 ---
 layout: post
-title: Liquid Glass Effect for .NET MAUI TreeView Control | Syncfusion®
+title: Liquid Glass effect in .NET MAUI TreeView | Syncfusion®
 description: Learn how to enable and customize the Liquid Glass Effect in the Syncfusion® .NET MAUI TreeView (SfTreeView) control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI TreeView
+# Liquid Glass effect in .NET MAUI TreeView
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI TreeView (SfTreeView) control.
+The Liquid Glass effect provides a translucent design with adaptive color tinting and light refraction. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI TreeView (`SfTreeView`) control.
 
 ## Apply liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in the TreeView control:
+Follow these steps to enable and configure the Liquid Glass effect:
 
-### Step 1: Wrap the control inside glass effect view
+### Step 1: Wrap the control inside the glass effect view
 
 To apply the Liquid Glass Effect to the Syncfusion® .NET MAUI TreeView control, wrap the control inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
 

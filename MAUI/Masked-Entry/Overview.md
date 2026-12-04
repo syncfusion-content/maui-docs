@@ -1,32 +1,32 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Masked Entry Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Masked Entry control | Syncfusion®
 description: Learn about the introduction of Syncfusion® Essential Studio .NET MAUI Masked Entry control with essential features and more.
 platform: maui
 control: SfMaskedEntry
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Masked Entry Control
+# About Syncfusion® .NET MAUI Masked Entry control
 
 The Syncfusion® [.NET MAUI Masked Entry](https://www.syncfusion.com/maui-controls/maui-masked-entry) is an advanced version of the input control that restricts input of certain characters, text, and numbers by using a mask pattern. This control creates a template for providing information such as telephone numbers, email IDs, IP addresses, product keys, and more.
 
 ![Masked Entry control overview in MAUI](MaskedEntry_Images/maui_maskedentry_overview.png)
 
-## Business use cases
+## Use cases
 
 - Form-based applications that require structured input such as phone numbers, email addresses, or identification numbers.  
 - Enterprise applications that enforce validated and formatted data entry for critical fields.  
 - Financial and business systems that require standardized input formats for codes, keys, or account numbers.  
 - Data entry applications that need input validation and formatting to improve data accuracy and consistency.  
 
-## Key features
+## Key capabilities
 
-- **Mask type support** allows defining fixed or variable length input patterns using simple or regular expression masks.  
-- **Prompt character customization** allows setting default placeholder characters when input is not provided.  
-- **Value handling support** allows entering values and performing clipboard operations based on configured formats.  
-- **Value mask format support** allows controlling how values are stored and displayed, including prompt characters and literals.  
-- **UI customization support** allows modifying the appearance of the control to match application design.  
+- Mask types: Define fixed or variable-length input patterns using simple or regular expression masks.
+- Prompt characters: Customize placeholder characters for incomplete input.
+- Value handling: Enter values and perform clipboard operations using configured formats.
+- Value mask formats: Control stored and displayed values, including prompts and literals.
+- UI customization: Modify the control's appearance to match application design.
 
 ## Globalization
 
@@ -79,11 +79,11 @@ The following table summarizes the globalization support available in this contr
 - [Numeric Entry](https://help.syncfusion.com/maui/numericentry/overview) for structured numeric input with validation and formatting.  
 - [Text Input Layout](https://help.syncfusion.com/maui/textinputlayout/overview) for enhancing input fields with labels and validation UI.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started) shows a step‑by‑step guide to begin using the Masked Entry control.  
-- [Mask Types](https://help.syncfusion.com/maui/masked-entry/mask-types) explains how to configure mask patterns and input formats.  
-- [Features](https://help.syncfusion.com/maui/masked-entry/basic-features) highlights built‑in options for validation, placeholders, and easy formatting.  
+- [Getting started](https://help.syncfusion.com/maui/masked-entry/getting-started): Set up and use the Masked Entry control.
+- [Mask types](https://help.syncfusion.com/maui/masked-entry/mask-types): Configure mask patterns and input formats.
+- [Features](https://help.syncfusion.com/maui/masked-entry/basic-features): Explore validation, placeholders, and formatting options.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

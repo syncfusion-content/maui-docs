@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Checkbox in .NET MAUI TreeView Control | Syncfusion®
-description: Learn here about Checkbox support in Syncfusion® .NET MAUI TreeView (SfTreeView) control, its elements and more.
+title: CheckBox in .NET MAUI TreeView | Syncfusion®
+description: Learn how to configure checkbox support in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
 ---
 
-# Checkbox in .NET MAUI TreeView
+# CheckBox in .NET MAUI TreeView
 
 The `SfTreeView` provides built-in checkbox support for each node, enabling users to check or uncheck the corresponding node.
 
 The built-in checkbox tracks its state through the [TreeViewNode.IsChecked](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html#Syncfusion_TreeView_Engine_TreeViewNode_IsChecked) property. When populating TreeView nodes from [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_ItemsSource), the checked items can be accessed or modified using the [CheckedItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CheckedItems) property.
 
-## CheckBox State
+## CheckBox state
 
 The `SfTreeView` handles the [IsChecked](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html#Syncfusion_TreeView_Engine_TreeViewNode_IsChecked) property (checkbox state) of `TreeViewNode` based on the [CheckBoxMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CheckBoxMode) property. The `CheckBoxMode` property determines the behavior of the parent and child nodes' checkbox states when users check or uncheck a node. Its default value is `None`. The checkbox mode contains the following three states:
 
@@ -54,7 +54,7 @@ treeView.CheckBoxMode = CheckBoxMode.Individual;
 
 N> When the `CheckBoxMode` is enabled, the `ItemTapped` and `ItemDoubleTapped` events will not be triggered in `SfTreeView` since the checkbox will handle the touch interaction, only the `NodeChecked` event is triggered.
 
-## CheckBox Width
+## CheckBox width
 
 The [CheckBoxWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CheckBoxWidth) property reserves the width for the built-in checkbox in the tree view items. Its default value is `42`.
 
@@ -71,7 +71,7 @@ treeView.CheckBoxWidth = 50;
 
 N> The checkbox column is reserved only when the [CheckBoxMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CheckBoxMode) is set to a value other than `None`.
 
-## CheckBox Position
+## CheckBox position
 
 The [CheckBoxPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CheckBoxPosition) property determines the position of the built-in checkbox in the tree view item. The checkbox can be placed on the start or end side of the content. Its default value is `Start`. The [TreeViewCheckBoxPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.TreeViewCheckBoxPosition.html) enumeration defines the available options:
 
@@ -89,7 +89,7 @@ treeView.CheckBoxPosition = TreeViewCheckBoxPosition.End;
 {% endhighlight %}
 {% endtabs %}
 
-## CheckAction Target
+## CheckAction target
 
 The [CheckActionTarget](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CheckActionTarget) property determines whether a node can be checked or unchecked by tapping only the checkbox or by tapping the entire node. Its default value is `CheckBox`. The [TreeViewCheckActionTarget](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.TreeViewCheckActionTarget.html) enumeration defines the available options:
 
@@ -107,7 +107,7 @@ treeView.CheckActionTarget = TreeViewCheckActionTarget.Node;
 {% endhighlight %}
 {% endtabs %}
 
-## Checked Items
+## Checked items
 
 The checkbox state of a node can be bound and manipulated either through the underlying data in bound mode or directly through the [TreeViewNode](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html) in unbound mode. To enable the checkbox in the TreeView, set the [CheckBoxMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CheckBoxMode) property to a value other than `None`. The checkbox will be displayed automatically in the position determined by the `CheckBoxPosition` property.
 
@@ -137,7 +137,7 @@ N> To update checked items after `ItemsSource` is already set, add or remove ite
 public class FileManagerViewModel
 {
     private ObservableCollection<object>? checkedItems;
-    
+
     public ObservableCollection<object>? CheckedItems
     {
         get { return checkedItems; }
@@ -252,7 +252,7 @@ You can directly set the checkbox state of a node by setting the [TreeViewNode.I
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="10 15" %}
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                     CheckBoxMode="Recursive"
                     SelectionMode="None">
 
@@ -312,13 +312,13 @@ node.IsChecked = true;
 {% endhighlight %}
 {% endtabs %}
 
-## Checkbox Template Customization
+## Checkbox template customization
 
 By default, the `SfTreeView` renders a built-in checkbox when the [CheckBoxMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CheckBoxMode) is enabled, and the checkbox column is reserved based on the `CheckBoxWidth` property. To use a custom checkbox, hide the built-in checkbox column by setting the `CheckBoxWidth` property to `0` and add the `SfCheckBox` to the `ItemTemplate`. Ensure the `CheckBoxMode` is still set to a value other than `None` so that `CheckedItems` and `IsChecked` tracking continue to function.
 
 N> The `SfCheckBox` control requires the `Syncfusion.Maui.Buttons` namespace. Add the namespace declaration `xmlns:checkbox="clr-namespace:Syncfusion.Maui.Buttons;assembly=Syncfusion.Maui.Buttons"` to the page to use the `checkbox:` prefix shown in the following examples. For more information on getting started with `SfCheckBox`, refer to the [SfCheckBox getting started](https://help.syncfusion.com/maui/button/overview) documentation.
 
-### Checkbox Template in Bound Mode
+### Checkbox template in bound mode
 
 In bound mode, bind the `SfCheckBox` in the [ItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_ItemTemplate) to the [TreeViewNode.IsChecked](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html#Syncfusion_TreeView_Engine_TreeViewNode_IsChecked) property.
 
@@ -374,7 +374,7 @@ N> The `CheckedItems` collection in the view model must be of type `ObservableCo
 {% endhighlight %}
 {% endtabs %}
 
-### Checkbox Template in Unbound Mode
+### Checkbox template in unbound mode
 
 The checkbox state of each node can be set directly by setting the [TreeViewNode.IsChecked](https://help.syncfusion.com/cr/maui/Syncfusion.TreeView.Engine.TreeViewNode.html#Syncfusion_TreeView_Engine_TreeViewNode_IsChecked) property while creating nodes, and the `SfCheckBox.IsChecked` in the `ItemTemplate` is bound to the same property.
 
@@ -415,7 +415,7 @@ N> In unbound mode, the binding context of the `ItemTemplate` is the [TreeViewNo
 {% endhighlight %}
 {% endtabs %}
 
-## Events and Commands
+## Events and commands
 
 ### NodeChecked event
 
@@ -427,17 +427,17 @@ N> `NodeChecked` event occurs only on UI interactions. To programmatically chang
 
 {% tabs %}
 {% highlight c# %}
-     
+
 treeView.NodeChecked += OnTreeViewNodeChecked;
 
 private void OnTreeViewNodeChecked(object sender, Syncfusion.Maui.TreeView.NodeCheckedEventArgs e)
 {
-    
+
 }
 {% endhighlight %}
 {% endtabs %}
 
-### NodeCheckedCommand
+### NodeChecked command
 
 The [NodeCheckedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_NodeCheckedCommand) will be executed when checking and unchecking the CheckBox at run time. The command parameter will be of type [NodeCheckedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.NodeCheckedEventArgs.html), which provides information about the checked node.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Load More in .NET MAUI ComboBox | Syncfusion®
+title: Load more in .NET MAUI ComboBox | Syncfusion®
 description: Learn how to restrict the number of items and load the remaining items with the LoadMore button in the Syncfusion® .NET MAUI ComboBox.
 platform: maui
 control: SfComboBox
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu, .net maui combobox load more.
 ---
 
-# Load More in .NET MAUI ComboBox
+# Load more in .NET MAUI ComboBox
 
 The [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control supports displaying a limited number of suggestions in the drop-down and loading additional items on demand through a `Load More` button. This is useful when binding a large data set and you want to keep the drop-down compact.
 
@@ -18,7 +18,7 @@ Before using the [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Mau
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/combobox/getting-started).
 
 ## Maximum suggestions
 
@@ -96,7 +96,7 @@ The following image illustrates the result of the above code:
 
 N> If `MaximumSuggestion` is set to a value greater than or equal to the number of filtered items, the `Load More` button is not displayed.
 
-## Load More text customization
+## Load more text customization
 
 Use the [LoadMoreText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_LoadMoreText) property to customize the text shown on the `Load More` button. The default value is `"Load More"`.
 
@@ -172,7 +172,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox LoadMoreText](Images/Maximum-display-item-with-Expander/LoadMoreText.png)
 
-## Load More view customization
+## Load more view customization
 
 The [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) allows customizing the user interface of the `Load More` view. Use the [LoadMoreTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_LoadMoreTemplate) property to provide a custom `DataTemplate`.
 
@@ -277,7 +277,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI ComboBox LoadMoreTemplate](Images/Maximum-display-item-with-Expander/LoadMoreTemplate.png)
 
-## Load More button tapped event
+## Load more button tapped event
 
 The [LoadMoreButtonTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_LoadMoreButtonTapped) event fires when the user taps the `Load More` button. The event handler receives the `ComboBox` as sender and `EventArgs` as the event arguments. Use this event to load additional items into the bound collection.
 
@@ -363,9 +363,9 @@ private void OnComboBoxLoadMoreButtonTapped(object? sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
-* [Getting Started](https://help.syncfusion.com/maui/combobox/getting-started)
+* [Getting started](https://help.syncfusion.com/maui/combobox/getting-started)
 * [Editing](https://help.syncfusion.com/maui/combobox/editing)
 * [Filtering](https://help.syncfusion.com/maui/combobox/filtering)
 * [Selection](https://help.syncfusion.com/maui/combobox/selection)

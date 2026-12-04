@@ -7,7 +7,7 @@ control: SfSegmentedControl
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Segmented Control
+# Liquid Glass effect in .NET MAUI Segmented Control
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® [.NET MAUI Segmented control](https://www.syncfusion.com/maui-controls/maui-segmented-control) control.
 
@@ -21,7 +21,7 @@ To apply the Liquid Glass Effect to Syncfusion® [SfSegmentedControl](https://he
 
 For more details, refer to the [Liquid Glass Getting Started documentation](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
-### Step 2: Enable the liquid glass effect on Segmented control
+### Step 2: Enable the liquid glass effect on Segmented Control
 
 Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentedControl.html#Syncfusion_Maui_Buttons_SfSegmentedControl_EnableLiquidGlassEffect) property to `true` in the [SfSegmentedControl](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSegmentedControl.html) control to apply the Liquid Glass Effect. When enabled, the effect is also applied to its dependent controls and provides responsive interaction for a smooth and engaging user experience.
 

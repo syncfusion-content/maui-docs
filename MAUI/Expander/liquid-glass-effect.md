@@ -1,26 +1,26 @@
 ---
 layout: post
-title: Liquid Glass Effect for .NET MAUI Expander | Syncfusion®
-description: Learn here all about how to apply and customize the Liquid Glass Effect in the Syncfusion® .NET MAUI Expander (SfExpander) control.
+title: Liquid glass effect for .NET MAUI Expander | Syncfusion®
+description: Learn how to enable and customize the Liquid Glass effect in the Syncfusion® .NET MAUI Expander control.
 platform: MAUI
 control: SfExpander
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Expander
+# Liquid glass effect in .NET MAUI Expander
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Expander (SfExpander) control.
+The Liquid Glass effect uses a translucent design with adaptive color tinting and light refraction. This section explains how to enable the effect in the Syncfusion® .NET MAUI Expander control.
 
 
 ## Apply liquid glass effect
 
-Follow these steps to enable and configure the Liquid Glass Effect in the Expander control:
+Follow these steps to enable and configure the Liquid Glass effect:
 
 ### Step 1: Wrap the control inside glass effect view
 
-To apply the Liquid Glass Effect to Syncfusion® .NET MAUI [SfExpander](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html), wrap it inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html).
+To apply the Liquid Glass effect to [.NET MAUI SfExpander](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html), wrap it inside [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html).
 
-For more details, refer to the [Liquid Glass Getting Started documentation](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
+For more details, refer to [Getting started with Liquid Glass](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
 Make sure the `SfExpander` is placed inside the `SfGlassEffectView` so the effect can tint both the header and the content.
 
@@ -36,7 +36,7 @@ To achieve a glass-like background, set the `Background` property to `Transparen
 
 If you use a non-transparent background, the glass effect may appear less translucent.
 
-The following code snippet demonstrates how to apply the Liquid Glass Effect to the [SfExpander](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html) control:
+The following code example demonstrates how to apply the Liquid Glass effect to [SfExpander](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Expander.SfExpander.html):
 
 {% tabs %}
 {% highlight xaml tabtitle="ExpanderPage.xaml" hl_lines="11 12 30 58 100 142 174" %}

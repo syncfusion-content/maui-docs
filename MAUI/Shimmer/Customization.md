@@ -9,14 +9,14 @@ documentation: ug
 
 # Customization in .NET MAUI Shimmer
 
-The [SfShimmer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Shimmer.SfShimmer.html) control provides the following properties to customize the Shimmer,
+The [SfShimmer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Shimmer.SfShimmer.html) control provides the following customization properties:
 
-* `Fill` - To customize the background color of Shimmer view. 
-* `WaveColor` - To customize the Shimmer wave color.
-* `WaveWidth` - To customize the Shimmer wave width.
-* `WaveDirection` - To customize the Shimmer wave direction.
-* `RepeatCount` - To customize the repeat count for the Shimmer.
-* `AnimationDuration` - To customize the animation duration of the wave.
+* `Fill`: Customizes the background color of the Shimmer view.
+* `WaveColor`: Customizes the Shimmer wave color.
+* `WaveWidth`: Customizes the Shimmer wave width.
+* `WaveDirection`: Customizes the Shimmer wave direction.
+* `RepeatCount`: Customizes the number of animation repetitions.
+* `AnimationDuration`: Customizes the wave animation duration.
 
 This section explains how to customize the Shimmer control.
 

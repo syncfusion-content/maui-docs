@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI DataForm control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI DataForm (SfDataForm) control.
+description: Learn about properties, methods, and events of the Syncfusion® .NET MAUI DataForm control.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# API Reference for .NET MAUI DataForm
+# API reference for .NET MAUI DataForm
 
 ## Properties
 

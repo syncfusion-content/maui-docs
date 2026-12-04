@@ -227,7 +227,7 @@ public MainPage()
 {% endhighlight %}
 {% endtabs %}
 
-## Customize Progress Track Size for each step
+## Customize progress track size for each step
 
 The `SfStepProgressBar` control provides customization of progress track size for each step. You can customize the height of each Step Progress Bar using [ProgressTrackSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.StepProgressBarItem.html#Syncfusion_Maui_ProgressBar_StepProgressBarItem_ProgressTrackSize) property in the `StepProgressBarItem`.
 

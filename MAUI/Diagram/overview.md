@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Overview about .NET MAUI Diagram | Syncfusion®
-description: Overview of the Syncfusion® .NET MAUI Diagram control for creating, visualizing, and interacting with flowcharts and diagramming applications.
+title: Overview of .NET MAUI Diagram | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Diagram control for creating flowcharts and workflow diagrams.
 platform: maui
 control: SfDiagram
 documentation: ug
@@ -11,27 +11,27 @@ appliesto: UI Component Suite, Diagram SDK
 
 # Overview of .NET MAUI Diagram
 
-The **.NET MAUI Diagram** control is a versatile component used to create, visualize, and interact with diagrams. It enables developers to build flowcharts, workflow designers, process diagrams, organizational charts, and other graphical applications using nodes, connectors, annotations, ports, and symbol palettes.
+The [.NET MAUI Diagram](https://www.syncfusion.com/maui-controls/maui-diagram) control creates flowcharts, workflow designers, process diagrams, organizational charts, and other graphical applications using nodes, connectors, annotations, ports, and symbol palettes.
 
-![Syncfusion .NET MAUI accordion overview ](Images/overview_images/diagram_overview.png)
+![.NET MAUI Diagram overview](Images/overview_images/diagram_overview.png)
 
 ---
 
-## Business use cases
+## Use cases
 
-- Create interactive **flowchart designers** for business process visualization.
-- Build **workflow management applications** with drag-and-drop diagram editing capabilities.
-- Design **organizational charts** to represent hierarchical structures within companies.
-- Develop **approval process and state transition diagrams** for enterprise applications
+- Create flowchart designers for business process visualization.
+- Build workflow applications with drag-and-drop editing.
+- Design organizational charts for hierarchical structures.
+- Develop approval process and state transition diagrams.
 
-## Key features
+## Key capabilities
 
-- **Nodes and Shapes**: Create, position, resize, rotate, and style diagram nodes using built-in basic and flowchart shapes.
-- **Connectors**: Connect nodes using straight or orthogonal connectors with customizable appearance and decorators.
-- **Annotations and Labels**: Add and customize text labels on nodes and connectors with flexible positioning options.
-- **Ports and Connection Points**: Define precise connection points and create accurate workflow relationships between elements.
-- **Symbol Palette**: Provides categorized palettes of reusable symbols with optional search support, enabling users to quickly locate and drag-and-drop symbols onto the diagram surface to create new nodes.
-- **Export & Print**: Export diagrams to files or streams for sharing, reporting, archiving, and offline review, and print diagrams through the system printing pipeline using asynchronous APIs with optional fit-to-page support for complete diagram visibility.
+- Nodes and shapes: Create, position, resize, rotate, and style nodes.
+- Connectors: Connect nodes using straight or orthogonal connectors.
+- Annotations and labels: Add text labels to nodes and connectors.
+- Ports: Define connection points on nodes.
+- Symbol palette: Add reusable symbols to the diagram surface.
+- Export and print: Export diagrams and print them with fit-to-page support.
 
 ## Globalization
 
@@ -86,11 +86,11 @@ The following table summarizes the globalization support available in this contr
 
 - [TreeView](https://help.syncfusion.com/maui/treemap/overview) for displaying and managing hierarchical data represented in a diagram.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui) shows how to begin using the Diagram step by step.
-- [Nodes](https://help.syncfusion.com/maui/diagram/nodes) explains how to create and customize the nodes in Diagram.
-- [Connectors](https://help.syncfusion.com/maui/diagram/connectors) show how creace, connect and customize connector and represent relationship between nodes.
+- [Getting started](https://help.syncfusion.com/maui/diagram/getting-started) explains how to add the Diagram control.
+- [Nodes](https://help.syncfusion.com/maui/diagram/nodes) explains how to create and customize nodes.
+- [Connectors](https://help.syncfusion.com/maui/diagram/connectors) explains how to create relationships between nodes.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.
 
 ## Resources

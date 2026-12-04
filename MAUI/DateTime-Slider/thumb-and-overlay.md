@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Thumb and Overlay in .NET MAUI DateTime Slider | Syncfusion®
+title: Thumb and overlay in .NET MAUI DateTime Slider | Syncfusion®
 description: Learn how to customize the thumb and thumb overlay appearance in the Syncfusion® .NET MAUI DateTime Slider control.
 platform: maui
 control: SfDateTimeSlider
 documentation: ug
 ---
 
-# Thumb and Overlay in .NET MAUI DateTime Slider
+# Thumb and thumb overlay in .NET MAUI DateTime Slider
 
-This section helps to learn about how to customize the thumb and thumb overlay in the DateTime Slider.
+This section explains how to customize the thumb and thumb overlay in the DateTime Slider.
 
 * Thumb - It is one of the elements of slider which can be used to drag and change the selected value of the slider.
 * Thumb overlay - It is rendered around the thumb while interacting with them.

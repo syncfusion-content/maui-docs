@@ -120,7 +120,7 @@ this.Content = stepProgressBar;
 </tr>
 </table>
 
-## Properties 
+## Properties
 
 ### SfStepProgressBar
 
@@ -364,7 +364,7 @@ The following code example, explains how to initialize the properties of the `Xa
 </tr>
 </table>
 
-## Upcoming Features
+## Upcoming features
 
 * Mapping support
 * Template support

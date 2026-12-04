@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Circular Chart | Syncfusion®
+title: Liquid glass effect in .NET MAUI Circular Charts | Syncfusion®
 description: Liquid Glass Effect in .NET MAUI Circular Chart applies a sleek glass-like visual style to chart elements, enhancing the overall look and user experience.
 platform: maui
 control: SfCircularChart
@@ -9,12 +9,12 @@ keywords: .net maui chart, cupertino theme, glass effect, maui cupertino chart, 
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Liquid Glass Effect in .NET MAUI Circular Chart
+# Liquid glass effect in .NET MAUI Circular Charts
 
 The Liquid Glass Effect is a modern design style that provides a sleek, minimalist appearance with clean lines, subtle visual effects, and elegant styling. It features smooth rounded corners and sophisticated visual treatments that create a polished, professional look for your charts.
 
 N> **Prerequisite:** 
-- Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/circular-charts/getting-started)** guide.
+- Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCircularChart** control is properly configured in your application. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/circular-charts/getting-started).
 - To use **SfGlassEffectView**, ensure that the Syncfusion.Maui.Core package is installed and import the Syncfusion.Maui.Core namespace.
 
 N> The liquid glass effect is supported with `.NET 10` and on iOS and macOS versions 26 or later.
@@ -26,7 +26,7 @@ The Liquid Glass Effect enhances MAUI [SfCircularChart](https://help.syncfusion.
 - **Tooltip:** Applies a glassy appearance to tooltips for clearer data highlights.
 - **Chart Background:** Wrap the chart in an [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) to give the chart surface a blurred or clear glass background.
 
-## Apply Liquid Glass Effect to .NET MAUI Circular Charts
+## Apply Liquid Glass effect to .NET MAUI Circular Charts
 
 Wrap the [SfCircularChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html) inside an [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) to give the chart surface a glass (blurred or clear) appearance. `SfGlassEffectView` is available in the [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core/) package.
 
@@ -74,7 +74,7 @@ this.Content = glass;
 
 For detailed guidance on [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html), refer to the Getting Started [documentation](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
-### Enable Liquid Glass Effect for the Tooltip
+### Enable Liquid Glass effect for the tooltip
 
 To enable the liquid glass effect for the tooltip, set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartBase.html#Syncfusion_Maui_Charts_ChartBase_EnableLiquidGlassEffect) property of [SfCircularChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html) and the [EnableTooltip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html#Syncfusion_Maui_Charts_ChartSeries_EnableTooltip) property of [ChartSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html) to `true`. The default value of `EnableLiquidGlassEffect` is `false`.
 
@@ -115,7 +115,7 @@ this.Content = chart;
 
 ![Pie Chart with Liquid Glass Tooltip in .NET MAUI Circular Chart](Liquid-Glass-Images/pie_liquid_tooltip.png)
 
-### Best Practices and Tips
+### Best practices and tips
 
 - Liquid glass effects are most visible over images or colorful backgrounds.
 - Set [EffectType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html#Syncfusion_Maui_Core_SfGlassEffectView_EffectType) property of [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) to `Regular` for a blurrier look and `Clear` for a crisper, glassy look.

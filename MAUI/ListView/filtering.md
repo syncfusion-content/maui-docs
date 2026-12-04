@@ -124,7 +124,7 @@ private bool FilterContacts(object obj)
 
 N> The `Status` and `DueDate` properties must exist on the `TaskInfo` model class for the multi-criteria filter to compile.
 
-## Getting the filtered data
+## Get the filtered data
 
 You can get filtered items from the view and modify it in the [SfListView.DataSource.FilterChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataSource.DataSource.html#Syncfusion_Maui_DataSource_DataSource_FilterChanged) event. When the filter is applied, the filtered items are available in [SfListView.DataSource.DisplayItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataSource.DataSource.html#Syncfusion_Maui_DataSource_DataSource_DisplayItems).
 

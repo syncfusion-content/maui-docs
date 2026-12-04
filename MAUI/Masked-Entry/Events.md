@@ -26,7 +26,7 @@ Before using the [SfMaskedEntry](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started) documentation.
 
-## ValueChanging Event
+## ValueChanging event
 
 The [ValueChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ValueChanging) event is raised when the `Value` property is about to change in the Masked Entry control, for example on each keystroke that modifies the value. The event handler receives a [MaskedEntryValueChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.MaskedEntryValueChangingEventArgs.html) instance that provides the following properties:
 
@@ -82,7 +82,7 @@ private void MaskedEntry_ValueChanging(object sender, MaskedEntryValueChangingEv
 {% endhighlight %}
 {% endtabs %}
 
-## ValueChanged Event
+## ValueChanged event
 
 The [ValueChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ValueChanged) event is raised after the `Value` property is changed in the Masked Entry control. The event handler receives a [MaskedEntryValueChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.MaskedEntryValueChangedEventArgs.html) instance that provides the following properties:
 
@@ -132,7 +132,7 @@ private void MaskedEntry_ValueChanged(object sender, MaskedEntryValueChangedEven
 {% endhighlight %}
 {% endtabs %}
 
-## Completed Event
+## Completed event
 
 The [Completed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_Completed) event is raised when the user finalizes the text in the Masked Entry editable mode by pressing the return key on the keyboard. The handler for the event is a generic `EventHandler`, taking the `sender` and `EventArgs` (the `EventArgs` value is `EventArgs.Empty`):
 
@@ -176,7 +176,7 @@ private void MaskedEntry_Completed(object sender, EventArgs e)
 {% endtabs %}
 
 
-## ClearButtonClicked Event
+## ClearButtonClicked event
 
 The [ClearButtonClicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ClearButtonClicked) event is raised when the user activates the clear button in the Masked Entry editable mode by tapping the clear button. The handler for the event is a generic `EventHandler`, taking the `sender` and `EventArgs`.
 
@@ -221,7 +221,7 @@ private void MaskedEntry_ClearButtonClicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started)
 * [Basic Features](https://help.syncfusion.com/maui/masked-entry/basic-features)

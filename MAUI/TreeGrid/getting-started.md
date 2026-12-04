@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Tree Grid | Syncfusion®
-description: Learn how to get started with the Syncfusion® .NET MAUI Tree Grid control. Explore setup, features, examples, and customization options
+title: Getting started with .NET MAUI Tree Grid | Syncfusion®
+description: Learn how to get started with the Syncfusion® .NET MAUI Tree Grid control.
 platform: MAUI
 control: SfTreeGrid
 documentation: ug
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, maui gridview, grid in maui, .net maui treegrid, .net maui grid, .net grid maui
 ---
 
-# Getting Started with .NET MAUI Tree Grid
+# Getting started with .NET MAUI Tree Grid
 
 This section provides a quick overview of working with the [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) for .NET MAUI. Follow the steps below to add a basic TreeGrid to your project.
 
@@ -69,7 +69,7 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
+3. Install and configure the MAUI workloads as described in the [JetBrains Rider setup guide](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
@@ -86,7 +86,7 @@ Before proceeding, ensure the following are set up:
 {% endtabcontent %}
 {% endtabcontents %}
 
-## Step 3: Register Syncfusion handler
+## Step 3: Register the Syncfusion handler
  
 To use Syncfusion controls, register the Syncfusion core handler in your application's startup configuration.
 
@@ -106,7 +106,7 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Define Model and View Model
+## Step 4: Define the model and view model
 
 Create a simple data model as shown in the following code example, and save it as the `EmployeeInfo.cs` file:
 

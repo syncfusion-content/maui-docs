@@ -7,7 +7,7 @@ control: Rotator
 documentation: ug
 ---
 
-# Populating Data in .NET MAUI Rotator
+# Populate data in .NET MAUI Rotator
 
 The [.NET MAUI Rotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Rotator.SfRotator.html) control can be populated with items in two ways:
 
@@ -24,7 +24,7 @@ Before using the [SfRotator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/rotator/getting-started) documentation.
 
-## Properties Reference
+## Properties reference
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
@@ -33,11 +33,11 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 | `SfRotatorItem.Image` | `string` | `null` | The image file name (resolved from the `Resources/Images` folder) for image-only items. |
 | `SfRotatorItem.ItemContent` | `View` | `null` | The arbitrary view shown for the item. Takes precedence over `Image` when both are set. |
 
-## Through Binding
+## Through binding
 
 This section explains how to set the `ItemsSource` and apply a custom template to the data.
 
-### Create a Model with Data
+### Create a model with data
 
 The `Rotator` items can be populated with a collection of image data. Assign a collection to the `ItemsSource` property. Collections include arrays, `List<T>`, and `ObservableCollection<T>`. For example, you may want to create a `RotatorModel` with an `Image` property as follows.
 
@@ -83,7 +83,7 @@ public class RotatorViewModel
 {% endhighlight %}
 {% endtabs %}
 
-### Binding the Data with Custom Template
+### Bind data with a custom template
 
 The `Rotator` provides support to add a custom view as Rotator items by designing a view inside its `ItemTemplate`. This template will be applied to all its items, and its data will be bound.
 

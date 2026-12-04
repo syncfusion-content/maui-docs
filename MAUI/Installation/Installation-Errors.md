@@ -12,7 +12,7 @@ documentation: UG
 
 **Applies to:** Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> .NET MAUI installers (Online and Offline) on Windows.
 
-This article describes the most common installation errors, their causes, and solutions.
+This article describes common installation errors, their causes, and solutions.
 
 * [Unlocking the license installer using the trial key](https://help.syncfusion.com/maui/installation/installation-errors#unlocking-the-license-installer-using-the-trial-key)
 * [License has expired](https://help.syncfusion.com/maui/installation/installation-errors#license-has-expired)
@@ -99,7 +99,7 @@ You can choose from the options listed below.
 
 ### Problem
 
-**Error message:** Another installation is in progress. You cannot start this installation without completing all other currently active installations. Click cancel to end this installer or retry after currently active installation have completed.
+**Error message:** Another installation is in progress. You cannot start this installation without completing all other active installations. Click Cancel to end this installer or retry after the active installation is complete.
 
 ![Another installation in progress dialog](Errors/Installation_Errors_img4.png)
 

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: About Syncfusion .NET MAUI Smart Data Grid Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI Smart Data Grid control and more details.
+title: About Syncfusion® .NET MAUI Smart Data Grid control | Syncfusion®
+description: Learn about Syncfusion® Essential Studio .NET MAUI Smart Data Grid control and its AI-assisted features.
 platform: MAUI
 control: SfSmartDataGrid
 documentation: ug
@@ -9,25 +9,25 @@ keywords: maui smart datagrid, ai datagrid maui, smart grid maui, ai gridview ma
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# About Syncfusion® .NET MAUI Smart Data Grid Control
+# About Syncfusion® .NET MAUI Smart Data Grid control
 
-The Syncfusion<sup>&reg;</sup> .NET MAUI Smart Data Grid ([SfSmartDataGrid](https://www.syncfusion.com/maui-controls/maui-smart-datagrid)) is an AI-assisted data grid control that enhances how users interact with data. It enables natural language–driven operations for sorting, filtering, grouping, and highlighting, helping users perform complex tasks more intuitively and efficiently.
+Syncfusion<sup>&reg;</sup> .NET MAUI Smart Data Grid ([SfSmartDataGrid](https://www.syncfusion.com/maui-controls/maui-smart-datagrid)) is an AI-assisted data grid control that enhances how users interact with data. It enables natural language–driven operations for sorting, filtering, grouping, and highlighting, helping users perform complex tasks more intuitively and efficiently.
 
 <img src="Images\getting-started\maui-smart-datagrid.png" width="600" alt=".NET MAUI Smart Data Grid." />
 
-## Business use cases
+## Use cases
 
-- **Business Intelligence:** Applications requiring advanced data analysis through natural language interactions for complex queries without manual UI navigation.
-- **Enterprise Systems:** Applications enabling non-technical users to explore and manipulate large datasets intuitively using conversational commands.
-- **Dashboards:** Applications providing intelligent filtering, grouping, and highlighting of data to surface insights without writing code.
-- **Data-Driven Decisions:** Applications requiring interactive and AI-powered analytics for real-time decision-making and data exploration.  
+- Business intelligence: Analyze complex queries using natural language interactions.
+- Enterprise systems: Help users explore and manipulate large datasets intuitively.
+- Dashboards: Filter, group, and highlight data to surface insights.
+- Data-driven decisions: Explore and analyze data interactively in real time.
 
-## Key features
+## Key capabilities
 
-- **AI-based sorting** allows sorting data using natural language inputs without manual configuration.  
-- **Intelligent filtering** allows applying filters using plain language queries with context-aware results.  
-- **Smart grouping** allows organizing related data dynamically based on user intent.  
-- **Conditional highlighting** allows emphasizing rows or cells by describing conditions in natural language.
+- AI-based sorting: Sort data using natural language.
+- Intelligent filtering: Apply filters using plain language queries.
+- Smart grouping: Organize data based on user intent.
+- Conditional highlighting: Emphasize rows or cells by describing conditions.
 
 ## Globalization
 
@@ -84,7 +84,7 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) — Lightweight list control for displaying data collections in simple list formats; suitable for non-tabular data presentation.
 - [TreeMap](https://help.syncfusion.com/maui/treemap/overview) — Hierarchical data visualization control for displaying nested data with treemap layout; useful for hierarchical analysis without grid structure.  
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/smartdatagrid/getting-started) — Step-by-step guide for initial setup, prerequisites, and creating your first Smart DataGrid application.
 - [AI-Powered Features](https://help.syncfusion.com/maui/smartdatagrid/ai-powered-features) — Detailed documentation of AI-assisted operations including natural language sorting, filtering, grouping, and row highlighting.

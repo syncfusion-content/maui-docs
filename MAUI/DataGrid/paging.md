@@ -16,10 +16,10 @@ The data grid interactively supports data manipulation through the [SfDataPager]
 To use paging functionality into the data grid, include the following namespace in your project:
 `Syncfusion.Maui.DataPager`
 
-There are two different modes in paging:
+Paging provides the following modes:
 
- * NormalPaging: It loads the entire data collection to the `SfDataPager`.
- * OnDemandPaging: It loads data to the current page dynamically in `SfDataPager`.
+* `NormalPaging`: Loads the entire data collection into `SfDataPager`.
+* `OnDemandPaging`: Loads data for the current page dynamically.
 
 ## Normal paging
 
@@ -107,7 +107,7 @@ The following screenshot shows the result of running the above code:
 
 <img alt="Normal paging .NET MAUI Data Grid." src="Images\paging\net-maui-datagrid-normal-paging.png" width="404" Height = "429"/>
 
-## On-Demand Paging	
+## On-Demand Paging
 
 In normal Paging, data collection is entirely loaded initially into the `SfDataPager`. However, the control also allows for dynamically loading the data for the current page by setting [SfDataPager.UseOnDemandPaging]() to `true`.
 

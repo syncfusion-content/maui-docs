@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# API Reference for .NET MAUI Linear Gauge
+# API reference for .NET MAUI Linear Gauge
 
 ## Properties
 

@@ -7,7 +7,7 @@ control: SfRangeSlider
 documentation: ug
 ---
 
-# Track in .NET MAUI Range Slider control
+# Track in .NET MAUI Range Slider
 
 This section helps to learn about how to customize the track in the Range Slider.
 

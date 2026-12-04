@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties in .NET MAUI Image Editor | Syncfusion®
-description: Learn about all properties and events in Syncfusion® .NET MAUI Image Editor (SfImageEditor) control for comprehensive API reference.
+description: Learn about properties, methods, and events of the Syncfusion® .NET MAUI Image Editor control.
 platform: MAUI
 control: SfImageEditor
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Image Editor
+# API reference for .NET MAUI Image Editor
 
 ## Properties
 

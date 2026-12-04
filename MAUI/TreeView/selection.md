@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Selection in .NET MAUI TreeView Control | Syncfusion®
-description: Learn here about Selection support in Syncfusion® .NET MAUI TreeView (SfTreeView) control, its elements and more.
+title: Selection in .NET MAUI TreeView | Syncfusion®
+description: Learn how to configure selection in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
@@ -88,7 +88,7 @@ public class MainPage : ContentPage
 
 W> If an item is selected programmatically when `SelectionMode` is `None`, or if multiple items are programmatically selected when `SelectionMode` is `Single` or `SingleDeselect`, an exception will be thrown internally.
 
-## Manage selected items 
+## Manage selected items
 
 ### Get selected items
 The TreeView exposes all selected items through the `SelectedItems` property, and exposes the single selected item through the `SelectedItem` property.
@@ -129,8 +129,8 @@ public class MainPage : ContentPage
 }
 {% endhighlight %}
 {% endtabs %}
- 
-### CurrentItem vs SelectedItem
+
+### CurrentItem versus SelectedItem
 
 The TreeView exposes the selected item through the [SelectedItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_SelectedItem) and [CurrentItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_CurrentItem) properties. Both `SelectedItem` and `CurrentItem` return the same data object when a single item is selected. When more than one item is selected, `SelectedItem` returns the first item in the `SelectedItems` collection (that is, the earliest added item), and `CurrentItem` returns the most recently selected item.
 
@@ -211,7 +211,7 @@ public class MainPage : ContentPage
 
 N> `SelectionChanging` and `SelectionChanged` events are triggered only on UI interactions. To detect programmatic selection changes, observe the `SelectedItem` or `CurrentItem` property changes instead.
 
-### SelectionChanging Event
+### SelectionChanging event
 
 The [SelectionChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_SelectionChanging) event is raised while selecting an item at runtime. The [ItemSelectionChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.ItemSelectionChangingEventArgs.html) has the following members, which provide information for the `SelectionChanging` event:
 
@@ -248,12 +248,12 @@ You can also wire the event handler declaratively in XAML.
 
 {% tabs %}
 {% highlight xaml %}
-   <syncfusion:SfTreeView x:Name="treeView" 
+   <syncfusion:SfTreeView x:Name="treeView"
                           SelectionChanging="TreeView_SelectionChanging" />
 {% endhighlight %}
 {% endtabs %}
 
-### SelectionChanged Event
+### SelectionChanged event
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_SelectionChanged) event occurs once the selection process has been completed for the selected item in the TreeView. The [ItemSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.ItemSelectionChangedEventArgs.html) has the following members, which provide information for the `SelectionChanged` event:
 

@@ -11,7 +11,7 @@ documentation: ug
 
 To make migration easier from Xamarin.Forms SfPopupLayout to .NET MAUI SfPopup, we kept most of the APIs from Xamarin SfPopupLayout in .NET MAUI SfPopup. However, to maintain the consistency of API naming in .NET MAUI SfPopup, we renamed some of the APIs. The APIs that have been changed in .NET MAUI SfPopup from Xamarin SfPopupLayout are detailed as follows.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -22,7 +22,7 @@ To make migration easier from Xamarin.Forms SfPopupLayout to .NET MAUI SfPopup, 
 <td>Syncfusion.Maui.Popup</td></tr>
 </table>
 
-## Initialize Control
+## Initialize control
 
 To initialize the control, import the popup namespace and initialize SfPopup as shown in the following code sample.
 
@@ -192,7 +192,7 @@ N> All the properties from the Xamarin.Forms PopupView class are moved to the .N
 <td>Resource key for the decline button text.</td></tr>
 </table>
 
-## Enums 
+## Enums
 
 <table>
 <tr>
@@ -221,6 +221,6 @@ N> All the properties from the Xamarin.Forms PopupView class are moved to the .N
 <td>Positions the popup view relative to the given view.</td></tr>
 </table>
 
-## Upcoming Features
+## Upcoming features
 
 * Popup position - `ShowAtTouchPoint()`: A new method to display the popup at the point where the user touched the screen.

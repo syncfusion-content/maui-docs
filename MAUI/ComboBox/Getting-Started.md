@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI ComboBox | Syncfusion®
-description: Learn here about getting started with Syncfusion® .NET MAUI ComboBox (SfComboBox) control, its elements, and its features.
+title: Getting started with .NET MAUI ComboBox | Syncfusion®
+description: Learn how to set up and configure the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfComboBox
 documentation: ug
 keywords: .net maui combobox, .net maui sfcombobox, syncfusion combobox, combobox maui, .net maui dropdown list, .net maui select menu.
 ---
 
-# Getting Started with .NET MAUI ComboBox
+# Getting started with .NET MAUI ComboBox
 
 This section guides you through setting up and configuring a [ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) in your .NET MAUI application. Follow the steps below to add a basic ComboBox to your project.
 
@@ -51,10 +51,10 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the Command Palette by pressing **Ctrl+Shift+P** and type **.NET:New Project** and press Enter.
+1. Open the Command Palette by pressing **Ctrl+Shift+P**, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
 3. Select the project location, type the project name and press Enter.
-4. Then choose **Create project**
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Inputs NuGet package
 
@@ -81,7 +81,7 @@ Before proceeding, ensure the following are set up:
 2. Enter the Project Name, Solution Name, and Location.
 3. Select the .NET framework version and click **Create**.
 
-## Step 2: Install the Syncfusion<sup>®</sup> MAUI Inputs NuGet Package
+## Step 2: Install the Syncfusion<sup>®</sup> MAUI Inputs NuGet package
 
 1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.Inputs](https://www.nuget.org/packages/Syncfusion.Maui.Inputs) and install the latest version.
@@ -109,9 +109,9 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Define Model and View Model
+## Step 4: Define the model and view model
 
-Define a simple model class SocialMedia with fields ID and name, and then populate social media data in the ViewModel.
+Define a simple `SocialMedia` model with `ID` and `Name` fields, and populate the social media data in the view model.
 
 {% tabs %}
 {% highlight c# %}
@@ -197,8 +197,8 @@ The following screenshot illustrates the result of the above code.
 
 ![.NET MAUI ComboBox populating using data binding](Images/GettingStarted/NonEditableMode.gif)
 
-You can download the ComboBox Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/maui-combobox-samples)
+You can download the ComboBox getting started sample from [GitHub](https://github.com/SyncfusionExamples/maui-combobox-samples).
 
 N> When publishing in AOT mode on iOS, ensure [Preserve(AllMembers = true)] is added to the model class to maintain DisplayMemberPath binding
 
-N> You can refer to our [.NET MAUI ComboBox](https://www.syncfusion.com/maui-controls/maui-combobox) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI ComboBox Example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Inputs/SampleBrowser.Maui.Inputs/Samples/ComboBox) that shows you how to render the ComboBox in .NET MAUI.
+N> Explore [.NET MAUI ComboBox examples](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Inputs/SampleBrowser.Maui.Inputs/Samples/ComboBox) to see the control in .NET MAUI.

@@ -8,7 +8,7 @@ documentation: UG
 
 ---
 
-# Installing Syncfusion<sup>®</sup> .NET MAUI offline installer
+# Install the Syncfusion<sup>®</sup> .NET MAUI offline installer
 
 **Applies to:** Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> .NET MAUI Offline Installer on Windows.
 
@@ -20,7 +20,7 @@ documentation: UG
 * A current version of the Syncfusion .NET MAUI offline installer (EXE or ZIP). If you do not have it, see [Downloading the .NET MAUI Offline Installer](https://help.syncfusion.com/maui/installation/offline-installer/how-to-download).
 * A valid license key, or a valid 30-day trial unlock key, depending on the installer you downloaded.
 
-## Installing with the UI
+## Install with the UI
 
 The steps below show how to install the Essential Studio<sup>®</sup> .NET MAUI offline installer.
 
@@ -93,7 +93,7 @@ The steps below show how to install the Essential Studio<sup>®</sup> .NET MAUI 
 
 7. Click **Finish** to finalize the installation. Your system now has Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> .NET MAUI installed.
 
-## Installing in silent mode
+## Install in silent mode
 
 The Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> .NET MAUI Installer supports installation and uninstallation via the command line.
 

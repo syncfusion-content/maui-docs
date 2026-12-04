@@ -7,7 +7,7 @@ control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Syncfusion<sup>®</sup> UI Kit for .NET MAUI Chat Designs
+# Syncfusion<sup>®</sup> UI Kit for .NET MAUI chat designs
 
 The Essential<sup>®</sup> UI Kit for .NET MAUI Chat offers a collection of **2 screens**, designed to streamline your development process and elevate your application’s user experience. 
 

@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Tree Grid control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI TreeGrid(SfTreeGrid) control.
+description: Learn about the properties, events, and methods of the Syncfusion® MAUI TreeGrid (SfTreeGrid) control.
 platform: maui
 control: SfTreeGrid
 documentation: ug
 ---
 
-# API Reference for .NET MAUI TreeGrid
+# API reference for .NET MAUI TreeGrid
 
 ## Properties
 

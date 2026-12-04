@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Range in .NET MAUI Linear Progress Bar | Syncfusion®
-description: Learn about defining range with minimum and maximum values in Syncfusion® .NET MAUI Linear Progress Bar (SfLinearProgressBar) control.
+description: Learn how to define the minimum and maximum range in the Syncfusion® .NET MAUI Linear Progress Bar (SfLinearProgressBar) control.
 platform: MAUI
 control: SfLinearProgressBar
 documentation: ug
@@ -9,9 +9,9 @@ documentation: ug
 
 # Range in .NET MAUI Linear Progress Bar
 
-The Range represents the entire span of the Linear Progress Bar and can be defined using the [`Minimum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_ProgressBar_ProgressBarBase_Minimum) and [`Maximum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_ProgressBar_ProgressBarBase_Maximum) properties. By default, the range is from 0 to 100.
+The range represents the entire span of the Linear Progress Bar. It can be defined using the [`Minimum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_ProgressBar_ProgressBarBase_Minimum) and [`Maximum`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_ProgressBar_ProgressBarBase_Maximum) properties. By default, the range is 0 to 100.
 
-The following code sample demonstrates how to customize the range as factor value to the Linear Progress Bar.
+The following example demonstrates how to customize the range to use values from 0 to 1.
 
 {% tabs %}
 

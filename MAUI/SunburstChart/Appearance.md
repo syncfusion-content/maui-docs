@@ -14,7 +14,7 @@ The appearance of the [SfSunburstChart](https://help.syncfusion.com/cr/maui/Sync
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Sunburst Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/sunburstchart/getting-started)** guide.
 
-## Add a Title
+## Add a title
 The title of the sunburst chart provides quick information to the user about the data being plotted in the chart. The [Title](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_Title) property accepts a `View` and is used to set a title for the sunburst chart. The following example uses a `Label` as the title within a `ContentPage`.
 
 {% tabs %} 
@@ -174,11 +174,11 @@ this.Content = sunburst;
 
 ![Stroke and stroke width in MAUI Sunburst Chart.](Appearance_images/maui_stroke_output.png)
 
-## Level Based Segment Coloring
+## Level-based segment coloring
 
-The appearance of segments at each hierarchy level can be customized by using the [Fill]() property of the [SunburstHierarchicalLevel](). This property applies the specified brush to all segments generated from the corresponding hierarchy level, allowing each level to have a distinct visual appearance and making it easier to identify the hierarchy depth.
+The appearance of segments at each hierarchy level can be customized by using the [Fill](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstHierarchicalLevel.html#Syncfusion_Maui_SunburstChart_SunburstHierarchicalLevel_Fill) property of [SunburstHierarchicalLevel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstHierarchicalLevel.html). This property applies the specified brush to all segments generated from the corresponding hierarchy level.
 
-N> When the [Fill]() property is set to `null`, the Sunburst Chart uses the existing palette based color assignment behavior.
+N> When the [Fill](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstHierarchicalLevel.html#Syncfusion_Maui_SunburstChart_SunburstHierarchicalLevel_Fill) property is set to `null`, the Sunburst Chart uses the existing palette-based color assignment behavior.
 
 {% tabs %}
 

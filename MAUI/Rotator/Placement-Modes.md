@@ -7,7 +7,7 @@ control: Rotator
 documentation: ug
 ---
 
-# Placement Modes in .NET MAUI Rotator
+# Placement modes in .NET MAUI Rotator
 
 ## Overview
 

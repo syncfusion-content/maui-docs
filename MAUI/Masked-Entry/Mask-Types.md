@@ -7,7 +7,7 @@ control: SfMaskedEntry
 documentation: ug
 ---
 
-# Mask Types in .NET MAUI Masked Entry
+# Mask types in .NET MAUI Masked Entry
 
 The [MaskType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_MaskType) property of type [MaskedEntryMaskType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.MaskedEntryMaskType.html) defines the masking format applied to the user input. The default value is `MaskedEntryMaskType.Simple`.
 
@@ -231,7 +231,7 @@ The mask accepts strings such as `user@example.com` and rejects incomplete or ma
 
 ![Mask type RegEx in MAUI MaskedEntry](MaskedEntry_Images/maui_mask_type_regex.gif)
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started)
 * [Basic Features](https://help.syncfusion.com/maui/masked-entry/basic-features)

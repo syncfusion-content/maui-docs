@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Nested Tab in .NET MAUI Tab View | Syncfusion®
-description: Learn all about the nested tab support in Syncfusion® .NET MAUI Tab View (SfTabView) control and more.
+description: Learn how to configure nested tabs in Syncfusion® .NET MAUI Tab View.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---
 
-# Nested Tab in .NET MAUI Tab View
+# Nested tabs in .NET MAUI Tab View
 
 A nested tab is a tab item whose `Content` is itself another `Tab View`. Use this pattern when you need to group related sub-categories under a parent tab-for example, a "Photos" tab that contains a nested tab view with "Camera", "Video", "Screenshots", and "Wallpaper" sub-tabs.
 
@@ -184,7 +184,7 @@ SfTabView tabView = new SfTabView
 N> View the [sample](https://github.com/SyncfusionExamples/maui-tabview-samples/tree/main/NestedTabViewSample) on GitHub.
 
 
-## Enable Virtualization
+## Enable virtualization
 
 The [EnableVirtualization](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_EnableVirtualization) property is a `bool` that defaults to `false`. Set it to `true` to improve the initial loading performance of the `Tab View` by only creating the tab content when the corresponding tab is selected. This is especially useful when the Tab View contains many heavy or nested tab items.
 

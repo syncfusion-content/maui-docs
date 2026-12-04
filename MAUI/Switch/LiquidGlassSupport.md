@@ -1,27 +1,27 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Switch | Syncfusion®
+title: Liquid Glass effect in .NET MAUI Switch | Syncfusion®
 description: Learn how to enable the Liquid Glass effect in the Syncfusion® .NET MAUI Switch control to render a modern glass UI.
 platform: MAUI
 control: SfSwitch
 documentation: UG
 ---
 
-# Liquid Glass Effect in .NET MAUI Switch
+# Liquid Glass effect in .NET MAUI Switch
 
 ## Prerequisites
 
-Before using the [SfSwitch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html), Install the [Syncfusion.Maui.Buttons](https://www.nuget.org/packages/Syncfusion.Maui.Buttons) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages in your .NET MAUI project. The `Syncfusion.Maui.Core` package is required for the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container used to host the Liquid Glass Effect.
+Before using [SfSwitch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html), install the [Syncfusion.Maui.Buttons](https://www.nuget.org/packages/Syncfusion.Maui.Buttons) and [Syncfusion.Maui.Core](https://www.nuget.org/packages/Syncfusion.Maui.Core) NuGet packages. The `Syncfusion.Maui.Core` package provides the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) container.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/switch/getting-started) documentation.
 
 N>
-* The Liquid Glass Effect is supported only on **.NET 10** targeting **macOS 26 or higher** and **iOS 26 or higher**.
+* The Liquid Glass effect is supported only on **.NET 10** targeting **macOS 26 or higher** and **iOS 26 or higher**.
 * It is not supported on Android or Windows.
 
 ## Overview
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains readable on top of any background. This section explains how to enable and customize the effect in the [SfSwitch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html) control.
+The Liquid Glass effect adds a translucent design with adaptive color tinting and light refraction. This section explains how to enable and customize the effect on [SfSwitch](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfSwitch.html).
 
 ## Apply the liquid glass effect
 
@@ -67,7 +67,7 @@ The following GIF demonstrates the Liquid Glass effect on the Switch.
 
 ![Liquid Glass](Images/LiquidGlass/liquid-glass.gif)
 
-## See Also
+## See also
 
 - [Customization in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/customization)
 - [States in .NET MAUI Switch](https://help.syncfusion.com/maui/switch/states)

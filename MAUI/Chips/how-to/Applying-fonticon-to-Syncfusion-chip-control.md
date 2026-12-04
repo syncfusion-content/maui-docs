@@ -1,6 +1,6 @@
 ---
 layout: post
-title: How to Apply a Font Icon in .NET MAUI Chips | Syncfusion®
+title: How to apply a font icon in .NET MAUI Chips | Syncfusion®
 description: Learn how to display a font icon inside the Syncfusion® .NET MAUI Chips control by setting a FontImageSource on the ImageSource property.
 platform: maui
 control: SfChip
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui sfchip font icon, syncfusion chip fontimage maui, sfchip imagesource font maui, .net maui sfchip showicon, sfchip segoe mdl2 assets maui, .net maui chip icon glyph
 ---
 
-# How to Set a Font Icon in .NET MAUI Chips
+# How to set a font icon in .NET MAUI Chips
 
 [Chips](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) supports displaying a font icon by assigning a [FontImageSource](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.fontimagesource) to its [ImageSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html#Syncfusion_Maui_Core_SfChip_ImageSource) property.
 
@@ -18,9 +18,9 @@ Before using the [SfChip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Co
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/chips/getting-started) documentation.
 
-## Property Reference
+## Property reference
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
@@ -83,7 +83,7 @@ var chip = new SfChip
 
 ![.NET MAUI chip icon font support](images/AppIcon.png)
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/chips/customization)
 - [Chips Types](https://help.syncfusion.com/maui/chips/chips-types)

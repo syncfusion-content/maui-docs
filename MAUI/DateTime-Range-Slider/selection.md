@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Range Selection in .NET MAUI DateTime Range Slider | Syncfusion®
+title: Range selection in .NET MAUI DateTime Range Slider | Syncfusion®
 description: Learn how to configure range selection in Syncfusion® .NET MAUI DateTime Range Slider with discrete, interval, and drag behavior options.
 platform: maui
 control: SfDateTimeRangeSlider
 documentation: ug
 ---
 
-# Range Selection in .NET MAUI DateTime Range Slider
+# Range selection in .NET MAUI DateTime Range Slider
 
-This section helps to learn about the range selection in the DateTime Range Slider.
+This section explains range selection behavior in the DateTime Range Slider.
 
 ## Discrete selection
 
@@ -52,7 +52,7 @@ rangeSlider.StepDuration = new SliderStepDuration(years: 1);
 
 ![Range Slider date discrete mode](images/selection/step-duration.gif)
 
-## Interval Selection
+## Interval selection
 
 Both the thumbs are moved to the selected interval if the [EnableIntervalSelection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeSliderBase-1.html#Syncfusion_Maui_Sliders_RangeSliderBase_1_EnableIntervalSelection) property is true, otherwise the nearest thumb is moved to the touch position.
 
@@ -90,7 +90,7 @@ rangeSlider.EnableIntervalSelection = true;
 
 ![Range Slider EnableIntervalSelection](images/selection/enableintervalselection.gif)
 
-## DragBehavior
+## Drag behavior
 
 ### OnThumb
 

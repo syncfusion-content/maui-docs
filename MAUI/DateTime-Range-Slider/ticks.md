@@ -9,7 +9,7 @@ documentation: ug
 
 # Ticks in .NET MAUI DateTime Range Slider
 
-This section helps to learn about how to add major and minor ticks in the DateTime Range Slider.
+This section explains how to add major and minor ticks to the DateTime Range Slider.
 
 ## Show major ticks
 

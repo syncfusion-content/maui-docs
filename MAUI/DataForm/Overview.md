@@ -1,33 +1,33 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI DataForm Control | Syncfusion®
-description: Learn about introduction of Syncfusion® Essential Studio .NET MAUI DataForm control and more details.
+title: About Syncfusion® .NET MAUI DataForm control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI DataForm control and its features.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
  
-# About Syncfusion® .NET MAUI DataForm Control
+# About Syncfusion® .NET MAUI DataForm control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI DataForm](https://www.syncfusion.com/maui-controls/maui-dataform) (SfDataForm) control is used to create or edit DataForm such as login, reservation, contact, employee form and more based on the business purpose. 
 
 ![.NET MAUI dataform overview ](images/overview/dataform_overview.png)
 
-## Business use cases
+## Use cases
 
-- Business applications that require dynamic form generation for data entry such as employee, customer, or product forms.  
-- Registration and login workflows that require validated user input and structured form layouts.  
-- Enterprise applications that handle data editing and validation across multiple fields and sections.  
-- Mobile and desktop apps that require consistent and reusable form UI across platforms.  
+- Employee, customer, product, and other data-entry applications.
+- Registration and login workflows that require validated input.
+- Applications that edit and validate data across multiple fields or sections.
+- Cross-platform applications that reuse consistent form layouts.
 
-## Key features
+## Key capabilities
 
-- **Built-in editor support** allows using predefined editors such as text, password, multiline, combo box, autocomplete, date, time, checkbox, switch, and radio group based on data types.  
-- **Custom editor support** allows adding custom input controls when default editors do not meet specific requirements.  
-- **Validation** allows validating user input and displaying messages to ensure accurate data entry.  
-- **Commit mode configuration** allows controlling when user input is committed to the underlying data object.  
-- **Flexible layout and grouping** allows arranging fields using linear or grid layouts and organizing them into logical sections.  
-- **Appearance customization** allows styling editors, labels, and group headers to match application themes.  
+- Built-in editors: Use text, password, date, time, ComboBox, and other editors.
+- Custom editors: Add input controls for specific requirements.
+- Validation: Display messages for invalid input.
+- Commit modes: Control when input is committed to the data object.
+- Layout and grouping: Arrange fields in linear or grid layouts.
+- Appearance customization: Style editors, labels, and group headers.
 
 ## Globalization
 
@@ -80,10 +80,10 @@ The following table summarizes the globalization support available in this contr
 - [Date Picker](https://help.syncfusion.com/maui/datepicker/overview) for capturing date inputs within forms.  
 - [Text Input Layout](https://help.syncfusion.com/maui/textinputlayout/overview) for enhancing input fields with labels and validation. 
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/dataform/getting-started) shows a step‑by‑step guide to begin using the DataForm control.  
-- [Data Editors](https://help.syncfusion.com/maui/dataform/editors) explores built‑in and custom editor configurations.  
+- [Getting started](https://help.syncfusion.com/maui/dataform/getting-started) explains how to add the DataForm control.
+- [Data editors](https://help.syncfusion.com/maui/dataform/editors) explains built-in and custom editor configurations.
 - [Validation](https://help.syncfusion.com/maui/dataform/validation) explains how to configure validation rules and behaviors.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 

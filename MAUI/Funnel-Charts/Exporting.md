@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Exporting in .NET MAUI Funnel Chart
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Funnel Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/funnel-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Funnel Chart** control is configured. For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/funnel-charts/getting-started).
 
 ## Export as an image
 

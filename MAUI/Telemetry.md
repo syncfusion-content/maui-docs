@@ -7,7 +7,7 @@ component: Common
 documentation: ug
 ---
 
-# Syncfusion<sup>&reg;</sup> Telemetry  
+# Syncfusion<sup>&reg;</sup> telemetry
 
 Syncfusion<sup>&reg;</sup> Telemetry library collects **anonymous usage data** to improve product quality and user experience. This data helps us better understand product usage, feature adoption, usage trends, and make informed decisions about future product planning. 
 
@@ -15,7 +15,7 @@ Telemetry is **enabled by default**. However, you can disable it at any time if 
 
 N> Telemetry is automatically disabled in production environments. No data is collected from deployed applications or end users.
 
-## Why do we collect telemetry? 
+## Why collect telemetry?
 
 We collect telemetry data to: 
 
@@ -27,7 +27,7 @@ We collect telemetry data to:
     * Operating systems 
     * Development environments 
 
-## What data is collected? 
+## What data is collected?
 
 Syncfusion<sup>&reg;</sup> collects only a limited set of anonymous usage data during development to understand product usage and improve product planning. The following data is collected **only in development mode:** 
 
@@ -92,7 +92,7 @@ Syncfusion<sup>&reg;</sup> collects only a limited set of anonymous usage data d
 
 N> No user-generated content (e.g., code, files, or personal data) is collected. 
 
-## Where Does Telemetry Apply? 
+## Where does telemetry apply?
 
 Telemetry applies only to the use of Syncfusion<sup>&reg;</sup> products during development. 
 
@@ -103,7 +103,7 @@ Telemetry applies only to the use of Syncfusion<sup>&reg;</sup> products during 
 
 Telemetry is designed solely to help improve the development experience and product quality, without impacting productions applications or users. 
 
-## Telemetry in Development Mode Only 
+## Telemetry in development mode only
 
 Telemetry is designed to run only in development environments. 
 * Enabled by default during development 
@@ -112,7 +112,7 @@ Telemetry is designed to run only in development environments.
 
 This ensures that telemetry does not affect your application users or production systems
 
-## What information is Not collected?
+## What information is not collected?
 
 Syncfusion<sup>&reg;</sup> does not collect:
 
@@ -127,11 +127,11 @@ Syncfusion<sup>&reg;</sup> does not collect:
 * License keys
 * Any information that can directly identify an individual
 
-## How to Disable Telemetry (Opt-out)? 
+## How to disable telemetry
 
 You can disable telemetry in Syncfusion<sup>&reg;</sup> .NET MAUI products by calling the `Telemetry.Disable()` API before using any Syncfusion<sup>&reg;</sup> product APIs in your application. 
 
-### Step 1: Add the telemetry namespace 
+### Step 1: Add the telemetry namespace
 
 Add the following namespace in the `MauiProgram.cs` file where your application starts using Syncfusion<sup>&reg;</sup> components: 
 
@@ -162,7 +162,7 @@ Telemetry.Disable();
 
 Now, the telemetry is disabled, you can continue using Syncfusion<sup>&reg;</sup> .NET MAUI products based on your application requirements. The Syncfusion<sup>&reg;</sup> product will work normally, but telemetry data will not be collected or sent. 
 
-N> The `Telemetry.Disable()` API should be called, before creating or using any Syncfusion<sup>&reg;</sup> components. 
+N> Call `Telemetry.Disable()` before creating or using any Syncfusion<sup>&reg;</sup> component.
 
 ## FAQs
 

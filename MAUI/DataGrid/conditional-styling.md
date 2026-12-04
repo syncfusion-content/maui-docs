@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Conditional Styling in .NET MAUI Data Grid | Syncfusion®
+title: Conditional styling in .NET MAUI Data Grid | Syncfusion®
 description: Learn how to apply conditional styling in Syncfusion® .NET MAUI Data Grid to dynamically customize cell and row appearances based on data values.
 platform: MAUI
 control: SfDataGrid
@@ -9,7 +9,7 @@ keywords : maui data grid, maui datagrid, maui grid, grid maui, maui gridview, g
 appliesto: UI Component Suite, Grid SDK
 ---
 
-# Conditional Styling in .NET MAUI Data Grid
+# Conditional styling in .NET MAUI Data Grid
 The [SfDataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.html) allows you to customize the style of the individual cells and rows based on the requirements. 
 
 To get started quickly with applying conditional styling in [.NET MAUI Data Grid](https://www.syncfusion.com/maui-controls/maui-datagrid), you can check this video:

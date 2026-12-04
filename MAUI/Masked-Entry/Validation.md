@@ -19,7 +19,7 @@ Before using the [SfMaskedEntry](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started) documentation.
 
-## Validation Mode
+## Validation mode
 
 Use the [ValidationMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ValidationMode) property of type [InputValidationMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.InputValidationMode.html) to choose when the input is validated. The available enum values are:
 
@@ -108,7 +108,7 @@ The following image illustrates an invalid input that triggers `HasError = true`
 
 ![HasError](MaskedEntry_Images/MaskedEntry_HasError.png)
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started)
 * [Basic Features](https://help.syncfusion.com/maui/masked-entry/basic-features)

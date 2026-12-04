@@ -11,7 +11,7 @@ documentation: ug
 
 Accessibility support in `DataForm` is designed to provide voice descriptions of their field name, editor text, and validation text.
 
-## Keyboard shortcuts in .NET MAUI DataForm (SfDataForm)
+## Keyboard shortcuts in .NET MAUI DataForm
 
 <table>
 <tr>

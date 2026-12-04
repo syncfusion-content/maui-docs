@@ -1,13 +1,13 @@
 ---
 layout: post
-title: How to Select a Tab in .NET MAUI Tab View | Syncfusion®
-description: Learn all about selecting a tab item programmatically in the Syncfusion® .NET MAUI Tab View (SfTabView) control and more.
+title: Select a tab in .NET MAUI Tab View | Syncfusion®
+description: Learn how to select a tab item programmatically in the Syncfusion® .NET MAUI Tab View control.
 platform: MAUI
 control: SfTabView
 documentation: UG
 ---
 
-# How to Select a Tab Item Programmatically in .NET MAUI Tab View
+# Select a tab item programmatically in .NET MAUI Tab View
 
 This section explains how to programmatically select a tab item and how to detect or act on the currently selected tab item in the .NET MAUI Tab View control:
 

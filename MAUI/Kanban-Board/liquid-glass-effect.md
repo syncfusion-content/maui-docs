@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Kanban Board | Syncfusion®
-description: Learn about Liquid Glass Effect support in the Syncfusion® .NET MAUI Kanban Board using SfGlassEffectView and the EnableLiquidGlassEffect property.
+title: Liquid Glass effect in .NET MAUI Kanban Board | Syncfusion®
+description: Learn about Liquid Glass effect support in the Syncfusion® .NET MAUI Kanban Board using SfGlassEffectView and the EnableLiquidGlassEffect property.
 platform: MAUI
 control: Kanban (SfKanban)
 documentation: ug
 appliesto: UI Component Suite, Gantt SDK
 ---
 
-# Liquid Glass Effect in .NET MAUI Kanban Board
+# Liquid Glass effect in .NET MAUI Kanban Board
 
 The Liquid Glass Effect provides a modern, translucent design with adaptive color tinting and light refraction for a clear, accessible, glass-like user experience. This section explains how to enable and customize the effect in the .NET MAUI Kanban Board control.
 

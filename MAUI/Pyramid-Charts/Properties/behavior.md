@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Behavior API Reference for .NET MAUI Pyramid Chart
+# Behavior API reference for .NET MAUI Pyramid Chart
 
 ## Properties
 

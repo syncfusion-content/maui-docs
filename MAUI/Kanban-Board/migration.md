@@ -114,19 +114,19 @@ The following table illustrates the API migration for the kanban.
 
 ## Known issue
 
-* **Smooth Drag Transition:** Drag transitions are smoother on mobile devices.
-* **Memory Optimization:** Control loading is optimized for mobile devices.
+* Smooth drag transition: Drag transitions are smoother on mobile devices.
+* Memory optimization: Control loading is optimized for mobile devices.
 
 ## Upcoming features
 
-* **Keep Card Support:** Retain specific cards in a column regardless of status changes.
-* **Placeholder Customization:** Customize the placeholder displayed during drag-and-drop.
-* **Multiple Category Support:** Assign cards to multiple categories for better organization.
-* **Custom Empty Column Template:** Define a custom template for columns with no cards.
+* Keep card support: Retain specific cards in a column regardless of status changes.
+* Placeholder customization: Customize the placeholder displayed during drag-and-drop.
+* Multiple category support: Assign cards to multiple categories for better organization.
+* Custom empty column template: Define a custom template for columns with no cards.
 
 ## Upcoming improvements
 
-* **Drag UI Enhancements:** The drag UI and invalidation indicator will be improved.
+* Drag UI enhancements: Improve the drag UI and invalidation indicator.
 
 ## Support and feedback
 

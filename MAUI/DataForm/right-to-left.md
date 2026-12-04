@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Right-to-Left in .NET MAUI DataForm | Syncfusion®
+title: Right-to-left in .NET MAUI DataForm | Syncfusion®
 description: Learn about right-to-left (RTL) flow direction support in Syncfusion® .NET MAUI DataForm (SfDataForm) for language and cultural customization.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# Right-to-Left in .NET MAUI DataForm
+# Right-to-left in .NET MAUI DataForm
 
 The `SfDataForm` supports changing the flow direction of the text to the right-to-left direction by setting the `FlowDirection` to `RightToLeft`.
 
@@ -32,4 +32,4 @@ this.Content = dataForm;
 {% endhighlight %}
 {% endtabs %}
 
-![Right to left in .NET MAUI DataForm.](images/right-to-left/right-to-left.png)
+![Right-to-left layout in .NET MAUI DataForm](images/right-to-left/right-to-left.png)

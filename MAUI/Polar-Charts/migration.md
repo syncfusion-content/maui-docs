@@ -466,7 +466,7 @@ this.Content = chart;
 </tr>
 </table>
 
-### Data Label
+### Data label
 
 To customize the data label appearance, create an instance of the [ChartDataMarker](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfChart.XForms.ChartDataMarker.html) class and add it to the [DataMarker](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfChart.XForms.ChartSeries.html#Syncfusion_SfChart_XForms_ChartSeries_DataMarker) of [Series](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfChart.XForms.ChartSeries.html). For [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html), you can set the [PolarDataLabelSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarDataLabelSettings.html) instance to the [DataLabelSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarSeries.html#Syncfusion_Maui_Charts_PolarSeries_DataLabelSettings) property, as shown in the below code sample.
 
@@ -692,7 +692,7 @@ this.Content = chart;
 
 * #FB49487 - Gradient Support for Line-Based Series in .NET MAUI Chart.
 
-## Unsupported Features and Limitations in .NET MAUI
+## Unsupported features and limitations in .NET MAUI
 
 The following features from Xamarin.Forms are not supported in .NET MAUI:
 

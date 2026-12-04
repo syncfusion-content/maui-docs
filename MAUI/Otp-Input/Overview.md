@@ -1,32 +1,32 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI OTP Input Control | Syncfusion®
+title: About Syncfusion® .NET MAUI OTP Input control | Syncfusion®
 description: Learn about the introduction of the Syncfusion® .NET MAUI OTP Input (SfOtpInput) control in your cross-platform applications.
 platform: MAUI
 control: SfOtpInput
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI OTP Input Control
+# About Syncfusion® .NET MAUI OTP Input control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput) (`SfOtpInput`) control is used to capture one-time passwords (OTP) in a structured and user-friendly format. It simplifies the process of entering verification codes received through SMS, email, or authentication apps, improving usability and security in .NET MAUI applications.
 
 ![.NET MAUI OTP Input](images/overview.png)
 
-## Business use cases
+## Use cases
 
 - Authentication systems that require secure OTP-based verification for login and account access.  
 - Banking and financial applications that use multi-factor authentication with OTP validation.  
 - E-commerce applications that perform transaction verification using one-time passwords.  
 - Enterprise applications that enforce secure user identity confirmation and access control.  
 
-## Key features
+## Key capabilities
 
-- **OTP length configuration support** allows defining the number of input fields based on OTP requirements.  
-- **Styling mode support** allows choosing visual styles such as outlined, filled, or underlined input fields.  
-- **Input type support** allows configuring field types such as numeric, text, or password for secure entry.  
-- **Separator support** allows adding custom separators between input fields for better readability.  
-- **Structured input layout support** allows improving user experience with clear and segmented input fields.  
+- OTP length: Define the number of input fields.
+- Styling modes: Choose outlined, filled, or underlined fields.
+- Input types: Configure numeric, text, or password fields.
+- Separators: Add separators between input fields.
+- Structured layout: Provide clear, segmented input fields.
 
 ## Globalization
 
@@ -81,12 +81,12 @@ The following table summarizes the globalization support available in this contr
 - [Numeric Entry](https://help.syncfusion.com/maui/numericentry/overview) for precise numeric input and validation scenarios, complementing OTP’s digit‑based entry.
 
 
-## See Also
+## See also
 
-- Getting Started shows a step‑by‑step guide to begin using the OTP Input control.  
-- Input Types explains the different input modes supported.  
-- Customization describes how to adjust appearance and layout behavior.
-- UI Kit provides interactive demos and ready-made UI examples. 
+- [Getting started](https://help.syncfusion.com/maui/otp-input/getting-started): Set up and use the OTP Input control.
+- [Input types](https://help.syncfusion.com/maui/otp-input/input-types): Understand the supported input modes.
+- [Customization](https://help.syncfusion.com/maui/otp-input/otpinput-customization): Adjust the control's appearance and layout.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and ready-made UI examples.
 
 ## Resources
 

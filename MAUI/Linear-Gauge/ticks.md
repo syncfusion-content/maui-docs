@@ -16,7 +16,7 @@ The default style of scale ticks is as follows.
 
 ![Initialize .NET MAUI Linear Gauge for axis](images/getting-started/default_linear_gauge.PNG)
 
-## Customize Tick Style
+## Customize tick style
 
 There are two types of ticks in the .NET MAUI Linear Gauge namely major and minor ticks. In the above image, the larger ticks are major ticks and the ticks between the major ticks are minor ticks. The major and minor ticks of a [`SfLinearGauge`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html?tabs=tabid-1) can be customized using the [`MajorTickStyle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html#Syncfusion_Maui_Gauges_SfLinearGauge_MajorTickStyle) and [`MinorTickStyle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html#Syncfusion_Maui_Gauges_SfLinearGauge_MinorTickStyle) properties. Both properties accept a [`LinearTickStyle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearTickStyle.html) object (which derives from [`GaugeTickStyle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeTickStyle.html)). The following properties can be customized for both the major and the minor ticks:
 * [`Stroke`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeTickStyle.html#Syncfusion_Maui_Gauges_GaugeTickStyle_StrokeProperty) – Customizes the tick color. Accepts a `Brush` value.
@@ -77,7 +77,7 @@ SfLinearGauge gauge = new SfLinearGauge();
 
 ![Customize the .NET MAUI Linear Gauge axis tick style](images/axis-ticks/axis-tick-style.PNG)
 
-## Customize Minor Tick Interval
+## Customize minor tick interval
 
 The major ticks are generated based on the [`Interval`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html#Syncfusion_Maui_Gauges_SfLinearGauge_Interval) property, which defines the interval between major ticks. For more details, refer to the [`Customize the interval between labels`](https://help.syncfusion.com/maui/linear-gauge/labels#customize-interval-between-labels) topic. The minor ticks are calculated using the [`MinorTicksPerInterval`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html#Syncfusion_Maui_Gauges_SfLinearGauge_MinorTicksPerInterval) property of [`SfLinearGauge`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html?tabs=tabid-1). By default, the value of this property is 1.
 
@@ -101,7 +101,7 @@ SfLinearGauge gauge = new SfLinearGauge();
 
 ![Customize .NET MAUI Linear Gauge ticks per interval](images/axis-ticks/minor-ticks-per-interval.PNG)
 
-## Change Tick Visibility
+## Change tick visibility
 
 The [`ShowTicks`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html#Syncfusion_Maui_Gauges_SfLinearGauge_ShowTicks) property of the scale is used to enable or disable the visibility of both the major and the minor ticks. The default value of this property is true.
 
@@ -125,7 +125,7 @@ SfLinearGauge gauge = new SfLinearGauge();
 
 ![Customize .NET MAUI Linear Gauge ticks visibility](images/axis-ticks/linear-gauge-tick-visibility.PNG)
 
-## Customize Tick Position
+## Customize tick position
 
 The linear scale allows you to position the ticks either inside or outside the scale track using the [`TickPosition`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html#Syncfusion_Maui_Gauges_SfLinearGauge_TickPosition) property. The available positions are [`Inside`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeElementPosition.html#Syncfusion_Maui_Gauges_GaugeElementPosition_Inside), [`Outside`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeElementPosition.html#Syncfusion_Maui_Gauges_GaugeElementPosition_Outside), and [`Cross`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeElementPosition.html#Syncfusion_Maui_Gauges_GaugeElementPosition_Cross). By default, ticks are positioned inside the scale track. N> The [`LabelPosition`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html#Syncfusion_Maui_Gauges_SfLinearGauge_LabelPosition) property is also set to `Outside` in the sample below for visual consistency. For details, refer to the [labels](https://help.syncfusion.com/maui/linear-gauge/labels) topic.
 
@@ -154,7 +154,7 @@ SfLinearGauge gauge = new SfLinearGauge();
 ![Set .NET MAUI Linear Gauge tick position](images/axis-labels/label-placement.PNG)
 
 
-## Customize Tick Offset
+## Customize tick offset
 
 The ticks can be moved near or far to the scale line using the [`TickOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html#Syncfusion_Maui_Gauges_SfLinearGauge_TickOffset) property. The offset is specified in device-independent units. The default value of tick offset is `double.NaN`, which means the offset is auto-calculated. When setting an offset for the ticks, the scale labels move with the ticks.
 

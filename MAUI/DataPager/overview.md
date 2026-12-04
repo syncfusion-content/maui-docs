@@ -8,30 +8,30 @@ documentation: ug
 keywords : maui datapager, datapager maui, maui paging, .net maui datapager, .net maui paging
 ---
 
-# About Syncfusion® .NET MAUI DataPager Control
+# About Syncfusion® .NET MAUI DataPager control
 
 The Syncfusion® [.NET MAUI DataPager](https://www.syncfusion.com/maui-controls/maui-pager) control is a standalone pagination control used to efficiently navigate through large datasets by dividing them into manageable pages. It provides a seamless user experience with intuitive navigation options and can be seamlessly integrated with data display controls like the SfDataGrid.
 
 ![.NET MAUI data pager overview ](Images/overview/data_pager.png)
 
-## Business use cases
+## Use cases
 
-- E-commerce applications that require efficient navigation through large product catalogs.
-- Data analytics dashboards that rely on paging for large datasets.
-- Admin panels and management systems handling users, orders, and transactions.
-- Reporting tools that display paginated records in a clear and compact format.
-- Mobile applications with limited screen space that need efficient data presentation.
+- E-commerce applications that navigate large product catalogs.
+- Analytics dashboards that page through large datasets.
+- Admin panels that manage users, orders, or transactions.
+- Reports that display paginated records.
+- Mobile applications that present data in limited screen space.
 
-## Key features
+## Key capabilities
 
-- **Normal and On-Demand Paging:** Load the entire data collection upfront or load pages dynamically on demand for better memory efficiency.
-- **Navigation options:** Supports First, Last, Previous, Next, and numeric button navigation with programmatic page switching.
-- **Customizable display modes:** Choose which navigation buttons to display (numeric only, navigation buttons, or both).
-- **Button customization:** Customize button shape, size, font size, and display behavior.
-- **Flexible orientation:** Arrange pager buttons horizontally or vertically.
-- **Auto-ellipsis support:** Automatically displays ellipsis buttons for navigating large page ranges.
-- **Style customization:** Customize colors, templates, and overall appearance.
-- **Page change events:** Handle `PageChanging` and `PageChanged` for custom operations.
+- Normal and on-demand paging: Load the complete collection or pages dynamically.
+- Navigation options: Navigate using first, last, previous, next, or numeric buttons.
+- Display modes: Show numeric buttons, navigation buttons, or both.
+- Button customization: Configure shape, size, font size, and spacing.
+- Orientation: Arrange buttons horizontally or vertically.
+- Auto-ellipsis: Navigate large page ranges with ellipsis buttons.
+- Style customization: Configure colors and templates.
+- Page change events: Handle `PageChanging` and `PageChanged`.
 
 ## Globalization
 
@@ -77,7 +77,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/datapager/overview" aria-label="MAUI DataPager Control overview">DataPager</a></td>
+<td><a href="/maui/datapager/overview" aria-label="MAUI DataPager control overview">DataPager</a></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
@@ -92,9 +92,9 @@ The following table summarizes the globalization support available in this contr
 - [Tab View](https://help.syncfusion.com/maui/tabview/overview) to switch between views or content sections in a structured way.
 - [TreeView](https://help.syncfusion.com/maui/treeview/overview) to display and navigate hierarchical content.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/datapager/getting-started) shows how to begin using the DataPager control step by step.
+- [Getting started](https://help.syncfusion.com/maui/datapager/getting-started) explains how to add the DataPager control.
 - [Appearance](https://help.syncfusion.com/maui/datapager/appearance) shows how to configure pager colors, styles, and templates.
 - [Customization](https://help.syncfusion.com/maui/datapager/customization) shows how to configure button shape, size, display mode, and ellipsis behavior.
 - [Paging Modes](https://help.syncfusion.com/maui/datapager/paging-modes) explains normal paging, on-demand paging, and programmatic navigation.
@@ -271,7 +271,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos" class="explore-link">
     Watch now

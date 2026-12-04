@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Maps | Syncfusion®
+title: Getting started with .NET MAUI Maps | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Maps control. Explore setup, layers, markers, shapes, and geographic visualization features.
 platform: MAUI
 control: SfMaps
@@ -9,7 +9,7 @@ keywords: .net maui maps, .net maui maps library.
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Maps
+# Getting started with .NET MAUI Maps
 
 This section explains the steps required to add the maps control with the shape layer and its elements such as data labels, tooltip, markers, and legends. This section covers only basic features needed to know to get started with Syncfusion® maps. Follow the steps below to add .NET MAUI Maps control to your project.
 
@@ -73,19 +73,19 @@ Before proceeding, ensure the following are set up:
 
 1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+3. Make sure the MAUI workloads are installed and configured as described in the [Rider documentation](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution**. Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Maps NuGet package
 
-1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
+1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.Maps](https://www.nuget.org/packages/Syncfusion.Maui.Maps/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, open the Terminal in Rider and manually run: `dotnet restore`
+3. Ensure the necessary dependencies are installed correctly and that the project is restored. If not, open the terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}
@@ -152,7 +152,7 @@ The [`ShapesSource`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.Ma
 * [`FromResource`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapSource.html#Syncfusion_Maui_Maps_MapSource_FromResource_System_String_) returns a MapSource that reads a shape source file embedded in an assembly.
 * [`FromStream`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapSource.html#Syncfusion_Maui_Maps_MapSource_FromStream_System_IO_Stream_) returns a MapSource that reads a shape source from a stream that supplies source data.
 
-### Loading a local file
+### Load a local file
 
 .NET MAUI Maps provides support to load the JSON data or shapefile from local path. 
 
@@ -183,7 +183,7 @@ map.Layer = layer;
 
 {% endtabs %}
 
-### Loading a remote file
+### Load a remote file
 
 .NET MAUI Maps provides support to load the JSON data or shapefile from the URI.
 
@@ -214,7 +214,7 @@ map.Layer = layer;
 
 {% endtabs %}
 
-### Loading an embedded file
+### Load an embedded file
 
 * Embedded sources are loaded based on their resource ID, which is composed of the name of the project and its location in the project. 
 * You can load both JSON data and shapefile.
@@ -252,7 +252,7 @@ map.Layer = layer;
 
 {% endtabs %}
 
-### Loading from stream
+### Load from a stream
 
 .NET MAUI Maps provides support to load the JSON data or shapefile as bytes from stream.
 

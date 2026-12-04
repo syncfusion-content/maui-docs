@@ -9,7 +9,7 @@ documentation: ug
 
 # Range selection in .NET MAUI DateTime Range Selector
 
-This section helps to learn about the range selection in the DateTime Range Selector.
+This section explains range selection behavior in the DateTime Range Selector.
 
 ## Discrete selection
 
@@ -70,7 +70,7 @@ rangeSelector.Content = chart;
 
 ![Range Selector date discrete mode](images/selection/step-duration.gif)
 
-## Interval Selection
+## Interval selection
 
 Both the thumbs are moved to the selected interval if the [EnableIntervalSelection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sliders.RangeSliderBase-1.html#Syncfusion_Maui_Sliders_RangeSliderBase_1_EnableIntervalSelection) property is true, otherwise the nearest thumb is moved to the touch position.
 
@@ -120,7 +120,7 @@ rangeSelector.Content = chart;
 
 ![Range Selector EnableIntervalSelection](images/selection/enableintervalselection.gif)
 
-## DragBehavior
+## Drag behavior
 
 ### OnThumb
 

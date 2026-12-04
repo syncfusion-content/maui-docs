@@ -1,21 +1,21 @@
 ---
 layout: post
-title: AI-Powered File Search in .NET MAUI TreeView | Syncfusion®
+title: AI-powered file search in .NET MAUI TreeView | Syncfusion®
 description: Learn how to search file metadata with natural-language queries using Azure OpenAI and the .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
 ---
 
-# AI-Powered Natural Language File Search in .NET MAUI TreeView
+# AI-powered natural-language file search in .NET MAUI TreeView
 
 This sample uses Azure OpenAI to match a natural-language query with files in a hierarchical data source and display the matching files in the Syncfusion [.NET MAUI TreeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html). The search considers each file's name, path, type, keywords, and dates rather than requiring an exact filename match.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrate Azure OpenAI with the .NET MAUI app
 
 Before implementing the file search flow, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [TreeView getting started](https://help.syncfusion.com/maui/treeview/getting-started) steps.
 
-## Implementing AI-Powered Natural Language File Search
+## Implement AI-powered natural-language file search
 
 **Step 1: Install the required packages**
 
@@ -32,7 +32,7 @@ dotnet add package Azure.AI.OpenAI --version 2.1.0
 
 The sample's `SemanticSearchService` creates an `AzureOpenAIClient` and uses the configured deployment to search the file metadata. The service sends the user's query and a metadata listing to the chat deployment. Its system instruction asks the model to identify relevant files and return their exact paths, one path per line.
 
-**Step 2: Display the Hierarchical File Data**
+**Step 2: Display the hierarchical file data**
 
 Bind `SfTreeView` to the file-node collection and set `ChildPropertyName` to the property that contains each folder's children. In this sample, the full tree is stored in `SalesFileNodes`.
 
@@ -50,7 +50,7 @@ Bind `SfTreeView` to the file-node collection and set `ChildPropertyName` to the
 
 Each file node includes a stable search path and metadata. The view model walks the hierarchy and creates a search record for every non-folder node. Folder paths are included as context, but folders are not sent as eligible file results.
 
-**Step 3: Build the Search Request**
+**Step 3: Build the search request**
 
 When a query is entered, the service combines it with the current file records. Each record sent to Azure OpenAI includes the file path, name, type, created date, modified date, and keywords when available.
 
@@ -93,13 +93,13 @@ private static string BuildUserPrompt(string query, IEnumerable<FileMetadataCont
 {% endhighlight %}
 {% endtabs %}
 
-**Step 4: Debounce the Query and Handle New Searches**
+**Step 4: Debounce the query and handle new searches**
 
 The page waits 350 milliseconds after the latest text change before starting a search. A new query cancels the previous request. A request-version check also ensures that a response from an older search cannot replace the latest results.
 
 The view model passes the cancellation token and current file metadata to `SearchFilesSemanticAsync`. Empty input clears the search instead of sending a query to Azure OpenAI.
 
-**Step 5: Validate the Returned Paths**
+**Step 5: Validate the returned paths**
 
 Treat model output as candidate paths, not as trusted data. The service parses path-like lines, normalizes separators and casing, and retains only paths that match records in the current file metadata. It then returns the canonical paths from the app's data:
 
@@ -124,7 +124,7 @@ return returnedPaths
 
 This validation prevents invented paths or folder paths from being used to create search results.
 
-**Step 6: Display Matches and Clear the Search**
+**Step 6: Display matches and clear the search**
 
 The view model uses the validated paths to identify matching files and their ancestor folders. The page displays a filtered tree containing those files and folders, expands the matching branches, and highlights the results. A badge shows the number of matching files.
 

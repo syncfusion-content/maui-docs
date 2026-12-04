@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Tile Layer in .NET MAUI Maps
+# Tile layer in .NET MAUI Maps
 
 The tile layer renders the tiles returned from web map tile services such as Bing Maps, OpenStreetMaps, Google Maps, TomTom, etc.
 
@@ -18,7 +18,7 @@ To learn more about the .NET MAUI Maps tile layer, you can check the following v
 
 <style>#MAUIMapsVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUIMapsVideoTutorial' src="https://www.youtube.com/embed/3z07lWrQy5I?start=397"></iframe>
 
-## Setting URL template
+## Set URL template
 
 The [`MapTileLayer`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html) needs to be added to the [`Layer`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html#Syncfusion_Maui_Maps_SfMaps_Layer) in [`SfMaps`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html). The URL of the providers must be set in the [`MapTileLayer.UrlTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_UrlTemplate) property.
 
@@ -31,7 +31,7 @@ We will replace the {z}, {x}, and {y} internally based on the current [`Center`]
 
 N> Some of the providers may need a subscription key. Please include them in the [`UrlTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_UrlTemplate) itself, as mentioned in the above example. Please note that the format may vary between each map provider. You can check the exact URL format needed for the providers on their official websites.
 
-## Adding OSM/OpenStreetMap
+## Add OSM/OpenStreetMap
 
 The OpenStreetMap is one of the tile/image providers which can be used free of cost. It returns map tiles for the requested coordinates for every request. The URL format of the OSM map provider is shown in the below code sample.
 
@@ -63,7 +63,7 @@ this.Content = map;
 
 ![Default view in .NET MAUI Maps](images/tile-layer/osm_maps_default.png)
 
-## Adding Bing maps
+## Add Bing maps
 
 An additional step is required for the Bing maps. The format of the required URL varies from the other tile services. Hence, we have added a top-level [`GetBingUrl`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_GetBingUrl_System_String_) method which returns the URL in the required format. The subscription key is needed for Bing Maps. You can create an API key by following the steps mentioned in this [`link`](https://learn.microsoft.com/en-us/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key) and append this key to the Bing Map URL before passing it to the [`GetBingUrl`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_GetBingUrl_System_String_) method. You can use the URL returned from this method to pass it to the [`UrlTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_UrlTemplate) property.
 
@@ -110,7 +110,7 @@ this.Content = map;
 
 ![TomTom maps default view in .NET MAUI Maps](images/tile-layer/tom_tom_default.png)
 
-## Changing the center latitude and longitude
+## Change the center latitude and longitude
 
 You can set the center position by setting the [`MapTileLayer.Center`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_Center) property. It represents the center position of the map layer.
 
@@ -216,7 +216,7 @@ tileLayer.DeleteTilesFromCache();
 
 You can add markers in the tile layer. The procedure is very similar to the shape layer. Kindly refer to the [markers](https://help.syncfusion.com/maui/maps/markers) section.
 
-##  Event
+## Event
 
 **Center changed event**
 

@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Inline Support in .NET MAUI Color Picker | Syncfusion®
-description: Learn all about Inline support in the Syncfusion® .NET MAUI Color Picker (SfColorPicker) control and more.
+title: Inline rendering in .NET MAUI Color Picker | Syncfusion®
+description: Learn how to embed the Syncfusion® .NET MAUI Color Picker in a page layout.
 platform: MAUI
 control: SfColorPicker
 documentation: UG
 keywords : .net maui color picker, maui color picker, .net maui color picker control, maui color picker control, .net maui color picker inline, maui color picker inline
 ---
 
-# Inline Support in .NET MAUI Color Picker
+# Inline rendering in .NET MAUI Color Picker
 
 The [.NET MAUI Color Picker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html) supports an inline rendering mode that embeds the color editor directly within the page layout, rather than opening it in a pop-up or flyout. By default, `IsInline` is `false`, so the picker is shown inside a pop-up triggered from the drop-down button.
 
@@ -18,7 +18,7 @@ Before using the [SfColorPicker](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 - `Syncfusion.Maui.Inputs`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/colorpicker/getting-started) documentation.
+For setup instructions, refer to [Getting started](https://help.syncfusion.com/maui/colorpicker/getting-started).
 
 ## Behavior
 
@@ -124,5 +124,5 @@ private void OnColorChanged(object sender, ColorChangedEventArgs e)
 ## See also
 
 * [Customization in .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/customization)
-* [Mode and Value](https://help.syncfusion.com/maui/colorpicker/mode)
-* [Display View Customization](https://help.syncfusion.com/maui/colorpicker/display-view)
+* [Mode and value](https://help.syncfusion.com/maui/colorpicker/mode)
+* [Display view customization](https://help.syncfusion.com/maui/colorpicker/display-view)

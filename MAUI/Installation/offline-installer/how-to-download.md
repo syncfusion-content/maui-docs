@@ -8,7 +8,7 @@ documentation: UG
 
 ---
 
-# Downloading Syncfusion<sup>®</sup> .NET MAUI offline installer
+# Download the Syncfusion<sup>®</sup> .NET MAUI offline installer
 
 **Applies to:** Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> .NET MAUI Offline Installer on Windows.
 
@@ -19,9 +19,9 @@ The Syncfusion<sup>®</sup> .NET MAUI installer can be downloaded from the [Sync
 
 ## Download the trial version
 
-Our 30-day trial can be downloaded in two ways:
+The 30-day trial can be downloaded in two ways:
 
-* Download the Free Trial Setup.
+* Download the free trial setup.
 * Start a trial through [NuGet.org](https://www.nuget.org/packages?q=syncfusion).
 
 ### Download free trial setup

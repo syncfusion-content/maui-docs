@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Zoom in .NET MAUI Interactive Viewer | Syncfusion®
+title: Zoom in the .NET MAUI Interactive Viewer | Syncfusion®
 description: Learn about zooming and panning actions on contents in Syncfusion® .NET MAUI Interactive Viewer control for enhanced content viewing.
 platform: MAUI
 control: SfInteractiveViewer
 documentation: ug
 ---
 
-# Zoom and Pan in .NET MAUI Interactive Viewer
+# Zoom and pan in .NET MAUI Interactive Viewer
 
-The[`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/maui-interactive-viewer) provides intuitive zoom and pan support, allowing users to explore content in greater detail and navigate seamlessly across large or complex views.
+The [`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/maui-interactive-viewer) provides zoom and pan support for exploring content in greater detail and navigating large or complex views.
 
 ## Enable zoom
 
@@ -136,7 +136,7 @@ this.Content = interactiveViewer;
 {% endtabs %}
 
 
-## Enable Pan
+## Enable pan
 
 Use the [`IsPanEnabled`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.InteractiveViewer.SfInteractiveViewer.html#Syncfusion_Maui_InteractiveViewer_SfInteractiveViewer_IsPanEnabled) property to enable or disable panning in the Interactive Viewer. By default, the `IsPanEnabled` property is set to `true`.
 
@@ -167,15 +167,15 @@ this.Content = interactiveViewer;
 {% endhighlight %}
 {% endtabs %}
 
-### PanAxis
+### Pan axis
 
 Use the [`PanAxis`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.InteractiveViewer.SfInteractiveViewer.html#Syncfusion_Maui_InteractiveViewer_SfInteractiveViewer_PanAxis) property to control the direction in which users can pan content in the Interactive Viewer.
 
 The `PanAxis` property supports the following values:
 
- * [`Horizontal`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.InteractiveViewer.PanAxis.html#Syncfusion_Maui_InteractiveViewer_PanAxis_Horizontal) – Allows panning only in the horizontal direction.
- * [`Vertical`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.InteractiveViewer.PanAxis.html#Syncfusion_Maui_InteractiveViewer_PanAxis_Vertical) – Allows panning only in the vertical direction.
- * [`Both`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.InteractiveViewer.PanAxis.html#Syncfusion_Maui_InteractiveViewer_PanAxis_Both) – Allows panning in both horizontal and vertical directions.
+* [`Horizontal`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.InteractiveViewer.PanAxis.html#Syncfusion_Maui_InteractiveViewer_PanAxis_Horizontal): Allows panning only in the horizontal direction.
+* [`Vertical`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.InteractiveViewer.PanAxis.html#Syncfusion_Maui_InteractiveViewer_PanAxis_Vertical): Allows panning only in the vertical direction.
+* [`Both`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.InteractiveViewer.PanAxis.html#Syncfusion_Maui_InteractiveViewer_PanAxis_Both): Allows panning in both horizontal and vertical directions.
 
 {% tabs %}
 {% highlight XAML hl_lines="2" %}

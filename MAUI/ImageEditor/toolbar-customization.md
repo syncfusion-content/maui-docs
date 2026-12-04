@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Toolbar Customization in .NET MAUI Image Editor | Syncfusion®
+title: Toolbar customization in .NET MAUI Image Editor | Syncfusion®
 description: Learn about customizing toolbar appearance, visibility, position, and orientation in Syncfusion® .NET MAUI Image Editor control.
 platform: MAUI
 control: SfImageEditor
 documentation: ug
 ---
 
-# Toolbar Customization in .NET MAUI Image Editor
+# Toolbar customization in .NET MAUI Image Editor
 
 Customize the built-in toolbar to adjust its appearance, visibility, position, and orientation, and add new toolbars.
 
@@ -243,7 +243,7 @@ N> Color palette colors are common for Text, Shape, and Pen.
 
 ![Toolbar color palette in .NET MAUI ImageEditor](images/toolbar/imageeditor-colorpalette.png)
 
-### Change the Toolbar Item to Enable or Disable State
+### Change the toolbar item enabled state
 
 Enable or disable the toolbar items by using the [`IsEnabled`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ImageEditor.ImageEditorToolbarItem.html#Syncfusion_Maui_ImageEditor_ImageEditorToolbarItem_IsEnabled) property in the [`ImageEditorToolbarItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ImageEditor.ImageEditorToolbarItem.html) class.
 

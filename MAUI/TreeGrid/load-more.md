@@ -8,7 +8,7 @@ documentation: ug
 keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegrid, .net maui tree grid load more, maui treegrid load more, treegrid load on demand
 ---
 
-# Load More in .NET MAUI Tree Grid
+# Load more in .NET MAUI Tree Grid
 
 To enable load more functionality in [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html), set the [AllowLoadMore](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowLoadMore) property to `true` and specify a [LoadMoreOption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreOption). When enabled, the load more view appears when the user scrolls to the end of the records. Depending on the option, the user taps the load more button, or the TreeGrid automatically executes the command, to load additional items from your data source.
 
@@ -84,7 +84,7 @@ public class EmployeeInfo
 
 N> Add the new items to the same observable collection that is bound to [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ItemsSource), so that the TreeGrid is notified about the new root nodes.
 
-## Load More Option
+## Load more option
 
 The [LoadMoreOption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreOption) property determines when the load more action is triggered. The default option is `Manual`.
 

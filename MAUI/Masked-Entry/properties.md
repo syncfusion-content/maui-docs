@@ -7,7 +7,7 @@ control: SfMaskedEntry
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Masked Entry
+# API reference for .NET MAUI Masked Entry
 
 ## Properties
 

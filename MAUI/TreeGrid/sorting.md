@@ -47,7 +47,7 @@ this.Content = treeGrid;
 
 <img alt="Programmatical sorting .NET MAUI Tree Grid" src="Images\sorting\maui-treegrid-programmatic-sorting.png" width="404">
 
-## Different modes of sorting
+## Sorting modes
 
 The `SfTreeGrid` sorts the data against one or more columns based on the `SfTreeGrid.SortingMode` property. The `SortingMode` contains the following properties:
 
@@ -101,7 +101,7 @@ this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
-## Show sort number
+## Show sort numbers
 
 The `SfTreeGrid` provides support to display the sequence numbers to denote the order of the column in which they are sorted during multiple columns sorting by setting the [SfTreeGrid.ShowSortNumbers](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ShowSortNumbers) is set to `true`. This is applicable when the `SfTreeGrid.SortingMode` property is `Multiple`.
 
@@ -127,7 +127,7 @@ this.Content = treeGrid;
 
 <img alt="Sort with sequence numbers .NET MAUI Data Grid" src="Images\sorting\maui-treegrid-show-sort-numbers.png" width="404">
 
-## Sort column in double tap
+## Sort column on double tap
 
 By default, the column gets sorted when the column header is clicked. This behavior can be changed to sort the column in a double-click action by setting the [SfTreeGrid.SortingGestureType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_SortingGestureType) property to [DoubleTap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSortingGestureType.html#Syncfusion_Maui_TreeGrid_TreeGridSortingGestureType_DoubleTap).
 
@@ -349,7 +349,7 @@ public class CustomSortComparer : IComparer<object>, ISortDirection
 {% endhighlight %}
 {% endtabs %}
 
-## Change sort icon color
+## Change the sort icon color
 
 The default sort icon color can be customized by setting the [TreeGridStyle.SortIconColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_SortIconColor) property.
 
@@ -395,7 +395,7 @@ this.Content = treeGrid;
 <img alt="Sort icon customization in MAUI Data Grid" src="Images\sorting\maui-treegrid-sort-icon-color.png" width="404">
 
 
-## Load sort icon through template
+## Load the sort icon through a template
 
 The `SfTreeGrid` uses an icon to indicate the ascending and descending states of sorting. You can personalize the sorting icon by using the [SfTreeGrid.SortIconTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_SortIconTemplate) property. This property allows you to define a custom template that appears in its regular form when the sort is in ascending order. It will rotate downward when the sort is in descending order. To implement this, refer to the following code snippet:
 
@@ -435,7 +435,7 @@ this.Content = treeGrid;
 
 <img alt="TreeGrid with sort icon template" src="Images\sorting\maui-treegrid-sort-icon-template.png" width="404">
 
-## Load sort icon through template selector
+## Load the sort icon through a template selector
 
 When choosing a `SortIconTemplate` as a [DataTemplateSelector](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplateselector?view=net-maui-10.0), you have the option to supply distinct templates for both the ascending and descending states of the sorting.
 
@@ -516,7 +516,7 @@ public class SortIconTemplate : DataTemplateSelector
 > **Note:**
 * When using data template selector, performance issues occur as the conversion template views take time within the framework.
 
-## Customize the size of sort icon
+## Customize the sort icon size
 
 The size of the sort icon can be customized when the icon is loaded through `SortIconTemplate` by setting the `HeightRequest` and `WidthRequest`. To implement this, please refer the following code snippet:
 

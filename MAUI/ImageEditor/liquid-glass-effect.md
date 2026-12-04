@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Liquid Glass Effect in .NET MAUI Image Editor | Syncfusion®
-description: Learn how to enable and customize the Liquid Glass Effect in Syncfusion® .NET MAUI Image Editor control.
+title: Liquid glass effect in .NET MAUI Image Editor | Syncfusion®
+description: Learn how to enable and customize the Liquid Glass effect in the Syncfusion® .NET MAUI Image Editor control.
 platform: MAUI
 control: SfImageEditor
 documentation: ug
 ---
 
-# Liquid Glass Effect in .NET MAUI Image Editor
+# Liquid glass effect in .NET MAUI Image Editor
 
 The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass-like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the `SfImageEditor` control.
 
@@ -19,7 +19,7 @@ Follow these steps to enable and configure the Liquid Glass Effect in the Image 
 
 To apply the Liquid Glass Effect to the `SfImageEditor` control, wrap it inside the [SfGlassEffectView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfGlassEffectView.html) class.
 
-For more details, refer to the [Liquid Glass Getting Started documentation](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
+For more details, refer to [Getting started with Liquid Glass](https://help.syncfusion.com/maui/liquid-glass-ui/getting-started).
 
 ### Step 2: Enable the liquid glass effect on the Image Editor
 

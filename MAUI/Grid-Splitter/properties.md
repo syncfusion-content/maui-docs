@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Grid Splitter control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Grid Splitter(SfGridSplitter) control.
+description: Learn about properties, methods, and events of the Syncfusion® .NET MAUI GridSplitter control.
 platform: maui
 control: SfGridSplitter
 documentation: ug
 ---
 
-# API Reference for .NET MAUI GridSplitter
+# API reference for .NET MAUI GridSplitter
 
 ## Properties
 

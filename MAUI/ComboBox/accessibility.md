@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Accessibility support in .NET MAUI ComboBox | Syncfusion®
-description: Learn here all about Accessibility support in Syncfusion® .NET MAUI ComboBox control, its elements and more.
+description: Learn about accessibility support in the Syncfusion® .NET MAUI ComboBox control.
 platform: MAUI
 control: SfComboBox
 documentation: ug

@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Combining Effects in .NET MAUI Effects View | Syncfusion®
-description: Learn all about the combination of effects support in Syncfusion® .NET MAUI Effects View control and more.
+title: Combining effects in .NET MAUI Effects View | Syncfusion®
+description: Learn how to combine effects in the Syncfusion® .NET MAUI Effects View control.
 platform: MAUI
 control: SfEffectsView
 documentation: UG
 ---
 
-# Combining Effects in .NET MAUI Effects View
+# Combining effects in .NET MAUI Effects View
 
 The `.NET MAUI Effects View` control supports applying multiple [SfEffects](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfEffects.html) in combination on a single view.
 
 The examples below use the XAML and C# tab pair to demonstrate each valid combination.
 
-## Highlight and Ripple on TouchDown
+## Highlight and ripple on touch down
 
 {% tabs %} 
 
@@ -74,7 +74,7 @@ this.Content = effectsView;
 
 {% endtabs %}
 
-## Highlight on TouchDown with Selection on LongPress
+## Highlight on touch down with selection on long press
 
 {% tabs %} 
 
@@ -137,7 +137,7 @@ this.Content = effectsView;
 
 {% endtabs %}
 
-## Ripple on TouchDown with Selection on TouchUp
+## Ripple on touch down with selection on touch up
 
 {% tabs %} 
 
@@ -200,7 +200,7 @@ this.Content = effectsView;
 
 {% endtabs %}
 
-## Highlight, Ripple on TouchDown with Selection on LongPress
+## Highlight and ripple on touch down with selection on long press
 
 {% tabs %} 
 
@@ -263,7 +263,7 @@ this.Content = effectsView;
 
 {% endtabs %}
 
-## Scale and Selection on LongPress
+## Scale and selection on long press
 
 {% tabs %} 
 

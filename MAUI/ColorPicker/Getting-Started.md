@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Getting Started with the .NET MAUI Color Picker | Syncfusion®
-description: Learn about getting started with the Syncfusion® .NET MAUI Color Picker (SfColorPicker) control, its elements, and more.
+title: Getting started with .NET MAUI Color Picker | Syncfusion®
+description: Learn how to set up and configure the Syncfusion® .NET MAUI Color Picker control.
 platform: MAUI
 control: SfColorPicker
 documentation: UG
 keywords : .net maui color picker, maui color picker, color picker, color palette
 ---
 
-# Getting Started with .NET MAUI Color Picker
+# Getting started with .NET MAUI Color Picker
 
 This section guides you through setting up and configuring a [Color Picker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html) in your .NET MAUI application. Follow the steps below to add a basic Color Picker to your project.
 
@@ -47,10 +47,10 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the command palette by pressing `Ctrl+Shift+P` and type **.NET:New Project** and enter.
+1. Open the command palette by pressing `Ctrl+Shift+P`, type **.NET: New Project**, and press **Enter**.
 2. Choose the **.NET MAUI App** template.
-3. Select the project location, type the project name and press **Enter**.
-4. Then choose **Create project**.
+3. Select the project location, type the project name, and press **Enter**.
+4. Choose **Create project**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Inputs NuGet package
 
@@ -73,7 +73,7 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the **.NET MAUI App** template.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
 2. Enter the Project Name, Solution Name, and Location.
 3. Select the .NET framework version and click **Create**.
 
@@ -137,6 +137,6 @@ The following gif image illustrates the result of the above code.
 
 ![.NET MAUI Color Picker.](Images/Overview/ColorPicker.gif){:width="420" height="574" loading="lazy"}
 
-You can download the Color Picker Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-ColorPicker)
+You can download the Color Picker getting started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-ColorPicker).
 
-N> You can refer to our [.NET MAUI Color Picker](https://www.syncfusion.com/maui-controls/maui-colorpicker) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI Color Picker example](https://github.com/SyncfusionExamples/maui-color-picker-samples) that shows you how to render the Color Picker in .NET MAUI.
+N> Explore [.NET MAUI Color Picker examples](https://github.com/SyncfusionExamples/maui-color-picker-samples) to see the control in .NET MAUI.

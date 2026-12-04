@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# UpDown Button in .NET MAUI Numeric Entry
+# Up/down buttons in .NET MAUI Numeric Entry
 
 This section describes how to change the value of the [Numeric Entry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html) control using the keyboard, the mouse scroll wheel, and the on-screen up-down buttons. It also covers placement, alignment, ordering, color, template customization, and auto-reverse behavior.
 
@@ -53,13 +53,13 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![.NET MAUI Numeric Entry value changed by key presses](GettingStarted_images/valuechange-bykeys.gif)
 
-## UpDown button placement
+## Up/down button placement
 
 You can increase or decrease the value of the `Numeric Entry` control using the on-screen up-down buttons. By default, the value of the [UpDownPlacementMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_UpDownPlacementMode) property is `Hidden` (the buttons are not displayed). Set `UpDownPlacementMode` to `Inline` for a horizontal layout, or to `InlineVertical` for a vertical layout.
 
 N> When the up-down buttons are visible, the value changes by the `SmallChange` step each time a button is pressed.
 
-### UpDown button placement: Inline
+### Up/down button placement: Inline
 
 {% tabs %}
 {% highlight XAML %}
@@ -87,7 +87,7 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![UpDown Placement in .NET MAUI Numeric Entry](UpDownButton_images/UpDownButtonPlacement.gif)
 
-### UpDown button placement: InlineVertical
+### Up/down button placement: InlineVertical
 
 {% tabs %}
 {% highlight XAML %}
@@ -115,11 +115,11 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![UpDown Vertical Placement in .NET MAUI Numeric Entry](UpDownButton_images/UpDownButtonPlacementVertical.png)
 
-## UpDown button alignment
+## Up/down button alignment
 
 You can adjust the alignment of the up-down buttons in the [Numeric Entry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html) control using the [UpDownButtonAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_UpDownButtonAlignment) property. Set its value to `Left`, `Right`, or `Both` to position the buttons on the left, right, or both sides of the entry field, respectively. The default value of `UpDownButtonAlignment` is `Right`.
 
-### UpDown button alignment: Left
+### Up/down button alignment: Left
 
 {% tabs %}
 {% highlight XAML %}
@@ -147,7 +147,7 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![UpDown alignment is Left in .NET MAUI Numeric Entry](UpDownButton_images/UpDownButtonAlignmentLeft.png)
 
-### UpDown button alignment: Right (default)
+### Up/down button alignment: Right (default)
 
 {% tabs %}
 {% highlight XAML %}
@@ -173,7 +173,7 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 {% endhighlight %}
 {% endtabs %}
 
-### UpDown button alignment: Both
+### Up/down button alignment: Both
 
 {% tabs %}
 {% highlight XAML %}
@@ -202,13 +202,13 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 ![UpDown alignment is Both in .NET MAUI Numeric Entry](UpDownButton_images/UpDownButtonAlignmentBoth.png)
 
 
-## UpDown button order
+## Up/down button order
 
 You can change the order of the up-down buttons in the `Numeric Entry` control using the [UpDownOrder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_UpDownOrder) property. Set its value to `UpThenDown` or `DownThenUp` to position the up button above the down button, or vice-versa.
 
 > The default value of `UpDownOrder` is `UpThenDown`.
 
-### UpDown button order: UpThenDown
+### Up/down button order: UpThenDown
 
 {% tabs %}
 {% highlight XAML %}
@@ -236,7 +236,7 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![UpDown Order is UpThenDown in .NET MAUI Numeric Entry](UpDownButton_images/UpDownButtonOrderUpThenDown.png)
 
-### UpDown button order: DownThenUp
+### Up/down button order: DownThenUp
 
 {% tabs %}
 {% highlight XAML %}
@@ -265,7 +265,7 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 ![UpDown Order is DownThenUp in .NET MAUI Numeric Entry](UpDownButton_images/UpDownButtonOrderDownThenUp.png)
 
 
-## UpDown button color
+## Up/down button color
 
 Customize the color of the up-down buttons using the [UpDownButtonColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_UpDownButtonColor) property. The property accepts a `Microsoft.Maui.Graphics.Color` value (or a color string in XAML).
 
@@ -298,7 +298,7 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![UpDownButtonColor support in .NET MAUI Numeric Entry](UpDownButton_images/UpDownButtonColor.png)
 
-## UpDown button template
+## Up/down button template
 
 Customize the appearance of the up-down buttons using the [UpButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_UpButtonTemplate) and [DownButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_DownButtonTemplate) properties, which accept a `DataTemplate`.
 
@@ -430,7 +430,7 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![AutoReverse support in .NET MAUI Numeric Entry](UpDownButton_images/AutoReverseSupport.gif)
 
-## See Also
+## See also
 
 * [Basic Features](https://help.syncfusion.com/maui/numericentry/basic-features)
 * [Formatting](https://help.syncfusion.com/maui/numericentry/formatting)

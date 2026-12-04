@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Funnel Chart in .NET MAUI Funnel Chart | Syncfusion®
+title: Funnel Chart API in .NET MAUI Funnel Chart | Syncfusion®
 description: This section lists the public API members for Chart in the Syncfusion® .NET MAUI Funnel Chart (SfFunnelChart) API.
 platform: maui
 control: SfFunnelChart
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Chart API Reference for .NET MAUI Funnel Chart
+# Chart API reference for .NET MAUI Funnel Chart
 
 ## Properties
 

@@ -10,13 +10,13 @@ appliesto: UI Component Suite, Gantt SDK
 
 # Events in .NET MAUI Kanban Board
 
-## CardTapped
+## Card tapped
 
 The [CardTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_CardTapped) event is raised when a card is tapped. The `CardTapped` event argument (`KanbanCardTappedEventArgs`) provides the following details:
 
-* [Column](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanCardTappedEventArgs.html#Syncfusion_Maui_Kanban_KanbanCardTappedEventArgs_Column) (`KanbanColumn`) - Returns the column that contains the tapped card.
-* [Index](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanCardTappedEventArgs.html#Syncfusion_Maui_Kanban_KanbanCardTappedEventArgs_Index) (`int`) - Returns the index of the tapped card within its column.
-* [Data](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanCardTappedEventArgs.html#Syncfusion_Maui_Kanban_KanbanCardTappedEventArgs_Data) (`object`) - Returns the data of the tapped card.
+* [Column](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanCardTappedEventArgs.html#Syncfusion_Maui_Kanban_KanbanCardTappedEventArgs_Column) (`KanbanColumn`): Returns the column that contains the tapped card.
+* [Index](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanCardTappedEventArgs.html#Syncfusion_Maui_Kanban_KanbanCardTappedEventArgs_Index) (`int`): Returns the index of the tapped card within its column.
+* [Data](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanCardTappedEventArgs.html#Syncfusion_Maui_Kanban_KanbanCardTappedEventArgs_Data) (`object`): Returns the data of the tapped card.
 
 The event is non-cancelable and is raised on a single tap of a card (not on long-press or double-tap).
 
@@ -114,7 +114,7 @@ public class KanbanViewModel
                 Title = "Xamarin - 6",
                 ImageURL = "People_Circle2.png",
                 Category = "Open",
-                Description = "Show the retrived data from the server in grid control",
+                Description = "Show the retrieved data from the server in grid control",
                 IndicatorFill = SolidColorBrush.Red,
                 Tags = new List<string> { "Bug", "Customer", "Breaking Issue" }
             }
@@ -155,7 +155,7 @@ public class KanbanViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## DragStart
+## Drag start
 
 The [`DragStart`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_DragStart) event is raised when a card starts to drag. The event argument provides the following properties:
 
@@ -282,7 +282,7 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## DragEnd  
+## Drag end
 
 [`DragEnd`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_DragEnd) event is triggered whenever the card is dropped or dragging action is canceled. The argument contains the following information.
 
@@ -294,7 +294,7 @@ public class ViewModel
 * [`TargetColumn`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanDragEndEventArgs.html#Syncfusion_Maui_Kanban_KanbanDragEndEventArgs_TargetColumn) - Used to get the current column which is the drop target for the card.
 * [`TargetIndex`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanDragEndEventArgs.html#Syncfusion_Maui_Kanban_KanbanDragEndEventArgs_TargetIndex) - Used to get the index of the card in target column.
 
-## DragEnter 
+## Drag enter
 
 [`DragEnter`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_DragEnter) event is triggered when a card enters into a column while dragging. The argument contains the following information.
 
@@ -306,7 +306,7 @@ public class ViewModel
 * [`TargetColumn`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanDragEnterEventArgs.html#Syncfusion_Maui_Kanban_KanbanDragEnterEventArgs_TargetColumn) - Used to get the column upon which the card enters.
 * [`TargetIndex`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanDragEnterEventArgs.html#Syncfusion_Maui_Kanban_KanbanDragEnterEventArgs_TargetIndex) - Used to get the index of the card in target column.
 
-## DragLeave 
+## Drag leave
 
 [`DragLeave`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_DragLeave) event is triggered when a card leaves a column while dragging. The argument contains the following information.
 
@@ -316,7 +316,7 @@ public class ViewModel
 * [`SourceIndex`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanDragEventArgs.html#Syncfusion_Maui_Kanban_KanbanDragEventArgs_SourceIndex) - Used to get the index of the card in source column.
 * [`TargetColumn`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.KanbanDragLeaveEventArgs.html#Syncfusion_Maui_Kanban_KanbanDragLeaveEventArgs_TargetColumn) - Used to get the column from which the card leaves.
 
-## DragOver
+## Drag over
 
 [`DragOver`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Kanban.SfKanban.html#Syncfusion_Maui_Kanban_SfKanban_DragOver) event is triggered when a card is dragged to a new index within a column. The argument contains the following information.
 

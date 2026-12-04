@@ -9,7 +9,7 @@ documentation: ug
 
 # Grouping in .NET MAUI DataForm
 
-The .NET MAUI DataForm supports the grouping of the editors, which are relevant to each other. Expand or collapse the group by tapping the group item.
+The .NET MAUI DataForm supports grouping editors that are related to each other. Expand or collapse a group by tapping its header.
 
 Grouping is achieved by defining the [Display](https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations.displayattribute?view=net-7.0) attribute or by handling the [GenerateDataFormItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.SfDataForm.html#Syncfusion_Maui_DataForm_SfDataForm_GenerateDataFormItem) event.
 
@@ -56,7 +56,7 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 
 ![Grouping editors in .NET MAUI DataForm.](images/grouping/grouping-editors.png)
 
-## Changing editors order in the group
+## Change editor order in a group
 
 **Using attribute**
 

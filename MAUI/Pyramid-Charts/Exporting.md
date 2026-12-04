@@ -73,7 +73,7 @@ To save the image to the photo album on iOS devices, add the following permissio
 
 If permission is denied by the user, the `SaveAsImage` method will fail silently. Consider implementing permission handling to notify users of the result.
 
-## Get the chart as a stream
+## Get the chart stream
 
 The [GetStreamAsync](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartBase.html#Syncfusion_Maui_Charts_ChartBase_GetStreamAsync_Syncfusion_Maui_Core_ImageFileFormat_) method of [SfPyramidChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPyramidChart.html) asynchronously returns the chart view as a `Stream` in the desired [ImageFileFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ImageFileFormat.html). The output stream can be passed to other components that accept streams, such as PDF, Excel, and Word. The supported image file formats are **JPEG (.jpeg, .jpg) and PNG (.png)**.
 

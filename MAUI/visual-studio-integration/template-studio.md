@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Template Studio in .NET MAUI - Syncfusion®
-description: Learn here about how to create the .NET MAUI application using Syncfusion<sup>®</sup> .NET MAUI Components with the help of template studio.
+title: Template Studio in .NET MAUI | Syncfusion®
+description: Learn how to create a .NET MAUI application using Syncfusion<sup>®</sup> components and Template Studio.
 platform: MAUI
 component: Syncfusion<sup>®</sup> Extensions
 documentation: ug
@@ -11,9 +11,9 @@ documentation: ug
 
 The .NET MAUI Template Studio, provided by Syncfusion<sup>®</sup>, helps you build .NET MAUI applications using Syncfusion<sup>®</sup> components. It includes the necessary components, NuGet references, namespaces, and rendering code to streamline development. The Template Studio also offers a project wizard that simplifies the process of creating applications with Syncfusion<sup>®</sup> components.
 
-The following steps below will assist you to create your **Syncfusion<sup>®</sup> .NET MAUI Application** through **Visual Studio 2022**:
+Follow these steps to create a **Syncfusion<sup>®</sup> .NET MAUI application** in **Visual Studio 2022**:
 
-N> Before use the Syncfusion<sup>®</sup> .NET MAUI Project Template, check whether the Syncfusion<sup>®</sup> .NET MAUI Template Studio Extension installed or not in Visual Studio Extension Manager by clicking on the Extensions > Manage Extensions > Installed. If this extension is not installed, install the extension by following the steps from the [download and installation](download-and-installation) help topic.
+N> Before using the Syncfusion<sup>®</sup> .NET MAUI project template, verify that the Syncfusion<sup>®</sup> .NET MAUI Template Studio extension is installed under **Extensions > Manage Extensions > Installed**. If it is not installed, follow the [download and installation](download-and-installation) guide.
 
 1. Open Visual Studio 2022 or later.
 
@@ -55,7 +55,7 @@ N> Before use the Syncfusion<sup>®</sup> .NET MAUI Project Template, check whet
 
     By unchecking the features checkboxes, you can unselect the features from the selected controls.
 
-6. The Configuration section will load if you choose to click the **Next** button or the **Configuration tab**. You can select the required .NET Core Version (.NET 10.0 or .NET 11.0)
+6. The Configuration section is displayed when you click **Next** or open the **Configuration** tab. Select the required .NET version (.NET 10.0 or .NET 11.0).
 
      ![Choose required Project Configuration](images/ConfigurationsTab.png)
 

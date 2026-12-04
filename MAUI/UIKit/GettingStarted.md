@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Getting Started with Essential® UI Kit for .NET MAUI | Syncfusion®
-description: Learn here about getting started with Syncfusion® Essential® UI Kit for .NET MAUI control, its elements and more.
+title: Getting started with Essential® UI Kit for .NET MAUI | Syncfusion®
+description: Learn how to add Essential® UI Kit screens to a .NET MAUI application.
 platform: maui
 control: Essential<sup>®</sup> UI Kit for .NET MAUI
 documentation: ug
 ---
 
-# Getting Started with Essential<sup>®</sup> UI Kit for .NET MAUI
+# Getting started with Essential<sup>®</sup> UI Kit for .NET MAUI
 
 There are two ways for including the UI Kit screens into your application:
 
@@ -15,11 +15,11 @@ There are two ways for including the UI Kit screens into your application:
 
 2. Copying the files from our [GitHub repository](https://github.com/syncfusion/essential-ui-kit-for-.net-maui), which is open source.
 
-To get start quickly with our **Essential<sup>®</sup> UI Kit for .NET MAUI**, you can check the below video.
+To get started quickly, watch this video.
 
 <style>#MAUIUIKitVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUIUIKitVideoTutorial' src='https://www.youtube.com/embed/WvlfHnXLOjI'></iframe>
 
-## Essential<sup>®</sup> UI Kit for .NET MAUI Extension
+## Essential<sup>®</sup> UI Kit for .NET MAUI extension
 
 This is the simplest way to integrate pre-defined screens into your application. Follow these steps to add screens to your app using our extension:
 
@@ -143,7 +143,7 @@ N> Syncfusion<sup>®</sup> licensing registration is required if you have instal
 {% endtabcontent %}
 {% endtabcontents %}
 
-## How to Render the Added Page?
+## Render the added page
 
 In a MAUI demo application, to set the added page as the startup page, you need to define it in the **App.xaml.cs** file. For instance, if you’ve added the **Login with Social Icon Page**, you can set it as the startup page using the following code snippet:
 
@@ -168,6 +168,6 @@ In real-world applications, you may need to do the following to use these XAML p
 1. Update the services to fetch data from a remote server or local database.
 2. Wire up the navigation and update the business logic in the view models.
 
-## Requesting Screens and Reporting Bugs
+## Request screens and report bugs
 
 If you would like to request a new screen or report a bug in existing screens, create a feature request or submit a bug through our [feedback portal](https://www.syncfusion.com/feedback/maui?control=ui-kit)

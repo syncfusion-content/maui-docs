@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---  
 
-# Migrating from Xamarin to .NET MAUI Numeric Entry
+# Migrate from Xamarin to .NET MAUI Numeric Entry
 
 To migrate easier from the Xamarin SfNumericTextBox and SfNumericUpDown to [.NET MAUI SfNumericEntry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html), most of the APIs are kept from the Xamarin SfNumericTextBox and SfNumericUpDown  in MAUI SfNumericEntry. However, to maintain the consistency of API naming in MAUI SfNumericEntry, rename some of the APIs. The APIs changed in MAUI SfNumericEntry from Xamarin SfNumericTextBox and SfNumericUpDown are detailed as follows.
 

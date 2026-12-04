@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Download and Setup in .NET MAUI with JetBrains | Syncfusion®
-description: Learn here more about how to download, install, and configure the Syncfusion® .NET MAUI Extension in JetBrains Rider.
+title: Download and setup .NET MAUI with JetBrains | Syncfusion®
+description: Learn how to download, install, and configure the Syncfusion® .NET MAUI extension in JetBrains Rider.
 platform: MAUI
 component: Common
 documentation: ug
 ---
 
-# Download and Setup Guide
+# Download and setup guide
 
 Before developing Syncfusion<sup>®</sup> .NET MAUI applications in JetBrains Rider, ensure that the required software and .NET MAUI development tools are installed and configured properly.
 
@@ -29,7 +29,7 @@ The following steps illustrate how to download and install JetBrains Rider.
 
 3. Launch JetBrains Rider after the installation is complete.
 
-## Configure .NET MAUI Support
+## Configure .NET MAUI support
 
 The following steps will guide you through configuring .NET MAUI support in JetBrains Rider.
 
@@ -45,7 +45,7 @@ The following steps will guide you through configuring .NET MAUI support in JetB
 
 4. Verify that the **.NET MAUI Application** template is available when creating a new solution.
 
-## Additional Platform Requirements
+## Additional platform requirements
 
 Depending on the target platform, install the following components:
 
@@ -53,7 +53,7 @@ Depending on the target platform, install the following components:
 
 * Xcode on macOS for iOS and Mac Catalyst application development.
 
-## Verify Installation
+## Verify installation
 
 1. Open JetBrains Rider and click **New Solution**.
 

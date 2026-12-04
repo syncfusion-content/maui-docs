@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Visual States in .NET MAUI CheckBox | Syncfusion®
-description: Learn about visual states support in Syncfusion® Essential Studio .NET MAUI CheckBox (SfCheckBox) control and more.
+title: Visual states in .NET MAUI CheckBox | Syncfusion®
+description: Learn about visual state support in the Syncfusion® .NET MAUI CheckBox control.
 platform: MAUI
 control: SfCheckBox
 documentation: UG
 ---
 
-# Visual States in .NET MAUI CheckBox
+# Visual states in .NET MAUI CheckBox
 
 The visual appearance of the [.NET MAUI CheckBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfCheckBox.html) can be customized using the **Visual State Manager** (VSM). The CheckBox control includes the following three visual states:
 
@@ -114,7 +114,7 @@ this.Content = checkBox;
 
 ![.NET MAUI CheckBox in the Intermediate visual state with blue fill and Intermediate State caption](Images/VisualStates/intermediatevs.png)
 
-## See Also
+## See also
 
 - [Visual customization in .NET MAUI CheckBox](https://help.syncfusion.com/maui/checkbox/visual-customization)
 - [Multiple choice with .NET MAUI CheckBox](https://help.syncfusion.com/maui/checkbox/multiple-choice)

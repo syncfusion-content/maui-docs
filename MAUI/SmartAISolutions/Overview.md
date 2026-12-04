@@ -13,7 +13,7 @@ Add AI features to your .NET MAUI apps without building models or services from 
 
 Each solution is a runnable sample backed by step‑by‑step guidance, so you can adapt it to your data and your domain.
 
-## Available Smart AI Solutions
+## Available Smart AI solutions
 
 Explore these AI-powered solutions for .NET MAUI and see how they can improve common app workflows.
 
@@ -230,7 +230,7 @@ line-height: 1;
 </tr>
 </table>
 
-## See Also
+## See also
 
 - [Syncfusion® Essential Studio® for .NET MAUI](https://help.syncfusion.com/maui/introduction/overview) 
 

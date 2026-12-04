@@ -7,7 +7,7 @@ control: SfNavigationDrawer
 documentation: UG
 ---
 
-# Setting Main Content in .NET MAUI Navigation Drawer
+# Set main content in .NET MAUI Navigation Drawer
 
 The main content of the [.NET MAUI Navigation Drawer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.NavigationDrawer.SfNavigationDrawer.html) is the area that stays visible behind the side pane. It is configured through the [ContentView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.NavigationDrawer.SfNavigationDrawer.html#Syncfusion_Maui_NavigationDrawer_SfNavigationDrawer_ContentView) property. When the user selects an item in the side pane (for example, a `ListView` item), update `ContentView` to switch the visible content within the same page.
 
@@ -19,9 +19,9 @@ Before using the [SfNavigationDrawer](https://help.syncfusion.com/cr/maui/Syncfu
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/navigationdrawer/getting-started) documentation.
 
-## Setting Main Content
+## Set main content
 
-The following code examples illustrate how to set the main content of the Navigation Drawer, along with a hamburger button that toggles the side pane. Choose **one** of the two approaches below - the XAML approach uses the page's named element, while the C# approach builds the control entirely in code.
+The following examples show how to set the main content of the Navigation Drawer and add a hamburger button that toggles the side pane. Choose the XAML or C# approach.
 
 {% tabs %}
 {% highlight xaml %}

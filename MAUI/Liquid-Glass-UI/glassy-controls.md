@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Syncfusion® .NET MAUI Controls with Liquid Glass Support
-description: Explore the Syncfusion® .NET MAUI controls that seamlessly integrate the Liquid Glass visual effect for stunning UI experiences.
+description: Explore Syncfusion® .NET MAUI controls that support the Liquid Glass visual effect.
 platform: MAUI
 control: General
 documentation: UG
@@ -9,7 +9,7 @@ documentation: UG
 
 # Liquid glass integration with Syncfusion® .NET MAUI controls
 
-The **Liquid Glass visual effect** brings a modern, frosted-glass aesthetic to your .NET MAUI applications, adding depth and elegance to your UI. Syncfusion® controls make it easy to enable and customize this effect, ensuring clarity, accessibility, and smooth performance across platforms.
+The Liquid Glass visual effect adds a frosted-glass appearance to .NET MAUI applications. Supported Syncfusion® controls provide options to enable and customize the effect.
  
 For detailed usage guidelines, customization options, and code examples, refer to the documentation for each control:
  

@@ -22,7 +22,7 @@ Before using the [SfSignaturePad](https://help.syncfusion.com/cr/maui/Syncfusion
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/signaturepad/getting-started) documentation.
 
-## Stroke Color
+## Stroke color
 
 Customize the stroke color of the SignaturePad control by setting the [StrokeColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SignaturePad.SfSignaturePad.html#Syncfusion_Maui_SignaturePad_SfSignaturePad_StrokeColor) property. The default stroke color is **Colors.Black**.
 
@@ -48,7 +48,7 @@ this.Content = signaturePad;
 
 ![SignaturePad stroke color](images/getting-started/stroke-color.png)
 
-## Stroke Thickness
+## Stroke thickness
 
 The thickness of the stroke can be customized by setting the [MinimumStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SignaturePad.SfSignaturePad.html#Syncfusion_Maui_SignaturePad_SfSignaturePad_MinimumStrokeThickness) and [MaximumStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SignaturePad.SfSignaturePad.html#Syncfusion_Maui_SignaturePad_SfSignaturePad_MaximumStrokeThickness) properties. Both properties accept `double` values.
 
@@ -125,7 +125,7 @@ private void OnContinueClicked(object? sender, EventArgs e)
 
 {% endtabs %}
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/signaturepad/getting-started)
 * [Events and Methods](https://help.syncfusion.com/maui/signaturepad/events-and-methods)

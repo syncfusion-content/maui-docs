@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Migration to .NET MAUI  Linear Progress Bar | Syncfusion®
+title: Migration to .NET MAUI Linear Progress Bar | Syncfusion®
 description: Learn about migration from Syncfusion® Xamarin Linear Progress Bar to .NET MAUI Linear Progress Bar with API comparisons.
 platform: MAUI
 control: SfLinearProgressBar
@@ -9,7 +9,7 @@ documentation: ug
 
 # Migration to .NET MAUI Linear Progress Bar
 
-To make the migration from the [Xamarin SfLinearProgressBar](https://www.syncfusion.com/xamarin-ui-controls/xamarin-progressbar) to [.NET MAUI SfLinearProgressBar](https://www.syncfusion.com/maui-controls/maui-progressbar) easier, most of the APIs from the Xamarin SfLinearProgressBar were kept in the .NET MAUI SfLinearProgressBar. However, to maintain the consistency of API naming in the .NET MAUI SfLinearProgressBar, some of the APIs have been renamed. Please find the difference in the following topics.
+Most APIs from the [Xamarin SfLinearProgressBar](https://www.syncfusion.com/xamarin-ui-controls/xamarin-progressbar) are retained in [.NET MAUI SfLinearProgressBar](https://www.syncfusion.com/maui-controls/maui-progressbar). Some APIs were renamed to maintain consistent .NET MAUI API naming. The following sections describe these changes.
 
 ## Initialize the control
 

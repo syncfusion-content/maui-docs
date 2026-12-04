@@ -7,7 +7,7 @@ control: Installation and Deployment
 documentation: UG
 ---
 
-# Installing Syncfusion<sup>®</sup> .NET MAUI Mac installer
+# Install the Syncfusion<sup>®</sup> .NET MAUI Mac installer
 
 **Applies to:** Syncfusion<sup>®</sup> Essential Studio<sup>®</sup> .NET MAUI Mac installer on macOS (Catalina or later).
 

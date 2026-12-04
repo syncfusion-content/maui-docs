@@ -7,7 +7,7 @@ control: SfMaskedEntry
 documentation: ug
 ---
 
-# Basic Features in .NET MAUI Masked Entry
+# Basic features in .NET MAUI Masked Entry
 
 ## Prerequisites
 
@@ -17,7 +17,7 @@ Before using the [SfMaskedEntry](https://help.syncfusion.com/cr/maui/Syncfusion.
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started) documentation.
 
-## Setting ClearButtonVisibility
+## Set ClearButtonVisibility
 
 The ClearButtonVisibility of type [ClearButtonVisibility](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ClearButtonVisibility) controls whether a clear button is displayed, which enables the user to clear the text. The default value of this property is `ClearButtonVisibility.Never`.
 
@@ -43,7 +43,7 @@ maskedEntry.ClearButtonVisibility = ClearButtonVisibility.WhileEditing;
 
 ![ClearButtonVisibility](MaskedEntry_Images/MaskedEntry_ClearButtonVisibility.png)
 
-## Setting MaskType
+## Set MaskType
 
 The [MaskType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_MaskType) property of type [MaskedEntryMaskType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.MaskedEntryMaskType.html) defines the masking format applied to the user input. The available values are:
 
@@ -52,7 +52,7 @@ The [MaskType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMask
 
 The default value is `MaskedEntryMaskType.Simple`.
 
-## Setting ClearButtonColor
+## Set ClearButtonColor
 
 The clear button icon color can be changed by using the [ClearButtonColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ClearButtonColor) property of type `Color`.
 
@@ -81,7 +81,7 @@ maskedEntry.ClearButtonColor = Colors.Red;
 
 ![ClearButtonColor](MaskedEntry_Images/MaskedEntry_ClearButtonColor.png)
 
-## Setting CursorPosition
+## Set CursorPosition
 
 The cursor position in the Masked Entry can either be obtained or updated using the [CursorPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_CursorPosition) property of type `int`. The default value of this property is `0`.
 
@@ -108,7 +108,7 @@ maskedEntry.CursorPosition = 3;
 {% endtabs %}
 
 
-## Setting FontSize
+## Set FontSize
 
 The Masked Entry control allows the user to customize the font size of the text inside the Entry part using the [FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_FontSize) property of type `double`. The default value of the FontSize property is `14`.
 
@@ -136,7 +136,7 @@ maskedEntry.FontSize = 18;
 
 ![FontSize](MaskedEntry_Images/MaskedEntry_FontSize.png)
 
-## Setting FontAttributes
+## Set FontAttributes
 
 The Masked Entry control allows the user to customize the font attribute of the text inside the Entry part using the [FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_FontAttributes) property of the type `FontAttributes`.
 
@@ -164,7 +164,7 @@ maskedEntry.FontAttributes = FontAttributes.Bold;
 
 ![FontAttributes](MaskedEntry_Images/MaskedEntry_FontAttributes.png)
 
-## Setting FontFamily
+## Set FontFamily
 
 The Masked Entry control allows the user to customize the text's font family inside the Entry part using the [FontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_FontFamily) property of the type `string`.
 
@@ -192,7 +192,7 @@ maskedEntry.FontFamily = "Lobster-Regular";
 
 ![FontFamily](MaskedEntry_Images/MaskedEntry_FontFamily.png)
 
-## Setting Keyboard
+## Set Keyboard
 
 The Masked Entry control allows the user to specify the virtual keyboard displayed when entering text using the [Keyboard](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_Keyboard) property of type `Keyboard`. The default value of this property is `Keyboard.Default`.
 
@@ -216,7 +216,7 @@ maskedEntry.Keyboard = Keyboard.Numeric;
 {% endhighlight %}
 {% endtabs %}
 
-## Setting Placeholder
+## Set Placeholder
 
 The Masked Entry control allows the user to define the text displayed when the Mask and Value are empty using the [Placeholder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_Placeholder) property of type `string`. The default value of the Placeholder property is `string.Empty`.
 
@@ -238,7 +238,7 @@ maskedEntry.Placeholder = "Enter the value";
 
 ![Placeholder](MaskedEntry_Images/MaskedEntry_Placeholder.png)
 
-## Setting PlaceholderColor
+## Set PlaceholderColor
 
 The Masked Entry control allows the user to customize the color of the placeholder text using the [PlaceholderColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_PlaceholderColor) property of type `Color`. The default value of the PlaceholderColor property is `Colors.Gray`.
 
@@ -262,7 +262,7 @@ maskedEntry.PlaceholderColor = Colors.Green;
 
 ![PlaceholderColor](MaskedEntry_Images/MaskedEntry_PlaceholderColor.png)
 
-## Setting TextColor
+## Set TextColor
 
 The Masked Entry control allows the user to customize the color of the entered text using the [TextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_TextColor) property of type `Color`. The default value of the TextColor property is `Colors.Black`.
 
@@ -290,7 +290,7 @@ maskedEntry.TextColor = Colors.Green;
 
 ![TextColor](MaskedEntry_Images/MaskedEntry_TextColor.png)
 
-## Setting prompt character
+## Set the prompt character
 
 Each mask displays a prompt character (`_`) in the absence of user input. Customize this prompt character by using the [PromptChar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_PromptChar) property of type `char`. The default value of the PromptChar property is `_`.
 
@@ -318,7 +318,7 @@ maskedEntry.PromptChar = '#';
 
 ![.NET MAUI Masked Entry prompt character](maskedentry_images/net-maui-masked-entry-prompt-char.png)
 
-## Setting Value
+## Set Value
 
 The [Value](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_Value) property sets the input value for the Masked Entry control. The default value of the Value property is `string.Empty`.
 
@@ -346,7 +346,7 @@ maskedEntry.Value = "12/02/2022";
 
 ![.NET MAUI Masked Entry value](maskedentry_images/net-maui-masked-entry-value.png)
 
-## Setting Stroke
+## Set Stroke
 
 The Masked Entry border color can be changed by using the [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_Stroke) property. The default value of the Stroke property is `Colors.LightGray`.
 
@@ -373,7 +373,7 @@ The following image illustrates the result of the above code:
 
 ![ShowBorder](MaskedEntry_Images/MaskedEntry_Stroke.png)
 
-## Setting ShowBorder
+## Set ShowBorder
 
 The [ShowBorder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ShowBorder) property of Masked Entry is used to modify the visibility of the border. Its default value is `true`. The following code example demonstrates how to change the border visibility:
 
@@ -400,7 +400,7 @@ The following image illustrates the result of the above code:
 
 ![ShowBorder](MaskedEntry_Images/MaskedEntry_ShowBorder.png)
 
-## Setting TextAlignment
+## Set TextAlignment
 
 The Masked Entry provides support to customize the text alignment by using the [HorizontalTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_HorizontalTextAlignment) and [VerticalTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_VerticalTextAlignment) properties.
 
@@ -431,7 +431,7 @@ The following image illustrates the result of the above code:
 
 ![TextAlignment](MaskedEntry_Images/MaskedEntry_TextAlignment.png)
 
-## Setting SelectAllOnFocus
+## Set SelectAllOnFocus
 
 The [SelectAllOnFocus](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_SelectAllOnFocus) property allows you to automatically select all the text in the Masked Entry when the control gains focus. This can improve user efficiency by making it easy to replace the entire content. The default value of this property is `false`.
 
@@ -458,7 +458,7 @@ maskedEntry.SelectAllOnFocus = true;
 {% endtabs %}
 
 
-## Setting IsReadOnly
+## Set IsReadOnly
 
 The [IsReadOnly](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_IsReadOnly) property (inherited from the `Entry` control) allows you to make the Masked Entry non-editable while keeping it focusable and selectable. When enabled, users can still focus and select text, but cannot modify the value via typing, cut, paste, or the keyboard. The default value of this property is `false`.
 
@@ -485,7 +485,7 @@ maskedEntry.IsReadOnly = true;
 {% endtabs %}
 
 
-## Setting ReturnType
+## Set ReturnType
 
 The [ReturnType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ReturnType) property specifies the return button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action button is pressed.
 
@@ -521,7 +521,7 @@ maskedEntry.ReturnType = ReturnType.Next;
 
 ![ReturnType](MaskedEntry_Images/MaskedEntry_ReturnType.png)
 
-## Setting ClearButtonPath
+## Set ClearButtonPath
 
 The [ClearButtonPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ClearButtonPath) property allows users to set the path for customizing the appearance of the Masked Entry clear button.
 
@@ -565,7 +565,7 @@ The following image illustrates the result of the above code:
 
 ![ClearButtonPath](MaskedEntry_Images/MaskedEntry_Clearbuttoncustomization.png)
 
-## Setting Return Command and Return Command Parameter
+## Set the return command and return command parameter
 
 - [ReturnCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ReturnCommand), of type `ICommand`, defines the command to be executed when the return key is pressed.
 - [ReturnCommandParameter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfMaskedEntry.html#Syncfusion_Maui_Inputs_SfMaskedEntry_ReturnCommandParameter), of type `object`, specifies the parameter for the `ReturnCommand`.
@@ -644,7 +644,7 @@ The following screenshot illustrates the AutomationIds of inner elements.
 
 ![AutomationId](MaskedEntry_Images/MaskedEntry_AutomationID.png)
 
-## See Also
+## See also
 
 * [Getting Started](https://help.syncfusion.com/maui/masked-entry/getting-started)
 * [Validation](https://help.syncfusion.com/maui/masked-entry/validation)

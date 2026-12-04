@@ -1,6 +1,6 @@
 ---
 layout : post
-title: About Syncfusion® .NET MAUI Interactive Viewer Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Interactive Viewer control | Syncfusion®
 description: Learn about introduction of Syncfusion® .NET MAUI Interactive Viewer control. Explore key features, elements, and component details.
 platform : MAUI
 control : SfInteractiveViewer
@@ -8,13 +8,13 @@ documentation : ug
 keywords: .net maui interactiveviewer, image view maui.
 ---
 
-# About Syncfusion® .NET MAUI Interactive Viewer Control 
+# About Syncfusion® .NET MAUI Interactive Viewer control
 
 The [`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/maui-interactive-viewer) provides intuitive navigation of visual content through zooming, panning, and rotating. It delivers a smooth viewing experience across desktop and mobile platforms, making it ideal for displaying large images, diagrams, and other graphical content.
 
 ![overview-in.net-maui-interactive-viewer](images\overview\overview-in.net-maui-interactive-viewer.webp){:width="313" .lazy .shadow-effect}
 
-## Business use cases
+## Use cases
 
 - Applications that require zooming, panning, and rotating of large images and graphical content.
 - Engineering and architectural systems for viewing technical drawings and blueprints.
@@ -22,12 +22,12 @@ The [`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/ma
 - E-commerce applications for interactive product image viewing.
 - Monitoring systems that require detailed inspection of visual content.
 
-## Key features
+## Key capabilities
 
-- **Zooming and panning** allows navigation of images and visual content for detailed viewing.
-- **Rotation** allows content to be rotated for viewing from different angles.
-- **Reset** allows quick restoration of the original view settings.
-- **Configurable zoom limits** allow controlling the minimum and maximum zoom levels.
+- Zooming and panning: Navigate images and visual content for detailed viewing.
+- Rotation: Rotate content for viewing from different angles.
+- Reset: Quickly restore the original view settings.
+- Configurable zoom limits: Control the minimum and maximum zoom levels.
 
 ## Globalization
 
@@ -87,13 +87,13 @@ The following table summarizes the globalization support available in this contr
 - [Carousel](https://help.syncfusion.com/maui/carousel-view/overview) for displaying and navigating collections of images and visual content.
 - [Cards](https://help.syncfusion.com/maui/cards/overview) for presenting visual content in structured and interactive layouts.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/interactive-viewer/getting-started) shows how to begin using the Interactive Viewer control step by step.
-- [Zooming and Panning](https://help.syncfusion.com/maui/interactive-viewer/zooming) shows how to navigate visual content using zoom and pan interactions.
-- [Rotate](https://help.syncfusion.com/maui/interactive-viewer/rotation) shows how to rotate visual content to different orientations.
-- [Reset](https://help.syncfusion.com/maui/interactive-viewer/reset) shows how to restore the viewer to its default state.
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and reference UI examples.
+- [Getting started](https://help.syncfusion.com/maui/interactive-viewer/getting-started): Set up and use the Interactive Viewer control.
+- [Zooming and panning](https://help.syncfusion.com/maui/interactive-viewer/zooming): Navigate visual content using zoom and pan interactions.
+- [Rotation](https://help.syncfusion.com/maui/interactive-viewer/rotation): Rotate visual content to different orientations.
+- [Reset](https://help.syncfusion.com/maui/interactive-viewer/reset): Restore the viewer to its default state.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and reference UI examples.
 
 ## Resources
 
@@ -229,7 +229,7 @@ The following table summarizes the globalization support available in this contr
     <div class="icon-circle">
         <span class="card-icon card-ai"></span>
     </div>
-    <h3 class="form-title">Feature Tour</h3>
+    <h3 class="form-title">Feature tour</h3>
 </div>
 <div class="form-description">Get a quick overview of key features and capabilities to kick start your journey.</div>
 <a href="https://www.syncfusion.com/maui-controls/maui-interactive-viewer" class="explore-link">
@@ -245,7 +245,7 @@ Explore Features
     <div class="icon-circle">
     <span class="card-icon card-showcase"></span>
   </div>
-    <h3 class="form-title">Showcase Samples</h3>
+    <h3 class="form-title">Showcase samples</h3>
 </div>
     <div class="form-description">Explore real-world sample apps to see components in action and learn by example.</div>
     <a href="https://github.com/syncfusion/maui-demos/tree/master/MAUI/InteractiveViewer" class="explore-link">
@@ -261,7 +261,7 @@ Explore Features
     <div class="icon-circle">
     <span class="card-icon card-videos"></span>
     </div>
-    <h3 class="form-title">Tutorial Videos</h3>
+    <h3 class="form-title">Tutorial videos</h3>
 </div>
     <div class="form-description">
       Watch step‑by‑step video guides to quickly understand concepts and implementation.
@@ -279,7 +279,7 @@ Explore Features
     <div class="icon-circle">
     <span class="card-icon card-knowledge-base"></span>
     </div>
-    <h3 class="form-title">Knowledge Base</h3>
+    <h3 class="form-title">Knowledge base</h3>
 </div>
     <div class="form-description">
        Find practical solutions, troubleshooting tips and how‑to guides for common scenarios.

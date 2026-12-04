@@ -104,7 +104,7 @@ this.Content = grid;
 
 > **Note:** The size of the `SfDataPager` is automatically adjusted based on the available screen size if the view cannot accommodate the numeric buttons specified in the `NumericButtonCount` property.
 
-## Customizing button size and font size of pager buttons
+## Customize button size and font size
 
 The `SfDataPager` button is loaded with a default width and height of 40. The default button font size of `SfDataPager` is 14. You can customize the button size and font size by setting the desired values for the [SfDataPager.ButtonSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_ButtonSize) and [SfDataPager.ButtonFontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_ButtonFontSize) properties, respectively.
 
@@ -151,7 +151,7 @@ this.Content = grid;
 
 <img alt="Button size and font size of .NET MAUI DataPager." src="Images\customization\net-maui-datapager-buttonsize-and-fontsize.png" width="404"/>
 
-## Customizing button spacing
+## Customize button spacing
 
 The `SfDataPager` buttons are loaded with a default spacing of 8. You can customize the button spacing by setting the desired values for the [SfDataPager.ButtonSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_ButtonSpacing).
 

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Load on Demand in .NET MAUI TreeView control | Syncfusion®
-description: Learn here all about Load on Demand support in Syncfusion® .NET MAUI TreeView (SfTreeView) control and more.
+title: Load on demand in .NET MAUI TreeView | Syncfusion®
+description: Learn how to configure load-on-demand support in Syncfusion® .NET MAUI TreeView.
 platform: MAUI
 control: SfTreeView
 documentation: ug
 ---
 
-# Load on Demand in .NET MAUI TreeView
+# Load on demand in .NET MAUI TreeView
 
 The `SfTreeView` enables loading child items only upon request through Lazy loading (load-on-demand). This feature allows loading child items from services when users expand the node. Initially, populate the root [Nodes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_Nodes) by assigning [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_ItemsSource), and subsequently, load child items when a node is expanded using [LoadOnDemandCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html#Syncfusion_Maui_TreeView_SfTreeView_LoadOnDemandCommand).
 
@@ -165,7 +165,7 @@ public class ViewModel
             menuItems.Add(new Model() { ItemName = "Codingbasics.mp4", HasChildNodes = false, ID = 121 });
             menuItems.Add(new Model() { ItemName = "Webdevelopment.mp4", HasChildNodes = false, ID = 122 });
         }
-    
+
         return menuItems;
     }
 }
@@ -182,8 +182,8 @@ public class Model : INotifyPropertyChanged
 
     public string? ItemName
     {
-        get 
-        { 
+        get
+        {
             return itemName;
         }
 
@@ -196,8 +196,8 @@ public class Model : INotifyPropertyChanged
 
     public int ID
     {
-        get 
-        { 
+        get
+        {
             return id;
         }
 
@@ -210,8 +210,8 @@ public class Model : INotifyPropertyChanged
 
     public bool HasChildNodes
     {
-        get 
-        { 
+        get
+        {
             return hasChildNodes;
         }
 

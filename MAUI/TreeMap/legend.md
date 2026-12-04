@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Legend in .NET MAUI TreeMap | Syncfusion®
-description: Legend in .NET MAUI TreeMap displays hierarchical data categories with customizable styles, helping users identify and interpret TreeMap data effectively.
+description: Learn how to configure and customize legends in .NET MAUI TreeMap.
 platform: maui
 control: TreeMap (SfTreeMap)
 documentation: ug

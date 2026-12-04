@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Right To Left in .NET MAUI TreeMap | Syncfusion®
+title: Right-to-left in .NET MAUI TreeMap | Syncfusion®
 description: Right To Left in .NET MAUI TreeMap supports RTL layouts for hierarchical data visualization, improving usability for right-to-left language users.
 platform: maui
 control: TreeMap (SfTreeMap)
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Right To Left in .NET MAUI TreeMap
+# Right-to-left in .NET MAUI TreeMap
 
 SfTreeMap supports changing the flow to the right-to-left direction by setting the `FlowDirection` to RightToLeft.
 

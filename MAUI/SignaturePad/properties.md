@@ -7,7 +7,7 @@ control: SfSignaturePad
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Signature Pad
+# API reference for .NET MAUI Signature Pad
 
 ## Properties
 

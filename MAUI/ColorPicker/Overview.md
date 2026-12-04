@@ -1,37 +1,37 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Color Picker Control | Syncfusion®
-description: Learn all about introduction of the Syncfusion® Essential Studio .NET MAUI Color Picker (SfColorPicker) control, its elements and more.
+title: About Syncfusion® .NET MAUI Color Picker control | Syncfusion®
+description: Learn about Syncfusion® .NET MAUI Color Picker control and its features.
 platform: MAUI
 control: SfColorPicker
 documentation: UG
 keywords : .net maui color picker, maui color picker, .net maui color picker control, maui color picker control, palette, spectrum
 ---
 
-# About Syncfusion® .NET MAUI Color Picker Control
+# About Syncfusion® .NET MAUI Color Picker control
 
 The [.NET MAUI Color Picker](https://www.syncfusion.com/maui-controls/maui-colorpicker) is a UI component that enables users to select a color from various color palettes or a spectrum. It is particularly useful in design, drawing, or customization scenarios within .NET MAUI applications.
 
    ![.NET MAUI Color Picker](Images/Overview/Spectrum.png)
 
-## Business use cases
+## Use cases
 
-- Design and drawing applications that require accurate color selection and customization tools.  
-- Theme configuration systems that allow users to personalize application appearance using color settings.  
-- Data visualization tools that require color selection for charts, indicators, and UI elements.  
-- Form-based applications that allow users to choose colors for preferences or customization settings.  
+- Design and drawing applications that require accurate color selection.
+- Theme configuration applications that personalize application appearance.
+- Data visualization applications that assign colors to charts and indicators.
+- Forms that let users select colors for preferences or custom settings.
 
-## Key features
+## Key capabilities
 
-- **Multiple color selection modes** allow switching between [Palette](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.ColorPickerMode.html#Syncfusion_Maui_Inputs_ColorPickerMode_Palette) and [Spectrum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.ColorPickerMode.html#Syncfusion_Maui_Inputs_ColorPickerMode_Spectrum) modes based on user preference.  
-- **Custom color support** allows adding or removing user-defined colors for flexibility in selection.  
-- **Manual color input** allows entering color values using RGB, HSV, and HEX formats for precise control.  
-- **Opacity control** allows adjusting the transparency level of the selected color.  
-- **Recent colors panel** allows accessing previously selected colors for quick reuse.  
-- **Theme adaptation support** allows aligning the control with application or system themes for consistent UI appearance.  
-- **No color option** allows clearing the selected color using a dedicated option.  
-- **Interaction control** allows enabling or disabling user interaction programmatically.  
-- **Inline mode support** allows embedding the color picker directly within the UI layout without requiring a popup.  
+- Multiple modes: Switch between Palette and Spectrum modes.
+- Custom colors: Add or remove user-defined colors.
+- Manual input: Enter RGB, HSV, and HEX values.
+- Opacity control: Adjust color transparency.
+- Recent colors: Reuse previously selected colors.
+- Theme adaptation: Match application or system themes.
+- No-color option: Clear the selected color.
+- Interaction control: Enable or disable user interaction.
+- Inline rendering: Embed the picker directly in the page layout.
 
 ## Globalization
 
@@ -88,11 +88,11 @@ The following table summarizes the globalization support available in this contr
 - [Slider](https://help.syncfusion.com/maui/slider/overview) for adjusting color values with precise range-based input.  
 - [Text Input Layout](https://help.syncfusion.com/maui/textinputlayout/overview) for entering or displaying color codes alongside labels and validation.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/colorpicker/getting-started) shows a step‑by‑step guide to begin using the Color Picker control.  
-- [Modes](https://help.syncfusion.com/maui/colorpicker/mode) explains palette and spectrum selection modes.  
-- [Customization](https://help.syncfusion.com/maui/colorpicker/customization) helps customize appearance and behavior of the control.  
+- [Getting started](https://help.syncfusion.com/maui/colorpicker/getting-started) explains how to add the Color Picker.
+- [Modes](https://help.syncfusion.com/maui/colorpicker/mode) explains palette and spectrum selection.
+- [Customization](https://help.syncfusion.com/maui/colorpicker/customization) explains appearance and behavior customization.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources
@@ -265,7 +265,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to learn implementation concepts.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/color-picker" class="explore-link">
     Watch now

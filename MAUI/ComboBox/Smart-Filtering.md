@@ -1,17 +1,17 @@
 ---
 layout: post
-title: AI-Powered Smart filtering in SfCombobox Control | Syncfusion®
-description: Learn about how to implement AI-powered Smart filtering using Syncfusion® .NET MAUI Combobox control(SfCombobox). 
+title: AI-powered smart filtering in .NET MAUI ComboBox | Syncfusion®
+description: Learn how to implement AI-powered smart filtering using the Syncfusion® .NET MAUI ComboBox control.
 platform: maui
 control: SfCombobox
 documentation: ug
 ---
 
-# Implementing AI-Powered Smart Filter in .NET MAUI Combobox
+# Implementing AI-powered smart filtering in .NET MAUI ComboBox
 
-This document will walk you through the implementation of an advanced filter functionality in the Syncfusion [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control. The example leverages the power of Azure OpenAI for an intelligent, AI-driven filter experience.
+This example shows how to implement AI-powered filtering in the Syncfusion [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control using Azure OpenAI.
 
-## Integrating Azure AI for Smart Filter
+## Integrating Azure AI for smart filtering
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
 
@@ -55,11 +55,11 @@ public async Task<string> GetResultsFromAI(string prompt, CancellationToken canc
 {% endhighlight %}
 {% endtabs %}
 
-## Implementing custom filtering in .NET MAUI Combobox
+## Implementing custom filtering in .NET MAUI ComboBox
 
 The [.NET MAUI ComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) control allows you to apply custom filter logic to suggest items based on your specific filter criteria by utilizing the [FilterBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html#Syncfusion_Maui_Inputs_SfComboBox_FilterBehavior) property, which is the entry point for our natural language filtering logic.
 
-**Step 1:** Let’s create a new business model to filter food names. Refer to the following code example.
+**Step 1:** Create a business model to filter food names.
 
 {% tabs %}
 {% highlight c# %}
@@ -267,7 +267,7 @@ Applying custom filtering to the [ComboBox](https://help.syncfusion.com/cr/maui/
 
 The following image demonstrates the output of the above AI-based filter using a custom filtering sample.
 
-![.NET MAUI Combobox With AI Smart filter.](Images/AIFilter/ai_smart_filter.gif)
+![.NET MAUI ComboBox with AI smart filtering](Images/AIFilter/ai_smart_filter.gif)
 
 You can find the complete sample from this [link.](https://github.com/syncfusion/maui-demos/tree/master/MAUI/SmartDemos/SampleBrowser.Maui.SmartDemos/Samples/SmartDemos/ComboBoxGettingStarted)  
 

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Events and Commands in .NET MAUI DateTime Range Selector | Syncfusion®
+title: Events and commands in .NET MAUI DateTime Range Selector | Syncfusion®
 description: Learn how to use events and commands in the Syncfusion® .NET MAUI DateTime Range Selector control to handle value changes, tooltips, and label customization.
 platform: maui
 control: SfDateTimeRangeSelector
 documentation: ug
 ---
 
-# Events and Commands in .NET MAUI DateTime Range Selector
+# Events and commands in .NET MAUI DateTime Range Selector
 
 This section explains how to add the events and commands for the DateTime Range Selector(SfDateTimeRangeSelector).
 
@@ -243,7 +243,7 @@ private void OnTooltipLabelCreated(object sender, SliderTooltipLabelCreatedEvent
 
 ![RangeSelector custom tooltip](images/tooltip/custom-tooltip.png)
 
-## Commands and their parameter
+## Commands and parameters
 
 ### Drag started command
 

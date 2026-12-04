@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Code Snippets - .NET MAUI Extension Visual Studio Code | Syncfusion®
-description: Learn here all about how to use code snippet utility of Syncfusion® .NET MAUI Extension for Visual Studio Code and much more.
+title: Code snippets for the .NET MAUI extension in Visual Studio Code | Syncfusion®
+description: Learn how to use Syncfusion® .NET MAUI code snippets in Visual Studio Code.
 platform: MAUI
 component: Common
 documentation: ug
 ---
 
-# Add Syncfusion<sup>®</sup> .NET MAUI component to your app
+# Add a Syncfusion<sup>®</sup> .NET MAUI component to your app
 
 The Syncfusion<sup>®</sup> .NET MAUI Code Sample Utility for Visual Studio Code provides ready-to-use samples for easily inserting Syncfusion<sup>®</sup> .NET MAUI components with various features into the XAML editor of your .NET MAUI application.
 
@@ -17,11 +17,11 @@ N> The Syncfusion<sup>®</sup> .NET MAUI code sample is available from Essential
 
 The following instructions outline the process of using the Syncfusion<sup>®</sup> .NET MAUI code snippet in your .NET MAUI application.
 
-1.	In Visual Studio Code, either open an existing .NET MAUI application or create a new .NET MAUI Application.
+1.	In Visual Studio Code, open an existing .NET MAUI application or create a new one.
 
 2.	Open the XAML file you require and position the cursor where you want to add the Syncfusion<sup>®</sup> component.
 
-3.	To access Syncfusion<sup>®</sup> .NET MAUI components with various features, type the **sf** word in the specified format.
+3.	To access Syncfusion<sup>®</sup> .NET MAUI components, type `sf` in the XAML editor, followed by the component name and feature.
 
 ```
 sf<Syncfusion® component name>-<Syncfusion® component feature>

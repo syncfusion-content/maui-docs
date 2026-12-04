@@ -1,15 +1,15 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Rating | Syncfusion®
+title: Getting started with .NET MAUI Rating | Syncfusion®
 description: Learn how to get started with Syncfusion® .NET MAUI Rating (SfRating) control, its elements and more.
 platform: maui
 control: Rating
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Rating
+# Getting started with .NET MAUI Rating
 
-This section explains how to configure a [Rating](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html) control in a real-time scenario and also provides a walk-through on some of the customization features available in SfRating control.
+This section explains how to configure a [Rating](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfRating.html) control and highlights common customization options.
 
 To quickly get started with the .NET MAUI Rating, watch this video.
 
@@ -68,15 +68,15 @@ Before proceeding, ensure the following are in place:
 
 Before proceeding, ensure the following are set up:
 
-1. Ensure you have the latest version of JetBrains Rider.
-2. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later is installed.
-3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
+1. Use the latest available JetBrains Rider version.
+2. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
+3. Make sure the MAUI workloads are installed and configured as described in the [Rider documentation](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start).
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI Inputs NuGet package
 

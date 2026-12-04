@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Chip control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Chip (SfChip) control.
+description: This section explains the properties, events, and methods of the Syncfusion® MAUI Chip control.
 platform: maui
 control: SfChips
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Chip
+# API reference for .NET MAUI Chip
 
 ## Chips
 
@@ -175,7 +175,7 @@ documentation: ug
 </tr>
 </table>
 
-## Chip Group
+## Chip group
 
 ### Properties
 

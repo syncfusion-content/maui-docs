@@ -205,7 +205,7 @@ namespace GettingStarted
 {% endhighlight %}
 {% endtabs %}
 
-Create a new XML file named `provider_path.xml` under **Resources → xml** folder of the Android project and add the following code:
+Create a new XML file named `provider_path.xml` under **Resources â†’ xml** folder of the Android project and add the following code:
 
 {% tabs %}
 {% highlight XAML %}
@@ -1269,7 +1269,7 @@ saveService.SaveAndView("ExportFeature.pdf", "application/pdf", stream);
 
 <img alt="MergedCells Exporting" src="Images/export-to-pdf/maui-datagrid-MergedCell.png" Width="404"/>
 
-## Exporting Multi-Row View
+## Exporting multi-row View
 
 The SfDataGrid can export records using the layout defined by its Multi-Row View. Enable this support by setting the [DataGridPdfExportingOption.CanExportMultiRowView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.Exporting.DataGridPdfExportingOption.html#Syncfusion_Maui_DataGrid_Exporting_DataGridPdfExportingOption_CanExportMultiRowView) property to `true` before calling `ExportToPdf`.
 

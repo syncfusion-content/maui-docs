@@ -7,7 +7,7 @@ control: SfRangeSelector
 documentation: ug
 ---
 
-# Thumb and Overlay in .NET MAUI Range Selector
+# Thumb and overlay in .NET MAUI Range Selector
 
 This section helps to learn about how to customize the thumb and thumb overlay in the Range Selector.
 

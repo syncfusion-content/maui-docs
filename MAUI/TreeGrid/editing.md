@@ -8,7 +8,7 @@ documentation: ug
 keywords: maui treegrid, .net maui treegrid, treegrid editing, maui tree grid editing, allow editing, begin edit, end edit, cancel edit
 ---
 
-# Editing in .NET MAUI TreeGrid (SfTreeGrid)
+# Editing in .NET MAUI TreeGrid
 
 The Syncfusion® [.NET MAUI TreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) (SfTreeGrid) supports editing cell values. Set the [SfTreeGrid.AllowEditing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowEditing) property to `true` to enable editing. The default value is `false`. Editing works at cell level, so [SfTreeGrid.NavigationMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_NavigationMode) must be `Cell` (the default value).
 
@@ -103,7 +103,7 @@ N> The `TreeGridColumn.AllowEditing` property takes priority over `SfTreeGrid.Al
 
 N> For `TreeGridCheckBoxColumn`, setting `AllowEditing` to `false` makes the check box read-only, and user interaction does not update the underlying data source.
 
-## Entering into edit mode
+## Entering edit mode
 
 The edit mode is entered by tapping the current cell, or by pressing the `F2` key on the current cell. The gesture is controlled by the [SfTreeGrid.EditTapAction](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_EditTapAction) property of type [TreeGridTapAction](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridTapAction.html). The supported values are:
 
@@ -182,7 +182,7 @@ N> The `LostFocusBehavior` property is applied by `TreeGridTextColumn` and `Tree
 
 N> Keyboard actions require [SfTreeGrid.AllowKeyboardNavigation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) to be enabled and `SelectionMode` not to be `None`. While a `TreeGridComboBoxColumn` cell is being edited, `Enter` ends the edit and moves to the next column.
 
-## Support for IEditableObject
+## IEditableObject support
 
 When the underlying data object implements [IEditableObject](https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.ieditableobject), the TreeGrid calls its methods during editing:
 

@@ -1,17 +1,17 @@
 ---
 layout: post
-title: Scale Effect in .NET MAUI Effects View | Syncfusion®
+title: Scale effect in .NET MAUI Effects View | Syncfusion®
 description: Learn about the scale effect in the Syncfusion® .NET MAUI Effects View (SfEffectsView) control and more.
 platform: MAUI
 control: SfEffectsView
 documentation: UG
 ---
 
-# Scale Effect in .NET MAUI Effects View
+# Scale effect in .NET MAUI Effects View
 
 The [SfEffects.Scale](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfEffects.html#Syncfusion_Maui_Core_SfEffects_Scale) effect smoothly scales the `Effects View` and its `Content` from the current size to a new size determined by the [ScaleFactor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfEffectsView.html#Syncfusion_Maui_Core_SfEffectsView_ScaleFactor).
 
-## Adding a Basic Scale
+## Add a basic scale
 
 The example below shrinks the `Effects View` to 85% of its current size when the user long-presses it. The other trigger properties are set to `None` so that only the `Scale` effect fires.
 
@@ -170,7 +170,7 @@ private async void SelectImage(SfEffectsView effectsView, Border tickFrame)
 
 ![Scale effect shrinking the view to eighty-five percent of its size](Effects_images/net_maui_scale_animation.png)
 
-## Customizing the Duration
+## Customize the duration
 
 The example below uses a longer animation duration so the scale is easier to see.
 

@@ -13,7 +13,7 @@ Syncfusion<sup>®</sup> enhances the user experience in .NET MAUI applications b
 
 N> The Syncfusion<sup>®</sup> Notification feature is available from Essential Studio<sup>®</sup> v22.1.34.
 
-## Notification Configuration
+## Notification configuration
 
 The Syncfusion<sup>®</sup> Options page allows you to configure notification settings. Customize trial and newer version notifications with a simple true or false toggle.
 
@@ -21,7 +21,7 @@ It can be accessed by clicking **Tools > Options > Syncfusion<sup>®</sup> > .NE
 
    ![Option Page](images/maui_optionPage.png)
 
-## Notification Types
+## Notification types
 
 **1. Syncfusion<sup>®</sup> Trial Application Notification**
 

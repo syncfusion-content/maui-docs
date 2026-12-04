@@ -1,31 +1,31 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Markdown Viewer Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Markdown Viewer control | Syncfusion®
 description: Learn about the introduction of the Syncfusion® Essential Studio .NET MAUI Markdown Viewer control, its rendering capabilities, and key features.
 platform: MAUI
 control: SfMarkdownViewer
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Markdown Viewer Control
+# About Syncfusion® .NET MAUI Markdown Viewer control
 
 The [.NET MAUI Markdown Viewer](https://www.syncfusion.com/maui-controls/maui-markdown-viewer) is a lightweight and efficient UI control that enables developers to render Markdown content with full formatting support. It provides a seamless way to display documentation, help content, release notes, and other rich text formats in both mobile and desktop applications.
 
 ![.NET MAUI MarkdownViewer](Images/maui-markdown-viewer-overview.png)
 
-## Business use cases
+## Use cases
 
 - Applications that display in-app documentation such as User guides and Onboarding content.  
 - Software products that present release notes and feature updates in a structured and readable format.  
 - Help and support modules that provide FAQs, troubleshooting guides, and instructional content.  
 - Content-driven applications that require rendering external or dynamic Markdown-based data.  
 
-## Key features
+## Key capabilities
 
-- **Standard Markdown rendering support** allows displaying headings, bold text, lists, tables, images, and code blocks with proper formatting.  
-- **Flexible input source support** allows loading Markdown content from local files, embedded resources, or strings.  
-- **Smooth scrolling support** allows navigating large Markdown documents with a fluid user experience across devices.  
-- **Automatic link rendering support** allows handling hyperlinks for external navigation or internal app navigation. 
+- Standard Markdown rendering: Display headings, bold text, lists, tables, images, and code blocks.
+- Flexible input sources: Load Markdown content from strings, local files, embedded resources, or URLs.
+- Smooth scrolling: Navigate large Markdown documents across devices.
+- Automatic link rendering: Handle hyperlinks for external or internal navigation.
 
 ## Globalization
 
@@ -82,12 +82,12 @@ The following table summarizes the globalization support available in this contr
 - [ListView](https://help.syncfusion.com/maui/listview/overview) for presenting structured content alongside Markdown views. 
 - [Text Input Layout](https://help.syncfusion.com/maui/textinputlayout/overview) for capturing and structuring input that can be used to create or update Markdown content.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/markdownviewer/gettingstarted) shows a step‑by‑step guide to begin using the MarkdownViewer control.  
-- [Data Binding](https://help.syncfusion.com/maui/markdownviewer/databinding) explains how to bind markdown content from local files or data sources to display formatted text easily.  
-- [Customization](https://help.syncfusion.com/maui/markdownviewer/appearance) helps customize appearance and behavior of the control.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
+- [Getting started](https://help.syncfusion.com/maui/markdownviewer/gettingstarted): Set up and use the Markdown Viewer control.
+- [Data binding](https://help.syncfusion.com/maui/markdownviewer/databinding): Bind Markdown content from local files or data sources.
+- [Customization](https://help.syncfusion.com/maui/markdownviewer/appearance): Customize the control's appearance and behavior.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control): Explore interactive demos and ready-made UI examples.
 
 ## Resources
 

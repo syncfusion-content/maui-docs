@@ -7,11 +7,11 @@ control: Toolbar (SfToolbar)
 documentation: ug
 ---
 
-# Toolbar Items in .NET MAUI Toolbar
+# Toolbar items in .NET MAUI Toolbar
 
 This section explains how to populate items for both default views and custom views using the [Items](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_Items) properties in [SfToolbar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html).
 
-## Toolbar Item Display Options
+## Toolbar item display options
 
 The Toolbar control supports displaying a default view for Toolbar items when the [View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_View) property of [SfToolbarItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html) is not defined. To render the default view, you need to define either the [Icon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_Icon) or [Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_Text) property of [SfToolbarItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html).
 
@@ -147,7 +147,7 @@ namespace ToolbarSample
 
 ![icons-toolbar-items](images/Icons.png)
 
-#### Icon Size
+#### Icon size
 
 The control provides an option to set the icon size for the Toolbar items. You can set the icon size for the Toolbar items using the [IconSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_IconSize) property.
 
@@ -584,7 +584,7 @@ namespace ToolbarSample
 
 {% endtabs %}
 
-#### Text Placement
+#### Text placement
 
 The control provides an option to place the text in the Toolbar items using the [TextPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_TextPosition) property. The text can be placed on the left, right, top, and bottom of the Toolbar items.
 
@@ -1013,7 +1013,7 @@ namespace ToolbarSample
 
 {% endtabs %}
 
-## Separator Item View
+## Separator item view
 
 The control allows you to add a separator view using the [SeparatorToolbarItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SeparatorToolbarItem.html) in the [Items](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_Items) property of SfToolbar.
 
@@ -1191,7 +1191,7 @@ namespace ToolbarSample
 
 ![separator-toolbar-items](images/separator-items.png)
 
-## Custom Item View
+## Custom item view
 
 You can add custom views, such as buttons, checkboxes, entries, etc., to the Toolbar using the [View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbarItem.html#Syncfusion_Maui_Toolbar_SfToolbarItem_View) property.
 
@@ -1303,7 +1303,7 @@ namespace ToolbarSample
 
 ![custom-view-toolbar-items](images/custom-view.png)
 
-## Item Spacing
+## Item spacing
 
 The control provides support for customizing the space between the Toolbar items using the [ItemSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.SfToolbar.html#Syncfusion_Maui_Toolbar_SfToolbar_ItemSpacing) property. 
 
@@ -1549,7 +1549,7 @@ public class ToolbarViewModel
 
 ![equal-spacing-toolbar-items](images/equal-spacing.png)
  
-## Toolbar Item Alignment Options
+## Toolbar item alignment options
 
 The control provides support for setting leading and trailing items using the [ItemAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarItemAlignment.html) property. The items set with `ItemAlignment` as [Start](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarItemAlignment.html#Syncfusion_Maui_Toolbar_ToolbarItemAlignment_Start) will be displayed at the leading position, and the items set with `ItemAlignment` as [End](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Toolbar.ToolbarItemAlignment.html#Syncfusion_Maui_Toolbar_ToolbarItemAlignment_End) will be displayed at the trailing position. By default, the items will be displayed in the center position.
 

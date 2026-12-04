@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Data Annotations in .NET MAUI DataForm | Syncfusion®
+title: Data annotations in .NET MAUI DataForm | Syncfusion®
 description: Learn how to use data annotations for validation in Syncfusion® .NET MAUI DataForm (SfDataForm) to enforce data quality and error handling rules.
 platform: maui
 control: SfDataForm
 documentation: ug
 ---
 
-# Data Annotations in .NET MAUI DataForm
+# Data annotations in .NET MAUI DataForm
 
 The DataForm supports the following attribute to handle the data, and these attributes can be accessed using the [System.ComponentModel.DataAnnotation](https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations?view=net-7.0) assembly.
 
@@ -211,7 +211,7 @@ public string Name { get; set; }
 {% endhighlight %}
 {% endtabs %}
 
-## ReadOnly attribute
+## Read-only attribute
 
 It specifies whether the data field is read only or not.
 

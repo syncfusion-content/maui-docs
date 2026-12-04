@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Sunburst Chart Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Sunburst Chart control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Sunburst Chart control, including drill-down, customization, and data visualization features.
 platform: maui
 control: SfSunburstChart
@@ -8,29 +8,29 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Sunburst Chart Control
+# About Syncfusion® .NET MAUI Sunburst Chart control
 
-The Syncfusion<sup>®</sup> .NET MAUI Sunburst Chart ([SfSunburstChart](https://www.syncfusion.com/maui-controls/maui-sunburst-charts)) is used to visualize hierarchical data structures. The chart organizes data in multiple levels, where each level represents a different category or subcategory. This visualization helps users understand relationships and dependencies within the data in an intuitive and user-friendly way.
+Syncfusion<sup>®</sup> .NET MAUI Sunburst Chart ([SfSunburstChart](https://www.syncfusion.com/maui-controls/maui-sunburst-charts)) visualizes hierarchical data structures. The chart organizes data in multiple levels, where each level represents a different category or subcategory. This visualization helps users understand relationships and dependencies within the data.
 
 ![Overview of MAUI Sunburst Chart.](Overview_image/Overview_Image.png)
 
-## Business use cases
+## Use cases
 
-- Business intelligence applications that require visualizing hierarchical data such as organizational structures or product categories.
-- Financial and analytics dashboards that display multi-level data distribution and contribution analysis.
-- Data-driven applications that require comparative insights across parent and child categories.
-- Scientific and research applications that visualize nested and hierarchical relationships in datasets.  
+- Business intelligence applications that visualize organizational structures or product categories.
+- Financial and analytics dashboards that display multi-level data distribution.
+- Data-driven applications that compare parent and child categories.
+- Scientific and research applications that visualize nested datasets.
 
-## Key features
+## Key capabilities
 
-- **Hierarchical data visualization** allows representing multiple levels of categories and subcategories effectively.  
-- **Data label** allows displaying labels for better readability of each segment.  
-- **Legend** allows identifying categories and understanding data representation clearly.  
-- **Tooltip** allows displaying additional information on interaction with segments.  
-- **Appearance customization** allows applying custom color palettes and styling to enhance visualization.  
-- **Center view** allows displaying additional information or summary content at the center of the chart. 
-- **Drill‑down** provides the ability to navigate into deeper levels of the chart, making it easier to view detailed data within large hierarchies.
-- **Selection** allows specific segments to be highlighted, giving clear focus on chosen parts of the chart.
+- Hierarchical data visualization: Display multiple levels of categories and subcategories.
+- Data labels: Display labels for each segment.
+- Legend: Identify categories and interpret segment colors.
+- Tooltip: Display additional information when a segment is interacted with.
+- Appearance customization: Apply custom color palettes and styling.
+- Center view: Display summary content at the chart center.
+- Drill-down: Navigate into deeper levels of hierarchical data.
+- Selection: Highlight segments for focused analysis.
 
 ## Globalization
 
@@ -91,11 +91,11 @@ The following table summarizes the globalization support available in this contr
 - [Circular Charts](https://help.syncfusion.com/maui/circular-charts/overview) for representing proportional data using pie and doughnut charts.
 - [Cartesian Charts](https://help.syncfusion.com/maui/cartesian-charts/overview) for visualizing tabular data trends and comparisons.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/sunburstchart/getting-started) shows a step‑by‑step guide to begin using the Sunburst Chart control.  
-- [Appearance](https://help.syncfusion.com/maui/sunburstchart/appearance) explains how to customize chart appearance and styling.  
-- [Labels](https://help.syncfusion.com/maui/sunburstchart/datalabels) helps configure data labels and segment display.  
+- [Getting Started](https://help.syncfusion.com/maui/sunburstchart/getting-started) provides setup instructions.
+- [Appearance](https://help.syncfusion.com/maui/sunburstchart/appearance) explains how to customize chart appearance.
+- [Labels](https://help.syncfusion.com/maui/sunburstchart/datalabels) explains how to configure data labels.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

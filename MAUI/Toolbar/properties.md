@@ -1,13 +1,13 @@
 ---
 layout: post
 title: Properties of .NET MAUI Toolbar control | Syncfusion®
-description: This section explains the properties, events and methods with Syncfusion® MAUI Toolbar (SfToolbar) control.
+description: Learn about the properties, methods, and events of the Syncfusion® MAUI Toolbar (SfToolbar) control.
 platform: maui
 control: SfToolbar
 documentation: ug
 ---
 
-#  API Reference for .NET MAUI Toolbar
+# API reference for .NET MAUI Toolbar
 
 ## Properties
 

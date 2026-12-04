@@ -7,7 +7,7 @@ control: SfSlider
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Slider
+# API reference for .NET MAUI Slider
 
 ## Properties
 

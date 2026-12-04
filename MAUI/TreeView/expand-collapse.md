@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Expand and Collapse in .NET MAUI TreeView Control | Syncfusion®
-description: Learn here all about Expand and Collapse support in the Syncfusion® .NET MAUI TreeView (SfTreeView) control and more.
+title: Expand and collapse in .NET MAUI TreeView | Syncfusion®
+description: Learn how to expand and collapse nodes in the Syncfusion® .NET MAUI TreeView control.
 platform: MAUI
 control: SfTreeView
 documentation: ug
@@ -25,7 +25,7 @@ When `ExpandActionTarget` is set to `Node`, tap input on either the content area
 {% tabs %}
 {% highlight xaml %}
 
-<syncfusion:SfTreeView x:Name="treeView" 
+<syncfusion:SfTreeView x:Name="treeView"
                        ExpandActionTarget="Node"/>
 
 {% endhighlight %}

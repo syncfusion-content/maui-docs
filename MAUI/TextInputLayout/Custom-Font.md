@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Font Customization in .NET MAUI Text Input Layout | Syncfusion®
+title: Font customization in .NET MAUI Text Input Layout | Syncfusion®
 description: Learn how to customize the font (size, family, and attributes) of the hint, helper, and error labels in the Syncfusion® .NET MAUI Text Input Layout control.
 platform: maui
 control: SfTextInputLayout
@@ -8,9 +8,9 @@ documentation: ug
 keywords: .net maui textinputlayout font customization, syncfusion text input layout font maui, sftextinputlayout hintlabelstyle maui, sftextinputlayout helperlabelstyle maui, sftextinputlayout errorlabelstyle maui, .net maui labelstyle fontfamily
 ---
 
-# Font Customization in .NET MAUI Text Input Layout
+# Font customization in .NET MAUI Text Input Layout
 
-The [.NET MAUI Text Input Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html) control allows to customize the appearance (size, attributes, and family) of the font by setting the [FontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.LabelStyle.html#Syncfusion_Maui_Core_LabelStyle_FontFamily), [FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.LabelStyle.html#Syncfusion_Maui_Core_LabelStyle_FontSize), and [FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.LabelStyle.html#Syncfusion_Maui_Core_LabelStyle_FontAttributes) properties of the [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.LabelStyle.html) class.
+The [.NET MAUI Text Input Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html) control customizes font size, attributes, and family through the [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.LabelStyle.html) properties.
 
 Refer to this [documentation](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/fonts) to configure the custom fonts in the .NET MAUI.
 
@@ -20,9 +20,7 @@ Before using the [SfTextInputLayout](https://help.syncfusion.com/cr/maui/Syncfus
 
 - `Syncfusion.Maui.Core`
 
-For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
-
-## Overview
+For a step-by-step setup, refer to the [Getting started](https://help.syncfusion.com/maui/textinputlayout/getting-started) documentation.
 
 The following `LabelStyle` properties are available on `Text Input Layout`:
 
@@ -32,7 +30,7 @@ The following `LabelStyle` properties are available on `Text Input Layout`:
 | [HelperLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_HelperLabelStyle) | Helper text below the input line. | Replaced by error text when `HasError` is `true`. |
 | [ErrorLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_ErrorLabelStyle) | Error text below the input line. | Rendered only when `HasError` is `true`. |
 
-### LabelStyle Properties
+### LabelStyle properties
 
 [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.LabelStyle.html) exposes the following font-related properties.
 
@@ -44,7 +42,7 @@ The following `LabelStyle` properties are available on `Text Input Layout`:
 | `TextColor` | `Color` | Theme default | Text color (useful alongside the font properties). |
 | `FontAutoScalingEnabled` | `bool` | `false` | Enables automatic font size adjustment based on device settings. |
 
-## Customize the Hint Label
+## Customize the hint label
 
 The floating hint label is customized using [HintLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_HintLabelStyle) property. The hint label is always visible.
 
@@ -83,7 +81,7 @@ Content = inputLayout;
 
 ![SfTextInputLayout with the hint label rendered in the Lobster-Regular font at 16 units](images/CustomFont/HintLabelStyle.png)
 
-## Customize the Hint Line Break Mode
+## Customize the hint line break mode
 
 The floating hint label behavior is customized using the [HintLineBreakMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_HintLineBreakMode) property. This property controls how long hint text is displayed when the available space is limited by applying .NET MAUI `LineBreakMode` values such as wrapping and truncation.
 
@@ -120,7 +118,7 @@ Content = inputLayout;
 
 ![SfTextInputLayout with the hint view](images/CustomFont/HintLinebreakMode.png)
 
-## Customize the Hint View 
+## Customize the hint view
 
 The floating hint label is customized using the [HintView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_HintView) property. This property allows any .NET MAUI `View` to be displayed as the floating hint label, enabling richer content such as styled text, icons, and other visual elements beyond a text-only hint.
 
@@ -207,7 +205,7 @@ The `Hint` value is included as a fallback, but it is not displayed while `HintV
 
 ![SfTextInputLayout with the hint view](images/CustomFont/HintView.png)
 
-## Customize the Helper Text Label
+## Customize the helper text label
 
 The helper text below the input line is customized using [HelperLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_HelperLabelStyle) property. When `HasError` is `true`, the helper text is replaced by the error text, so `HelperLabelStyle` has no visible effect in that state.
 
@@ -246,7 +244,7 @@ Content = inputLayout;
 
 ![SfTextInputLayout with the helper text rendered in the Lobster-Regular font at 12 units](images/CustomFont/HelperLabelStyle.png)
 
-## Customize the Error Text Label
+## Customize the error text label
 
 The error text is customized using [ErrorLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfTextInputLayout.html#Syncfusion_Maui_Core_SfTextInputLayout_ErrorLabelStyle) property and is visible only when `HasError` is set to `true`.
 
@@ -287,7 +285,7 @@ Content = inputLayout;
 
 ![SfTextInputLayout with the error text rendered in the Lobster-Regular font at 12 units](images/CustomFont/ErrorLabelStyle.png)
 
-## Apply a Unified Brand Style
+## Apply a unified brand style
 
 The following example applies a single font family to all three label styles so the input field has a consistent brand appearance.
 
@@ -330,7 +328,7 @@ Content = inputLayout;
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Assistive Labels](https://help.syncfusion.com/maui/textinputlayout/assistive-labels)
-- [Container Types](https://help.syncfusion.com/maui/textinputlayout/container-type)
+- [Container types](https://help.syncfusion.com/maui/textinputlayout/container-type)

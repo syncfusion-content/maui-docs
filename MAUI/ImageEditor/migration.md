@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Migrate from Xamarin to .NET MAUI Image Editor | Syncfusion®
-description: Learn about migration from Syncfusion® Xamarin Image Editor to .NET MAUI Image Editor control with API comparisons.
+title: Migrating from Xamarin to .NET MAUI Image Editor | Syncfusion®
+description: Learn how to migrate from Xamarin Image Editor to .NET MAUI Image Editor.
 platform: MAUI
 control: SfImageEditor
 documentation: ug
 ---
 
-# Migration from Xamarin Image Editor to .NET MAUI Image Editor
+# Migrating from Xamarin Image Editor to .NET MAUI Image Editor
 
 To make migration easier from the [Xamarin Image Editor](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfImageEditor.XForms.html) to the [.NET MAUI Image Editor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ImageEditor.html), most of the APIs from Xamarin Image Editor have been retained in the .NET MAUI Image Editor. However, to maintain the consistency of API naming in the .NET MAUI Image Editor, some of the APIs have been renamed. The API changes from Xamarin Image Editor to .NET MAUI Image Editor are detailed as follows.
 
