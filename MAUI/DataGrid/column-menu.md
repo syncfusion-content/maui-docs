@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Column Menu in .NET MAUI DataGrid | Syncfusion®
-description: Learn how to show and customize the column menu in Syncfusion .NET MAUI DataGrid.
+description: Learn how to display and customize the column menu in Syncfusion .NET MAUI DataGrid, including configuring menu items and user interactions.
 platform: MAUI
 control: SfDataGrid
 documentation: ug
