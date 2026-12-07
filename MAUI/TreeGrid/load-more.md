@@ -10,16 +10,14 @@ keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegr
 
 # Load More in .NET MAUI Tree Grid
 
-To enable load more functionality in [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html), set the [AllowLoadMore]() property to `true` and specify a [LoadMoreOption](). When enabled, the load more view appears when the user scrolls to the end of the records. Depending on the option, the user taps the load more button, or the TreeGrid automatically executes the command, to load additional items from your data source.
-
-N> The `syncfusion` prefix used in the XAML samples refers to `xmlns:syncfusion="clr-namespace:Syncfusion.Maui.TreeGrid;assembly=Syncfusion.Maui.TreeGrid"`.
+To enable load more functionality in [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html), set the [AllowLoadMore](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowLoadMore) property to `true` and specify a [LoadMoreOption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreOption). When enabled, the load more view appears when the user scrolls to the end of the records. Depending on the option, the user taps the load more button, or the TreeGrid automatically executes the command, to load additional items from your data source.
 
 ## Load more command
 
-The [LoadMoreCommand]() is an `ICommand` that executes when the user triggers a load more action. Use [LoadMoreCommandParameter]() to pass a parameter to your command. When no parameter is set, the `SfTreeGrid` instance is passed as the command parameter when the load more button is tapped.
+The [LoadMoreCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreCommand) is an `ICommand` that executes when the user triggers a load more action. Use [LoadMoreCommandParameter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreCommandParameter) to pass a parameter to your command. When no parameter is set, the `SfTreeGrid` instance is passed as the command parameter when the load more button is tapped.
 
 **Managing the loading state:**
-Set the [IsBusy]() property to `true` before loading items. This displays a loading indicator and prevents duplicate load more requests. Set it to `false` after the load completes. The loading indicator remains visible until `IsBusy` is set to `false`.
+Set the [IsBusy](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_IsBusy) property to `true` before loading items. This displays a loading indicator and prevents duplicate load more requests. Set it to `false` after the load completes. The loading indicator remains visible until `IsBusy` is set to `false`.
 
 **Example: Basic load more with command**
 
@@ -36,7 +34,7 @@ public partial class MainPage : ContentPage
         treeGrid = new SfTreeGrid();
         viewModel = new EmployeeViewModel();
         treeGrid.ItemsSource = viewModel.Employees;
-        treeGrid.ChildPropertyName = "ReportingPeople";
+        treeGrid.ChildPropertyName = "Children";
         treeGrid.AllowLoadMore = true;
         treeGrid.LoadMoreCommand = new Command(ExecuteLoadMoreCommand);
         this.Content = treeGrid;
@@ -56,13 +54,6 @@ using System.Collections.ObjectModel;
 
 public class EmployeeViewModel
 {
-    public ObservableCollection<EmployeeInfo> Employees { get; set; } = new();
-
-    public EmployeeViewModel()
-    {
-        this.LoadMoreItems();
-    }
-
     public void LoadMoreItems()
     {
         int count = Employees.Count;
@@ -73,12 +64,6 @@ public class EmployeeViewModel
     }
 }
 
-public class EmployeeInfo
-{
-    public string Name { get; set; } = string.Empty;
-    public string Title { get; set; } = string.Empty;
-    public ObservableCollection<EmployeeInfo> ReportingPeople { get; set; } = new();
-}
 {% endhighlight %}
 {% endtabs %}
 
@@ -86,9 +71,9 @@ N> Add the new items to the same observable collection that is bound to [ItemsSo
 
 ## Load More Option
 
-The [LoadMoreOption]() property determines when the load more action is triggered. The default option is `Manual`.
+The [LoadMoreOption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreOption) property determines when the load more action is triggered. The default option is `Manual`.
 
-| [TreeGridLoadMoreOption]() | Behavior |
+| TreeGridLoadMoreOption | Behavior |
 |---|---|
 | `Manual` | Displays a load more button at the end of the records. The user must tap the button to execute `LoadMoreCommand`. |
 | `Auto` | Executes `LoadMoreCommand` automatically when the last record is reached while scrolling. |
@@ -96,7 +81,7 @@ The [LoadMoreOption]() property determines when the load more action is triggere
 
 ### Configure load more options
 
-All three options use the same command pattern.
+All three options of [TreeGridLoadMoreOption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridLoadMoreOption.html) use the same command pattern.
 
 #### Auto (automatic loading at the end)
 
@@ -104,7 +89,7 @@ All three options use the same command pattern.
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowLoadMore="True"
                        LoadMoreOption="Auto"
                        LoadMoreCommand="{Binding LoadMoreCommand}">
@@ -131,7 +116,7 @@ private async void ExecuteLoadMoreCommand()
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowLoadMore="True"
                        LoadMoreOption="Manual"
                        LoadMoreCommand="{Binding LoadMoreCommand}">
@@ -145,7 +130,7 @@ private async void ExecuteLoadMoreCommand()
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowLoadMore="True"
                        LoadMoreOption="AutoOnScroll"
                        LoadMoreCommand="{Binding LoadMoreCommand}">
@@ -159,13 +144,13 @@ N> With `AutoOnScroll`, `LoadMoreCommand` is not executed on the initial load. I
 
 ### Display text
 
-Customize the text displayed in the load more button by setting the [LoadMoreText]() property. The default text is `Load More`.
+Customize the text displayed in the load more button by setting the [LoadMoreText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreText) property. The default text is `Load More`.
 
 {% tabs %}
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowLoadMore="True"
                        LoadMoreText="LOAD MORE"
                        LoadMoreCommand="{Binding LoadMoreCommand}">
@@ -180,9 +165,9 @@ treeGrid.LoadMoreCommand = new Command(ExecuteLoadMoreCommand);
 
 ### Position
 
-The position of the load more view can be customized by using the [LoadMorePosition]() property. By default, the load more view is displayed at the bottom.
+The position of the load more view can be customized by using the [LoadMorePosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMorePosition) property. By default, the load more view is displayed at the bottom.
 
-| [TreeGridLoadMorePosition]() | Description |
+| TreeGridLoadMorePosition | Description |
 |---|---|
 | `Bottom` | The load more view is displayed at the bottom of the TreeGrid. This is the default value. |
 | `Top` | The load more view is displayed at the top of the TreeGrid, below the header row. |
@@ -191,7 +176,7 @@ The position of the load more view can be customized by using the [LoadMorePosit
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowLoadMore="True"
                        LoadMorePosition="Top"
                        LoadMoreCommand="{Binding LoadMoreCommand}">
@@ -210,16 +195,16 @@ Customize the load more view appearance using the following `TreeGridStyle` prop
 
 | Property | Description |
 |---|---|
-| [LoadMoreBackground]() | Sets the background of the load more view. |
-| [LoadMoreButtonBackground]() | Sets the background of the load more button. |
-| [LoadMoreButtonTextColor]() | Sets the text color of the load more button. |
-| [LoadMoreIndicatorColor]() | Sets the color of the loading indicator. |
+| [LoadMoreBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_LoadMoreBackground) | Sets the background of the load more view. |
+| [LoadMoreButtonBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_LoadMoreButtonBackground) | Sets the background of the load more button. |
+| [LoadMoreButtonTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_LoadMoreButtonTextColor) | Sets the text color of the load more button. |
+| [LoadMoreIndicatorColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_LoadMoreIndicatorColor) | Sets the color of the loading indicator. |
 
 {% tabs %}
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowLoadMore="True"
                        LoadMoreOption="Manual">
     <syncfusion:SfTreeGrid.DefaultStyle>
@@ -242,7 +227,7 @@ treeGrid.DefaultStyle.LoadMoreIndicatorColor = Color.FromArgb("#CDB4DB");
 
 ## Change load more view size
 
-You can customize the load more view size by setting the `HeightRequest` and `WidthRequest` properties on the [LoadMoreView]() and on its button. The default height of the load more view is `54`, and the default size of the button is `116` x `40`.
+You can customize the load more view size by setting the `HeightRequest` and `WidthRequest` properties on the [LoadMoreView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreView) and on its button.
 
 {% tabs %}
 {% highlight c# %}
@@ -252,7 +237,7 @@ public MainPage()
     treeGrid = new SfTreeGrid();
     viewModel = new EmployeeViewModel();
     treeGrid.ItemsSource = viewModel.Employees;
-    treeGrid.ChildPropertyName = "ReportingPeople";
+    treeGrid.ChildPropertyName = "Children";
     treeGrid.AllowLoadMore = true;
     treeGrid.LoadMoreText = "Load More Items";
     treeGrid.LoadMoreView.HeightRequest = 50;
@@ -265,18 +250,9 @@ public MainPage()
 
 ## Custom load more view
 
-You can replace the built-in load more view with a custom view to match your application design. Create a class that derives from [TreeGridLoadMoreView](), override the required methods, and assign it to the `SfTreeGrid.LoadMoreView` property.
+You can replace the built-in load more view with a custom view to match your application design. Create a class that derives from [TreeGridLoadMoreView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridLoadMoreView.html), override the required methods, and assign it to the `SfTreeGrid.LoadMoreView` property.
 
 **When to use:** When the built-in load more button does not match your UI design, or you need custom behavior.
-
-| Member of `TreeGridLoadMoreView` | Description |
-|---|---|
-| `LoadMoreCommand` | The command that is executed by the view. The TreeGrid assigns its `LoadMoreCommand` to this property. |
-| `InitLoadMoreView()` | Protected virtual. Initializes the content of the view. Override it to create custom content. The base implementation creates the button and the indicator. |
-| `SetLoadMoreViewStyle(TreeGridStyle? style)` | Protected internal virtual. Applies the style of the TreeGrid to the view. |
-| `MeasureContent(double, double)` and `ArrangeContent(Rect)` | Protected override. Measure and arrange the content of the view. |
-| `OnDraw(ICanvas, RectF)` | Protected override. Draws the border lines of the view. |
-| `Dispose()` and `Dispose(bool)` | Releases the resources of the view. |
 
 {% tabs %}
 {% highlight c# %}
@@ -291,7 +267,7 @@ public partial class MainPage : ContentPage
         treeGrid = new SfTreeGrid();
         viewModel = new EmployeeViewModel();
         treeGrid.ItemsSource = viewModel.Employees;
-        treeGrid.ChildPropertyName = "ReportingPeople";
+        treeGrid.ChildPropertyName = "Children";
         treeGrid.AllowLoadMore = true;
         treeGrid.LoadMoreView = new CustomLoadMoreView();
         treeGrid.LoadMoreCommand = new Command(ExecuteLoadMoreCommand);
@@ -354,6 +330,3 @@ public class CustomLoadMoreView : TreeGridLoadMoreView
 }
 {% endhighlight %}
 {% endtabs %}
-
-N> The view displays the busy indicator that the base class creates. A custom view that overrides `InitLoadMoreView` without calling the base implementation does not display a loading indicator. Verification Required – the visibility of a custom view while `IsBusy` is `true` is not verified.
-

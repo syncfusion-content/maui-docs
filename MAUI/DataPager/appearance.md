@@ -57,23 +57,7 @@ The `SfDataPager` enables customization of its appearance using the following pr
 <td> {{'[NumericButtonTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.DataPagerStyle.html#Syncfusion_Maui_DataPager_DataPagerStyle_NumericButtonTextColor)'| markdownify }} </td>
 <td> Gets or sets the text color of the numeric buttons.</td>
 </tr>
-<tr>
-<td> {{'[FirstPageButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.DataPagerStyle.html#Syncfusion_Maui_DataPager_DataPagerStyle_FirstPageButtonTemplate)'| markdownify }} </td>
-<td> Gets or sets the template for the first page navigation button.</td>
-</tr>
-<tr>
-<td> {{'[LastPageButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.DataPagerStyle.html#Syncfusion_Maui_DataPager_DataPagerStyle_LastPageButtonTemplate)'| markdownify }} </td>
-<td> Gets or sets the template for the last page navigation button.</td>
-</tr>
-<tr>
-<td> {{'[NextPageButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.DataPagerStyle.html#Syncfusion_Maui_DataPager_DataPagerStyle_NextPageButtonTemplate)'| markdownify }} </td>
-<td> Gets or sets the template for the next page navigation button.</td>
-</tr>
-<tr>
-<td> {{'[PreviousPageButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.DataPagerStyle.html#Syncfusion_Maui_DataPager_DataPagerStyle_PreviousPageButtonTemplate)'| markdownify }} </td>
-<td> Gets or sets the template for the previous page navigation button.</td>
-</tr>
-</table>
+
 
 To apply custom style, follow the code example:
 
