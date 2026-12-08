@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Technical Indicators in .NET MAUI Cartesian Chart | Syncfusion®
-description: Learn how to add and customize technical indicators in the Syncfusion .NET MAUI Cartesian Chart (SfCartesianChart) control to analyze financial market trends and momentum.
+description: Learn how to add and customize technical indicators in the Syncfusion .NET MAUI Cartesian Chart (SfCartesianChart) to analyze market trends and momentum.
 platform: maui
 control: SfCartesianChart
 documentation: ug
