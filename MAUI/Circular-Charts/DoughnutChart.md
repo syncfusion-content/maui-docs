@@ -198,10 +198,6 @@ The following types are available for `CapStyle` property.
 
  To achieve smoother curves when using CapStyle values, consider increasing the [InnerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DoughnutSeries.html#Syncfusion_Maui_Charts_DoughnutSeries_InnerRadius) value. A higher InnerRadius reduces the radial thickness of the segment, allowing the Bezier curves to appear more natural and visually appealing.
 
-**BothCurve**
-
-You can customize the CapStyle property of the doughnut series based on its types.
-
 {% tabs %}
 
 {% highlight xaml %}
