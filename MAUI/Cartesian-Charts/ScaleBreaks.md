@@ -63,7 +63,7 @@ public class ViewModel
 
 ## Define a scale break
 
-Add a [ChartAxisScaleBreak](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html) to the [ScaleBreaks](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html#Syncfusion_Maui_Charts_NumericalAxis_ScaleBreaks) collection of the vertical `NumericalAxis`. Set the [Start](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_Start) and [End](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_End) properties to the axis values that you want to skip.
+Add a [ChartAxisScaleBreak]() to the [ScaleBreaks]() collection of the vertical `NumericalAxis`. Set the [Start]() and [End]() properties to the axis values that you want to skip.
 
 In the following example, the axis skips the values from 1000 to 2500. No company falls in that range, so the chart does not waste space on it.
 
@@ -132,7 +132,7 @@ this.Content = chart;
 
 ## Break position
 
-The skipped ranges split the axis into segments. The [BreakPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html#Syncfusion_Maui_Charts_NumericalAxis_BreakPosition) property of the axis decides how much of the axis length each segment gets. The [ScaleBreakPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ScaleBreakPosition.html) enum provides the following values:
+The skipped ranges split the axis into segments. The [BreakPosition]() property of the axis decides how much of the axis length each segment gets. The [ScaleBreakPosition]() enum provides the following values:
 
 | Value | Space for each segment depends on |
 |---|---|
@@ -232,7 +232,7 @@ this.Content = chart;
 
 ### Percent
 
-With `Percent`, you set the space of each segment with the [BreakPercent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_BreakPercent) property of the break that follows the segment. The default value is 50. The value must be between 0 and 100.
+With `Percent`, you set the space of each segment with the [BreakPercent]() property of the break that follows the segment. The default value is 50. The value must be between 0 and 100.
 
 The chart applies the percentages in axis order, from the first segment to the last:
 
@@ -339,11 +339,11 @@ this.Content = chart;
 
 You can change how the break looks with the following properties of `ChartAxisScaleBreak`:
 
-* [LineType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_LineType) - Draws the edges of the break as a `StraightLine` (default) or a `Wave`. The [ScaleBreakLineType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ScaleBreakLineType.html) enum defines these values.
-* [Fill](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_Fill) - Sets the color of the band between the edges. The default is white.
-* [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_Stroke) - Sets the color of the edge lines. The default is black.
-* [StrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_StrokeWidth) - Sets the thickness of the edge lines. The default is 1.
-* [BreakSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_BreakSpacing) - Sets the space that the break band takes on the axis. The default is 5.
+* [LineType]() - Draws the edges of the break as a `StraightLine` (default) or a `Wave`. The [ScaleBreakLineType]() enum defines these values.
+* [Fill]() - Gets or sets the color of the band between the edges. The default is white.
+* [Stroke]() - Gets or sets the color of the edge lines. The default is black.
+* [StrokeWidth]() - Gets or sets the thickness of the edge lines. The default is 1.
+* [BreakSpacing]() - Gets or sets the space that the break band takes on the axis. The default is 5.
 
 {% tabs %}
 
