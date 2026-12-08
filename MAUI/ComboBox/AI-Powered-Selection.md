@@ -13,9 +13,65 @@ This article demonstrates how to combine Azure OpenAI with the Syncfusion® [.NE
 
 The sample uses the Azure OpenAI .NET SDK, dependency injection (DI), and a ViewModel that owns the request, selection, loading state, and errors. The page hosts the query field and MultiSelect ComboBox, and delegates selection changes to the ViewModel.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrating Azure AI for Smart Selection
 
-Before implementing the selection flow, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [ComboBox getting started](https://help.syncfusion.com/maui/combobox/getting-started) steps.
+Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) and complete the required setup steps. Also complete the [ComboBox getting started](https://help.syncfusion.com/maui/combobox/getting-started) steps.
+
+The `GetResultsFromAI` method sends the user's natural-language request to Azure OpenAI with a system message that restricts the model to exact fruit names from the menu. It returns the trimmed model response, which contains one fruit name per line, and the ViewModel uses that response to select the matching fruits.
+
+The method throws an `InvalidOperationException` when the API key is still the placeholder value, when Azure OpenAI returns HTTP 401 or 404, or when the response has no content.
+
+{% tabs %}
+{% highlight c# %}
+
+public async Task<string> GetResultsFromAI(
+    string prompt,
+    CancellationToken cancellationToken = default)
+{
+    if (ApiKey == "REPLACE_WITH_ROTATED_AZURE_OPENAI_API_KEY")
+        throw new InvalidOperationException(
+            "Set a rotated Azure OpenAI API key in FruitSelectionAzureAIService before running the sample.");
+
+    var client = new AzureOpenAIClient(new Uri(Endpoint), new AzureKeyCredential(ApiKey));
+    var chatClient = client.GetChatClient(DeploymentName);
+    var messages = new List<ChatMessage>
+    {
+        new SystemChatMessage(
+            "You are an AI fruit-selection assistant for a MultiSelect fruit menu. " +
+            "Choose fruits from the provided menu that match the user's natural-language request. " +
+            "Return ONLY the exact fruit Names from the menu, one per line. " +
+            "Do NOT include tags, numbers, dashes, bullets, explanations, or any preamble. " +
+            "If no fruit matches, return exactly the word: Empty"),
+        new UserChatMessage(prompt)
+    };
+
+    ChatCompletion completion;
+    try
+    {
+        completion = await chatClient.CompleteChatAsync(
+            messages,
+            cancellationToken: cancellationToken);
+    }
+    catch (ClientResultException ex) when (ex.Status == 401)
+    {
+        throw new InvalidOperationException(
+            "Azure OpenAI returned 401. Verify that the API key belongs to the resource at the configured endpoint.", ex);
+    }
+    catch (ClientResultException ex) when (ex.Status == 404)
+    {
+        throw new InvalidOperationException(
+            $"Azure OpenAI returned 404. Verify that deployment '{DeploymentName}' exists on the configured resource.", ex);
+    }
+
+    var content = string.Concat(completion.Content.Select(part => part.Text));
+    if (string.IsNullOrWhiteSpace(content))
+        throw new InvalidOperationException("Azure OpenAI returned empty content.");
+
+    return content.Trim();
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Implementing AI-Powered Multi-Selection
 
@@ -42,7 +98,7 @@ namespace SmartAIComboBox;
 
 public interface IFruitSelectionAIService
 {
-    Task<string> GetCompletionAsync(
+    Task<string> GetResultsFromAI(
         string prompt,
         CancellationToken cancellationToken = default);
 }
@@ -68,47 +124,7 @@ public sealed class FruitSelectionAzureAIService : IFruitSelectionAIService
     private const string DeploymentName = "YOUR_DEPLOYMENT_NAME";
     private const string ApiKey = "YOUR_API_KEY";
 
-    public async Task<string> GetCompletionAsync(
-        string prompt,
-        CancellationToken cancellationToken = default)
-    {
-        var client = new AzureOpenAIClient(
-            new Uri(Endpoint),
-            new AzureKeyCredential(ApiKey));
-        var chatClient = client.GetChatClient(DeploymentName);
-        var messages = new List<ChatMessage>
-        {
-            new SystemChatMessage(
-                "You are an AI fruit-selection assistant for a MultiSelect fruit menu. " +
-                "Choose matching fruits from the provided menu. Return only exact fruit names, " +
-                "one per line, without bullets or explanations. If none match, return Empty."),
-            new UserChatMessage(prompt)
-        };
-
-        ChatCompletion completion;
-        try
-        {
-            completion = await chatClient.CompleteChatAsync(
-                messages,
-                cancellationToken: cancellationToken);
-        }
-        catch (ClientResultException ex) when (ex.Status == 401)
-        {
-            throw new InvalidOperationException(
-                "Azure OpenAI returned 401. Verify the API key for the configured endpoint.", ex);
-        }
-        catch (ClientResultException ex) when (ex.Status == 404)
-        {
-            throw new InvalidOperationException(
-                $"Azure OpenAI returned 404. Verify that deployment '{DeploymentName}' exists.", ex);
-        }
-
-        var content = string.Concat(completion.Content.Select(part => part.Text));
-        if (string.IsNullOrWhiteSpace(content))
-            throw new InvalidOperationException("Azure OpenAI returned empty content.");
-
-        return content.Trim();
-    }
+    // GetResultsFromAI is shown in the Integrating Azure AI for Smart Selection section.
 }
 {% endhighlight %}
 {% endtabs %}
@@ -205,7 +221,7 @@ public async Task AskAIAsync(string? query)
             "Menu (Name | Tags):\n" + menu + "\n\n" +
             "User request: " + query + "\n\n" +
             "Matching fruits (one per line, exact names from the menu):";
-        var completion = await _aiService.GetCompletionAsync(prompt, requestCts.Token)
+        var completion = await _aiService.GetResultsFromAI(prompt, requestCts.Token)
                 .WaitAsync(requestCts.Token);
         requestCts.Token.ThrowIfCancellationRequested();
 

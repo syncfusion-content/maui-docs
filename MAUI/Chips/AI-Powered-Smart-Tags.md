@@ -13,9 +13,56 @@ This article demonstrates how to build an AI-powered tag generator with the Sync
 
 The sample uses the Azure OpenAI .NET SDK, dependency injection (DI), and a ViewModel that owns the query, results, loading state, and errors. The page appends generated tags one at a time to create a staggered appearance.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrating Azure AI for Smart Tag Generation
 
-Before implementing tag generation, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [ChipGroup getting started](https://help.syncfusion.com/maui/chips/getting-started) steps.
+Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) and complete the required setup steps. Also complete the [ChipGroup getting started](https://help.syncfusion.com/maui/chips/getting-started) steps.
+
+The `GetResultsFromAI` method sends the user's feature description, together with a system prompt that contains the curated tag vocabulary, to Azure OpenAI. It returns the trimmed model response, which lists one applicable tag per line. The ViewModel validates these tags against the vocabulary before it displays them.
+
+The method maps HTTP 401 and 404 responses to errors that identify the API key or deployment name. It throws an `InvalidOperationException` when the response has no content.
+
+{% tabs %}
+{% highlight c# %}
+
+public async Task<string> GetResultsFromAI(
+    string prompt,
+    CancellationToken cancellationToken = default)
+{
+    var client = new AzureOpenAIClient(new Uri(Endpoint), new AzureKeyCredential(ApiKey));
+    var chatClient = client.GetChatClient(DeploymentName);
+    var messages = new List<ChatMessage>
+    {
+        new SystemChatMessage(SystemPrompt),
+        new UserChatMessage(prompt)
+    };
+
+    ChatCompletion completion;
+    try
+    {
+        completion = await chatClient.CompleteChatAsync(
+            messages,
+            cancellationToken: cancellationToken);
+    }
+    catch (ClientResultException ex) when (ex.Status == 401)
+    {
+        throw new InvalidOperationException(
+            "Azure OpenAI returned 401. Verify that the API key belongs to the resource at the configured endpoint.", ex);
+    }
+    catch (ClientResultException ex) when (ex.Status == 404)
+    {
+        throw new InvalidOperationException(
+            $"Azure OpenAI returned 404. Verify that deployment '{DeploymentName}' exists on the configured resource.", ex);
+    }
+
+    var content = string.Concat(completion.Content.Select(part => part.Text));
+    if (string.IsNullOrWhiteSpace(content))
+        throw new InvalidOperationException("Azure OpenAI returned empty content.");
+
+    return content.Trim();
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Implementing AI-Powered Smart Tag Generation
 
@@ -42,7 +89,7 @@ namespace SmartAITags;
 
 public interface IAzureTagService
 {
-    Task<string> GetCompletionAsync(
+    Task<string> GetResultsFromAI(
         string prompt,
         CancellationToken cancellationToken = default);
 }
@@ -105,44 +152,7 @@ public sealed class AzureOpenAITagService : IAzureTagService
         "If no vocabulary tag applies, return Empty.\nVocabulary: " +
         string.Join(", ", TagVocabulary);
 
-    public async Task<string> GetCompletionAsync(
-        string prompt,
-        CancellationToken cancellationToken = default)
-    {
-        var client = new AzureOpenAIClient(
-            new Uri(Endpoint),
-            new AzureKeyCredential(ApiKey));
-        var chatClient = client.GetChatClient(DeploymentName);
-        var messages = new List<ChatMessage>
-        {
-            new SystemChatMessage(SystemPrompt),
-            new UserChatMessage(prompt)
-        };
-
-        ChatCompletion completion;
-        try
-        {
-            completion = await chatClient.CompleteChatAsync(
-                messages,
-                cancellationToken: cancellationToken);
-        }
-        catch (ClientResultException ex) when (ex.Status == 401)
-        {
-            throw new InvalidOperationException(
-                "Azure OpenAI returned 401. Verify the API key for the configured endpoint.", ex);
-        }
-        catch (ClientResultException ex) when (ex.Status == 404)
-        {
-            throw new InvalidOperationException(
-                $"Azure OpenAI returned 404. Verify that deployment '{DeploymentName}' exists.", ex);
-        }
-
-        var content = string.Concat(completion.Content.Select(part => part.Text));
-        if (string.IsNullOrWhiteSpace(content))
-            throw new InvalidOperationException("Azure OpenAI returned empty content.");
-
-        return content.Trim();
-    }
+    // GetResultsFromAI is shown in the Integrating Azure AI for Smart Tag Generation section.
 }
 {% endhighlight %}
 {% endtabs %}
@@ -208,7 +218,7 @@ public async Task GenerateTagsAsync(string? query)
 
     try
     {
-        var completion = await _aiService.GetCompletionAsync(query, token);
+        var completion = await _aiService.GetResultsFromAI(query, token);
         token.ThrowIfCancellationRequested();
         TagsReady?.Invoke(this, ParseAndFilterTags(completion));
     }

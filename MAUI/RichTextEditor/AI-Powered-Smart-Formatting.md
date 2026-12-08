@@ -13,9 +13,130 @@ This document demonstrates how to integrate Azure OpenAI with the Syncfusion [.N
 
 The implementation is designed for practical business scenarios such as meeting notes, support tickets, project updates, and interview transcripts. It automatically creates polished headings, paragraphs, bullet points, numbered steps, and action items while preserving the source information.
 
-## Integrating Azure OpenAI with the .NET MAUI app
+## Integrating Azure AI for Smart Formatting
 
-Before implementing smart formatting, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [Rich Text Editor getting started](https://help.syncfusion.com/maui/rich-text-editor/getting-started) steps.
+Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) and complete the required setup steps. Also complete the [Rich Text Editor getting started](https://help.syncfusion.com/maui/rich-text-editor/getting-started) steps.
+
+The `GetResultsFromAI` method sends the source content to the Azure OpenAI chat completions endpoint through `HttpClient`, with the `api-key` header and the structured-documentation prompt. It parses the JSON response into a `FormattedDocument` and converts that document to HTML. The method does not use a timeout of its own, so the caller controls cancellation through the `HttpClient` configuration.
+
+The method throws an `InvalidOperationException` when the endpoint or API key is still a placeholder, when the response has no content, or when the document is invalid. It throws an `HttpRequestException` when the HTTP response is not successful.
+
+{% tabs %}
+{% highlight c# %}
+
+public async Task<FormattingResult> GetResultsFromAI(string content)
+{
+    if (BaseEndpoint.Contains("YOUR_RESOURCE", StringComparison.OrdinalIgnoreCase) ||
+        string.IsNullOrWhiteSpace(ApiKey) ||
+        ApiKey == "YOUR_API_KEY")
+    {
+        throw new InvalidOperationException(
+            "Configure the Azure OpenAI endpoint and API key before formatting content.");
+    }
+
+    var requestUri = $"{BaseEndpoint.TrimEnd('/')}/chat/completions";
+
+    using var request = new HttpRequestMessage(
+        HttpMethod.Post,
+        requestUri);
+
+    request.Headers.Add("api-key", ApiKey);
+
+    request.Content = new StringContent(
+        JsonSerializer.Serialize(new
+        {
+            model = DeploymentName,
+            messages = new[]
+            {
+                new
+                {
+                    role = "system",
+                    content = SystemPrompt
+                },
+                new
+                {
+                    role = "user",
+                    content =
+                    $"""
+                    Convert the following content into a structured documentation document.
+
+                    Requirements:
+
+                    - Create logical sections.
+                    - Copy every source sentence, phrase, and item exactly as written: same wording, grammar, punctuation, capitalization, spelling, word order, and tense.
+                    - Do not rewrite, paraphrase, summarize, correct grammar, fix spelling, or improve the user's text in any way.
+                    - Do not merge or split source sentences in a way that changes their wording.
+                    - Only restructure the content into title, sections, paragraphs, bulletItems, numberedItems, and actionItems; reorganization is the only allowed change.
+                    - Use paragraphs for prose, explanations, descriptions, commands, code, configuration, quoted text, and table data.
+                    - Use bulletItems for unordered content, features, requirements, highlights, metrics, and keywords.
+                    - Use numberedItems only for ordered procedures or sequences.
+                    - Use actionItems only for explicit tasks or responsibilities.
+                    - Keep related content together, do not duplicate source items, and do not invent missing information.
+                    - Use empty arrays when a category does not apply.
+                    - Return valid JSON only with exactly the requested schema.
+
+                    Content:
+
+                    {content}
+                    """
+                }
+            },
+            max_completion_tokens = 2500,
+            reasoning_effort = "minimal"
+        }),
+        Encoding.UTF8,
+        "application/json");
+
+    using var response = await httpClient.SendAsync(request);
+
+    var responseBody = await response.Content.ReadAsStringAsync();
+
+    if (!response.IsSuccessStatusCode)
+    {
+        throw new HttpRequestException(
+            $"HTTP {(int)response.StatusCode}: {responseBody}");
+    }
+
+    using var responseDocument =
+        JsonDocument.Parse(responseBody);
+
+    var structuredContent =
+        responseDocument.RootElement
+            .GetProperty("choices")[0]
+            .GetProperty("message")
+            .GetProperty("content")
+            .GetString();
+
+    if (string.IsNullOrWhiteSpace(structuredContent))
+    {
+        throw new InvalidOperationException(
+            "Azure OpenAI returned no formatted content.");
+    }
+
+    var cleanedJson = RemoveCodeFence(structuredContent);
+
+    var formattedDocument =
+        JsonSerializer.Deserialize<FormattedDocument>(
+            cleanedJson,
+            new JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            });
+
+    if (formattedDocument is null)
+    {
+        throw new JsonException(
+            "Azure OpenAI returned an invalid structured document.");
+    }
+
+    return new FormattingResult
+    {
+        HtmlContent = CreateHtml(formattedDocument)
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Implementing AI-Powered Smart Formatting
 
@@ -137,7 +258,7 @@ namespace SmartRTEFormatter.Services;
 
 public interface IAIFormattingService
 {
-    Task<FormattingResult> FormatAsync(string content, CancellationToken cancellationToken = default);
+    Task<FormattingResult> GetResultsFromAI(string content);
 }
 {% endhighlight %}
 {% endtabs %}
@@ -218,123 +339,7 @@ public sealed class AzureOpenAIFormattingService : IAIFormattingService
     }
     """;
 
-    public async Task<FormattingResult> FormatAsync(
-        string content,
-        CancellationToken cancellationToken = default)
-    {
-        if (string.IsNullOrWhiteSpace(apiKey))
-        {
-            var demoDocument = CreateDemoDocument(content);
-
-            return new FormattingResult
-            {
-                HtmlContent = CreateHtml(demoDocument),
-                StructuredJson = SerializeDocument(demoDocument)
-            };
-        }
-
-        var requestUri = $"{BaseEndpoint}/chat/completions";
-
-        using var request = new HttpRequestMessage(
-            HttpMethod.Post,
-            requestUri);
-
-        request.Headers.Add("api-key", apiKey);
-
-        request.Content = new StringContent(
-            JsonSerializer.Serialize(new
-            {
-                model = DeploymentName,
-                messages = new[]
-                {
-                    new
-                    {
-                        role = "system",
-                        content = SystemPrompt
-                    },
-                    new
-                    {
-                        role = "user",
-                        content =
-                        $"""
-                        Convert the following content into a structured documentation document.
-
-                        Requirements:
-
-                        - Create logical sections.
-                        - Preserve every source fact and preserve the original wording, grammar, punctuation, capitalization, spelling, and sentence formation exactly.
-                        - Do not rewrite, paraphrase, summarize, correct grammar, or improve the user's text.
-                        - Only restructure the content into title, sections, paragraphs, bulletItems, numberedItems, and actionItems.
-                        - Use paragraphs for prose, explanations, descriptions, commands, code, configuration, quoted text, and table data.
-                        - Use bulletItems for unordered content, features, requirements, highlights, metrics, and keywords.
-                        - Use numberedItems only for ordered procedures or sequences.
-                        - Use actionItems only for explicit tasks or responsibilities.
-                        - Keep related content together, do not duplicate source items, and do not invent missing information.
-                        - Use empty arrays when a category does not apply.
-                        - Return valid JSON only with exactly the requested schema.
-
-                        Content:
-
-                        {content}
-                        """
-                    }
-                },
-                max_completion_tokens = 2500,
-                reasoning_effort = "minimal"
-            }),
-            Encoding.UTF8,
-            "application/json");
-
-        using var response =
-            await httpClient.SendAsync(request, cancellationToken);
-
-        var responseBody =
-            await response.Content.ReadAsStringAsync(cancellationToken);
-
-        if (!response.IsSuccessStatusCode)
-        {
-            throw new HttpRequestException(
-                $"HTTP {(int)response.StatusCode}: {responseBody}");
-        }
-
-        using var responseDocument =
-            JsonDocument.Parse(responseBody);
-
-        var structuredContent =
-            responseDocument.RootElement
-                .GetProperty("choices")[0]
-                .GetProperty("message")
-                .GetProperty("content")
-                .GetString();
-
-        if (string.IsNullOrWhiteSpace(structuredContent))
-        {
-            throw new InvalidOperationException(
-                "Azure OpenAI returned no formatted content.");
-        }
-
-        var cleanedJson = RemoveCodeFence(structuredContent);
-
-        var formattedDocument =
-            JsonSerializer.Deserialize<FormattedDocument>(
-                cleanedJson,
-                new JsonSerializerOptions
-                {
-                    PropertyNameCaseInsensitive = true
-                });
-
-        if (formattedDocument is null)
-        {
-            throw new JsonException(
-                "Azure OpenAI returned an invalid structured document.");
-        }
-
-        return new FormattingResult
-        {
-            HtmlContent = CreateHtml(formattedDocument),
-            StructuredJson = SerializeDocument(formattedDocument)
-        };
-    }
+    // GetResultsFromAI is shown in the Integrating Azure AI for Smart Formatting section.
 
     private static string RemoveCodeFence(string content)
     {
@@ -601,7 +606,7 @@ public sealed class MainPageViewModel : INotifyPropertyChanged
 
         try
         {
-            var result = await formattingService.FormatAsync(input);
+            var result = await formattingService.GetResultsFromAI(input);
             FormattedHtml = result.HtmlContent;
             RawOutput = result.StructuredJson;
 
@@ -715,7 +720,7 @@ This is the core interaction of the sample. The flow is simple:
 
 1. The user enters raw text in the `SfRichTextEditor`, which updates `InputText` through the two-way binding.
 2. The user taps **Format text**, which runs the `FormatCommand` on the ViewModel.
-3. The ViewModel calls `FormatAsync` on the injected `IAIFormattingService`.
+3. The ViewModel calls `GetResultsFromAI` on the injected `IAIFormattingService`.
 4. Azure OpenAI returns a well-structured JSON document, which the service converts to HTML.
 5. The ViewModel updates `FormattedHtml`, and the `SfRichTextEditor` displays the formatted result through its `HtmlText` binding.
 
