@@ -111,19 +111,19 @@ line-height: 1;
 <div><p class="category-topics">AIAssistView</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/AIAssistView/Context-Aware-Suggestions" aria-label="AIAssAIAssistView Contextual Suggestions">
+<a target="_self" href="/maui/AIAssistView/Context-Aware-Suggestions" aria-label="AIAssistView Context Aware Suggestions">
 <span ></span>Context Aware Suggestions</a>
 </div>
 
 <div><p class="category-topics">AutoComplete</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/Autocomplete/AI-Powered-Smart-Searching" aria-label="AutoComplete Advanced Search">
+<a target="_self" href="/maui/Autocomplete/AI-Powered-Smart-Searching" aria-label="Smart Searching">
 <span class="sf-home-icon sf-icon-smart-search"></span>Smart Searching</a>
 </div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/Autocomplete/AI-Powered-Smart-Filtering" aria-label="AutoComplete Contextual Filtering">
+<a target="_self" href="/maui/Autocomplete/AI-Powered-Smart-Filtering" aria-label="Smart Filtering">
 <span class="sf-home-icon sf-icon-context-filtering"></span>Smart Filtering</a>
 </div>
 
@@ -136,11 +136,11 @@ line-height: 1;
 <div><p class="category-topics">ComboBox</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/ComboBox/AI-Powered-Smart-Searching" aria-label="ComboBox Advanced Search"><span class="sf-home-icon sf-icon-smart-combobox"></span>Advanced Search</a>
+<a target="_self" href="/maui/ComboBox/AI-Powered-Smart-Searching" aria-label="ComboBox Smart Searching"><span class="sf-home-icon sf-icon-smart-combobox"></span>Smart Searching</a>
 </div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/ComboBox/AI-Powered-Smart-Filtering" aria-label="ComboBox Contextual Filtering"><span class="sf-home-icon sf-icon-context-filtering"></span>Contextual Filtering</a>
+<a target="_self" href="/maui/ComboBox/AI-Powered-Smart-Filtering" aria-label="ComboBox Smart Filtering"><span class="sf-home-icon sf-icon-context-filtering"></span>ComboBox Smart Filtering</a>
 </div>
 
 <div class="controlanchorlink">
@@ -150,25 +150,25 @@ line-height: 1;
 <div><p class="category-topics">Cartesian Charts</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/cartesian-charts/AI-Powered-Data-Processing" aria-label="Cartesian Charts Automated Data Preparation"><span class="sf-home-icon sf-icon-data-processing"></span>Automated Data Preparation</a>
+<a target="_self" href="/maui/cartesian-charts/AI-Powered-Data-Processing" aria-label="Cartesian Charts Data Cleaning and Preprocessing"><span class="sf-home-icon sf-icon-data-processing"></span>Data Cleaning and Preprocessing</a>
 </div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/cartesian-charts/AI-Powered-Stock-forecasting-in-Candle-Chart" aria-label="Cartesian Charts Trend Forecasting"><span class="sf-home-icon sf-icon-stock-forecasting"></span>Trend Forecasting</a>
+<a target="_self" href="/maui/cartesian-charts/AI-Powered-Stock-forecasting-in-Candle-Chart" aria-label="Cartesian Charts Stock Forecasting"><span class="sf-home-icon sf-icon-stock-forecasting"></span>Stock Forecasting</a>
 </div>
 
 <div><p class="category-topics">DataForm</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/dataform/AI-Powered-Smart-Paste-DataForm" aria-label="DataForm Data Import Assistant"><span class="sf-home-icon sf-icon-smart-paste"></span>Data Import Assistant</a>
+<a target="_self" href="/maui/dataform/AI-Powered-Smart-Paste-DataForm" aria-label="DataForm Smart Paste"><span class="sf-home-icon sf-icon-smart-paste"></span>Smart Paste</a>
 </div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/dataform/AI-Powered-Smart-DataForm" aria-label="DataForm Assisted Data Entry"><span class="sf-home-icon sf-icon-smart-data-entry"></span>Assisted Data Entry</a>
+<a target="_self" href="/maui/dataform/AI-Powered-Smart-DataForm" aria-label="Smart DataForm Customization"><span class="sf-home-icon sf-icon-smart-data-entry"></span>Smart DataForm Customization</a>
 </div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/dataform/AI-Form-Generator" aria-label="DataForm Dynamic Form Generation"><span ></span>Dynamic Form Generation</a>
+<a target="_self" href="/maui/dataform/AI-Form-Generator" aria-label="DataForm Dynamic Form Generation"><span ></span>Dynamic DataForm Generation</a>
 </div>
 
 </td>
@@ -205,13 +205,13 @@ line-height: 1;
 <div><p class="category-topics">Maps</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/Maps/AI-driven-smart-location-search" aria-label="Maps Location Discovery"><span class="sf-home-icon sf-icon-smart-location"></span>Location Discovery</a>
+<a target="_self" href="/maui/Maps/AI-driven-smart-location-search" aria-label="Smart Location Search"><span class="sf-home-icon sf-icon-smart-location"></span>Smart Location Search</a>
 </div>
 
 <div><p class="category-topics">Rating</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/Rating/AI-Powered-Rating-Feedback" aria-label="Feedback Analysis"><span class="sf-home-icon sf-icon-smart-rating"></span>Feedback Analysis</a>
+<a target="_self" href="/maui/Rating/AI-Powered-Rating-Feedback" aria-label="Rating Feedback"><span class="sf-home-icon sf-icon-smart-rating"></span>Rating Feedback</a>
 </div>
 
 <div><p class="category-topics">TreeView</p></div>
@@ -223,7 +223,7 @@ line-height: 1;
 <div><p class="category-topics">Rich Text Editor</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/RichTextEditor/AI-Powered-Smart-Formatting" aria-label="Rich Text Editor Automatic Formatting"><span class="sf-home-icon sf-icon-text-formatting"></span>Automatic Formatting</a>
+<a target="_self" href="/maui/RichTextEditor/AI-Powered-Smart-Formatting" aria-label="Rich Text Editor Smart  Formatting"><span class="sf-home-icon sf-icon-text-formatting"></span>Smart Formatting</a>
 </div>
 
 </td>
