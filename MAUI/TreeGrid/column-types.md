@@ -1,7 +1,7 @@
----
+﻿---
 layout: post
-title: Column Types in .NET MAUI Tree Grid | Syncfusion®
-description: Learn all about column types in Syncfusion® .NET MAUI Tree Grid, including supported column types, customization options, and usage examples.
+title: Column Types in .NET MAUI Tree Grid | SyncfusionÂ®
+description: Learn all about column types in SyncfusionÂ® .NET MAUI Tree Grid, including supported column types, customization options, and usage examples.
 platform: MAUI
 control: SfTreeGrid
 documentation: UG
@@ -966,7 +966,18 @@ When an item is selected in the drop-down, the [SfTreeGrid.CellValueChanged](htt
 
 ## TreeGridPickerColumn
 
-The [TreeGridPickerColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html) inherits all the properties of `TreeGridColumn`. It displays a value from a list of items in the cell and hosts a [SfPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfPicker.html) in edit mode. Header and cell text are aligned to the start by default. The picker opens as a popup relative to the cell on desktop platforms, and as a dialog with **OK** and **Cancel** buttons on mobile platforms. Set `SfTreeGrid.AllowEditing` to `true` to edit the column.
+The [TreeGridPickerColumn]() inherits all the properties of `TreeGridColumn`. It displays a value from a list of items in the cell and hosts a [SfPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfPicker.html) in edit mode. Header and cell text are aligned to the start by default. The picker opens as a popup relative to the cell on desktop platforms, and as a dialog with **OK** and **Cancel** buttons on mobile platforms. Set `SfTreeGrid.AllowEditing` to `true` to edit the column.
+
+You can populate the picker column with data in the following ways:
+
+* Collection of primitive types
+* Collection of user-defined types (custom objects)
+
+N> On mobile platforms, the value is written back only when **OK** is tapped, and **Cancel** discards the selection.
+
+### Collection of primitive types
+
+To display a collection of primitive items in the picker, create a [TreeGridPickerColumn]() and bind its [ItemsSource]() property to a simple collection such as `ObservableCollection<string>`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -997,33 +1008,97 @@ treeGrid.Columns.Add(new TreeGridPickerColumn()
     ItemsSource = viewModel.Countries
 });
 {% endhighlight %}
-{% endtabs %}
+{% highlight c# tabtitle="EmployeeViewModel.cs" %}
+public class EmployeeViewModel
+{
+    public ObservableCollection<Employee> EmployeeCollection { get; set; }
+    public ObservableCollection<string> Countries { get; set; }
 
-### Properties
-
-| Property | Type | Default | Description |
-|---|---|---|---|
-| [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_ItemsSource) | `IEnumerable<object>` | `null` | The items shown in the picker. |
-| [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_DisplayMemberPath) | `string` | `""` | The item property shown in the cell and in the picker. |
-| [ValueMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_ValueMemberPath) | `string` | `""` | The item property that is matched with the `MappingName` value and written back on commit. When empty, the item itself is the value. |
-| [ItemsSourceSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_ItemsSourceSelector) | `IItemsSourceSelector` | `null` | Provides different items for each row. |
-
-`DisplayMemberPath`, `ValueMemberPath` and `ItemsSourceSelector` work in the same way as in the [TreeGridComboBoxColumn](#collection-of-user-defined-types).
-
-{% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" %}
-<syncfusion:TreeGridPickerColumn HeaderText="Department"
-                                 MappingName="DepartmentID"
-                                 ItemsSource="{Binding DepartmentCollection}"
-                                 DisplayMemberPath="DepartmentName"
-                                 ValueMemberPath="DepartmentID" />
+    public EmployeeViewModel()
+    {
+        Countries = new ObservableCollection<string>
+        {
+            "Canada",
+            "France",
+            "Germany",
+            "UK",
+            "USA"
+        };
+    }
+}
 {% endhighlight %}
 {% endtabs %}
 
-N> On mobile platforms, the value is written back only when **OK** is tapped, and **Cancel** discards the selection.
+### Collection of user-defined types
 
-### Differences from the DataGrid
+To display a list of custom objects in the picker, set the `ItemsSource` property to a collection of user-defined objects. If `DisplayMemberPath` is not set, the picker column displays the values from the column's `MappingName` property.
 
-* The TreeGrid columns are `TreeGridComboBoxColumn` and `TreeGridPickerColumn`, and the renderers are `TreeGridComboBoxCellRenderer` and `TreeGridPickerCellRenderer`.
-* `IItemsSourceSelector` is in the `Syncfusion.Maui.TreeGrid` namespace. The `record` passed to it can be a data object from any level of the hierarchy.
-* Editing is enabled with `SfTreeGrid.AllowEditing` or `TreeGridColumn.AllowEditing`.
+#### Display member path
+
+`DisplayMemberPath` sets the property of each item in `ItemsSource` that appears in the cell and in the picker list. The column compares the value of the row's `MappingName` property with the `ValueMemberPath` property of each item. When a match is found, the cell shows the matching item's `DisplayMemberPath` value. When no match is found, the cell appears blank. In edit mode, the picker lists the `DisplayMemberPath` values.
+
+#### Value member path
+
+`ValueMemberPath` sets the property of each item that is written back to the column's `MappingName` property. When editing finishes, the column stores the `ValueMemberPath` value of the item selected in the picker.
+
+
+### Loading different ItemsSource for each row
+
+To load a different `ItemsSource` for each row in a `TreeGridPickerColumn`, set the `ItemsSourceSelector` property.
+
+### Implementing IItemsSourceSelector
+
+`ItemsSourceSelector` takes a class that implements the `IItemsSourceSelector` interface. The class implements the `GetItemsSource` method, which receives the following parameters:
+
+* **record**: The data object associated with the row.
+* **dataContext**: The binding context of the `SfTreeGrid`.
+
+The following example returns the `City` items for each row based on the row's `Country` value.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
+<ContentPage.Resources>
+    <ResourceDictionary>
+        <local:CityItemsSourceSelector x:Key="citySelector" />
+    </ResourceDictionary>
+</ContentPage.Resources>
+
+<syncfusion:SfTreeGrid x:Name="treeGrid"
+                       ItemsSource="{Binding EmployeeCollection}"
+                       ChildPropertyName="Children"
+                       AllowEditing="True"
+                       AutoGenerateColumnsMode="None">
+    <syncfusion:SfTreeGrid.Columns>
+        <syncfusion:TreeGridPickerColumn HeaderText="Country"
+                                         MappingName="Country"
+                                         ItemsSource="{Binding Countries}" />
+        <syncfusion:TreeGridPickerColumn HeaderText="City"
+                                         MappingName="City"
+                                         ItemsSourceSelector="{StaticResource citySelector}" />
+    </syncfusion:SfTreeGrid.Columns>
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
+
+{% highlight c# tabtitle="CityItemsSourceSelector.cs" %}
+public class CityItemsSourceSelector : IItemsSourceSelector
+{
+    public IEnumerable GetItemsSource(object record, object dataContext)
+    {
+        if (record == null)
+        {
+            return null;
+        }
+
+        var employee = record as Employee;
+        var viewModel = dataContext as EmployeeViewModel;
+
+        if (viewModel.CountryCities.TryGetValue(employee.Country, out var cities))
+        {
+            return cities;
+        }
+
+        return null;
+    }
+}
+{% endhighlight %}
+{% endtabs %}
