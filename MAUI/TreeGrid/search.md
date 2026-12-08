@@ -39,6 +39,8 @@ this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
+<img alt="UI searching" src="Images\search\maui-treegrid-built-in-searchUI.png" width="404"/>
+
 The search is performed as the user types in the search bar. The text that matches in the cells is highlighted.
 
 ### Settings Option
@@ -63,7 +65,7 @@ The built-in search UI has a settings icon that offers options for searching: **
 
 ### Navigation Between Search Results
 
-The navigation icons in the built-in search bar allow users to move to the next or previous search result. You can change the visibility of the navigation icons using the [TreeGridSearchToolbarView.ShowNavigationButtons](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.DataGridSearchToolbarView.html#Syncfusion_Maui_DataGrid_DataGridSearchToolbarView_ShowNavigationButtons) property. The default value is `true`.
+The navigation icons in the built-in search bar allow users to move to the next or previous search result. You can change the visibility of the navigation icons using the [TreeGridSearchToolbarView.ShowNavigationButtons](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchToolbarView.html#Syncfusion_Maui_TreeGrid_TreeGridSearchToolbarView_ShowNavigationButtons) property. The default value is `true`.
 
 {% tabs %}
 {% highlight xaml tabtitle="xaml" %}
@@ -202,6 +204,8 @@ private void OnSearchClicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
+<img alt="programmatic searching" src="Images\search\maui-treegrid-search.png" width="404"/>
+
 ### Filtering
 
 Filtering can be enabled for the search results by setting the [SearchController.AllowFiltering](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchController.html#Syncfusion_Maui_TreeGrid_TreeGridSearchController_AllowFiltering) property to `true`. When enabled, only the records that match the search text are displayed. The default value is `false`.
@@ -213,6 +217,7 @@ this.treeGrid.SearchController.Search(entry.Text);
 {% endhighlight %}
 {% endtabs %}
 
+<img alt="search filtering" src="Images/search/maui-treegrid-search-filtering.png" width="404"/>
 
 ### Case-sensitive Search
 
@@ -280,6 +285,8 @@ this.treeGrid.SearchController.FindNext(entry.Text);
 this.treeGrid.SearchController.FindPrevious(entry.Text);
 {% endhighlight %}
 {% endtabs %}
+
+<img alt="search navigation" src="Images/search/maui-treegrid-searchtext-navigate.png" width="404"/>
 
 ### Clear Search Programmatically
 
@@ -362,6 +369,8 @@ public class CustomTreeGridSearchController : TreeGridSearchController
 }
 {% endhighlight %}
 {% endtabs %}
+
+<img alt="search specific column" src="Images/search/maui-treegrid-search-selected-column.png" width="404"/>
 
 ## Obtain the Search Records
 

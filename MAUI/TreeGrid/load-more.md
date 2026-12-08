@@ -67,6 +67,8 @@ public class EmployeeViewModel
 {% endhighlight %}
 {% endtabs %}
 
+<img alt="load more view" src="Images\load-more\maui-treegrid-loadmoreview.gif" width="404"/>
+
 N> Add the new items to the same observable collection that is bound to [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ItemsSource), so that the TreeGrid is notified about the new root nodes.
 
 ## Load More Option
@@ -189,6 +191,8 @@ treeGrid.LoadMoreCommand = new Command(ExecuteLoadMoreCommand);
 {% endhighlight %}
 {% endtabs %}
 
+<img alt="Load more view position" src="Images\load-more\maui-treegrid-loadmore-position.png" width="404"/>
+
 ### Appearance
 
 Customize the load more view appearance using the following `TreeGridStyle` properties:
@@ -225,6 +229,8 @@ treeGrid.DefaultStyle.LoadMoreIndicatorColor = Color.FromArgb("#CDB4DB");
 {% endhighlight %}
 {% endtabs %}
 
+<img alt="load more appearance" src="Images\load-more\maui-treegrid-loadmoreview-loadmore-custom-appearance.png" width="404"/>
+
 ## Change load more view size
 
 You can customize the load more view size by setting the `HeightRequest` and `WidthRequest` properties on the [LoadMoreView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_LoadMoreView) and on its button.
@@ -247,6 +253,8 @@ public MainPage()
 }
 {% endhighlight %}
 {% endtabs %}
+
+<img alt="load more button size" src="Images\load-more\maui-treegrid-loadmoreview-loadmore-text-and-size.png" width="404"/>
 
 ## Custom load more view
 
@@ -330,3 +338,5 @@ public class CustomLoadMoreView : TreeGridLoadMoreView
 }
 {% endhighlight %}
 {% endtabs %}
+
+<img alt="custom load more view" src="Images\load-more\maui-treegrid-custom-loadmoreview.png" width="404"/>
