@@ -750,7 +750,7 @@ SfTabView tabView = new SfTabView
 
 ## Tab List Button
 
-Use the [ShowTabListButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_ShowTabListButton) property to display a tab list button in the tab bar. When the button is tapped, a popup appears containing all tab items. Selecting an item from the popup navigates directly to the corresponding tab.
+Use the [ShowTabListButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_ShowTabListButton) property to display a tab list button (hamburger menu) in the tab bar. This property is of type `bool` and its default value is `false`. When the button is tapped, a popup appears containing all tab items. Selecting an item from the popup navigates directly to the corresponding tab.
 
 The tab list button is displayed only when:
 
@@ -801,6 +801,54 @@ SfTabView tabView = new SfTabView
 {% endhighlight %}
 
 {% endtabs %}
+
+### Tab List Button Icon Customization
+
+By default, the tab list button displays a hamburger icon. You can customize its appearance using the [TabListButtonImageSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabListButtonImageSource) property.
+
+{% tabs %}
+
+{% highlight xaml %}
+<tabView:SfTabView x:Name="tabView" 
+                   TabWidthMode="SizeToContent" 
+                   ShowTabListButton="True"
+                   TabListButtonImageSource="menu.png">
+    <tabView:SfTabView.Items>
+        <tabView:SfTabItem Header="Home" />
+        <tabView:SfTabItem Header="Products" />
+        <tabView:SfTabItem Header="Orders" />
+        <tabView:SfTabItem Header="Customers" />
+        <tabView:SfTabItem Header="Analytics" />
+        <tabView:SfTabItem Header="Reports" />
+        <tabView:SfTabItem Header="Settings" />
+    </tabView:SfTabView.Items>
+</tabView:SfTabView>
+
+{% endhighlight %}
+{% highlight C# %}
+
+SfTabView tabView = new SfTabView
+{
+    TabWidthMode = TabWidthMode.SizeToContent,
+    ShowTabListButton = true,
+    TabListButtonImageSource = ImageSource.FromFile("menu.png"),
+    Items = new TabItemCollection
+    {
+        new SfTabItem { Header = "Home" },
+        new SfTabItem { Header = "Products" },
+        new SfTabItem { Header = "Orders" },
+        new SfTabItem { Header = "Customers" },
+        new SfTabItem { Header = "Analytics" },
+        new SfTabItem { Header = "Reports" },
+        new SfTabItem { Header = "Settings" }
+    }
+};
+
+{% endhighlight %}
+
+{% endtabs %}
+
+> **Note** The tab list button appears only when the tab items overflow the available tab bar size. If all tabs fit within the visible area, the button remains hidden.
 
 
 ## See also

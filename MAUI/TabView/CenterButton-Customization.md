@@ -2,7 +2,7 @@
 layout: post
 title: Center Button Customization in .NET MAUI Tab View | Syncfusion®
 description: Learn here all about the center button customization in the Syncfusion® .NET MAUI Tab View (SfTabView) control.
-platform: maui-toolkit
+platform: MAUI
 control: SfTabView
 documentation: UG
 ---
