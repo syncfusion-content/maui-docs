@@ -1281,3 +1281,5 @@ option.CanExportMultiRowView = true;
 var pdfDoc = pdfExport.ExportToPdf(this.dataGrid, option);
 {% endhighlight %}
 {% endtabs %}
+
+<img alt="Export DataGrid to PDF format with Multi row view" src="Images\export-to-pdf\maui-datagrid-multirow-export.png" width="689"/>
