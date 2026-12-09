@@ -748,9 +748,9 @@ SfTabView tabView = new SfTabView
 
 ![Tab bar with a custom border](images/Tab-bar-border.png)
 
-## Tab List Button
+## Tab list button
 
-Use the [ShowTabListButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_ShowTabListButton) property to display a tab list button (hamburger menu) in the tab bar. This property is of type `bool` and its default value is `false`. When the button is tapped, a popup appears containing all tab items. Selecting an item from the popup navigates directly to the corresponding tab.
+Use the [ShowTabListButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_ShowTabListButton) property to display a tab list button (hamburger menu) in the tab bar. This property is of type `bool`, and its default value is `false`. When you tap the button, a popup appears with all tab items. Selecting an item from the popup navigates directly to the corresponding tab.
 
 The tab list button is displayed only when:
 
@@ -758,7 +758,7 @@ The tab list button is displayed only when:
 - TabWidthMode is set to SizeToContent.
 - The tab items exceed the available tab bar size.
 
-The tab list button is supported for all TabBarPlacement positions, including Top, Bottom, Left, and Right.
+The tab list button is supported for all `TabBarPlacement` positions, including Top, Bottom, Left, and Right.
 
 {% tabs %}
 
@@ -802,7 +802,7 @@ SfTabView tabView = new SfTabView
 
 {% endtabs %}
 
-### Tab List Button Icon Customization
+### Tab list button icon customization
 
 By default, the tab list button displays a hamburger icon. You can customize its appearance using the [TabListButtonImageSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_TabListButtonImageSource) property.
 
@@ -847,8 +847,6 @@ SfTabView tabView = new SfTabView
 {% endhighlight %}
 
 {% endtabs %}
-
-> **Note** The tab list button appears only when the tab items overflow the available tab bar size. If all tabs fit within the visible area, the button remains hidden.
 
 
 ## See also
