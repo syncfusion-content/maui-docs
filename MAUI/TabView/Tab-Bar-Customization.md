@@ -748,6 +748,61 @@ SfTabView tabView = new SfTabView
 
 ![Tab bar with a custom border](images/Tab-bar-border.png)
 
+## Tab List Button
+
+Use the [ShowTabListButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_ShowTabListButton) property to display a tab list button in the tab bar. When the button is tapped, a popup appears containing all tab items. Selecting an item from the popup navigates directly to the corresponding tab.
+
+The tab list button is displayed only when:
+
+- ShowTabListButton is set to true.
+- TabWidthMode is set to SizeToContent.
+- The tab items exceed the available tab bar size.
+
+The tab list button is supported for all TabBarPlacement positions, including Top, Bottom, Left, and Right.
+
+{% tabs %}
+
+{% highlight xaml %}
+<tabView:SfTabView x:Name="tabView" 
+                   TabWidthMode="SizeToContent" 
+                   ShowTabListButton="True">
+    <tabView:SfTabView.Items>
+        <tabView:SfTabItem Header="Home" />
+        <tabView:SfTabItem Header="Products" />
+        <tabView:SfTabItem Header="Orders" />
+        <tabView:SfTabItem Header="Customers" />
+        <tabView:SfTabItem Header="Analytics" />
+        <tabView:SfTabItem Header="Reports" />
+        <tabView:SfTabItem Header="Settings" />
+    </tabView:SfTabView.Items>
+</tabView:SfTabView>
+
+{% endhighlight %}
+{% highlight C# %}
+
+SfTabView tabView = new SfTabView
+{
+    TabWidthMode = TabWidthMode.SizeToContent,
+    ShowTabListButton = true,
+    TabBarBorderThickness = 2,
+    TabBarCornerRadius = new CornerRadius(24),
+    Items = new TabItemCollection
+    {
+        new SfTabItem { Header = "Home" },
+        new SfTabItem { Header = "Products" },
+        new SfTabItem { Header = "Orders" },
+        new SfTabItem { Header = "Customers" },
+        new SfTabItem { Header = "Analytics" },
+        new SfTabItem { Header = "Reports" },
+        new SfTabItem { Header = "Settings" }
+    }
+};
+
+{% endhighlight %}
+
+{% endtabs %}
+
+
 ## See also
 
 * [Selection Indicator Customization in .NET MAUI Tab View](https://help.syncfusion.com/maui/tabview/selection-indicator-customization)
