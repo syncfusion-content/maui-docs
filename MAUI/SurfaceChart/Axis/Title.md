@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Title in .NET MAUI Surface Chart
 
-The [Title]() property of an axis sets the title of the axis. The property accepts a [SurfaceAxisTitle]() object. The axis does not display a title by default.
+An axis title describes the values represented along that axis. Assign a [SurfaceAxisTitle]() object to the axis's [Title]() property to display a title; axes do not display one by default.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
@@ -47,15 +47,15 @@ this.Content = surfaceChart;
 
 ![Axis title in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_title.png)
 
-## Title customization
+## Title Customization
 
 Use the following properties of `SurfaceAxisTitle` to customize the title.
 
-* [TextColor](): Sets the color of the title text.
-* [FontSize](): Sets the size of the title text.
-* [FontFamily](): Sets the font family of the title text.
-* [FontAttributes](): Sets the font attributes, such as bold or italic.
-* [Margin](): Sets the space around the title.
+* [TextColor](): Gets or sets the color of the title text.
+* [FontSize](): Gets or sets the size of the title text.
+* [FontFamily](): Gets or sets the font family of the title text.
+* [FontAttributes](): Gets or sets the font attributes, such as bold or italic.
+* [Margin](): Gets or sets the space around the title.
 
 {% tabs %}
 

@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Types in .NET MAUI Surface Chart
 
-The [Type]() property sets how the chart renders the data. The default value is `Surface`. The chart supports four types, and you can change the type at any time.
+The .NET MAUI Surface Chart has four types: `Surface`, `WireframeSurface`, `Contour`, and `WireframeContour`. The [Type]() property specifies which type to use, and its default value is `Surface`.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
@@ -48,7 +48,7 @@ this.Content = surfaceChart;
 
 ![Surface type in .NET MAUI Surface Chart.](Images/Types_Images/surface.png)
 
-## Wireframe surface
+## Wireframe Surface
 
 The wireframe surface type draws the mesh of the surface on top of the filled surface. Use the [WireframeStroke]() and [WireframeStrokeWidth]() properties to style the mesh lines. The default stroke width is 1.
 
@@ -118,7 +118,7 @@ this.Content = surfaceChart;
 
 ![Contour type in .NET MAUI Surface Chart.](Images/Types_Images/contour.png)
 
-### Contour lines
+### Contour Lines
 
 Set the [ShowContourLine]() property to `true` to draw lines along the edges of the colored bands. The default value is `false`. The property applies only to the `Contour` and `WireframeContour` types.
 
@@ -153,7 +153,7 @@ this.Content = surfaceChart;
 
 ![Contour lines in .NET MAUI Surface Chart.](Images/Types_Images/contourlines.png)
 
-## Wireframe contour
+## Wireframe Contour
 
 The wireframe contour type draws the mesh over the contour. The `WireframeStroke` and `WireframeStrokeWidth` properties style the mesh lines in the same way as in the wireframe surface type.
 
@@ -185,38 +185,3 @@ this.Content = surfaceChart;
 {% endtabs %}
 
 ![Wireframe contour type in .NET MAUI Surface Chart.](Images/Types_Images/wireframe_contour.png)
-
-## Lighting
-
-The [EnableLighting]() property adds shading to the surface, which makes the shape easier to read. The default value is `true`. Set the property to `false` to draw the surface with flat colors.
-
-{% tabs %}
-
-{% highlight xaml %}
-
-<chart:SfSurfaceChart Type="Surface"
-                      EnableLighting="False"
-                      ItemsSource="{Binding Data}"
-                      XBindingPath="X"
-                      YBindingPath="Y"
-                      ZBindingPath="Z" />
-
-{% endhighlight %}
-
-{% highlight c# %}
-
-SfSurfaceChart surfaceChart = new SfSurfaceChart();
-surfaceChart.Type = SurfaceType.Surface;
-surfaceChart.EnableLighting = false;
-surfaceChart.SetBinding(SfSurfaceChart.ItemsSourceProperty, "Data");
-surfaceChart.XBindingPath = "X";
-surfaceChart.YBindingPath = "Y";
-surfaceChart.ZBindingPath = "Z";
-
-this.Content = surfaceChart;
-
-{% endhighlight %}
-
-{% endtabs %}
-
-![Lighting in .NET MAUI Surface Chart.](Images/Types_Images/enable_lighting_false.png)

@@ -11,15 +11,15 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Line in .NET MAUI Surface Chart
 
-The axis line is the line that runs along the edge of an axis. Use the [AxisLineStyle]() property of an axis to customize it. The property accepts a [SurfaceLineStyle]() object.
+The axis line marks the edge of an axis in the chart area. To customize its appearance, use the [AxisLineStyle]() property of the axis. This property accepts a [SurfaceLineStyle]() object, which lets you customize the line's color, width, and dash pattern.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
 The `SurfaceLineStyle` object has the following properties.
 
-* [Stroke](): Sets the color of the line.
-* [StrokeWidth](): Sets the width of the line. The default value is 2.
-* [StrokeDashArray](): Sets the dash pattern of the line.
+* [Stroke](): Gets or sets the color of the line.
+* [StrokeWidth](): Gets or sets the width of the line. The default value is 2.
+* [StrokeDashArray](): Gets or sets the dash pattern of the line.
 
 {% tabs %}
 

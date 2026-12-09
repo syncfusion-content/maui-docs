@@ -5,13 +5,13 @@ description: Learn about the overview of Syncfusion® .NET MAUI Surface Chart co
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart overview, introduction to sfSurfaceChart in .net maui, exploring sfSurfaceChart in .net maui, maui 3d chart.
+keywords: .net maui surface chart overview, introduction to SfSurfaceChart in .net maui, exploring sfSurfaceChart in .net maui, maui 3d chart.
 appliesto: UI Component Suite, Chart SDK
 ---
 
 # About Syncfusion® .NET MAUI Surface Chart Control
 
-The Syncfusion® [.NET MAUI Surface Chart]() (`SfSurfaceChart`) plots x, y, and z data as a three-dimensional surface. The y value sets the height of each point, and the color of the surface follows the y value. The chart helps you see peaks, valleys, and trends across two input variables.
+The Syncfusion® [.NET MAUI Surface Chart]() (`SfSurfaceChart`) plots x, y, and z data as a three-dimensional surface. The `y value` sets the height of each point, and the color of the surface follows the `y value`. The chart helps you see peaks, valleys, and trends across two input variables.
 
 ![Overview of .NET MAUI Surface Chart.](Images/overview_surface.png)
 

@@ -11,13 +11,13 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Range in .NET MAUI Surface Chart
 
-By default, each axis calculates its range and interval from the data. Use the properties on this page to set the range yourself.
+By default, the chart calculates each axis's range and interval from the bound data. Set the properties below to specify them manually.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-## Minimum, maximum, and interval
+## Minimum, Maximum, and Interval
 
-The [Minimum]() and [Maximum]() properties set the start and end of the axis. The [Interval]() property sets the distance between two major ticks. The default value of each property is `null`, which means the axis calculates the value automatically.
+The [Minimum]() and [Maximum]() properties set the lower and upper bounds of the axis range. The [Interval]() property sets the spacing between major ticks. These properties default to `null`, so the chart calculates their values automatically.
 
 {% tabs %}
 
@@ -49,17 +49,17 @@ this.Content = surfaceChart;
 
 ![Axis range in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_range_customization.png)
 
-## Range padding
+## Range Padding
 
-The [RangePadding]() property adds space before the start or after the end of the axis range. The default value is `Round`. When you set only one of `Minimum` or `Maximum`, the padding applies to the other side only.
+The [RangePadding]() property controls the extra space at the ends of the axis range. Its default value is `Round`. If you set only `Minimum` or `Maximum`, padding applies only to the other end.
 
 The `SurfaceNumericalPadding` enum has the following values.
 
 | Value | Description |
 |-------|-------------|
-| `Auto` | Rounds the start and the end to the nearest interval. |
+| `Auto` | Rounds the start and end to the nearest interval. |
 | `None` | Uses exactly the range of the data. |
-| `Round` | Rounds the start outward and the end outward to the nearest interval. |
+| `Round` | Rounds both ends outward to the nearest interval. |
 | `Normal` | Rounds like `Round`, but the start does not go below zero for positive data. |
 | `Additional` | Rounds the range and adds one extra interval on each side. |
 | `RoundStart` | Rounds only the start down. |

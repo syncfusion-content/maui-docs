@@ -11,19 +11,19 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Labels in .NET MAUI Surface Chart
 
-The axis labels show the value of each major tick. Use the [LabelStyle]() property of an axis to customize them. The property accepts a [SurfaceLabelStyle]() object.
+Axis labels show values along the X, Y, and Z axes, such as measurements or category values, helping users interpret the chart. The chart generates labels from the axis range and the data values mapped to that axis by the corresponding `XBindingPath`, `YBindingPath`, or `ZBindingPath` property. Use an axis's [LabelStyle]() property to customize the labels' appearance and format. This property accepts a [SurfaceLabelStyle]() object.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-## Label style
+## Label Style
 
 Use the following properties of `SurfaceLabelStyle` to change the look of the labels.
 
-* [TextColor](): Sets the color of the label text.
-* [FontSize](): Sets the size of the label text.
-* [FontFamily](): Sets the font family of the label text.
-* [FontAttributes](): Sets the font attributes, such as bold or italic.
-* [Margin](): Sets the space around each label.
+* [TextColor](): Gets or sets the color of the label text.
+* [FontSize](): Gets or sets the size of the label text.
+* [FontFamily](): Gets or sets the font family of the label text.
+* [FontAttributes](): Gets or sets the font attributes, such as bold or italic.
+* [Margin](): Gets or sets the space around each label.
 
 {% tabs %}
 
@@ -64,9 +64,9 @@ this.Content = surfaceChart;
 
 ![Axis label customization in .NET MAUI Surface Chart.](../Images/Axis_Images/label_customization.png)
 
-## Label format
+## Label Format
 
-The [LabelFormat]() property formats the label text with a .NET numeric format string. By default, the labels show at most one decimal digit and no trailing zeros. A format you set replaces the default.
+The [LabelFormat]() property of `SurfaceLabelStyle` gets or sets a .NET numeric format string for the label text. By default, labels show at most one decimal digit and omit trailing zeros. A custom format replaces this default.
 
 {% tabs %}
 

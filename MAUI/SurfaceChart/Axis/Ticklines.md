@@ -11,17 +11,17 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Tick Lines in .NET MAUI Surface Chart
 
-The ticks are small marks on the axis line that show the position of each label. The axis draws a major tick at every interval and can draw minor ticks between two major ticks.
+Tick marks are short lines on an axis that indicate label positions. By default, they extend outward from the axis line. Major ticks mark the axis intervals, and minor ticks can appear between them.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-## Major tick style
+## Major Tick Style
 
 Use the [MajorTickStyle]() property of an axis to customize the major ticks. The property accepts a [SurfaceTickStyle]() object with the following properties.
 
-* [Stroke](): Sets the color of the tick.
-* [StrokeWidth](): Sets the width of the tick.
-* [TickSize](): Sets the length of the tick. The default value is 8.
+* [Stroke](): Gets or sets the color of the tick.
+* [StrokeWidth](): Gets or sets the width of the tick.
+* [TickSize](): Gets or sets the length of the tick. The default value is `8`.
 
 {% tabs %}
 
@@ -62,9 +62,9 @@ this.Content = surfaceChart;
 
 ![Major tick style in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_major_tickStyle.png)
 
-## Minor ticks
+## Minor Ticks
 
-The [MinorTicksPerInterval]() property sets the number of minor ticks between two major ticks. The default value is 0, so the axis draws no minor ticks. The [MinorTickStyle]() property customizes them in the same way as the major ticks. The default `TickSize` of a minor tick is 3.
+Use the [MinorTicksPerInterval]() property to set how many minor ticks appear between each pair of major ticks. Its default value is `0`, so no minor ticks are drawn. Use the [MinorTickStyle]() property to customize their appearance. The default `TickSize` for a minor tick is `3`.
 
 {% tabs %}
 
@@ -104,4 +104,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Minor ticks in .NET MAUI Surface Chart.]()
+![Minor tick customization in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_minor_tickStyle.png)

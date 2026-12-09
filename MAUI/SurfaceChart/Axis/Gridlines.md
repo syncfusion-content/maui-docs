@@ -11,15 +11,15 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Grid Lines in .NET MAUI Surface Chart
 
-Grid lines extend from the ticks of an axis across the chart and make it easier to read values. The axis can draw major grid lines at each interval and minor grid lines between them.
+Grid lines extend across the chart from axis ticks, helping users compare data values. Major grid lines align with major tick positions, while minor grid lines can appear between them when minor ticks are enabled.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-## Show or hide grid lines
+## Show or Hide Grid Lines
 
-The [ShowMajorGridLines]() property controls the major grid lines. The default value is `true`. The [ShowMinorGridLines]() property controls the minor grid lines. The default value is `false`.
+By default, major grid lines are visible at major tick positions. Use the [ShowMajorGridLines]() property to control their visibility; its default value is `true`. Use the [ShowMinorGridLines]() property to control minor grid line visibility; its default value is `false`.
 
-N> The minor grid lines need minor ticks. Set the `MinorTicksPerInterval` property of the axis to a value greater than 0 to see them.
+N> Minor grid lines are visible only when minor ticks are enabled. Set the axis's `MinorTicksPerInterval` property to a value greater than `0` to enable minor ticks.
 
 {% tabs %}
 
@@ -53,13 +53,13 @@ this.Content = surfaceChart;
 
 ![Minor grid lines in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_minor_gridLine.png)
 
-## Major grid line style
+## Major Grid Line Style
 
 Use the [MajorGridLineStyle]() property to customize the major grid lines. The property accepts a [SurfaceLineStyle]() object with the following properties.
 
-* [Stroke](): Sets the color of the line.
-* [StrokeWidth](): Sets the width of the line. The default value is 1.
-* [StrokeDashArray](): Sets the dash pattern of the line.
+* [Stroke](): Gets or sets the color of the line.
+* [StrokeWidth](): Gets or sets the width of the line. The default value is 1.
+* [StrokeDashArray](): Gets or sets the dash pattern of the line.
 
 {% tabs %}
 
@@ -100,9 +100,9 @@ this.Content = surfaceChart;
 
 ![Major grid line style in .NET MAUI Surface Chart.](../Images/Axis_Images/axis_major_gridLine.png)
 
-## Minor grid line style
+## Minor Grid Line Style
 
-Use the [MinorGridLineStyle]() property to customize the minor grid lines. It accepts a `SurfaceLineStyle` object. The default `StrokeWidth` is 0.5.
+Use the [MinorGridLineStyle]() property to customize the minor grid lines. It accepts a `SurfaceLineStyle` object. The default `StrokeWidth` is `0.5`.
 
 {% tabs %}
 

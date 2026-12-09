@@ -13,15 +13,15 @@ appliesto: UI Component Suite, Chart SDK
 
 The [SfSurfaceChart]() has three axes that show the position of each data point. Each axis is a [SurfaceAxis]() object.
 
-* [XAxis](): Shows the X values along the width of the chart.
-* [YAxis](): Shows the Y values along the height of the chart.
-* [ZAxis](): Shows the Z values along the depth of the chart.
+* [XAxis](): Represents X values across the chart's width.
+* [YAxis](): Represents Y values along the chart's height.
+* [ZAxis](): Represents Z values through the chart's depth.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-## Customizing the axes
+## Customizing the Axes
 
-Create a `SurfaceAxis` and assign it to the `XAxis`, `YAxis`, or `ZAxis` property of the chart. The chart creates a default axis for each property, so you set an axis only when you want to change it.
+The chart provides a default axis for each of its `XAxis`, `YAxis`, and `ZAxis` properties. Assign a `SurfaceAxis` to one of these properties when you want to customize that axis.
 
 {% tabs %}
 
@@ -62,7 +62,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-## Axis visibility
+## Axis Visibility
 
 Set the [IsVisible]() property of an axis to `false` to hide the axis, including its labels, ticks, and title. The default value is `true`.
 
@@ -91,13 +91,13 @@ this.Content = surfaceChart;
 
 N> The contour types show only the X and Z axes, because the contour view looks at the chart from the top.
 
-## Axis customization options
+## Axis Customization Options
 
 | Topic | Description |
 |-------|-------------|
-| [Axis title]() | Add a title to an axis and style its text. |
-| [Axis range]() | Set the minimum, maximum, interval, and range padding. |
-| [Axis labels]() | Style the labels and format the label text. |
-| [Tick lines]() | Style the major and minor ticks and set the number of minor ticks. |
-| [Grid lines]() | Show, hide, and style the major and minor grid lines. |
-| [Axis line]() | Style the axis line. |
+| [Axis Title]() | Add a title to an axis and style its text. |
+| [Axis Range]() | Set the minimum, maximum, interval, and range padding. |
+| [Axis Labels]() | Style the labels and format their text. |
+| [Tick Lines]() | Style the major and minor ticks and set the number of minor ticks. |
+| [Grid Lines]() | Show, hide, and style the major and minor grid lines. |
+| [Axis Line]() | Style the axis line. |

@@ -1,0 +1,148 @@
+---
+layout: post
+title: Appearance in .NET MAUI Surface Chart | Syncfusion®
+description: Learn how to customize surface colors and lighting in .NET MAUI Surface Chart with palettes, color bounds, ranges, and shading.
+platform: maui
+control: SfSurfaceChart
+documentation: ug
+keywords: .net maui surface chart appearance, surface chart palette brushes, surface chart color mapping, surface chart color ranges, surface chart lighting, syncfusion surface chart maui.
+appliesto: UI Component Suite, Chart SDK
+---
+
+# Appearance in .NET MAUI Surface Chart
+
+Control how the chart maps `Y values` to surface colors. Set a palette, define the value range for that palette, or assign colors to specific value ranges.
+
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+
+## Palette Brushes
+
+The [PaletteBrushes]() property sets the brushes that the chart spreads evenly over the color range, from the lowest to the highest value. The chart uses a default palette when you do not set the property.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<chart:SfSurfaceChart>
+    <chart:SfSurfaceChart.PaletteBrushes>
+        <SolidColorBrush Color="Blue" />
+        <SolidColorBrush Color="Green" />
+        <SolidColorBrush Color="Yellow" />
+        <SolidColorBrush Color="Red" />
+    </chart:SfSurfaceChart.PaletteBrushes>
+</chart:SfSurfaceChart>
+
+{% endhighlight %}
+
+{% highlight c# %}
+
+SfSurfaceChart surfaceChart = new SfSurfaceChart();
+surfaceChart.PaletteBrushes = new List<Brush>
+{
+    new SolidColorBrush(Colors.Blue),
+    new SolidColorBrush(Colors.Green),
+    new SolidColorBrush(Colors.Yellow),
+    new SolidColorBrush(Colors.Red)
+};
+
+this.Content = surfaceChart;
+
+{% endhighlight %}
+
+{% endtabs %}
+
+![Palette brushes in .NET MAUI Surface Chart.](Images/ColorBar_Images/paletteBrushes.png)
+
+## Color Minimum and Maximum
+
+The [ColorMinimum]() and [ColorMaximum]() properties set the values where the palette starts and ends. When they are `null`, the palette uses the minimum and maximum of the Y axis.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<chart:SfSurfaceChart ColorMinimum="-5"
+                      ColorMaximum="5" />
+
+{% endhighlight %}
+
+{% highlight c# %}
+
+SfSurfaceChart surfaceChart = new SfSurfaceChart();
+surfaceChart.ColorMinimum = -5;
+surfaceChart.ColorMaximum = 5;
+
+this.Content = surfaceChart;
+
+{% endhighlight %}
+
+{% endtabs %}
+
+## Color Ranges
+
+The [ColorRanges]() collection maps bands of Y values to solid colors. Each [SurfaceColorRange]() has a `Start` value, an `End` value, and a `Color` brush. The chart ignores a range that has no color or a `NaN` bound.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<chart:SfSurfaceChart Title="Surface Chart - ColorRanges">
+    <chart:SfSurfaceChart.ColorRanges>
+        <chart:SurfaceColorRange Start="-8" End="-3" Color="Blue" />
+        <chart:SurfaceColorRange Start="-3" End="2" Color="Green" />
+        <chart:SurfaceColorRange Start="2" End="8" Color="Red" />
+    </chart:SfSurfaceChart.ColorRanges>
+</chart:SfSurfaceChart>
+
+{% endhighlight %}
+
+{% highlight c# %}
+
+SfSurfaceChart surfaceChart = new SfSurfaceChart();
+surfaceChart.Title = "Surface Chart - ColorRanges";
+surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = -8, End = -3, Color = new SolidColorBrush(Colors.Blue) });
+surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = -3, End = 2, Color = new SolidColorBrush(Colors.Green) });
+surfaceChart.ColorRanges.Add(new SurfaceColorRange { Start = 2, End = 8, Color = new SolidColorBrush(Colors.Red) });
+
+this.Content = surfaceChart;
+
+{% endhighlight %}
+
+{% endtabs %}
+
+![Color ranges in .NET MAUI Surface Chart.](Images/ColorBar_Images/colorRanges.png)
+
+## Lighting
+
+The [EnableLighting]() property adds shading to the surface to make its shape easier to read. Its default value is `true`. Set it to `false` to display the surface with flat colors.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<chart:SfSurfaceChart Type="Surface"
+                      EnableLighting="False"
+                      ItemsSource="{Binding Data}"
+                      XBindingPath="X"
+                      YBindingPath="Y"
+                      ZBindingPath="Z" />
+
+{% endhighlight %}
+
+{% highlight c# %}
+
+SfSurfaceChart surfaceChart = new SfSurfaceChart();
+surfaceChart.Type = SurfaceType.Surface;
+surfaceChart.EnableLighting = false;
+surfaceChart.SetBinding(SfSurfaceChart.ItemsSourceProperty, "Data");
+surfaceChart.XBindingPath = "X";
+surfaceChart.YBindingPath = "Y";
+surfaceChart.ZBindingPath = "Z";
+
+this.Content = surfaceChart;
+
+{% endhighlight %}
+
+{% endtabs %}
+
+![Lighting in .NET MAUI Surface Chart.](Images/Types_Images/enable_lighting_false.png)
