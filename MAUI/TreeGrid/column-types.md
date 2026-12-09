@@ -70,8 +70,8 @@ The table below outlines the available column types with their respective render
 <td>Display a value from a list of items and edit it using a combo box.</td>
 </tr>
 <tr>
-<td>{{'[TreeGridPickerColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html)'| markdownify }}</td>
-<td>{{'[TreeGridPickerCellRenderer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerCellRenderer.html)'| markdownify }}</td>
+<td>{{'[TreeGridPickerColumn]()'| markdownify }}</td>
+<td>{{'[TreeGridPickerCellRenderer]()'| markdownify }}</td>
 <td>Picker</td>
 <td>Display a value from a list of items and edit it using a picker.</td>
 </tr>
@@ -818,42 +818,51 @@ N> The image margin is taken from the column's `CellPadding`. Change `CellPaddin
 
 ## TreeGridComboBoxColumn
 
-The [TreeGridComboBoxColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html) inherits all the properties of `TreeGridColumn`. It displays a value from a list of items in the cell and hosts a [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) in edit mode. Set the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_ItemsSource) property to a collection of primitive types or user-defined types. To edit the column, set [SfTreeGrid.AllowEditing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowEditing) to `true`. By default, editing begins on a double tap, which can be changed using [SfTreeGrid.EditTapAction](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_EditTapAction).
+The [TreeGridComboBoxColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html) inherits all the properties of [TreeGridColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html). It displays a value from a list of items in the cell and hosts a [SfComboBox](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfComboBox.html) in edit mode. Set the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_ItemsSource) property to supply the data for the `SfComboBox`.
+
+To edit the column, set [SfTreeGrid.AllowEditing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowEditing) to `true`. To enable or disable editing for a single column, set the `AllowEditing` property of that column to `true` or `false`. By default, editing begins on a double tap. You can change this with [SfTreeGrid.EditTapAction](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_EditTapAction).
+
+You can populate the combo box column in the following ways:
+
+* Collection of primitive types
+* Collection of user-defined types (custom objects)
+
+<img alt="ComboBox Column in Tree Grid" src="Images\column-types\maui-treegrid-combobox-column.png" width="404"/>
 
 ### Collection of primitive types
+
+To show a list of primitive items in the combo box drop-down, create a `TreeGridComboBoxColumn` and set its `ItemsSource` property to a simple collection, such as a collection of strings.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 <ContentPage.BindingContext>
-    <local:EmployeeViewModel />
+    <local:EmployeeInfoViewModel x:Name = "viewModel" />
 </ContentPage.BindingContext>
 
-<syncfusion:SfTreeGrid x:Name="treeGrid"
-                       ItemsSource="{Binding EmployeeCollection}"
-                       ChildPropertyName="Children"
-                       AllowEditing="True"
-                       AutoGenerateColumnsMode="None">
+<syncfusion:SfTreeGrid x:Name = "treeGrid"
+                       ItemsSource = "{Binding PersonDetails}"
+                       ChildPropertyName = "Children"
+                       AllowEditing = "True">
     <syncfusion:SfTreeGrid.Columns>
-        <syncfusion:TreeGridComboBoxColumn HeaderText="Department"
-                                           MappingName="Department"
-                                           ItemsSource="{Binding Departments}" />
+        <syncfusion:TreeGridComboBoxColumn HeaderText = "Department"
+                                           MappingName = "Department"
+                                           ItemsSource = "{Binding Departments}" />
     </syncfusion:SfTreeGrid.Columns>
 </syncfusion:SfTreeGrid>
 {% endhighlight %}
-
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
-EmployeeViewModel viewModel = new EmployeeViewModel();
+EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
 SfTreeGrid treeGrid = new SfTreeGrid();
-treeGrid.ItemsSource = viewModel.EmployeeCollection;
+treeGrid.ItemsSource = viewModel.PersonDetails;
 treeGrid.ChildPropertyName = "Children";
 treeGrid.AllowEditing = true;
-treeGrid.AutoGenerateColumnsMode = AutoGenerateColumnsMode.None;
 treeGrid.Columns.Add(new TreeGridComboBoxColumn()
 {
     HeaderText = "Department",
     MappingName = "Department",
     ItemsSource = viewModel.Departments
 });
+this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
@@ -861,23 +870,44 @@ N> `Departments` is an `ObservableCollection<string>` in the view model. The col
 
 ### Collection of user-defined types
 
-When `ItemsSource` contains custom objects, use the following properties:
+To show a list of user-defined items in the combo box drop-down, create a `TreeGridComboBoxColumn` and set its `ItemsSource` property to a collection of custom objects. Then use the following properties:
 
 * [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_DisplayMemberPath): The property of the item whose value is shown in the cell and in the drop-down.
 * [ValueMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_ValueMemberPath): The property of the item that is compared with the `MappingName` value of the row, and written back to the `MappingName` property when an item is selected.
 
-The cell displays the `DisplayMemberPath` value of the item whose `ValueMemberPath` value equals the cell value. If no item matches, the cell is blank.
+By default, if `DisplayMemberPath` is not set, the column displays the value of the `MappingName` property.
+
+#### Display member path
+
+The column compares the value of the `MappingName` property with the `ValueMemberPath` value of each item in the `ItemsSource`. If an item matches, the cell displays that item's `DisplayMemberPath` value. If no item matches, the cell is blank. In edit mode, the drop-down lists the `DisplayMemberPath` values of all items.
+
+#### Value member path
+
+When editing is complete, the `MappingName` property of the row is set to the `ValueMemberPath` value of the item that was selected in the drop-down.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
-<syncfusion:TreeGridComboBoxColumn HeaderText="Department"
-                                   MappingName="DepartmentID"
-                                   ItemsSource="{Binding DepartmentCollection}"
-                                   DisplayMemberPath="DepartmentName"
-                                   ValueMemberPath="DepartmentID" />
-{% endhighlight %}
+<ContentPage.BindingContext>
+    <local:EmployeeInfoViewModel x:Name = "viewModel" />
+</ContentPage.BindingContext>
 
+<syncfusion:SfTreeGrid x:Name = "treeGrid"
+                       ItemsSource = "{Binding PersonDetails}"
+                       ChildPropertyName = "Children"
+                       AllowEditing = "True">
+    <syncfusion:TreeGridComboBoxColumn HeaderText = "Department"
+                                       MappingName = "DepartmentID"
+                                       ItemsSource = "{Binding DepartmentCollection}"
+                                       DisplayMemberPath = "DepartmentName"
+                                       ValueMemberPath = "DepartmentID" />
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
+EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
+SfTreeGrid treeGrid = new SfTreeGrid();
+treeGrid.ItemsSource = viewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowEditing = true;
 treeGrid.Columns.Add(new TreeGridComboBoxColumn()
 {
     HeaderText = "Department",
@@ -886,44 +916,303 @@ treeGrid.Columns.Add(new TreeGridComboBoxColumn()
     DisplayMemberPath = "DepartmentName",
     ValueMemberPath = "DepartmentID"
 });
+thir.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
 ### Load different items for each row
 
-To load different items for each row, assign an [IItemsSourceSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.IItemsSourceSelector.html) to the [ItemsSourceSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_ItemsSourceSelector) property. Implement its `GetItemsSource` method, which receives the row data object (`record`) and the binding context of the TreeGrid (`dataContext`).
+To load different items for each row of a `TreeGridComboBoxColumn`, use the [ItemsSourceSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_ItemsSourceSelector) property.
+
+#### Implement IItemsSourceSelector
+
+Assign an object that implements the [IItemsSourceSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.IItemsSourceSelector.html) interface to the `ItemsSourceSelector` property. The interface requires the `GetItemsSource` method, which receives the following parameters:
+
+* `record`: The data object of the row.
+* `dataContext`: The binding context of the TreeGrid.
+
+In the following example, the `GetItemsSource` method returns the items of the `City` column based on the value of the `Country` column. It uses the `record` and `dataContext` values that are passed to the method.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
+<ContentPage.BindingContext>
+    <local:EmployeeInfoViewModel x:Name = "viewModel" />
+</ContentPage.BindingContext>
+
 <ContentPage.Resources>
-    <local:CitySelector x:Key="citySelector" />
+    <local:ItemSourceSelector x:Key = "converter" />
 </ContentPage.Resources>
+
+<syncfusion:SfTreeGrid x:Name = "treeGrid"
+                       ItemsSource = "{Binding PersonDetails}"
+                       ChildPropertyName = "Children"
+                       AllowEditing = "True">
+
+<syncfusion:TreeGridComboBoxColumn HeaderText = "Country"
+                                   MappingName = "Country"
+                                   ItemsSourceSelector = "{Binding ShipCountry}" />
 
 <syncfusion:TreeGridComboBoxColumn HeaderText="City"
                                    MappingName="City"
-                                   ItemsSourceSelector="{StaticResource citySelector}" />
+                                   ItemsSourceSelector="{StaticResource converter}" />
+</syncfusion:SfTreeGrid>
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" %}
+EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
+SfTreeGrid treeGrid = new SfTreeGrid();
+treeGrid.ItemsSource = viewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowEditing = true;
+treeGrid.Columns.Add(new TreeGridComboBoxColumn()
+{
+    HeaderText = "Country",
+    MappingName = "Country",
+    ItemsSource = viewModel.ShipCountry
+});
+treeGrid.Columns.Add(new TreeGridComboBoxColumn())
+{
+    HeaderText = "City",
+    MappingName = "City",
+    ItemsSource = new ItemSourceSelector()
+}
+this.Content = treeGrid;
+{% endhighlight %}
+{% endtabs %}
 
-{% highlight c# tabtitle="CitySelector.cs" %}
-public class CitySelector : IItemsSourceSelector
+{% tabs %}
+{% highlight c# tabtitle="ItemSourceSelector.cs" %}
+public class ItemSourceSelector : IItemsSourceSelector
 {
     public IEnumerable GetItemsSource(object record, object dataContext)
     {
-        var employee = record as EmployeeModel;
+        if (record == null)
+        {
+            return null;
+        }
+
+        var employeeInfo = record as EmployeeInfo;
+        var countryName = employeeInfo.Country;
         var viewModel = dataContext as EmployeeViewModel;
 
-        if (employee == null || viewModel == null)
-            return null;
+        // Returns ShipCity collection based on ShipCountry.
+        if (viewModel.ShipCity.ContainsKey(countryName))
+        {
+            string[] shipcities = null;
+            viewModel.ShipCity.TryGetValue(countryName, out shipcities);
+            return shipcities.ToList();
+        }
 
-        // Returns the cities of the country of the current row.
-        viewModel.Cities.TryGetValue(employee.Country, out var cities);
-        return cities;
+        return null;
     }
 }
 {% endhighlight %}
 {% endtabs %}
 
-### Editing and suggestions
+<img alt="Different ItemsSource for each row in Tree Grid" src="Images\column-types\maui-treegrid-combobox-column-itemssourceselector1.png" width="404"/>
+
+<img alt="Different ItemsSource for each row in Tree Grid" src="Images\column-types\maui-treegrid-combobox-column-itemssourceselector2.png" width="404"/>
+
+### Edit the combo box
+
+The `TreeGridComboBoxColumn` supports both editable and non-editable text boxes for selecting items from the data source. The user can choose one item from the suggestion list.
+
+Use the [IsEditableMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_IsEditableMode) property to allow the user to type text in the combo box. Its default value is `false`.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
+<ContentPage.BindingContext>
+    <local:EmployeeInfoViewModel x:Name = "viewModel" />
+</ContentPage.BindingContext>
+
+<syncfusion:SfTreeGrid x:Name = "treeGrid"
+                       ItemsSource = "{Binding PersonDetails}"
+                       ChildPropertyName = "Children"
+                       AllowEditing = "True">
+<syncfusion:TreeGridComboBoxColumn HeaderText = "Department"
+                                   MappingName = "Department"
+                                   ItemsSource = "{Binding Departments}"
+                                   IsEditableMode = "True" />
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" %}
+EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
+SfTreeGrid treeGrid = new SfTreeGrid();
+treeGrid.ItemsSource = viewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowEditing = true;
+treeGrid.Columns.Add(new TreeGridComboBoxColumn()
+{
+    HeaderText = "Department",
+    MappingName = "Department",
+    ItemsSource = viewModel.Departments,
+    IsEditableMode = true
+});
+this.Content = treeGrid;
+{% endhighlight %}
+{% endtabs %}
+
+<img alt="Editable ComboBox column in Tree Grid" src="Images\column-types\maui-treegrid-combobox-column-iseditingmode.png" width="404"/>
+
+### Auto-suggest in edit mode
+
+By default, the drop-down suggestions are matched with the `StartsWith` condition. To match suggestions with the `Contains` condition instead, set the [SuggestionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_SuggestionMode) property. It uses the [ComboBoxTextSearchMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.ComboBoxTextSearchMode.html) enum.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
+<ContentPage.BindingContext>
+    <local:EmployeeInfoViewModel x:Name = "viewModel" />
+</ContentPage.BindingContext>
+
+<syncfusion:SfTreeGrid x:Name = "treeGrid"
+                       ItemsSource = "{Binding PersonDetails}"
+                       ChildPropertyName = "Children"
+                       AllowEditing = "True">
+<syncfusion:TreeGridComboBoxColumn HeaderText = "Department"
+                                   MappingName = "Department"
+                                   ItemsSource = "{Binding Departments}"
+                                   IsEditableMode = "True"
+                                   SuggestionMode = "Contains" />
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" %}
+EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
+SfTreeGrid treeGrid = new SfTreeGrid();
+treeGrid.ItemsSource = viewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowEditing = true;
+treeGrid.Columns.Add(new TreeGridComboBoxColumn()
+{
+    HeaderText = "Department",
+    MappingName = "Department",
+    ItemsSource = viewModel.Departments,
+    IsEditableMode = true,
+    SuggestionMode = ComboBoxTextSearchMode.Contains
+});
+this.Content = treeGrid;
+{% endhighlight %}
+{% endtabs %}
+
+<img alt="Auto Suggest in ComboBox Column for Tree Grid" src="Images\column-types\maui-treegrid-combobox-column-suggestionmode.png" width="404"/>
+
+### Change the clear button visibility
+
+The combo box has a clear button that lets the user remove the entered input. Use the [ShowClearButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_ShowClearButton) property to show or hide it. Its default value is `true`.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
+<ContentPage.BindingContext>
+    <local:EmployeeInfoViewModel x:Name = "viewModel" />
+</ContentPage.BindingContext>
+
+<syncfusion:SfTreeGrid x:Name = "treeGrid"
+                       ItemsSource = "{Binding PersonDetails}"
+                       ChildPropertyName = "Children"
+                       AllowEditing = "True">
+<syncfusion:TreeGridComboBoxColumn HeaderText="Department"
+                                   MappingName="Department"
+                                   ItemsSource="{Binding Departments}"
+                                   IsEditableMode="True"
+                                   ShowClearButton="False" />
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" %}
+EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
+SfTreeGrid treeGrid = new SfTreeGrid();
+treeGrid.ItemsSource = viewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowEditing = true;
+treeGrid.Columns.Add(new TreeGridComboBoxColumn()
+{
+    HeaderText = "Department",
+    MappingName = "Department",
+    ItemsSource = viewModel.Departments,
+    IsEditableMode = true,
+    ShowClearButton = false
+});
+{% endhighlight %}
+{% endtabs %}
+
+N> The `ShowClearButton` property has no effect when `IsEditableMode` is `false`.
+
+### Customize the drop-down width
+
+Use the [DropDownWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_DropDownWidth) property to set the width of the combo box drop-down. Its default value is `-1`.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
+<ContentPage.BindingContext>
+    <local:EmployeeInfoViewModel x:Name = "viewModel" />
+</ContentPage.BindingContext>
+
+<syncfusion:SfTreeGrid x:Name = "treeGrid"
+                       ItemsSource = "{Binding PersonDetails}"
+                       ChildPropertyName = "Children"
+                       AllowEditing = "True">
+<syncfusion:TreeGridComboBoxColumn HeaderText = "Department"
+                                   MappingName = "Department"
+                                   ItemsSource = "{Binding Departments}"
+                                   DropDownWidth = "200" />
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" %}
+EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
+SfTreeGrid treeGrid = new SfTreeGrid();
+treeGrid.ItemsSource = viewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowEditing = true;
+treeGrid.Columns.Add(new TreeGridComboBoxColumn()
+{
+    HeaderText = "Department",
+    MappingName = "Department",
+    ItemsSource = viewModel.Departments,
+    DropDownWidth = 200
+});
+this.Content = treeGrid;
+{% endhighlight %}
+{% endtabs %}
+
+### Filter suggestions
+
+Use the [CanFilterSuggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_CanFilterSuggestions) property to enable or disable filtering of suggestions based on the user input. When it is `true`, the combo box filters the drop-down list as the user types in the input field. Its default value is `false`.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
+<ContentPage.BindingContext>
+    <local:EmployeeInfoViewModel x:Name = "viewModel" />
+</ContentPage.BindingContext>
+
+<syncfusion:SfTreeGrid x:Name = "treeGrid"
+                       ItemsSource = "{Binding PersonDetails}"
+                       ChildPropertyName = "Children"
+                       AllowEditing = "True">
+<syncfusion:TreeGridComboBoxColumn HeaderText="Department"
+                                   MappingName="Department"
+                                   ItemsSource="{Binding Departments}"
+                                   IsEditableMode="True"
+                                   CanFilterSuggestions="True" />
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" %}
+EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
+SfTreeGrid treeGrid = new SfTreeGrid();
+treeGrid.ItemsSource = viewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowEditing = true;
+treeGrid.Columns.Add(new TreeGridComboBoxColumn()
+{
+    HeaderText = "Department",
+    MappingName = "Department",
+    ItemsSource = viewModel.Departments,
+    IsEditableMode = true,
+    CanFilterSuggestions = true
+});
+this.Content = treeGrid;
+{% endhighlight %}
+{% endtabs %}
+
+<img alt="Filter Suggestions in ComboBox Column for Tree Grid" src="Images\column-types\maui-treegrid-combobox-column-canfiltersuggestion.png" width="404"/>
+
+### Editing and suggestion properties
 
 | Property | Default | Description |
 |---|---|---|
@@ -933,40 +1222,20 @@ public class CitySelector : IItemsSourceSelector
 | [ShowClearButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_ShowClearButton) | `true` | Shows the clear button in the editor. |
 | [DropDownWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_DropDownWidth) | `-1` | Sets the width of the drop-down. |
 
-{% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" %}
-<syncfusion:TreeGridComboBoxColumn HeaderText="Department"
-                                   MappingName="Department"
-                                   ItemsSource="{Binding Departments}"
-                                   IsEditableMode="True"
-                                   SuggestionMode="Contains"
-                                   CanFilterSuggestions="True"
-                                   ShowClearButton="False"
-                                   DropDownWidth="200" />
-{% endhighlight %}
-
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
-treeGrid.Columns.Add(new TreeGridComboBoxColumn()
-{
-    HeaderText = "Department",
-    MappingName = "Department",
-    ItemsSource = viewModel.Departments,
-    IsEditableMode = true,
-    SuggestionMode = ComboBoxTextSearchMode.Contains,
-    CanFilterSuggestions = true,
-    ShowClearButton = false,
-    DropDownWidth = 200
-});
-{% endhighlight %}
-{% endtabs %}
-
-N> `ShowClearButton` applies to the editor when `IsEditableMode` is `true`, as in the DataGrid.
-
-When an item is selected in the drop-down, the [SfTreeGrid.CellValueChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_CellValueChanged) and [SfTreeGrid.CurrentCellDropDownSelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_CurrentCellDropDownSelectionChanged) events are raised. The latter provides `CurrentCellDropDownSelectionChangedEventArgs` with `SelectedItem`, `SelectedIndex` and `RowColumnIndex`.
-
 ## TreeGridPickerColumn
 
-The [TreeGridPickerColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html) inherits all the properties of `TreeGridColumn`. It displays a value from a list of items in the cell and hosts a [SfPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfPicker.html) in edit mode. Header and cell text are aligned to the start by default. The picker opens as a popup relative to the cell on desktop platforms, and as a dialog with **OK** and **Cancel** buttons on mobile platforms. Set `SfTreeGrid.AllowEditing` to `true` to edit the column.
+The [TreeGridPickerColumn]() inherits all the properties of `TreeGridColumn`. It displays a value from a list of items in the cell and hosts a [SfPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfPicker.html) in edit mode. Header and cell text are aligned to the start by default. The picker opens as a popup relative to the cell on desktop platforms, and as a dialog with **OK** and **Cancel** buttons on mobile platforms. Set `SfTreeGrid.AllowEditing` to `true` to edit the column.
+
+You can populate the picker column with data in the following ways:
+
+* Collection of primitive types
+* Collection of user-defined types (custom objects)
+
+N> On mobile platforms, the value is written back only when **OK** is tapped, and **Cancel** discards the selection.
+
+### Collection of primitive types
+
+To display a collection of primitive items in the picker, create a [TreeGridPickerColumn]() and bind its [ItemsSource]() property to a simple collection such as `ObservableCollection<string>`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -997,33 +1266,96 @@ treeGrid.Columns.Add(new TreeGridPickerColumn()
     ItemsSource = viewModel.Countries
 });
 {% endhighlight %}
-{% endtabs %}
+{% highlight c# tabtitle="EmployeeViewModel.cs" %}
+public class EmployeeViewModel
+{
+    public ObservableCollection<Employee> EmployeeCollection { get; set; }
+    public ObservableCollection<string> Countries { get; set; }
 
-### Properties
-
-| Property | Type | Default | Description |
-|---|---|---|---|
-| [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_ItemsSource) | `IEnumerable<object>` | `null` | The items shown in the picker. |
-| [DisplayMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_DisplayMemberPath) | `string` | `""` | The item property shown in the cell and in the picker. |
-| [ValueMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_ValueMemberPath) | `string` | `""` | The item property that is matched with the `MappingName` value and written back on commit. When empty, the item itself is the value. |
-| [ItemsSourceSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_ItemsSourceSelector) | `IItemsSourceSelector` | `null` | Provides different items for each row. |
-
-`DisplayMemberPath`, `ValueMemberPath` and `ItemsSourceSelector` work in the same way as in the [TreeGridComboBoxColumn](#collection-of-user-defined-types).
-
-{% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" %}
-<syncfusion:TreeGridPickerColumn HeaderText="Department"
-                                 MappingName="DepartmentID"
-                                 ItemsSource="{Binding DepartmentCollection}"
-                                 DisplayMemberPath="DepartmentName"
-                                 ValueMemberPath="DepartmentID" />
+    public EmployeeViewModel()
+    {
+        Countries = new ObservableCollection<string>
+        {
+            "Canada",
+            "France",
+            "Germany",
+            "UK",
+            "USA"
+        };
+    }
+}
 {% endhighlight %}
 {% endtabs %}
 
-N> On mobile platforms, the value is written back only when **OK** is tapped, and **Cancel** discards the selection.
+### Collection of user-defined types
 
-### Differences from the DataGrid
+To display a list of custom objects in the picker, set the `ItemsSource` property to a collection of user-defined objects. If `DisplayMemberPath` is not set, the picker column displays the values from the column's `MappingName` property.
 
-* The TreeGrid columns are `TreeGridComboBoxColumn` and `TreeGridPickerColumn`, and the renderers are `TreeGridComboBoxCellRenderer` and `TreeGridPickerCellRenderer`.
-* `IItemsSourceSelector` is in the `Syncfusion.Maui.TreeGrid` namespace. The `record` passed to it can be a data object from any level of the hierarchy.
-* Editing is enabled with `SfTreeGrid.AllowEditing` or `TreeGridColumn.AllowEditing`.
+#### Display member path
+
+`DisplayMemberPath` sets the property of each item in `ItemsSource` that appears in the cell and in the picker list. The column compares the value of the row's `MappingName` property with the `ValueMemberPath` property of each item. When a match is found, the cell shows the matching item's `DisplayMemberPath` value. When no match is found, the cell appears blank. In edit mode, the picker lists the `DisplayMemberPath` values.
+
+#### Value member path
+
+`ValueMemberPath` sets the property of each item that is written back to the column's `MappingName` property. When editing finishes, the column stores the `ValueMemberPath` value of the item selected in the picker.
+
+### Loading different ItemsSource for each row
+
+To load a different `ItemsSource` for each row in a `TreeGridPickerColumn`, set the `ItemsSourceSelector` property.
+
+### Implementing IItemsSourceSelector
+
+`ItemsSourceSelector` takes a class that implements the `IItemsSourceSelector` interface. The class implements the `GetItemsSource` method, which receives the following parameters:
+
+* **record**: The data object associated with the row.
+* **dataContext**: The binding context of the `SfTreeGrid`.
+
+The following example returns the `City` items for each row based on the row's `Country` value.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
+<ContentPage.Resources>
+    <ResourceDictionary>
+        <local:CityItemsSourceSelector x:Key="citySelector" />
+    </ResourceDictionary>
+</ContentPage.Resources>
+
+<syncfusion:SfTreeGrid x:Name="treeGrid"
+                       ItemsSource="{Binding EmployeeCollection}"
+                       ChildPropertyName="Children"
+                       AllowEditing="True"
+                       AutoGenerateColumnsMode="None">
+    <syncfusion:SfTreeGrid.Columns>
+        <syncfusion:TreeGridPickerColumn HeaderText="Country"
+                                         MappingName="Country"
+                                         ItemsSource="{Binding Countries}" />
+        <syncfusion:TreeGridPickerColumn HeaderText="City"
+                                         MappingName="City"
+                                         ItemsSourceSelector="{StaticResource citySelector}" />
+    </syncfusion:SfTreeGrid.Columns>
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
+
+{% highlight c# tabtitle="CityItemsSourceSelector.cs" %}
+public class CityItemsSourceSelector : IItemsSourceSelector
+{
+    public IEnumerable GetItemsSource(object record, object dataContext)
+    {
+        if (record == null)
+        {
+            return null;
+        }
+
+        var employee = record as Employee;
+        var viewModel = dataContext as EmployeeViewModel;
+
+        if (viewModel.CountryCities.TryGetValue(employee.Country, out var cities))
+        {
+            return cities;
+        }
+
+        return null;
+    }
+}
+{% endhighlight %}
+{% endtabs %}

@@ -12,7 +12,6 @@ keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegr
 
 The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) control allows you to search the data displayed within the tree grid. You can search the data using the built-in search UI or programmatically.
 
-N> The `syncfusion` prefix used in the XAML samples refers to `xmlns:syncfusion="clr-namespace:Syncfusion.Maui.TreeGrid;assembly=Syncfusion.Maui.TreeGrid"`.
 
 ## UI Searching
 
@@ -26,7 +25,7 @@ The `SfTreeGrid` allows you to enable searching support by setting the [AllowSea
 
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowSearching="True">
 </syncfusion:SfTreeGrid>
 {% endhighlight %}
@@ -34,11 +33,13 @@ The `SfTreeGrid` allows you to enable searching support by setting the [AllowSea
 EmployeeViewModel viewModel = new EmployeeViewModel();
 SfTreeGrid treeGrid = new SfTreeGrid();
 treeGrid.ItemsSource = viewModel.Employees;
-treeGrid.ChildPropertyName = "ReportingPeople";
+treeGrid.ChildPropertyName = "Children";
 treeGrid.AllowSearching = true;
 this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
+
+<img alt="UI searching" src="Images\search\maui-treegrid-built-in-searchUI.png" width="404"/>
 
 The search is performed as the user types in the search bar. The text that matches in the cells is highlighted.
 
@@ -56,7 +57,7 @@ The built-in search UI has a settings icon that offers options for searching: **
 
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowSearching="True">
 </syncfusion:SfTreeGrid>
 {% endhighlight %}
@@ -76,7 +77,7 @@ The navigation icons in the built-in search bar allow users to move to the next 
 
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowSearching="True">
 </syncfusion:SfTreeGrid>
 {% endhighlight %}
@@ -96,7 +97,7 @@ You can clear the search results by clicking the clear icon in the search bar. T
 
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowSearching="True">
 </syncfusion:SfTreeGrid>
 {% endhighlight %}
@@ -116,11 +117,11 @@ You can customize the `TreeGridSearchToolbarView` using the following `TreeGridS
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowSearching="True">
     <syncfusion:SfTreeGrid.DefaultStyle>
-        <syncfusion:TreeGridStyle SearchToolbarBackground="Yellow"
-                                  SearchToolbarStroke="Brown"
+        <syncfusion:TreeGridStyle SearchToolbarBackground="LightBlue"
+                                  SearchToolbarStroke="Purple"
                                   SearchToolbarStrokeThickness="2"/>
     </syncfusion:SfTreeGrid.DefaultStyle>
 </syncfusion:SfTreeGrid>
@@ -129,11 +130,11 @@ You can customize the `TreeGridSearchToolbarView` using the following `TreeGridS
 SfTreeGrid treeGrid = new SfTreeGrid();
 EmployeeViewModel viewModel = new EmployeeViewModel();
 treeGrid.ItemsSource = viewModel.Employees;
-treeGrid.ChildPropertyName = "ReportingPeople";
+treeGrid.ChildPropertyName = "Children";
 treeGrid.AllowSearching = true;
 
-treeGrid.DefaultStyle.SearchToolbarBackground = Colors.Yellow;
-treeGrid.DefaultStyle.SearchToolbarStroke = Colors.Brown;
+treeGrid.DefaultStyle.SearchToolbarBackground = Colors.LightBlue;
+treeGrid.DefaultStyle.SearchToolbarStroke = Colors.Purple;
 treeGrid.DefaultStyle.SearchToolbarStrokeThickness = 2;
 
 this.Content = treeGrid;
@@ -154,7 +155,7 @@ You can customize the search bar using the following `TreeGridStyle` properties:
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowSearching="True">
     <syncfusion:SfTreeGrid.DefaultStyle>
         <syncfusion:TreeGridStyle SearchBarTextColor="Blue"
@@ -169,7 +170,7 @@ You can customize the search bar using the following `TreeGridStyle` properties:
 SfTreeGrid treeGrid = new SfTreeGrid();
 EmployeeViewModel viewModel = new EmployeeViewModel();
 treeGrid.ItemsSource = viewModel.Employees;
-treeGrid.ChildPropertyName = "ReportingPeople";
+treeGrid.ChildPropertyName = "Children";
 treeGrid.AllowSearching = true;
 
 treeGrid.DefaultStyle.SearchBarTextColor = Colors.Blue;
@@ -193,7 +194,7 @@ The `SfTreeGrid` allows you to search the data using the [SearchController.Searc
 
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople" />
+                       ChildPropertyName="Children" />
 {% endhighlight %}
 {% highlight c# %}
 private void OnSearchClicked(object sender, EventArgs e)
@@ -203,7 +204,7 @@ private void OnSearchClicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-N> `SearchController.SearchText` is also a bindable property. Setting it triggers the search with the new text.
+<img alt="programmatic searching" src="Images\search\maui-treegrid-search.png" width="404"/>
 
 ### Filtering
 
@@ -216,7 +217,7 @@ this.treeGrid.SearchController.Search(entry.Text);
 {% endhighlight %}
 {% endtabs %}
 
-N> When `AllowFiltering` is `true`, the search controller sets the `Filter` of the [View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_View). Setting it back to `false`, or clearing the search, removes this filter. Verification Required – combination with a filter that you apply to the `View` yourself is not verified.
+<img alt="search filtering" src="Images/search/maui-treegrid-search-filtering.png" width="404"/>
 
 ### Case-sensitive Search
 
@@ -242,7 +243,7 @@ this.treeGrid.SearchController.SearchType = TreeGridSearchType.StartsWith;
 
 Since the TreeGrid displays hierarchical data, you can restrict the search to root nodes or child nodes by using the [SearchScope](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchController.html#Syncfusion_Maui_TreeGrid_TreeGridSearchController_SearchScope) property. The default value is `Both`. When the value is changed while a search text is present, the search is applied again.
 
-| [TreeGridSearchScope](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchScope.html) | Description |
+| TreeGridSearchScope | Description |
 |---|---|
 | `Both` | The search is applied to both the root nodes and the child nodes. |
 | `RootNodes` | The search is applied only to the root nodes. |
@@ -252,7 +253,7 @@ Since the TreeGrid displays hierarchical data, you can restrict the search to ro
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople">
+                       ChildPropertyName="Children">
 </syncfusion:SfTreeGrid>
 {% endhighlight %}
 {% highlight c# %}
@@ -280,22 +281,12 @@ The `SfTreeGrid` allows navigation between search results programmatically using
 
 {% tabs %}
 {% highlight c# %}
-bool isFound = this.treeGrid.SearchController.FindNext("SearchText");
-isFound = this.treeGrid.SearchController.FindPrevious("SearchText");
+this.treeGrid.SearchController.FindNext(entry.Text);
+this.treeGrid.SearchController.FindPrevious(entry.Text);
 {% endhighlight %}
 {% endtabs %}
 
-The row and column index of the cell that matches the search text is available in the [SearchController.CurrentRowColumnIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchController.html#Syncfusion_Maui_TreeGrid_TreeGridSearchController_CurrentRowColumnIndex) property. Its value is `(-1, -1)` when no cell is navigated.
-
-{% tabs %}
-{% highlight c# %}
-if (this.treeGrid.SearchController.FindNext("SearchText"))
-{
-    var index = this.treeGrid.SearchController.CurrentRowColumnIndex;
-    Debug.WriteLine($"Row: {index.RowIndex}, Column: {index.ColumnIndex}");
-}
-{% endhighlight %}
-{% endtabs %}
+<img alt="search navigation" src="Images/search/maui-treegrid-searchtext-navigate.png" width="404"/>
 
 ### Clear Search Programmatically
 
@@ -318,7 +309,7 @@ You can customize the appearance of the searched text by using the [SearchTextCo
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
                        ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople"
+                       ChildPropertyName="Children"
                        AllowSearching="True">
     <syncfusion:SfTreeGrid.DefaultStyle>
         <syncfusion:TreeGridStyle SearchTextColor="Black"
@@ -354,20 +345,6 @@ public class CustomTreeGridSearchController : TreeGridSearchController
 {% endhighlight %}
 {% endtabs %}
 
-The following members can be overridden in a derived class:
-
-| Member | Description |
-|---|---|
-| `Search(string text)` | Initiates the search operation. |
-| `ClearSearch()` | Clears the search highlighting and the search filter. |
-| `FindNext(string text)` | Finds and highlights the next matching cell. |
-| `FindPrevious(string text)` | Finds and highlights the previous matching cell. |
-| `SearchRow(TreeGridDataRowBase row)` | Searches the cells in the row. Protected internal virtual. |
-| `SearchCell(TreeGridDataColumnBase column, object? record, bool applySearchHighlightBrush)` | Searches the cell and applies the highlighting when it matches. Protected internal virtual. |
-| `ApplySpan(TreeGridDataColumnBase column, object? data, bool applySearchHighlightBrush, SfTreeGridLabel label)` | Applies the highlighted spans on the cell label. Protected virtual. |
-| `ClearSearchRow(TreeGridDataRowBase row)` | Clears the highlighting in the cells of the row. Protected internal virtual. |
-| `ClearSearchCell(TreeGridDataColumnBase column, object? record)` | Clears the highlighting in the cell. Protected internal virtual. |
-
 ### Search Only a Specific Column
 
 You can search only a specific column by overriding the [SearchCell](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchController.html#Syncfusion_Maui_TreeGrid_TreeGridSearchController_SearchCell_Syncfusion_Maui_TreeGrid_TreeGridDataColumnBase_System_Object_System_Boolean_) method of the `TreeGridSearchController`. In the `SearchCell` method, you can perform a search for the column you want based on the `MappingName`.
@@ -393,218 +370,19 @@ public class CustomTreeGridSearchController : TreeGridSearchController
 {% endhighlight %}
 {% endtabs %}
 
-N> Overriding `SearchCell` changes only the cell highlighting. `FindNext`, `FindPrevious`, `GetSearchRecords`, and the filtering use their own matching logic over all the visible columns that have a `MappingName`. Verification Required – restricting those operations to a single column through a derived class is not verified.
+<img alt="search specific column" src="Images/search/maui-treegrid-search-selected-column.png" width="404"/>
 
 ## Obtain the Search Records
 
-You can get the matched records by using the [GetSearchRecords](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchController.html#Syncfusion_Maui_TreeGrid_TreeGridSearchController_GetSearchRecords) method of the `TreeGridSearchController`. This method returns a `List<TreeGridSearchCellInfo>`. It returns an empty list when the `SearchText` is empty. Each [TreeGridSearchCellInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchCellInfo.html) provides the following properties:
+You can get the matched records by using the [GetSearchRecords]() method of the `TreeGridSearchController`. This method returns a `List<TreeGridSearchCellInfo>`. It returns an empty list when the `SearchText` is empty. Each [TreeGridSearchCellInfo]() provides the following properties:
 
 | Property | Type | Description |
 |---|---|---|
-| [Record](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchCellInfo.html#Syncfusion_Maui_TreeGrid_TreeGridSearchCellInfo_Record) | `object?` | The data object that is associated with the matched row. |
-| [ColumnCollection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchCellInfo.html#Syncfusion_Maui_TreeGrid_TreeGridSearchCellInfo_ColumnCollection) | `List<TreeGridColumn>` | The columns in the row that match the search text. |
+| [Record]() | `object?` | The data object that is associated with the matched row. |
+| [ColumnCollection]() | `List<TreeGridColumn>` | The columns in the row that match the search text. |
 
 {% tabs %}
 {% highlight c# %}
-this.treeGrid.SearchController.Search("Anna");
 var records = this.treeGrid.SearchController.GetSearchRecords();
-
-foreach (var info in records)
-{
-    var columns = string.Join(", ", info.ColumnCollection.Select(c => c.MappingName));
-    Debug.WriteLine($"{info.Record} matched in: {columns}");
-}
 {% endhighlight %}
 {% endtabs %}
-
-## API reference
-
-### SfTreeGrid
-
-| Member | Type | Default | Description |
-|---|---|---|---|
-| [AllowSearching](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowSearching) | `bool` | `false` | Enables the built-in search UI. |
-| [SearchController](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_SearchController) | `TreeGridSearchController` | An instance created by the TreeGrid | The controller that provides the search implementation. It can be replaced with a derived controller. |
-
-### TreeGridSearchController
-
-| Member | Type | Default | Description |
-|---|---|---|---|
-| `AllowCaseSensitive` | `bool` | `false` | Enables case-sensitive comparison. |
-| `AllowFiltering` | `bool` | `false` | Displays only the records that match the search text. |
-| `CanHighlightSearchText` | `bool` | `true` | Indicates whether the matched text is highlighted. |
-| `SearchType` | `TreeGridSearchType` | `Contains` | How the cell text is compared with the search text. |
-| `SearchScope` | `TreeGridSearchScope` | `Both` | Whether the search is applied to the root nodes, the child nodes, or both. |
-| `SearchText` | `string` | `""` | The text used to search. Setting it performs the search. |
-| `CurrentRowColumnIndex` | `RowColumnIndex` | `(-1, -1)` | The row and column index of the cell that matches when `FindNext` or `FindPrevious` is called. |
-| `Search(string)` | `void` | - | Searches the data. |
-| `ClearSearch()` | `void` | - | Clears the search. |
-| `FindNext(string)` | `bool` | - | Navigates to the next matching cell. |
-| `FindPrevious(string)` | `bool` | - | Navigates to the previous matching cell. |
-| `GetSearchRecords()` | `List<TreeGridSearchCellInfo>` | - | Gets the records that match the search text. |
-
-`AllowCaseSensitiveProperty`, `AllowFilteringProperty`, `CanHighlightSearchTextProperty`, `SearchTypeProperty`, `SearchTextProperty`, and `SearchScopeProperty` are the bindable property identifiers of the corresponding properties. The `TreeGridSearchController` has a public constructor that accepts the owning `SfTreeGrid`.
-
-### TreeGridSearchToolbarView
-
-| Property | Type | Default | Description |
-|---|---|---|---|
-| `ShowClearButton` | `bool` | `true` | Shows or hides the clear icon. |
-| `ShowNavigationButtons` | `bool` | `true` | Shows or hides the previous and next icons. |
-| `ShowMoreOptions` | `bool` | `true` | Shows or hides the settings icon. |
-
-`ShowClearButtonProperty`, `ShowNavigationButtonsProperty`, and `ShowMoreOptionsProperty` are the bindable property identifiers.
-
-### TreeGridStyle
-
-| Property | Type | Default | Description |
-|---|---|---|---|
-| `SearchTextColor` | `Color` | `#1C1B1F` | Text color of the matched text. |
-| `SearchTextBackground` | `Color` | `#FDFDA5` | Background color of the matched text. |
-| `SearchHighlightTextColor` | `Color` | `#1C1B1F` | Text color of the current search result. |
-| `SearchHighlightTextBackground` | `Color` | `#FFD66C` | Background color of the current search result. |
-| `SearchToolbarBackground` | `Color` | `#F7F2FB` | Background color of the search toolbar. |
-| `SearchToolbarStroke` | `Color` | `#CAC4D0` | Border color of the search toolbar. |
-| `SearchToolbarStrokeThickness` | `float` | `1` | Border thickness of the search toolbar. |
-| `SearchBarBackground` | `Color` | `#E7E0EC` | Background color of the search bar. |
-| `SearchBarTextColor` | `Color` | `#1C1B1F` | Text color of the search bar. |
-| `SearchBarTextFontSize` | `double` | `14` | Font size of the search bar text. |
-| `SearchBarTextFontFamily` | `string` | `null` | Font family of the search bar text. |
-| `SearchBarTextFontAttributes` | `FontAttributes` | `None` | Font attributes of the search bar text. |
-| `SearchCellBackground` | `Brush` | Transparent | Background of the search-matched cells. Verification Required – the source defines this property but does not use it to render the search results. |
-
-### Related public types
-
-| Type | Description |
-|---|---|
-| [TreeGridSearchType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchType.html) | Enum with the values `StartsWith`, `Contains`, and `EndsWith`. |
-| [TreeGridSearchScope](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchScope.html) | Enum with the values `Both`, `ChildNodes`, and `RootNodes`. |
-| [TreeGridSearchCellInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchCellInfo.html) | Holds a matched record and its matched columns. |
-| [TreeGridHelper.GetSearchViewAreaHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridHelper.html) | Extension method on `SfTreeGrid` that returns the height of the area occupied by the search toolbar. Verification Required – the returned value when `AllowSearching` is `false` is not verified. |
-
-## Complete example
-
-The following example enables the search UI, restricts the toolbar options, and adds a button that moves to the next match.
-
-{% tabs %}
-{% highlight xaml %}
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:local="clr-namespace:TreeGridSearch"
-             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.TreeGrid;assembly=Syncfusion.Maui.TreeGrid"
-             x:Class="TreeGridSearch.MainPage">
-
-    <ContentPage.BindingContext>
-        <local:EmployeeViewModel />
-    </ContentPage.BindingContext>
-
-    <ContentPage.Resources>
-        <Style TargetType="syncfusion:TreeGridSearchToolbarView">
-            <Setter Property="ShowClearButton" Value="True"/>
-            <Setter Property="ShowNavigationButtons" Value="True"/>
-            <Setter Property="ShowMoreOptions" Value="True"/>
-        </Style>
-    </ContentPage.Resources>
-
-    <Grid RowDefinitions="Auto,*">
-        <Button Text="Find next 'Anna'" Clicked="OnFindNextClicked" />
-        <syncfusion:SfTreeGrid x:Name="treeGrid"
-                               Grid.Row="1"
-                               ItemsSource="{Binding Employees}"
-                               ChildPropertyName="ReportingPeople"
-                               AutoExpandMode="AllNodesExpanded"
-                               AllowSearching="True">
-            <syncfusion:SfTreeGrid.DefaultStyle>
-                <syncfusion:TreeGridStyle SearchHighlightTextBackground="LightGreen" />
-            </syncfusion:SfTreeGrid.DefaultStyle>
-        </syncfusion:SfTreeGrid>
-    </Grid>
-</ContentPage>
-{% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
-using Syncfusion.Maui.TreeGrid;
-
-namespace TreeGridSearch;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        treeGrid.SearchController.SearchType = TreeGridSearchType.Contains;
-        treeGrid.SearchController.SearchScope = TreeGridSearchScope.Both;
-    }
-
-    private void OnFindNextClicked(object sender, EventArgs e)
-    {
-        treeGrid.SearchController.FindNext("Anna");
-    }
-}
-{% endhighlight %}
-{% highlight c# tabtitle="EmployeeInfo.cs" %}
-using System.Collections.ObjectModel;
-
-namespace TreeGridSearch;
-
-public class EmployeeInfo
-{
-    public string Name { get; set; } = string.Empty;
-    public string Title { get; set; } = string.Empty;
-    public ObservableCollection<EmployeeInfo> ReportingPeople { get; set; } = new();
-}
-
-public class EmployeeViewModel
-{
-    public ObservableCollection<EmployeeInfo> Employees { get; set; }
-
-    public EmployeeViewModel()
-    {
-        Employees = new ObservableCollection<EmployeeInfo>
-        {
-            new EmployeeInfo
-            {
-                Name = "Anna", Title = "CEO",
-                ReportingPeople =
-                {
-                    new EmployeeInfo { Name = "Ravi", Title = "Manager" },
-                    new EmployeeInfo { Name = "Hannah", Title = "Manager" }
-                }
-            }
-        };
-    }
-}
-{% endhighlight %}
-{% endtabs %}
-
-## Supported combinations
-
-### Works with
-
-* **Hierarchical and self-relational data**: The search is applied to the nodes of the tree. `GetSearchRecords` collects the matches from the nodes that are available in the tree.
-* **Search scope**: Root nodes only, child nodes only, or both through `SearchScope`.
-* **Filtering**: `AllowFiltering` displays only the matched records.
-* **Custom search controller**: Derive from `TreeGridSearchController`.
-
-### Does not work with
-
-* **Check box columns**: The values of `TreeGridCheckBoxColumn` are not matched.
-* **Columns without a `MappingName`, and hidden columns**: These columns do not participate in the search.
-
-### Known limitations
-
-* The cell text is matched using the formatted value that is displayed in the cell.
-* The search text is matched as plain text. Special characters are escaped when the highlighting is applied.
-* Verification Required – Combination support not verified: the search with sorting, stacked headers, and cell editing. Verification Required – whether the cells of collapsed nodes are searched by `FindNext` and `FindPrevious` is not verified; these methods iterate the rows that are currently in the view.
-
-## Platform-specific considerations
-
-| Platform | Behavior |
-|---|---|
-| Windows and macOS | The search bar is displayed in a rounded border, and `SearchBarBackground` is applied to it. |
-| Android and iOS | The search bar is displayed in the search toolbar. `SearchBarBackground` is not applied. |
-
-## See also
-
-* [Filtering in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/filtering)
-* [Selection in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/selection)
-* [Styling in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/styling)
