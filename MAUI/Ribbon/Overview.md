@@ -32,8 +32,6 @@ The Syncfusion® .NET MAUI Ribbon (`SfRibbon`) control is a tabbed command bar t
 - **Responsive items and overflow** resize items from large to small as space shrinks and move overflowing items to a menu at the group or tab level.
 - **Mobile ribbon** shows a compact bar with the selected tab's name on Android and iOS, and opens a touch-friendly sheet with that tab's items.
 - **Screen tips** display a rich tooltip with a title and description when the pointer rests on an item.
-- **Right pane** places custom content, such as a search box or share button, at the end of the tab strip.
-- **State persistence** saves and restores customizations such as pinned items, toolbar position, layout mode, and minimized state.
 - **Appearance customization** follows light, dark, and high-contrast themes, with ribbon colors that can be overridden through application resources.
 
 ## Globalization
