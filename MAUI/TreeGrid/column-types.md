@@ -1,7 +1,7 @@
-﻿---
+---
 layout: post
-title: Column Types in .NET MAUI Tree Grid | SyncfusionÂ®
-description: Learn all about column types in SyncfusionÂ® .NET MAUI Tree Grid, including supported column types, customization options, and usage examples.
+title: Column Types in .NET MAUI Tree Grid | Syncfusion®
+description: Learn all about column types in Syncfusion® .NET MAUI Tree Grid, including supported column types, customization options, and usage examples.
 platform: MAUI
 control: SfTreeGrid
 documentation: UG
