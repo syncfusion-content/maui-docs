@@ -284,4 +284,4 @@ this.Content = surfaceChart;
 
 ![Getting started sample in .NET MAUI Surface Chart.](Images/Surface_Chart_Getting_started.png)
 
-We can download the Surface Chart Getting Started sample from [Gitea](https://gitea.syncfusion.com/essential-studio/vsext_maui_templatestudio/src/branch/development/SyncfusionMauiStudioUI/Resources/Net%20Maui/TemplateFiles/Maui/SurfaceChart/Xaml).
+We can download the Surface Chart Getting Started sample from [Github](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-Surface-Chart).
