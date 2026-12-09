@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About Syncfusion® .NET MAUI Ribbon Control | Syncfusion®
-description: Learn about the overview of Syncfusion® .NET MAUI Ribbon control, including tabs and groups, command items, quick access toolbar, backstage, and adaptive layouts.
+description: Learn about the Syncfusion® .NET MAUI Ribbon control, including tabs, groups, command items, quick access toolbar, and backstage.
 platform: maui
 control: Ribbon (SfRibbon)
 documentation: ug
@@ -10,9 +10,7 @@ appliesto: UI Component Suite
 
 # About Syncfusion® .NET MAUI Ribbon Control
 
-The Syncfusion® [.NET MAUI Ribbon](https://www.syncfusion.com/maui-controls/maui-ribbon) (`SfRibbon`) control is a tabbed command bar that organizes application commands into tabs and labeled groups, in the style of familiar productivity applications. It offers rich command items, a Quick Access Toolbar (QAT), a backstage view, and contextual tabs. It shows the full ribbon on Windows and Mac Catalyst and a compact, touch-friendly bar on Android and iOS, so a single command layout works across desktop and mobile.
-
-![Overview of .NET MAUI Ribbon](images/overview/maui-ribbon-overview.png)
+The Syncfusion® .NET MAUI Ribbon (`SfRibbon`) control is a tabbed command bar that organizes application commands into tabs and labeled groups, in the style of familiar productivity applications. It offers rich command items, a Quick Access Toolbar (QAT), a backstage view, and contextual tabs. It shows the full ribbon on Windows and Mac Catalyst and a compact, touch-friendly bar on Android and iOS, so a single command layout works across desktop and mobile.
 
 ## Business use cases
 
@@ -80,11 +78,11 @@ The following table summarizes the globalization support available in this contr
 </tr>
 <tr>
 <td><a href="/maui/ribbon/overview" aria-label="MAUI Ribbon Control overview">Ribbon</a></td>
-<td align="center"><a href="https://help.syncfusion.com/maui/ribbon/localization" aria-label="MAUI Ribbon Control localization support"><img src="../Images/full-support.svg" alt="full-support" width="16" /></a></td>
-<td align="center"><a href="https://help.syncfusion.com/maui/ribbon/right-to-left" aria-label="MAUI Ribbon Control right-to-left support"><img src="../Images/full-support.svg" alt="full-support" width="16" /></a></td>
+<td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
+<td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
-<td align="center"><a href="https://help.syncfusion.com/maui/ribbon/accessibility" aria-label="MAUI Ribbon Control accessibility support"><img src="../Images/full-support.svg" alt="full-support" width="16" /></a></td>
-<td align="center"><a href="https://help.syncfusion.com/maui/ribbon/accessibility" aria-label="MAUI Ribbon Control accessibility support"><img src="../Images/partial-support.svg" alt="partial-support" width="16" /></a></td>
+<td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
+<td align="center"><img src="../Images/partial-support.svg" alt="partial-support" width="16" /></td>
 </tr> 
 </table>
 
@@ -95,7 +93,6 @@ The following table summarizes the globalization support available in this contr
 
 ## See Also
 
-- [Getting Started](https://help.syncfusion.com/maui/ribbon/getting-started) shows a step‑by‑step guide to begin using the Ribbon control.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources
@@ -229,22 +226,6 @@ The following table summarizes the globalization support available in this contr
 <!-- Card 1 -->
 <div class="form-card" target="_blank">
   <div class="form-content">
-<div class="card-header">
-    <div class="icon-circle">
-        <span class="card-icon card-ai"></span>
-    </div>
-    <h3 class="form-title">Feature Tour</h3>
-</div>
-<div class="form-description">Get a quick overview of key features and capabilities to get started quickly.</div>
-<a href="https://www.syncfusion.com/maui-controls/maui-ribbon" class="explore-link">
-Explore Features
-  <span class="card-icon card-arrow"></span>
-</a>
-  </div>
-</div>
-<!-- Card 2 -->
-<div class="form-card" target="_blank">
-  <div class="form-content">
   <div class="card-header">
     <div class="icon-circle">
     <span class="card-icon card-showcase"></span>
@@ -258,7 +239,7 @@ Explore Features
 </a>
   </div>
 </div>
-<!-- Card 3 -->
+<!-- Card 2 -->
 <div class="form-card" target="_blank">
   <div class="form-content">
    <div class="card-header">
@@ -276,7 +257,7 @@ Search KB's
 </a>
   </div>
 </div>
-<!-- Card 4 -->
+<!-- Card 3 -->
 <div class="form-card" target="_blank">
   <div class="form-content">
    <div class="card-header">
