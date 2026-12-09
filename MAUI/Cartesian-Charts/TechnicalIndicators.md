@@ -378,7 +378,7 @@ Bollinger Bands overlay directly over the price series sharing the primary axis.
 
 ### Exponential Moving Average Indicator (EMA)
 
-The **Exponential Moving Average (EMA)** reduces lag by applying exponentially decreasing weighting factors to older prices, placing higher emphasis on recent data. EMA reacts faster to sudden price shifts than the simple moving average and overlays directly on top of price bars or candles. Use the `ValueType` property (`Open`, `High`, `Low`, or `Close`; default `ValueType.Close`) to specify which price component is averaged.
+The **Exponential Moving Average (EMA)** reduces lag by applying exponentially decreasing weighting factors to older prices, placing higher emphasis on recent data. EMA reacts faster to sudden price shifts than the simple moving average and overlays directly on top of price bars or candles. Use the `ValueType` property (`Open`, `High`, `Low`, or `Close`; default `IndicatorValueType.Close`) to specify which price component is averaged.
 
 {% tabs %}
 
@@ -402,7 +402,7 @@ ExponentialAverageIndicator ema = new ExponentialAverageIndicator()
 {
     SeriesName = "OHLC",
     Period = 12,
-    ValueType = Syncfusion.Maui.Charts.ValueType.Close,
+    ValueType = IndicatorValueType.Close,
     Stroke = new SolidColorBrush(Color.FromArgb("#4CAF50")),
     StrokeWidth = 2
 };
@@ -580,7 +580,7 @@ Set the secondary axis `Minimum` to `0` and `Maximum` to `100`. Values crossing 
 
 ### Simple Moving Average Indicator (SMA)
 
-The **Simple Moving Average (SMA)** calculates the unweighted arithmetic mean of price values over a defined number of periods to identify trend direction and smooth out short-term price fluctuations. SMA overlays directly over the price series on the primary Y-axis and uses `ValueType` (`Open`, `High`, `Low`, or `Close`; default `ValueType.Close`) to specify which price component is averaged.
+The **Simple Moving Average (SMA)** calculates the unweighted arithmetic mean of price values over a defined number of periods to identify trend direction and smooth out short-term price fluctuations. SMA overlays directly over the price series on the primary Y-axis and uses `ValueType` (`Open`, `High`, `Low`, or `Close`; default `IndicatorValueType.Close`) to specify which price component is averaged.
 
 {% tabs %}
 
@@ -602,7 +602,7 @@ SimpleAverageIndicator sma = new SimpleAverageIndicator()
 {
     SeriesName = "OHLC",
     Period = 20,
-    ValueType = Syncfusion.Maui.Charts.ValueType.Close,
+    ValueType = IndicatorValueType.Close,
 };
 chart.TechnicalIndicators.Add(sma);
 
@@ -683,7 +683,7 @@ Stochastic values are bounded strictly between 0 and 100. When %K crosses above 
 
 ### Triangular Moving Average Indicator (TMA)
 
-The **Triangular Moving Average (TMA)** is a double-smoothed simple moving average (`SMA(SMA(price))`) that assigns the greatest weight to the middle of the price series, creating an ultra-smooth line that filters out high-frequency market noise. Use the `ValueType` property (`Open`, `High`, `Low`, or `Close`; default `ValueType.Close`) to specify which price component is evaluated.
+The **Triangular Moving Average (TMA)** is a double-smoothed simple moving average (`SMA(SMA(price))`) that assigns the greatest weight to the middle of the price series, creating an ultra-smooth line that filters out high-frequency market noise. Use the `ValueType` property (`Open`, `High`, `Low`, or `Close`; default `IndicatorValueType.Close`) to specify which price component is evaluated.
 
 {% tabs %}
 
