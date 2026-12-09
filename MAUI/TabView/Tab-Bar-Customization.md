@@ -750,7 +750,7 @@ SfTabView tabView = new SfTabView
 
 ## Tab list button
 
-Use the [ShowTabListButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_ShowTabListButton) property to display a tab list button (hamburger menu) in the tab bar. This property is of type `bool` and its default value is `false`. When the button is tapped, a popup appears containing all tab items. Selecting an item from the popup navigates directly to the corresponding tab.
+Use the [ShowTabListButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TabView.SfTabView.html#Syncfusion_Maui_TabView_SfTabView_ShowTabListButton) property to display a tab list button (hamburger menu) in the tab bar. This property is of type `bool`, and its default value is `false`. When you tap the button, a popup appears with all tab items. Selecting an item from the popup navigates directly to the corresponding tab.
 
 The tab list button is displayed only when:
 
@@ -758,7 +758,7 @@ The tab list button is displayed only when:
 - TabWidthMode is set to SizeToContent.
 - The tab items exceed the available tab bar size.
 
-The tab list button is supported for all TabBarPlacement positions, including Top, Bottom, Left, and Right.
+The tab list button is supported for all `TabBarPlacement` positions, including Top, Bottom, Left, and Right.
 
 {% tabs %}
 
@@ -853,4 +853,3 @@ SfTabView tabView = new SfTabView
 * [Selection Indicator Customization in .NET MAUI Tab View](https://help.syncfusion.com/maui/tabview/selection-indicator-customization)
 * [Header Display Mode in .NET MAUI Tab View](https://help.syncfusion.com/maui/tabview/header-display-mode)
 * [Tab Item Customization in .NET MAUI Tab View](https://help.syncfusion.com/maui/tabview/tab-item-customization)
-* [Populating ItemsSource in .NET MAUI Tab View](https://help.syncfusion.com/maui/tabview/populating-itemssource)
