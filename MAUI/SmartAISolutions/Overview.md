@@ -96,7 +96,7 @@ line-height: 1;
 .sf-icon-text-formatting:before { content: "\e711"; }
 .sf-icon-ai-context-aware-suggestions:before { content: "\e712"; }
 .sf-icon-ai-form-generator:before { content: "\e713"; }
-.sf-icon-ai-kanban-task-prioritization:before { content: "\e714"; }
+.sf-icon-ai-kanban-task-priority:before { content: "\e714"; }
 .sf-icon-smart-listview-indent-grouping:before { content: "\e715"; }
 
 </style>
@@ -197,7 +197,7 @@ line-height: 1;
 <div><p class="category-topics">Kanban</p></div>
 
 <div class="controlanchorlink">
-<a target="_self" href="/maui/Kanban-Board/AI-Driven-Task-Prioritization-Engine" aria-label="Kanban Task Prioritization"><span class="sf-home-icon sf-icon-ai-kanban-task-prioritization"></span>Task Prioritization</a>
+<a target="_self" href="/maui/Kanban-Board/AI-Driven-Task-Prioritization-Engine" aria-label="Kanban Task Prioritization"><span class="sf-home-icon sf-icon-ai-kanban-task-priority"></span>Task Prioritization</a>
 </div>
 
 <div><p class="category-topics">ListView</p></div>
