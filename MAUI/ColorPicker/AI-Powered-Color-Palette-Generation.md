@@ -1,43 +1,37 @@
 ---
 layout: post
-title: Color Palette Generation in .NET MAUI Color Picker | Syncfusion®
-description: Learn how to generate color palettes from a text description with Azure OpenAI and display them in the Syncfusion® .NET MAUI Color Picker control.
+title: AI-Powered Color Palette Generation in .NET MAUI Color Picker | Syncfusion®
+description: Learn how to generate contextual color palettes using Azure OpenAI and display them in the Syncfusion® .NET MAUI Color Picker control.
 platform: maui
 control: SfColorPicker
 documentation: ug
-keywords: .net maui color picker, ai color palette, azure openai, color palette generation
+keywords: .net maui color picker, ai color palette, azure openai, color palette generation, natural language
 ---
 
 # AI-Powered Color Palette Generation in .NET MAUI Color Picker
 
-This article demonstrates how to generate color palettes with Azure OpenAI and display them in the Syncfusion® [.NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/overview) control. The user describes an app or product in free text, and the AI returns three distinct palettes. Each palette is shown in its own inline Color Picker in `Palette` mode.
+This article demonstrates how to generate contextual color palettes using Azure OpenAI and the Syncfusion® [.NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/overview) control.
 
-The AI analyzes the following inputs for each request:
+Users can enter a natural language description or select a predefined suggestion to generate three palette recommendations based on an application's purpose, industry, and visual style.
 
-- App or product description
-- Industry and purpose
-- Mood and style keywords
-- Color harmony
-- Visual accessibility
-- Relevance of each palette to the prompt
+Each AI-generated recommendation contains a theme name, an estimated match percentage, five colors, and a rationale. The palettes are displayed in individual inline Color Picker controls, allowing users to explore and select suitable color combinations.
 
-Each palette recommendation contains a theme name, a match percentage, five hex colors, and a rationale. Palettes are sorted from the highest to the lowest match percentage. For example, the description `A calm health care dashboard` returns the best match as palette 1 and two alternative combinations as palettes 2 and 3.
+## Integrating Azure OpenAI for color palette generation
 
-## Integrating Azure OpenAI with the .NET MAUI app
+Before proceeding, complete the [AI solution prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) to configure Azure OpenAI and integrate the AI service into your .NET MAUI application.
 
-Before implementing palette generation, complete the shared [AI solution prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [Color Picker getting started](https://help.syncfusion.com/maui/colorpicker/getting-started) steps.
+To configure the Color Picker control, refer to the [Getting started with .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/getting-started) documentation.
 
-## Implementing AI-Powered Color Palette Generation
+N> Do not include API keys directly in the application source code. For production applications, access the AI service through a secure backend rather than embedding service credentials in the client application.
 
-**Step 1: Create the models**
+## Defining the color palette models
 
-`ColorPaletteResponse` matches the JSON returned by the AI. `SmartColorPalette` is the model the page binds to.
+Create models to represent the structured AI response and the processed palette recommendations used by the application.
+
+The `ColorPaletteResponse` model represents the JSON response returned by Azure OpenAI, while the `SmartColorPalette` model represents the validated palette information.
 
 {% tabs %}
 {% highlight c# %}
-using System.Text.Json.Serialization;
-
-namespace SmartColorPalette.Models;
 
 public class ColorPaletteResponse
 {
@@ -58,177 +52,500 @@ public class SmartColorPalette
 {
     public string ThemeName { get; set; } = string.Empty;
 
-    public int MatchPercentage { get; set; }
+    public int? MatchPercentage { get; set; }
+
+    public IReadOnlyList<string> Colors { get; set; }
+        = new List<string>();
 
     public string Rationale { get; set; } = string.Empty;
 
-    public IList<string> Colors { get; set; } = new List<string>();
+    public bool IsFallback { get; set; }
+
+    public string MatchDisplay => IsFallback
+        ? "Predefined palette"
+        : $"{MatchPercentage}% Match";
 }
+
 {% endhighlight %}
 {% endtabs %}
 
-**Step 2: Create the Azure OpenAI service**
+The `IsFallback` property distinguishes predefined palettes from AI-generated recommendations, while `MatchDisplay` prevents an estimated match percentage from being displayed for fallback results.
 
-The service reads the endpoint, deployment name, and API key from environment variables and sends a chat completion request. It returns an empty string when the configuration is missing or the request fails, so the app can use the fallback palettes.
+## Generating AI-powered color palettes
+
+Create a `SmartColorPaletteService` to generate palette recommendations using the configured Azure OpenAI service.
+
+To ensure structured output, instruct the AI model to return a JSON array containing three distinct palette recommendations. Each recommendation includes a theme name, a match percentage, five hexadecimal colors, and a rationale.
 
 {% tabs %}
 {% highlight c# %}
-using System.Net.Http.Headers;
-using System.Text;
-using System.Text.Json;
 
-namespace SmartColorPalette.Services;
-
-public interface IAzureAIService
+private string BuildPrompt(string styleDescription)
 {
-    Task<string> GetResultsFromAI(string prompt);
+    return $"""
+        You are a professional UI/UX color designer.
+
+        Generate color palettes based on the following
+        application description:
+
+        {styleDescription}
+
+        Return a valid JSON array containing exactly
+        three distinct palette recommendations.
+
+        Each recommendation must contain:
+        - themeName: A unique palette name.
+        - matchPercentage: An integer between 0 and 100.
+        - colors: Five hexadecimal colors in #RRGGBB format.
+        - rationale: A brief explanation of the palette.
+
+        Consider the application purpose, visual style,
+        color harmony, and readability.
+
+        Sort the recommendations by match percentage
+        in descending order.
+
+        Return only valid JSON without Markdown.
+        """;
 }
 
-public abstract class AzureBaseService
+{% endhighlight %}
+{% endtabs %}
+
+For example, entering *A calm healthcare application with soothing colors* generates palette recommendations based on the application's purpose and preferred visual style.
+
+### Processing and validating the AI response
+
+The `GeneratePalettesAsync` method sends the prompt to Azure OpenAI, deserializes the response, and validates the generated color values before displaying them in the Color Picker.
+
+{% tabs %}
+{% highlight c# %}
+
+public async Task<IReadOnlyList<SmartColorPalette>>
+    GeneratePalettesAsync(string styleDescription)
 {
-    protected static readonly string endpoint = (Environment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT") ?? string.Empty).TrimEnd('/') + "/";
-    protected static readonly string deploymentName = Environment.GetEnvironmentVariable("AZURE_OPENAI_DEPLOYMENT") ?? string.Empty;
-    protected static readonly string key = Environment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY") ?? string.Empty;
-
-    protected static bool IsConfigured => endpoint.Length > 1 && deploymentName.Length > 0 && key.Length > 0;
-}
-
-public class AzureAIService : AzureBaseService, IAzureAIService
-{
-    private static readonly HttpClient httpClient = new();
-
-    public async Task<string> GetResultsFromAI(string prompt)
+    if (string.IsNullOrWhiteSpace(styleDescription))
     {
-        if (!IsConfigured || string.IsNullOrWhiteSpace(prompt))
-        {
-            return string.Empty;
-        }
+        throw new ArgumentException(
+            "An application description is required.",
+            nameof(styleDescription));
+    }
 
-        var requestBody = new
-        {
-            messages = new[]
+    try
+    {
+        string prompt = BuildPrompt(styleDescription);
+        string response = await aiService.GetResultsFromAI(prompt);
+
+        if (string.IsNullOrWhiteSpace(response))
+            return GetFallbackPalettes();
+
+        var recommendations =
+            JsonSerializer.Deserialize<List<ColorPaletteResponse>>(
+                response);
+
+        if (recommendations == null)
+            return GetFallbackPalettes();
+
+        var palettes = recommendations
+            .Where(item =>
+                item != null &&
+                !string.IsNullOrWhiteSpace(item.ThemeName) &&
+                item.Colors != null &&
+                item.Colors.Count == 5 &&
+                item.Colors.All(IsValidHexColor))
+            .Select(item => new SmartColorPalette
             {
-                new { role = "system", content = "You are a UI/UX color designer. Return only valid JSON. No markdown, no explanation." },
-                new { role = "user", content = prompt }
-            },
-            temperature = 0.7,
-            max_tokens = 1200
-        };
+                ThemeName = item.ThemeName.Trim(),
+                MatchPercentage = Math.Clamp(
+                    item.MatchPercentage, 0, 100),
+                Colors = item.Colors.ToList(),
+                Rationale = item.Rationale,
+                IsFallback = false
+            })
+            .OrderByDescending(item => item.MatchPercentage)
+            .DistinctBy(item => item.ThemeName,
+                StringComparer.OrdinalIgnoreCase)
+            .DistinctBy(item => string.Join(",",
+                item.Colors
+                    .Select(color => color.ToUpperInvariant())
+                    .OrderBy(color => color)))
+            .Take(3)
+            .ToList();
 
-        var request = new HttpRequestMessage(HttpMethod.Post, $"{endpoint}openai/deployments/{deploymentName}/chat/completions?api-version=2024-06-01")
-        {
-            Content = new StringContent(JsonSerializer.Serialize(requestBody), Encoding.UTF8, "application/json")
-        };
-        request.Headers.Add("api-key", key);
-        request.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
-
-        try
-        {
-            using var response = await httpClient.SendAsync(request);
-            if (!response.IsSuccessStatusCode)
-            {
-                return string.Empty;
-            }
-
-            var json = await response.Content.ReadAsStringAsync();
-            using var document = JsonDocument.Parse(json);
-            return document.RootElement
-                .GetProperty("choices")[0]
-                .GetProperty("message")
-                .GetProperty("content")
-                .GetString() ?? string.Empty;
-        }
-        catch
-        {
-            return string.Empty;
-        }
+        return palettes.Count == 3
+            ? palettes
+            : GetFallbackPalettes();
+    }
+    catch (JsonException)
+    {
+        return GetFallbackPalettes();
+    }
+    catch (HttpRequestException)
+    {
+        return GetFallbackPalettes();
     }
 }
+
+private static bool IsValidHexColor(string value)
+{
+    return !string.IsNullOrWhiteSpace(value) &&
+           Regex.IsMatch(value, "^#[0-9A-Fa-f]{6}$") &&
+           Color.TryParse(value, out _);
+}
+
 {% endhighlight %}
 {% endtabs %}
 
-N> Never store an API key in source code. The service above reads the `AZURE_OPENAI_ENDPOINT`, `AZURE_OPENAI_DEPLOYMENT`, and `AZURE_OPENAI_API_KEY` environment variables. For production apps, use a secrets manager or secure configuration provider.
+This implementation:
 
-**Step 3: Build the prompt and parse the response**
+- Validates the number and format of the generated colors.
+- Restricts match percentages to the range of 0 to 100.
+- Removes duplicate palette names and color combinations.
+- Sorts recommendations by match percentage.
+- Returns predefined palettes when three valid AI-generated recommendations are unavailable.
 
-`SmartColorPaletteService` builds the prompt from the user description and asks for a JSON array of exactly three recommendations. The service then parses the response, sorts the palettes by match percentage, and keeps only valid hex colors.
+### Handling unavailable AI recommendations
+
+Provide predefined fallback palettes when the AI service returns an empty or invalid response or encounters a handled network failure.
+
+The following example demonstrates how to create a fallback palette.
 
 {% tabs %}
 {% highlight c# %}
-var prompt =
-    "You are a professional UI/UX color designer and naming expert.\n\n" +
-    "Analyze the following product or app description:\n\n" +
-    $"\"{styleDescription}\"\n\n" +
-    "Return ONLY valid JSON as an array of exactly three palette recommendations.\n" +
-    "Each recommendation must include: themeName, matchPercentage, colors (five hex values), and rationale.\n\n" +
-    "Guidelines:\n" +
-    "- Generate three distinct recommendations with unique names and color combinations.\n" +
-    "- Match percentages should be believable, sorted highest to lowest.\n" +
-    "- Colors must be visually accessible and relevant to the prompt.\n" +
-    "- Return only JSON without markdown or commentary.";
 
-var response = await aiService.GetResultsFromAI(prompt);
+new SmartColorPalette
+{
+    ThemeName = "Professional Blue",
+    MatchPercentage = null,
+    IsFallback = true,
+    Colors = new List<string>
+    {
+        "#1E3A8A",
+        "#2563EB",
+        "#60A5FA",
+        "#DBEAFE",
+        "#F8FAFC"
+    },
+    Rationale = "A predefined professional palette."
+};
+
 {% endhighlight %}
 {% endtabs %}
 
-If the response is empty or invalid, the service returns built-in fallback palettes so the page always has three palettes to display.
+The `GetFallbackPalettes` method returns three predefined palettes using the same model structure.
 
-**Step 4: Add the Color Picker to the page**
+N> Match percentages are AI-estimated relevance scores, not independently validated measurements of palette suitability. Predefined fallback palettes do not have AI-generated match percentages.
 
-Add one inline Color Picker for each palette. Set `ColorMode` to `Palette` and size the grid to a single row of five cells, so that each picker shows only the five generated colors.
+## Managing palette recommendations
+
+Create a ViewModel to manage the user description, palette recommendations, and generation state.
+
+The ViewModel contains:
+
+- `StyleInput` to store the application description.
+- `IsBusy` to indicate whether palette generation is in progress.
+- `FirstPalette`, `SecondPalette`, and `ThirdPalette` to expose the generated recommendations.
+
+Implement property change notifications for these properties to update the user interface when their values change.
+
+{% tabs %}
+{% highlight c# %}
+
+public async Task GeneratePaletteAsync()
+{
+    if (IsBusy || string.IsNullOrWhiteSpace(StyleInput))
+        return;
+
+    try
+    {
+        IsBusy = true;
+
+        var palettes =
+            await paletteService.GeneratePalettesAsync(StyleInput);
+
+        FirstPalette = palettes[0];
+        SecondPalette = palettes[1];
+        ThirdPalette = palettes[2];
+    }
+    finally
+    {
+        IsBusy = false;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+The `IsBusy` property helps prevent overlapping generation requests. Register the palette service and ViewModel using dependency injection, and assign the ViewModel as the page's binding context.
+
+## Configuring user input and suggested prompts
+
+Add an `Entry` control to accept the application description and a `Button` to initiate palette generation.
 
 {% tabs %}
 {% highlight xaml %}
-<inputs:SfColorPicker
-    x:Name="FirstColorPicker"
-    ColorMode="Palette"
-    IsInline="True"
-    IsOpen="True"
-    PaletteColumnCount="5"
-    PaletteRowCount="1"
-    PaletteCellSize="80"
-    ShowRecentColors="False"
-    IsActionButtonsVisible="False"
-    IsColorModeSwitcherVisible="False" />
+
+<Grid ColumnDefinitions="*,Auto"
+      ColumnSpacing="8">
+
+    <Entry
+        x:Name="PromptEntry"
+        Text="{Binding StyleInput, Mode=TwoWay}"
+        Placeholder="Describe your application..." />
+
+    <Button
+        x:Name="GenerateButton"
+        Grid.Column="1"
+        Text="Generate Palettes"
+        Clicked="Button_Clicked" />
+
+</Grid>
+
 {% endhighlight %}
 {% endtabs %}
 
-Repeat the same configuration for the second and third palettes. For more information about these properties, refer to [Inline rendering](https://help.syncfusion.com/maui/colorpicker/inline-rendering) and [Customization](https://help.syncfusion.com/maui/colorpicker/customization).
+Provide predefined suggestions for healthcare, finance, travel, and e-commerce applications to help users generate palettes without entering a description manually.
 
-**Step 5: Apply the palette to the Color Picker**
+The following example demonstrates a suggested prompt.
 
-Convert each hex value to a `Color`, and assign the collection to [PaletteColors](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html#Syncfusion_Maui_Inputs_SfColorPicker_PaletteColors). Then select the first color by default.
+{% tabs %}
+{% highlight xaml %}
+
+<Button
+    Text="Healthcare"
+    CommandParameter="A calm healthcare application with soothing colors."
+    Clicked="PromptChip_Clicked" />
+
+{% endhighlight %}
+{% endtabs %}
+
+Update the user description when a suggestion is selected.
 
 {% tabs %}
 {% highlight c# %}
-var paletteColors = new ObservableCollection<Color>();
 
-foreach (var color in colors.Take(5))
+private void PromptChip_Clicked(object sender, EventArgs e)
 {
-    if (Color.TryParse(color, out var parsedColor))
+    if (sender is Button button &&
+        button.CommandParameter is string prompt)
     {
-        paletteColors.Add(parsedColor);
+        viewModel.StyleInput = prompt;
     }
 }
 
-picker.PaletteColors = paletteColors;
-
-if (paletteColors.Count > 0)
-{
-    picker.SelectedColor = paletteColors[0];
-}
 {% endhighlight %}
 {% endtabs %}
 
+Users can modify the selected description before generating the palettes.
+
+## Configuring the .NET MAUI Color Picker
+
+Configure an inline Color Picker for each palette recommendation.
+
+Set the `ColorMode` property to `Palette`, enable inline rendering using the `IsInline` property, and configure the palette layout to display five colors in a single row.
+
+{% tabs %}
+{% highlight xaml %}
+
+<VerticalStackLayout Spacing="10">
+
+    <Grid ColumnDefinitions="*,Auto">
+
+        <Label
+            Text="{Binding FirstPalette.ThemeName}"
+            FontAttributes="Bold" />
+
+        <Label
+            Grid.Column="1"
+            Text="{Binding FirstPalette.MatchDisplay}" />
+
+    </Grid>
+
+    <inputs:SfColorPicker
+        x:Name="FirstColorPicker"
+        ColorMode="Palette"
+        IsInline="True"
+        IsOpen="True"
+        PaletteColumnCount="5"
+        PaletteRowCount="1"
+        PaletteCellSize="40"
+        HeightRequest="56"
+        ShowRecentColors="False"
+        IsActionButtonsVisible="False"
+        IsColorModeSwitcherVisible="False"
+        HorizontalOptions="Center" />
+
+    <Button
+        Text="Select"
+        CommandParameter="0"
+        Clicked="ApplyPalette_Clicked" />
+
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% endtabs %}
+
+Repeat the configuration for the second and third recommendations using their corresponding ViewModel properties and Color Picker instances. Set their Select button command parameters to `1` and `2`, respectively.
+
+For more information, refer to [Color Picker mode](https://help.syncfusion.com/maui/colorpicker/mode) and [Inline rendering](https://help.syncfusion.com/maui/colorpicker/inline-rendering).
+
+## Displaying AI-generated color palettes
+
+Convert the hexadecimal color values returned by the AI service into .NET MAUI `Color` objects and assign them to the [PaletteColors](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfColorPicker.html#Syncfusion_Maui_Inputs_SfColorPicker_PaletteColors) property of the Color Picker.
+
+Use the `SelectedColor` property to select the first color in each palette by default.
+
+{% tabs %}
+{% highlight c# %}
+
+private static void SetPaletteColors(
+    SfColorPicker picker,
+    IEnumerable<string> colors)
+{
+    var paletteColors = new ObservableCollection<Color>();
+
+    foreach (var color in colors.Take(5))
+    {
+        if (Color.TryParse(color, out var parsedColor))
+        {
+            paletteColors.Add(parsedColor);
+        }
+    }
+
+    picker.PaletteColors = paletteColors;
+
+    if (paletteColors.Count > 0)
+    {
+        picker.SelectedColor = paletteColors[0];
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+When the user initiates palette generation, retrieve the recommendations through the ViewModel and update the corresponding Color Picker controls.
+
+{% tabs %}
+{% highlight c# %}
+
+private async void Button_Clicked(object sender, EventArgs e)
+{
+    if (viewModel.IsBusy)
+        return;
+
+    if (string.IsNullOrWhiteSpace(viewModel.StyleInput))
+    {
+        await DisplayAlert(
+            "Enter a description",
+            "Describe your application or select a suggestion.",
+            "OK");
+
+        return;
+    }
+
+    try
+    {
+        GenerateButton.IsEnabled = false;
+
+        await viewModel.GeneratePaletteAsync();
+
+        SelectedPaletteColors = Array.Empty<Color>();
+
+        SetPaletteColors(
+            FirstColorPicker, viewModel.FirstPalette!.Colors);
+
+        SetPaletteColors(
+            SecondColorPicker, viewModel.SecondPalette!.Colors);
+
+        SetPaletteColors(
+            ThirdColorPicker, viewModel.ThirdPalette!.Colors);
+    }
+    catch (Exception)
+    {
+        await DisplayAlert(
+            "Generation failed",
+            "Unable to generate color palettes. Please try again.",
+            "OK");
+    }
+    finally
+    {
+        GenerateButton.IsEnabled = true;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+The theme names and match percentages are updated through ViewModel bindings, while the generated colors are displayed through the `PaletteColors` property.
+
+An `ActivityIndicator` can be bound to `IsBusy` to indicate that palette generation is in progress.
+
+## Selecting a generated color palette
+
+Allow users to select a recommended palette using the Select button associated with each Color Picker.
+
+Retrieve the colors from the corresponding `PaletteColors` collection and store them for subsequent use.
+
+{% tabs %}
+{% highlight c# %}
+
+public IReadOnlyList<Color> SelectedPaletteColors
+{
+    get;
+    private set;
+} = Array.Empty<Color>();
+
+private void ApplyPalette_Clicked(object sender, EventArgs e)
+{
+    if (viewModel.IsBusy ||
+        sender is not Button button ||
+        !int.TryParse(button.CommandParameter?.ToString(),
+            out int index))
+    {
+        return;
+    }
+
+    SfColorPicker? picker = index switch
+    {
+        0 => FirstColorPicker,
+        1 => SecondColorPicker,
+        2 => ThirdColorPicker,
+        _ => null
+    };
+
+    if (picker?.PaletteColors is { Count: > 0 })
+    {
+        SelectedPaletteColors = picker.PaletteColors.ToList();
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+The selected colors can be used for subsequent application styling or theme customization.
+
+N> Selecting a palette stores its color values. Applying the selected colors to the application theme requires additional implementation.
+
 ## Output
 
-The generated palettes appear in inline Color Picker controls, each with its theme name and match percentage.
+The following image demonstrates AI-powered color palette generation, with contextual palette recommendations displayed using inline .NET MAUI Color Picker controls.
 
 ![AI-Powered Color Palette Generation in .NET MAUI Color Picker](Images/AIPalette/colorPalette.gif)
 
-## See Also
+**Users can**:
 
-- [AI solution prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites)
-- [Color Picker getting started](https://help.syncfusion.com/maui/colorpicker/getting-started)
+- Generate color palettes from natural language descriptions.
+- Select predefined prompts for different application categories.
+- Explore three palette recommendations, each containing five colors.
+- View theme names and AI-estimated match percentages for generated palettes.
+- Select a suitable palette for subsequent application styling.
+
+N> AI-generated palettes should be reviewed for visual consistency, readability, and accessibility before being applied to production applications. Color contrast and accessibility compliance require separate validation.
+
+## See also
+
+- [Getting started with .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/getting-started)
 - [Color Picker mode](https://help.syncfusion.com/maui/colorpicker/mode)
-- [Azure OpenAI overview](https://azure.microsoft.com/en-us/products/ai-foundry/models/openai#ProductOverview)
+- [Inline rendering in .NET MAUI Color Picker](https://help.syncfusion.com/maui/colorpicker/inline-rendering)
+- [Color Picker customization](https://help.syncfusion.com/maui/colorpicker/customization)
+- [AI solution prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites)
