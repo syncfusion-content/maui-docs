@@ -57,20 +57,29 @@ this.Content = surfaceChart;
 
 The [ColorMinimum]() and [ColorMaximum]() properties set the values where the palette starts and ends. When they are `null`, the palette uses the minimum and maximum of the Y axis.
 
+The chart distributes the palette across the range between these bounds. Values below `ColorMinimum` use the first palette color, and values above `ColorMaximum` use the last.
+
+**Example:** Suppose the Y values range from 0 to 100 and the palette contains `Blue`, `Yellow`, and `Red`.
+
+* Without explicit bounds, the palette spans the Y-axis range (0 to 100), so a value of 50 maps to yellow.
+* With `ColorMinimum="20"` and `ColorMaximum="80"`, values of 20 or below use blue, and values of 80 or above use red. A value of 50 maps to yellow; a value of 35 maps to a color between blue and yellow.
+
+Use explicit bounds when values of interest fall within a narrow band and you want the palette to show more color variation in that range.
+
 {% tabs %}
 
 {% highlight xaml %}
 
-<chart:SfSurfaceChart ColorMinimum="-5"
-                      ColorMaximum="5" />
+<chart:SfSurfaceChart ColorMinimum="20"
+                      ColorMaximum="80" />
 
 {% endhighlight %}
 
 {% highlight c# %}
 
 SfSurfaceChart surfaceChart = new SfSurfaceChart();
-surfaceChart.ColorMinimum = -5;
-surfaceChart.ColorMaximum = 5;
+surfaceChart.ColorMinimum = 20;
+surfaceChart.ColorMaximum = 80;
 
 this.Content = surfaceChart;
 
