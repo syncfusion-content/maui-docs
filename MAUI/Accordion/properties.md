@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties of .NET MAUI Accordion control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Accordion control.
+description: Explore the properties, events, and methods available in the Syncfusion® .NET MAUI Accordion control, with API details and usage guidance.
 platform: MAUI
 control: SfAccordion
 documentation: ug

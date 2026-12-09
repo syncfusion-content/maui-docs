@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Attachment button in .NET MAUI Chat control | Syncfusion®
-description: Learn here all about Attachment button support in Syncfusion® .NET MAUI Chat control, and more.
+description: Learn how to configure and use the attachment button in the Syncfusion® .NET MAUI Chat control to share files in conversations.
 platform: MAUI
 control: SfChat
 documentation: ug

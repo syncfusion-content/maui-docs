@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties of .NET MAUI Chat control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Chat control.
+description: Explore the properties, events, and methods of the Syncfusion® .NET MAUI Chat control to configure conversations and user interactions.
 platform: MAUI
 control: SfChat
 documentation: ug

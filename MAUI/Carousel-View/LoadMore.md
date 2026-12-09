@@ -1,7 +1,7 @@
 ---
 layout : post
 title: Load More in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about Load More support in Syncfusion® .NET MAUI Carousel control and more.
+description: Learn how to load more items dynamically in the Syncfusion® .NET MAUI Carousel control when users navigate through the collection.
 platform : maui
 control : Carousel
 documentation : ug

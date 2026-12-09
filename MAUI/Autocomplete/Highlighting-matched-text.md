@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Highlighting Matched Text in .NET MAUI Autocomplete | Syncfusion®
-description: Learn how to highlight matched text in the Syncfusion® .NET MAUI Autocomplete drop-down.
+description: Learn how to highlight matching text in the Syncfusion® .NET MAUI Autocomplete drop-down and customize its highlighted text style.
 platform: maui
 control: SfAutocomplete
 documentation: ug

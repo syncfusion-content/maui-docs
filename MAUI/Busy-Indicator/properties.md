@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties of .NET MAUI Busy Indicator control | Syncfusion®
-description: This section explains the properties and methods with Syncfusion® MAUI Busy Indicator control.
+description: Explore the properties and methods available in the Syncfusion® .NET MAUI Busy Indicator control to configure its appearance and behavior.
 platform: MAUI
 control: SfBusyIndicator
 documentation: ug

@@ -1,7 +1,7 @@
 ---
 layout : post
 title: Populating Data in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about populating data support in Syncfusion® .NET MAUI Carousel  control and more.
+description: Learn how to populate the Syncfusion® .NET MAUI Carousel control with data and display items from a collection in your app.
 platform : maui
 control : Carousel
 documentation : ug

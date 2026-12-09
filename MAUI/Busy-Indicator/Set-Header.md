@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Set Header in .NET MAUI Busy Indicator | Syncfusion®
-description: Learn here all about set header support in Syncfusion® .NET MAUI Busy Indicator control and more.
+description: Learn how to set and customize a header in the Syncfusion® .NET MAUI Busy Indicator control to provide context while an operation runs.
 platform: MAUI
 control: SfBusyIndicator
 documentation: UG

@@ -543,7 +543,7 @@ The following image demonstrates how to select the capital city from the drop-do
 
 You can load items dynamically at runtime based on the typed input. Implement the [GetMatchingItemsAsync](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.IAutocompleteFilterBehavior.html#Syncfusion_Maui_Inputs_IAutocompleteFilterBehavior_GetMatchingItemsAsync_Syncfusion_Maui_Inputs_SfAutocomplete_Syncfusion_Maui_Inputs_AutocompleteFilterInfo_) method of the `IAutocompleteFilterBehavior` interface to run filtering on a background thread using `await Task.Run()`.
 
-#### Step 1: Create the asynchronous filter class
+### Step 1: Create the asynchronous filter class
 
 Create a class that derives from `IAutocompleteFilterBehavior` and implement `GetMatchingItemsAsync` to load items at runtime.
 
@@ -581,7 +581,7 @@ public class CustomAsyncFilter : IAutocompleteFilterBehavior
 {% endhighlight %}
 {% endtabs %}
 
-#### Step 2: Apply the asynchronous filter
+### Step 2: Apply the asynchronous filter
 
 Apply the `CustomAsyncFilter` to the Autocomplete by setting the `FilterBehavior` property.
 

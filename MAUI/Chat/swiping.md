@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Swiping in .NET MAUI Chat control | Syncfusion®
-description: Learn here all about Swiping support in Syncfusion® .NET MAUI Chat control, its elements, and more.
+description: Learn how swipe interactions work in the Syncfusion® .NET MAUI Chat control and configure gestures for messages and conversation items.
 platform: MAUI
 control: SfChat
 documentation: ug

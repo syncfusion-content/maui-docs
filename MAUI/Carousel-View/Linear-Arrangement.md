@@ -1,7 +1,7 @@
 ---
 layout : post
 title: Linear Arrangement in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about linear arrangement support in Syncfusion® .NET MAUI Carousel control and more.
+description: Learn how to arrange items linearly in the Syncfusion® .NET MAUI Carousel control and customize their spacing and presentation.
 platform : maui
 control : Carousel
 documentation : ug

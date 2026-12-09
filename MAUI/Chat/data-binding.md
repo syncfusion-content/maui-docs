@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Data binding in .NET MAUI Chat  | Syncfusion
-description: Learn here all about how to bind data in Syncfusion® .NET Chat control, its elements and more.
+description: Learn how to bind data to the Syncfusion® .NET MAUI Chat control and customize its messages, items, and conversation elements.
 platform: MAUI
 control: SfChat
 documentation: ug

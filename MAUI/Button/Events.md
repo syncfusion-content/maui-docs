@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Events in .NET MAUI Button | Syncfusion®
-description: Learn about the clicked event in the Syncfusion® .NET MAUI Button control and how to handle it.
+description: Learn how to handle the Clicked event in the Syncfusion® .NET MAUI Button control and respond when users activate a button in your app.
 platform: maui
 control: SfButton
 documentation: ug

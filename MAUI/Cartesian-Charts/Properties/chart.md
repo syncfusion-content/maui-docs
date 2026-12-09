@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Chart in .NET MAUI Cartesian Chart | Syncfusion®
-description: This section lists the public API members for Chart in the Syncfusion® .NET MAUI Cartesian Chart.
+description: Review the public API members for the chart in the Syncfusion® .NET MAUI Cartesian Chart and learn how to configure chart behavior.
 platform: maui
 control: SfCartesianChart
 documentation: ug

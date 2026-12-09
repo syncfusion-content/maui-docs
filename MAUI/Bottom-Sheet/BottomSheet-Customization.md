@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Bottom Sheet | Syncfusion®
-description: Learn how to customize the appearance of the Syncfusion® .NET MAUI Bottom Sheet control and more.
+description: Learn how to customize the appearance of the Syncfusion® .NET MAUI Bottom Sheet control, including its colors, shapes, and visual states.
 platform: maui
 control: SfBottomSheet
 documentation: UG

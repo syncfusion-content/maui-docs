@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties in .NET MAUI Cartesian Chart | Syncfusion®
-description: This section lists the public API members in the Syncfusion® .NET MAUI Cartesian Chart.
+description: Browse the public API members of the Syncfusion® .NET MAUI Cartesian Chart and learn how its properties configure chart features.
 platform: maui
 control: SfCartesianChart
 documentation: ug

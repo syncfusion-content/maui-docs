@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Getting Started with .NET MAUI Bottom Sheet Control | Syncfusion®
-description: Learn how to get started with the Syncfusion® .NET MAUI Bottom Sheet control and more.
+description: Get started with the Syncfusion® .NET MAUI Bottom Sheet control by adding it to your app and configuring its essential properties.
 platform: maui
 control: SfBottomSheet
 documentation: UG

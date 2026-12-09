@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Swipe Events in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about swipe event support in Syncfusion® .NET MAUI Carousel control and more.
+description: Learn how to handle swipe events in the Syncfusion® .NET MAUI Carousel control and respond when users navigate between items.
 platform: maui
 control: Carousel
 documentation: ug

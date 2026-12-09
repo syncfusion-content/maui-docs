@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About Syncfusion® .NET MAUI Bottom Sheet Control | Syncfusion®
-description: Learn about the introduction of the Syncfusion® .NET MAUI Bottom Sheet control and its features.
+description: Explore the Syncfusion® .NET MAUI Bottom Sheet control, its key features, and the ways it presents supplementary content in your app.
 platform: maui
 control: SfBottomSheet
 documentation: UG

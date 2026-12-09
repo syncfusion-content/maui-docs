@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Sizing in .NET MAUI Busy Indicator | Syncfusion®
-description: Learn here all about sizing support in Syncfusion® .NET MAUI Busy Indicator control and more.
+description: Learn how to configure the size of the Syncfusion® .NET MAUI Busy Indicator control to fit your app layout and loading scenarios.
 platform: MAUI
 control: SfBusyIndicator
 documentation: UG

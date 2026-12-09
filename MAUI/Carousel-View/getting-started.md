@@ -266,6 +266,6 @@ The following screenshot illustrates the result of the above code.
 
 ![OverView image for Carousel](images/gettingstarted.png)
 
-You can download the Carousel Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-Carousel).
+You can explore the Carousel sample project in the [Syncfusion MAUI demos repository](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Carousel/SampleBrowser.Maui.Carousel).
 
 N> You can also explore our [.NET MAUI Carousel Example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Carousel) that shows you how to render and configure the Carousel in .NET MAUI.

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Transformation in .NET MAUI Carousel | Syncfusion®
-description: Learn about the transformation options available in the Syncfusion® .NET MAUI Carousel control.
+description: Learn how to apply transformation options in the Syncfusion® .NET MAUI Carousel control to change item size, position, and visual effects.
 platform: maui
 control: Carousel
 documentation: ug

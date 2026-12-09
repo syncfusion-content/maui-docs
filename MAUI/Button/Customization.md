@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Button | Syncfusion®
-description: Learn here all about customization support in Syncfusion® .NET MAUI Button control and more.
+description: Learn how to customize the Syncfusion® .NET MAUI Button control, including its appearance, content, and visual states for your app.
 platform: maui
 control: SfButton
 documentation: ug

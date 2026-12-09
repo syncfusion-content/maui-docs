@@ -1,7 +1,7 @@
 ---
 layout : post
 title: Animation in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about animation support in Syncfusion® .NET MAUI Carousel control and more.
+description: Learn how to configure animation effects in the Syncfusion® .NET MAUI Carousel control to customize transitions between carousel items.
 platform : maui
 control : Carousel
 documentation : ug
