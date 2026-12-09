@@ -483,7 +483,7 @@ public class PreviewControllerDS : QLPreviewControllerDataSource
 
 ## Export to Excel
 
-You can export the SfTreeGrid to an Excel worksheet by using the [TreeGridExcelExportingController](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridExcelExportingController.html) class. Each method returns an `ExcelEngine`, except the worksheet overload, which returns the `IWorksheet`. The controller provides the following methods:
+You can export the SfTreeGrid to an Excel worksheet by using the [TreeGridExcelExportingController]() class. Each method returns an `ExcelEngine`, except the worksheet overload, which returns the `IWorksheet`. The controller provides the following methods:
 
 | Method | Return type | Description |
 |--------|-------------|-------------|
@@ -813,7 +813,7 @@ option.CanApplyGridStyle = true;
 
 <img alt="Export TreeGrid to Excel with the grid style applied" src="Images/export-to-excel/maui-treegrid-apply-grid-style.png" width="689"/>
 
-The cell styles are defined by the [TreeGridExportCellStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridExportCellStyle.html) class, which has the following properties:
+The cell styles are defined by the [TreeGridExportCellStyle]() class, which has the following properties:
 
 | Property | Type | Description |
 |----------|------|-------------|
@@ -822,7 +822,7 @@ The cell styles are defined by the [TreeGridExportCellStyle](https://help.syncfu
 | `BorderColor` | `Color?` | Gets or sets the border color of the exported cell. When it is set, a thin border is applied. |
 | `FontInfo` | `TreeGridExportFontInfo?` | Gets or sets the font information of the exported cell. |
 
-The class has a parameterless constructor and a constructor that accepts the background and text colors. The [TreeGridExportFontInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridExportFontInfo.html) class has the following properties:
+The class has a parameterless constructor and a constructor that accepts the background and text colors. The [TreeGridExportFontInfo]() class has the following properties:
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
@@ -944,7 +944,7 @@ The SfTreeGrid provides the following events during the Excel export process. Th
 
 ### RowExporting
 
-The `RowExporting` event is raised for each record row with [TreeGridRowExcelExportingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridRowExcelExportingEventArgs.html), which contains the following properties:
+The `RowExporting` event is raised for each record row with [TreeGridRowExcelExportingEventArgs](), which contains the following properties:
 
 | Property | Type | Description |
 |----------|------|-------------|
@@ -973,7 +973,7 @@ private void ExcelExport_RowExporting(object? sender, TreeGridRowExcelExportingE
 
 ### CellExporting
 
-The `CellExporting` event is raised for each header cell, stacked header cell, and record cell with [TreeGridCellExcelExportingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridCellExcelExportingEventArgs.html), which contains the following properties:
+The `CellExporting` event is raised for each header cell, stacked header cell, and record cell with [TreeGridCellExcelExportingEventArgs](), which contains the following properties:
 
 | Property | Type | Description |
 |----------|------|-------------|
@@ -1032,10 +1032,3 @@ The following table lists the public types that are used for the Excel export in
 | `ExportCellType` | Enum | Specifies the type of the exported cell: `HeaderCell`, `RecordCell`, `IndentCell`, or `StackedHeaderCell`. |
 | `ExportRowType` | Enum | Specifies the type of the exported row: `RecordRow`, `StackedHeaderRow`, or `HeaderRow`. |
 | `ExportMode` | Enum | Specifies whether the data is exported as `Text` or `Value`. |
-
-## See also
-
-* [Export to PDF in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/export-to-pdf)
-* [Stacked Headers in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/stacked-headers)
-* [Selection in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/selection)
-* [Styling in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/styling)

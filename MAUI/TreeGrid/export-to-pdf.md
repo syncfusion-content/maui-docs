@@ -482,7 +482,7 @@ public class PreviewControllerDS : QLPreviewControllerDataSource
 
 ## Export to PDF
 
-You can export the SfTreeGrid to a PDF document by using the [TreeGridPdfExportingController](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridPdfExportingController.html) class. The controller provides the following methods:
+You can export the SfTreeGrid to a PDF document by using the [TreeGridPdfExportingController]() class. The controller provides the following methods:
 
 | Method | Return type | Description |
 |--------|-------------|-------------|
@@ -546,7 +546,7 @@ private void ExportToPDF_Clicked(object sender, EventArgs e)
 
 ### ExportToPdf
 
-Use the [ExportToPdf](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridPdfExportingController.html#Syncfusion_Maui_TreeGrid_Exporting_TreeGridPdfExportingController_ExportToPdf_Syncfusion_Maui_TreeGrid_SfTreeGrid_) method to create a `PdfDocument` from the tree grid. To customize the export, pass a [TreeGridPdfExportingOption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridPdfExportingOption.html) as the second argument.
+Use the [ExportToPdf]() method to create a `PdfDocument` from the tree grid. To customize the export, pass a [TreeGridPdfExportingOption]() as the second argument.
 
 {% tabs %}
 {% highlight c# %}
@@ -568,7 +568,7 @@ private void ExportToPDF_Clicked(object sender, EventArgs e)
 
 ### ExportToPdfGrid
 
-Alternatively, use the [ExportToPdfGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridPdfExportingController.html#Syncfusion_Maui_TreeGrid_Exporting_TreeGridPdfExportingController_ExportToPdfGrid_Syncfusion_Maui_TreeGrid_SfTreeGrid_Syncfusion_Maui_TreeGrid_TreeGridView_Syncfusion_Maui_TreeGrid_Exporting_TreeGridPdfExportingOption_Syncfusion_Pdf_PdfDocument_) method to get the exported `PdfGrid`. This is useful when you want to draw the tree grid on a specific page and position along with your own content.
+Alternatively, use the [ExportToPdfGrid]() method to get the exported `PdfGrid`. This is useful when you want to draw the tree grid on a specific page and position along with your own content.
 
 {% tabs %}
 {% highlight c# %}
@@ -620,12 +620,12 @@ The following points describe how the SfTreeGrid data is exported to PDF:
 
 ### Known limitations
 
-* The collapsed child nodes are not exported to PDF. This differs from [Export to Excel](https://help.syncfusion.com/maui/treegrid/export-to-excel), where all the nodes are exported and can be collapsed or expanded in the worksheet.
+* The collapsed child nodes are not exported to PDF. This differs from [Export to Excel](), where all the nodes are exported and can be collapsed or expanded in the worksheet.
 * The content of template columns is not exported.
 
 ## Exporting options
 
-The [TreeGridPdfExportingOption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.Exporting.TreeGridPdfExportingOption.html) class provides the following properties to customize the PDF export:
+The [TreeGridPdfExportingOption]() class provides the following properties to customize the PDF export:
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
@@ -1112,10 +1112,3 @@ The following table lists the public types that are used for the PDF export in t
 | `ExportCellType` | Enum | Specifies the type of the exported cell: `HeaderCell`, `RecordCell`, `IndentCell`, or `StackedHeaderCell`. |
 | `ExportRowType` | Enum | Specifies the type of the exported row: `RecordRow`, `StackedHeaderRow`, or `HeaderRow`. |
 | `GridLineType` | Enum | Specifies the grid lines to export: `Horizontal`, `Vertical`, `Both`, or `None`. |
-
-## See also
-
-* [Export to Excel in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/export-to-excel)
-* [Stacked Headers in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/stacked-headers)
-* [Selection in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/selection)
-* [Styling in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/styling)
