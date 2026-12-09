@@ -93,6 +93,8 @@ this.Content = dataGrid;
 {% endhighlight %}
 {% endtabs %}
 
+<img alt="maui-datagrid-full-row-edit" src="Images\editing\maui-datagrid-full-row-edit.png" width="404" Height = "396"/>
+
 ## Entering into edit mode
 
 To enter edit mode, tap or double-tap the grid cell. Edit mode entry is controlled by the [SfDataGrid.EditTapAction](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html#Syncfusion_Maui_DataGrid_SfDataGrid_EditTapAction) property. Supported values are:
