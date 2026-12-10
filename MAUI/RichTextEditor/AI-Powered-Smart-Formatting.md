@@ -246,245 +246,7 @@ public sealed class FormattingResult
 
 This model is simple and clear. It keeps the application logic readable and helps avoid errors when parsing the response returned by Azure OpenAI. The `Keywords`, `Notes`, `Quotes`, `CodeSnippets`, and `Tables` collections are available for future extensions. The current prompt and HTML conversion use the title, section headings, paragraphs, bullet items, numbered items, and action items defined in the JSON contract.
 
-**Step 4:** Define the formatter contract
-
-The UI should not directly depend on Azure OpenAI logic. To keep the application clean, create an interface that defines the method used to format text.
-
-{% tabs %}
-{% highlight c# %}
-using SmartRTEFormatter.Models;
-
-namespace SmartRTEFormatter.Services;
-
-public interface IAIFormattingService
-{
-    Task<FormattingResult> GetResultsFromAI(string content);
-}
-{% endhighlight %}
-{% endtabs %}
-
-This gives you a clear separation between:
-
-- the user interface
-- the AI formatting service
-- the structured data model
-
-That separation makes the sample easier to maintain and easier to extend later.
-
-**Step 5:** Add the Azure OpenAI formatter service
-
-Create a service class that accepts user content, sends it to Azure OpenAI, and then converts the model response into the document model. The service is responsible for the actual communication with the AI.
-
-The sample includes a strict prompt that tells the model to return valid JSON only. It preserves each source phrase exactly as entered and only moves it to an appropriate document section. The formatter must not correct spelling or grammar, paraphrase, summarize, merge, or split the source text. This prevents malformed output and keeps the generated document faithful to what the user typed.
-
-{% tabs %}
-{% highlight c# %}
-using System.Text;
-using System.Text.Json;
-using SmartRTEFormatter.Models;
-
-namespace SmartRTEFormatter.Services;
-
-public sealed class AzureOpenAIFormattingService : IAIFormattingService
-{
-    private const string BaseEndpoint = "https://YOUR_RESOURCE_NAME.services.ai.azure.com/openai/v1";
-    private const string DeploymentName = "gpt-4o-mini";
-    private readonly string? apiKey = "YOUR_AZURE_OPENAI_KEY";
-    private readonly HttpClient httpClient = new();
-
-    private const string SystemPrompt =
-    """
-    You are an enterprise-grade document formatting assistant.
-
-    Transform any unstructured or semi-structured content into a professional documentation structure.
-
-    Your ONLY job is to move text into the right structural slot. You must NEVER change the wording.
-
-    Rules:
-
-    1. Return ONLY valid JSON.
-    2. Do not return HTML.
-    3. Do not return Markdown.
-    4. Do not return explanations.
-    5. Preserve every piece of source information exactly once.
-    6. Do not invent facts or missing content.
-    7. Create concise headings that describe the content; generated headings are structure, not rewritten source content.
-    8. Copy each source sentence, phrase, or item character-for-character exactly as written, including grammar, spelling, punctuation, capitalization, word order, and tense, even if it looks incorrect or informal.
-    9. Do not rewrite, paraphrase, summarize, correct grammar, fix spelling, change tense, substitute words, or improve the user's text in any way.
-    10. Do not merge two source sentences into one, and do not split one source sentence into two in a way that changes its wording.
-    11. Only reorganize the source content into the JSON categories below; the reorganization itself is the only allowed change.
-    12. Use paragraphs for prose, explanations, descriptions, standalone statements, commands, code, configuration, quoted text, and table data when no dedicated field exists.
-    13. Use bulletItems for unordered facts, features, requirements, highlights, metrics, keywords, and items.
-    14. Use numberedItems only when the source expresses an ordered procedure, sequence, or steps.
-    15. Use actionItems only for explicit tasks, responsibilities, follow-ups, or work to be completed.
-    16. Preserve code, commands, configuration, SQL, JSON, XML, markup, paths, identifiers, and code-like text character-for-character inside paragraphs or list items.
-    17. Preserve quoted text verbatim inside paragraphs or bulletItems.
-    18. Keep related content together in one section per logical topic.
-    19. Never place the same source sentence or item in more than one output array.
-    20. Use empty arrays when a category does not apply.
-
-    Return exactly this JSON structure:
-
-    {
-      "title":"string",
-      "sections":[
-        {
-          "heading":"string",
-          "paragraphs":["string"],
-          "bulletItems":["string"],
-          "numberedItems":["string"],
-          "actionItems":["string"]
-        }
-      ]
-    }
-    """;
-
-    // GetResultsFromAI is shown in the Integrating Azure AI for Smart Formatting section.
-
-    private static string RemoveCodeFence(string content)
-    {
-        return content
-            .Replace("```json", string.Empty, StringComparison.OrdinalIgnoreCase)
-            .Replace("```", string.Empty, StringComparison.OrdinalIgnoreCase)
-            .Trim();
-    }
-
-    private static FormattedDocument CreateDemoDocument(string content)
-    {
-        return new FormattedDocument
-        {
-            Title = "Formatted Document",
-            Sections =
-            [
-                new FormattedSection
-                {
-                    Heading = "Content",
-                    Paragraphs = content
-                        .Split(
-                            ['\r', '\n'],
-                            StringSplitOptions.RemoveEmptyEntries)
-                        .Select(x => x.Trim())
-                        .ToList(),
-                    BulletItems = [],
-                    NumberedItems = [],
-                    ActionItems = []
-                }
-            ]
-        };
-    }
-
-    private static string SerializeDocument(FormattedDocument document)
-    {
-        return JsonSerializer.Serialize(
-            document,
-            new JsonSerializerOptions
-            {
-                WriteIndented = true
-            });
-    }
-
-    private static string CreateHtml(FormattedDocument document)
-    {
-        var html = new StringBuilder();
-
-        AppendHeading(html, document.Title, 1);
-
-        foreach (var section in document.Sections)
-        {
-            AppendHeading(html, section.Heading, 2);
-
-            AppendParagraphs(html, section.Paragraphs);
-
-            if (section.BulletItems.Count > 0)
-            {
-                AppendSectionList(html, null, section.BulletItems, "ul");
-            }
-
-            if (section.NumberedItems.Count > 0)
-            {
-                AppendSectionList(html, null, section.NumberedItems, "ol");
-            }
-
-            if (section.ActionItems.Count > 0)
-            {
-                AppendSectionList(html, null, section.ActionItems, "ul", "action-items");
-            }
-        }
-
-        return html.ToString();
-    }
-
-    private static void AppendHeading(
-        StringBuilder html,
-        string text,
-        int level)
-    {
-        if (string.IsNullOrWhiteSpace(text))
-            return;
-
-        html.Append(
-            $"<h{level}>{System.Net.WebUtility.HtmlEncode(text)}</h{level}>");
-    }
-
-    private static void AppendParagraphs(
-        StringBuilder html,
-        IEnumerable<string> paragraphs)
-    {
-        foreach (var paragraph in paragraphs
-                     .Where(x => !string.IsNullOrWhiteSpace(x)))
-        {
-            html.Append(
-                $"<p>{System.Net.WebUtility.HtmlEncode(paragraph)}</p>");
-        }
-    }
-
-    private static void AppendSectionList(
-        StringBuilder html,
-        string? title,
-        IEnumerable<string> items,
-        string tag,
-        string? cssClass = null)
-    {
-        var values = items
-            .Where(x => !string.IsNullOrWhiteSpace(x))
-            .ToList();
-
-        if (values.Count == 0)
-            return;
-
-        if (!string.IsNullOrWhiteSpace(title))
-        {
-            html.Append($"<h3>{System.Net.WebUtility.HtmlEncode(title)}</h3>");
-        }
-
-        if (string.IsNullOrWhiteSpace(cssClass))
-        {
-            html.Append($"<{tag}>");
-        }
-        else
-        {
-            html.Append($"<{tag} class=\"{cssClass}\">");
-        }
-
-        foreach (var item in values)
-        {
-            html.Append(
-                $"<li>{System.Net.WebUtility.HtmlEncode(item)}</li>");
-        }
-
-        html.Append($"</{tag}>");
-    }
-}
-{% endhighlight %}
-{% endtabs %}
-
-N> If you are using this sample in a real environment, replace the placeholder values with your Azure OpenAI endpoint, deployment name, and API key. The sample uses the `gpt-4o-mini` deployment for illustration; use the deployment name configured in your own Azure OpenAI resource.
-
-The important part of this service is the strict JSON contract. The AI model is instructed to return a consistent document schema without rewriting the user's original wording, which reduces parsing issues and makes the Rich Text Editor output predictable and faithful to the source text.
-
-N> Never add a real Azure OpenAI API key in source code, as shown here for illustration only. Store the key securely, for example, in a secrets manager, environment variable, or secure configuration provider, and load it at runtime.
-
-**Step 6:** Register the formatter and page in the app
+**Step 4:** Register the formatter and page in the app
 
 In a .NET MAUI app, the simplest and most maintainable pattern is dependency injection. Register the formatter service, the `MainPageViewModel`, and the `MainPage` in `MauiProgram.cs` so that they can be resolved and injected automatically.
 
@@ -514,7 +276,7 @@ public static class MauiProgram
 
 This step is important because the `MainPage` constructor expects an instance of `MainPageViewModel`, which in turn expects an instance of `IAIFormattingService`.
 
-**Step 7:** Create the page ViewModel
+**Step 5:** Create the page ViewModel
 
 With MVVM, the page logic lives in a ViewModel instead of the code-behind file. Create a `MainPageViewModel` class that holds the input text, the formatted HTML, a busy flag, and an error message, and exposes a `FormatCommand` that the button binds to.
 
@@ -644,7 +406,7 @@ public sealed class MainPageViewModel : INotifyPropertyChanged
 
 The `FormatCommand` is disabled automatically while a request is in progress or when the input is empty, so the button cannot be tapped twice or with no content. The `IsFormatButtonVisible` property hides the button and reveals the busy indicator while the AI call is running. `RawOutput` retains the formatted document JSON returned by the service; the current page does not bind it to a visual element, but it is available for diagnostics, storage, or a future JSON preview.
 
-**Step 8:** Add the Rich Text Editor input page
+**Step 6:** Add the Rich Text Editor input page
 
 Create the page layout with the `SfRichTextEditor` control bound directly to the ViewModel. The editor's `Text` property is bound two-way to `InputText` so the raw content the user types is captured, and its `HtmlText` property is bound to `FormattedHtml` so the AI-generated document replaces the content once formatting completes.
 
@@ -696,7 +458,7 @@ Create the page layout with the `SfRichTextEditor` control bound directly to the
 
 This layout is intentionally simple so that beginners can focus on the AI data flow instead of being distracted by complex UI logic. Notice that the `Format text` button and busy indicator toggle visibility purely through data binding, without any code-behind event handlers.
 
-**Step 9:** Connect the page to the ViewModel
+**Step 7:** Connect the page to the ViewModel
 
 With the `MainPageViewModel` registered in dependency injection, the code-behind file only needs to set the `BindingContext`. All the formatting logic already lives in the ViewModel from the previous step.
 
@@ -724,7 +486,7 @@ This is the core interaction of the sample. The flow is simple:
 4. Azure OpenAI returns a well-structured JSON document, which the service converts to HTML.
 5. The ViewModel updates `FormattedHtml`, and the `SfRichTextEditor` displays the formatted result through its `HtmlText` binding.
 
-**Step 10:** Understand what the sample produces
+**Step 8:** Understand what the sample produces
 
 When the user enters unstructured notes, the AI service organizes the content into a clean document structure.
 
@@ -745,7 +507,7 @@ This is useful for workflows such as:
 - technical documentation drafting
 - internal knowledge base articles
 
-**Step 11:** Run the sample
+**Step 9:** Run the sample
 
 After assembling the files and configuring the Azure OpenAI credentials, run the application on an emulator, simulator, or device.
 

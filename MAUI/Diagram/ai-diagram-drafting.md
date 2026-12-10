@@ -89,23 +89,6 @@ public async Task<WorkflowResponse> GetResultsFromAI(string processDescription, 
 {% endhighlight %}
 {% endtabs %}
 
-## Define the AI service contract
-
-The ViewModel depends on an interface so the workflow extraction service can be replaced with a fake implementation for testing or with an Azure OpenAI implementation in production.
-
-{% tabs %}
-{% highlight c# %}
-namespace AIProcessDiagramDrafting.Services;
-
-public interface IWorkflowExtractionService
-{
-    Task<WorkflowResponse> GetResultsFromAI(
-        string processDescription,
-        CancellationToken cancellationToken = default);
-}
-{% endhighlight %}
-{% endtabs %}
-
 ## Create the workflow response model
 
 The AI service returns a structured workflow response that contains a title, workflow nodes, connectors, and optional warnings.
@@ -145,48 +128,6 @@ public static class WorkflowLimits
     public const int Connectors = 30;
     public const int NodeLabel = 60;
     public const int ConnectorLabel = 30;
-}
-{% endhighlight %}
-{% endtabs %}
-
-## Create the Azure OpenAI service
-
-The Azure OpenAI service sends the process description to the model and asks it to return JSON only. The response must contain workflow nodes and connectors, but it must not contain coordinates.
-
-{% tabs %}
-{% highlight c# %}
-using System.Net.Http;
-using System.Text;
-using System.Text.Json;
-using AIProcessDiagramDrafting.Models;
-
-namespace AIProcessDiagramDrafting.Services;
-
-public sealed class AzureOpenAIWorkflowExtractionService : AzureBaseService, IWorkflowExtractionService
-{
-    private static readonly HttpClient HttpClient = new();
-
-    private static readonly JsonSerializerOptions JsonOptions = new()
-    {
-        PropertyNameCaseInsensitive = true
-    };
-
-    private const string SystemPrompt = """
-        You extract a process workflow from a short business description.
-        Return JSON only.
-        Do not include markdown, code fences, or explanations.
-        The response must match this shape:
-        {
-          "title": "string",
-          "nodes": [{ "id": "string", "type": "start|process|decision|end", "label": "string" }],
-          "connectors": [{ "id": "string", "sourceId": "string", "targetId": "string", "label": "string" }],
-          "warnings": ["string"]
-        }
-        Do not generate coordinates.
-        Do not add unsupported workflow steps.
-        """;
-
-    // GetResultsFromAI is shown in the Integrating Azure AI for Diagram Drafting section.
 }
 {% endhighlight %}
 {% endtabs %}

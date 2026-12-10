@@ -79,89 +79,7 @@ dotnet add package Azure.AI.OpenAI --version 2.1.0
 {% endhighlight %}
 {% endtabs %}
 
-**Step 2: Define the tag service contract**
-
-Keep the Azure OpenAI call behind an interface so the ViewModel can be tested with a substitute service.
-
-{% tabs %}
-{% highlight c# %}
-namespace SmartAITags;
-
-public interface IAzureTagService
-{
-    Task<string> GetResultsFromAI(
-        string prompt,
-        CancellationToken cancellationToken = default);
-}
-{% endhighlight %}
-{% endtabs %}
-
-**Step 3: Create the Azure OpenAI service**
-
-The service uses `AzureOpenAIClient` and `ChatClient` from `Azure.AI.OpenAI`. Configure the endpoint, deployment name, and API key for your Azure OpenAI resource. The system prompt includes the curated tag vocabulary and requests one applicable tag per line. The ViewModel validates the response against that vocabulary before displaying results.
-
-{% tabs %}
-{% highlight c# %}
-using System.ClientModel;
-using Azure;
-using Azure.AI.OpenAI;
-using OpenAI.Chat;
-
-namespace SmartAITags;
-
-public sealed class AzureOpenAITagService : IAzureTagService
-{
-    private const string Endpoint = "YOUR_ENDPOINT";
-    private const string DeploymentName = "YOUR_DEPLOYMENT_NAME";
-    private const string ApiKey = "YOUR_API_KEY";
-
-    public static readonly string[] TagVocabulary =
-    {
-        "Login", "Logout", "Authentication", "Authorization", "Biometric",
-        "Fingerprint", "FaceID", "TouchID", "Security", "Encryption",
-        "Password", "OTP", "MFA", "TwoFactor", "Session", "Token",
-        "OAuth", "SSO", "Captcha", "PIN", "Roles", "Permissions", "Access",
-        "Audit", "Compliance", "GDPR", "Privacy", "RBAC", "UI", "UX",
-        "Dashboard", "Profile", "Settings", "Search", "Filter", "Sorting",
-        "Navigation", "Sidebar", "Drawer", "Tabs", "Modal", "Carousel",
-        "Grid", "List", "Cards", "Accordion", "Stepper", "Wizard", "Onboarding",
-        "Splash", "Theme", "DarkMode", "Localization", "Accessibility", "Responsive",
-        "Animation", "Transitions", "Gestures", "Swipe", "Tooltips", "ContextMenu",
-        "Breadcrumbs", "Pagination", "Snackbar", "Badges", "Forms", "Database",
-        "SQLite", "Storage", "Cache", "CRUD", "Migration", "Backup", "Sync",
-        "Offline", "OfflineFirst", "Export", "Import", "Repository", "Validation",
-        "Entities", "Chat", "Messaging", "Email", "Notifications", "Push", "SMS",
-        "Comments", "Feedback", "Contacts", "Upload", "Download", "Gallery", "Camera",
-        "Video", "Audio", "Image", "Player", "Streaming", "Recorder", "Files",
-        "Documents", "Scanner", "QRCode", "Payment", "Cart", "Checkout", "Subscription",
-        "Invoices", "Wallet", "Refund", "Pricing", "Billing", "Taxes", "Maps",
-        "Geolocation", "Location", "Tracking", "Routing", "Geofencing", "Sharing",
-        "Likes", "Follow", "Reviews", "Ratings", "Posts", "Feed", "Analytics",
-        "Reports", "Charts", "Metrics", "Insights", "Telemetry", "Realtime", "WebSocket",
-        "Live", "API", "REST", "GraphQL", "Webhook", "Integration", "ThirdParty", "SDK",
-        "CI", "CD", "Wishlist", "Bookings", "Calendar", "Scheduler", "Tasks", "Todos",
-        "Reminder", "Survey", "Quiz", "FAQ", "Help", "Support", "Tickets", "Loyalty",
-        "Rewards", "Coupons", "Bluetooth", "NFC", "Sensors", "VoIP", "Calls", "Favorites",
-        "History", "Bookmarks"
-    };
-
-    private static readonly string SystemPrompt =
-        "Analyze the meaning and intent of the software feature description. " +
-        "Return only relevant tags from the provided vocabulary, one per line, in its exact casing. " +
-        "Return all applicable tags without bullets or explanations. " +
-        "If no vocabulary tag applies, return Empty.\nVocabulary: " +
-        string.Join(", ", TagVocabulary);
-
-    // GetResultsFromAI is shown in the Integrating Azure AI for Smart Tag Generation section.
-}
-{% endhighlight %}
-{% endtabs %}
-
-The service throws request failures instead of returning error text as a tag. The ViewModel catches these exceptions and exposes a user-facing message through `ErrorMessage`.
-
-N> Never store a production API key in source code. The placeholders above are for illustration; load credentials from a secure configuration provider or secret store at runtime.
-
-**Step 4: Create the tag model**
+**Step 2: Create the tag model**
 
 The `TagModel` exposes a `Name` property that the ChipGroup uses to display each generated tag.
 
@@ -193,7 +111,7 @@ public class TagModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-**Step 5: Create the tag-generation ViewModel**
+**Step 3: Create the tag-generation ViewModel**
 
 The ViewModel receives `IAzureTagService` through its constructor. It clears old chips before a new request, supports cancellation, validates returned values against `AzureOpenAITagService.TagVocabulary`, removes duplicates, and limits the results to 12 tags. It raises `TagsReady` with canonical tag names; the page appends those names to the observable collection for the staggered display.
 
@@ -269,7 +187,7 @@ private static List<string> ParseAndFilterTags(string completion)
 {% endhighlight %}
 {% endtabs %}
 
-**Step 6: Register the dependencies and build the page**
+**Step 4: Register the dependencies and build the page**
 
 Register the service, ViewModel, and page in `MauiProgram.cs`. The app resolves the page from DI, and the page constructor sets the injected ViewModel as the `BindingContext`.
 
@@ -319,7 +237,7 @@ The page uses a multiline `Editor` inside `SfTextInputLayout`, a labeled **Gener
 {% endhighlight %}
 {% endtabs %}
 
-**Step 7: Display the generated tags**
+**Step 5: Display the generated tags**
 
 The page subscribes to `TagsReady` and appends each item through `TagViewModel.AppendTag`. A short delay between items gives the chips their staggered appearance. The page does not directly clear or mutate the `Tags` collection.
 
