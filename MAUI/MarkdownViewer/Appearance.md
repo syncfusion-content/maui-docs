@@ -41,7 +41,12 @@ The appearance of headings, body content, and tables in SfMarkdownViewer can be 
 - [H1FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_H1FontSize), [H2FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_H2FontSize), [H3FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_H3FontSize) – Gets or sets the font size for H1, H2, and H3 heading elements respectively.  
 - [H1Color](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_H1Color), [H2Color](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_H2Color), [H3Color](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_H3Color) – Gets or sets the text color for H1, H2, and H3 heading elements respectively.  
 - [BodyFontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyFontSize) – Gets or sets the font size for regular paragraph text. 
-- [BodyTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyTextColor) – Gets or sets the text color for body content.  
+- [BodyTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyTextColor) – Gets or sets the text color for body content.
+- [BodyLineHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyLineHeight) - Gets or sets the line height for body content.
+- [BodyCharacterSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyCharacterSpacing) - Gets or sets the character spacing for body content.
+- [BodyTextAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyTextAlignment) - Gets or sets the text alignment for body content.
+- [BodyFontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyFontAttributes) - Gets or sets the font attributes for body content.
+- [BodyFontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_BodyFontFamily) - Gets or sets the font family for body content.
 - [TableHeaderFontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_TableHeaderFontSize), [TableDataFontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_TableDataFontSize) – Gets or sets the font size for table headers and table content respectively.  
 - [TableHeaderTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_TableHeaderTextColor), [TableDataTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_TableDataTextColor) – Gets or sets the text color for table headers and table content respectively.  
 - [TableBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_TableBackground) – Gets or sets the background color for the entire table area.
@@ -64,6 +69,11 @@ The Source property of SfMarkdownViewer can be bound to a string property in the
                                         H3Color="#A98AF7"
                                         BodyFontSize="16px"
                                         BodyTextColor="#2C3E50"
+                                        BodyLineHeight="24px"
+                                        BodyCharacterSpacing="0.5px"
+                                        BodyTextAlignment="Center"
+                                        BodyFontAttributes="Bold"
+                                        BodyFontFamily="OpenSansRegular"
                                         TableBackground="#FFE2ED"
                                         TableHeaderTextColor="HotPink" />
     </markdown:SfMarkdownViewer.Settings>
@@ -84,6 +94,11 @@ markdownViewer.Settings = new MarkdownStyleSettings()
     H3Color = "#A98AF7",
     BodyFontSize = "16px",
     BodyTextColor = "#2C3E50",
+    BodyLineHeight = "24px",
+    BodyCharacterSpacing = "0.5px",
+    BodyTextAlignment = TextAlignment.Center,
+    BodyFontAttributes = FontAttributes.Bold,
+    BodyFontFamily = "OpenSansRegular",
     TableBackground = "#FFE2ED",
     TableHeaderTextColor = "HotPink"
 };
@@ -133,6 +148,88 @@ The following output shows how these style settings enhance the appearance of re
 With [MarkdownStyleSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html), you gain full control over how Markdown content looks in your .NET MAUI app, whether you're building a documentation viewer, a note-taking app, or a styled content portal.
 
 N> Always specify the font size with the "px" unit (e.g., H1FontSize="32px") to ensure consistent rendering across all platforms.
+
+## Customize mermaid diagram navigation
+
+The [].NET MAUI Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) provides an interactive navigation toolbar for Mermaid diagrams through the `ShowMermaidToolbar` property. This property is of type `bool` and the default value is `false`.
+
+When ShowMermaidToolbar is enabled, a floating toolbar is displayed for Mermaid diagrams, allowing users to zoom, pan, and reset the diagram view. The toolbar is displayed only when the markdown content contains one or more Mermaid diagrams.
+
+The toolbar supports the following actions:
+
+- Zoom In
+- Zoom Out
+- Pan Left
+- Pan Right
+- Pan Up
+- Pan Down
+- Reset View
+
+Users can also interact with Mermaid diagrams using mouse and touch gestures.
+
+{% tabs %} 
+{% highlight xaml %}
+
+<StackLayout Padding="0" Spacing="0">
+        <Frame Margin="16,16,16,8" Padding="0" CornerRadius="8" BorderColor="#E0E0E0" HasShadow="True">
+            <StackLayout Spacing="8" Padding="12">
+                <Label Text="Test 1: Simple Flowchart Diagram" FontSize="14" FontAttributes="Bold"/>
+                <sync:SfMarkdownViewer ShowMermaidToolbar="True"
+                    HeightRequest="400"
+                    Source="{Binding SimpleFlowchartMarkdown}">
+                    <sync:SfMarkdownViewer.Settings>
+                        <sync:MarkdownStyleSettings />
+                    </sync:SfMarkdownViewer.Settings>
+                </sync:SfMarkdownViewer>
+            </StackLayout>
+        </Frame>
+</StackLayout>
+
+{% endhighlight %}
+{% highlight C# %}
+
+private string _simpleFlowchartMarkdown;
+
+public string SimpleFlowchartMarkdown
+{
+    get => _simpleFlowchartMarkdown;
+    set
+    {
+        if (_simpleFlowchartMarkdown != value)
+        {
+            _simpleFlowchartMarkdown = value;
+            OnPropertyChanged();
+        }
+    }
+}
+
+public MainPage()
+{
+    InitializeComponent();
+    BindingContext = this;
+    InitializeMarkdownContent();
+}
+
+string mermaidDiagram = """
+                ```mermaid
+                flowchart LR
+                    A[User Action] --> B[Scheduler]
+                    B --> C{View Type}
+                    C --> D[Day]
+                    C --> E[Week]
+                    C --> F[Month]
+                    D --> G[Display Appointments]
+                    E --> G
+                    F --> G
+                """;
+
+private void InitializeMarkdownContent()
+{
+    SimpleFlowchartMarkdown = mermaidDiagram;
+}
+
+{% endhighlight %}
+{% endtabs %} 
 
 ## See Also
 
