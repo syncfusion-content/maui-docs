@@ -266,3 +266,59 @@ this.Content = stackLayout;
 {% endtabs %}
 
 ![Slider track disabled state](images/track/track-disabled.png)
+
+## Track stroke
+
+Customize the appearance of the active and inactive tracks by using the ActiveStroke, InactiveStroke, ActiveStrokeWidth, InactiveStrokeWidth, ActiveCornerRadius, and InactiveCornerRadius properties of the TrackStyle class. These properties allow you to apply outline styling and customize the track shape.
+
+Use the following properties to customize the track appearance:
+
+- `ActiveStroke` and `InactiveStroke` – Customize the outline color of the active and inactive tracks.
+- `ActiveStrokeWidth` and `InactiveStrokeWidth` – Customize the outline thickness of the active and inactive tracks.
+- `ActiveCornerRadius` and `InactiveCornerRadius` – Customize the corner radius of the active and inactive tracks.
+
+Set the corner radius properties to 0 to display flat track edges.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<sliders:SfSlider>
+    <sliders:SfSlider.TrackStyle>
+        <sliders:SliderTrackStyle
+            ActiveFill="#EE3F3F"
+            InactiveFill="#F7B1AE"
+            ActiveStroke="Red"
+            ActiveStrokeWidth="2"
+            InactiveStroke="Black"
+            InactiveStrokeWidth="2"
+            ActiveCornerRadius="10"
+            InactiveCornerRadius="10" />
+    </sliders:SfSlider.TrackStyle>
+</sliders:SfSlider>
+
+{% endhighlight %}
+
+{% highlight C# %}
+
+VerticalStackLayout stackLayout = new();
+SfSlider slider = new SfSlider();
+
+slider.TrackStyle = new SliderTrackStyle
+{
+    ActiveStroke = new SolidColorBrush(Colors.Red),
+    ActiveStrokeWidth = 2,
+
+    InactiveStroke = new SolidColorBrush(Colors.Black),
+    InactiveStrokeWidth = 2,
+
+    ActiveCornerRadius = 10,
+    InactiveCornerRadius = 10
+};
+
+stackLayout.Children.Add(slider);
+this.Content = stackLayout;
+
+{% endhighlight %}
+
+{% endtabs %}
