@@ -199,8 +199,8 @@ Grid grid = new Grid
         new RowDefinition { Height = GridLength.Star }
     }
 };
-grid.Add(ribbon, 0, 0);
 
+grid.Add(ribbon, 0, 0);
 this.Content = grid;
 
 {% endhighlight %}
