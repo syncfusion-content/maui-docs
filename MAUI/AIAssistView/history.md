@@ -225,8 +225,303 @@ Use these options to quickly narrow the conversation history shown in the drawer
 
 ### Conversation Actions Menu
 
-Each conversation item shows a More option that opens a small menu with three actions:
+Each conversation item shows a More option that opens a small menu with four actions:
 
 - **Pin**: Pins the selected conversation so it appears at the top of the conversation list.
 - **Rename**: Opens a rename popup containing an editor where you can change the conversation title. The popup has two actions: **Rename** (save) and **Cancel** (exit without saving). When **Rename** is clicked, the conversation item's title is updated with the entered text.
+- **Archive**: Moves the conversation to the **Archived** group without deleting it. For an archived conversation, this option changes to **Unarchive**.
 - **Delete**: Opens a delete confirmation popup with two actions: **Delete** and **Cancel**. When **Delete** is clicked the selected conversation item is removed from the conversation history.
+
+#### Archive a conversation
+
+Archiving moves a conversation out of the active list without deleting it. Select **Archive** from the More option to move the conversation to the **Archived** group at the end of the list. The control shows a toast to confirm the change. The group header shows the number of archived conversations, for example **Archived · 2**. Tap the header to expand or collapse the group.
+
+Select **Unarchive** from the More option to restore a conversation. Tapping an archived conversation also unarchives it and loads its messages. Archived conversations are excluded from search and date-filter results.
+
+#### Event
+
+The [ConversationArchiveChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ConversationArchiveChanged) event runs when a conversation is archived or unarchived from the More option or by a tap. Its `ConversationArchiveChangedEventArgs` provides the conversation in `Item` and the new state in `IsArchived`.
+
+{% tabs %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 22" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    private readonly SfAIAssistView sfAIAssistView = new SfAIAssistView();
+
+    public MainPage()
+    {
+        InitializeComponent();
+        sfAIAssistView.ConversationArchiveChanged += OnConversationArchiveChanged;
+        this.Content = sfAIAssistView;
+    }
+
+    private void OnConversationArchiveChanged(object? sender, ConversationArchiveChangedEventArgs e)
+    {
+        System.Diagnostics.Debug.WriteLine($"{e.Item.Title} archived: {e.IsArchived}");
+    }
+
+    private void ArchiveFirstConversation()
+    {
+        AssistConversationItem conversation = sfAIAssistView.ConversationItemsSource[0];
+        conversation.IsArchived = true;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+N> Setting `IsArchived` in code moves the conversation to the **Archived** group, but it does not raise `ConversationArchiveChanged`.
+
+## Conversation branching
+
+The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control lets users branch a conversation from an earlier AI response. Choosing **Branch in new chat** on a response and sending the next message creates a new conversation with the messages up to that response. Both conversations stay in the history.
+
+Branching is off by default. To enable it, set the [EnableConversationBranching](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EnableConversationBranching) property to `true`.
+
+### Enable conversation branching
+
+Set `EnableConversationBranching` to `true`. The control adds branched conversations to this collection, and it creates an empty collection by default. Bind the property to keep the branched conversations in your own view model.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           ConversationItemsSource="{Binding ConversationItems}"
+                           EnableConversationBranching="True" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.EnableConversationBranching = true;
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Show or hide the Branch in new chat option
+
+The **Branch in new chat** option appears in the response menu when both `EnableConversationBranching` and [AllowBranchToNewChat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AllowBranchToNewChat) are `true`. The default value of `AllowBranchToNewChat` is `true`. To hide the option, set `AllowBranchToNewChat` to `false`. Edited requests and retried responses still record versions while the option is hidden.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           EnableConversationBranching="True"
+                           AllowBranchToNewChat="False" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.EnableConversationBranching = true;
+        sfAIAssistView.AllowBranchToNewChat = false;
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Branch a conversation from a response
+
+Send a prompt, and wait until the AI response finishes. Tap the More option on the response, select **Branch in new chat**, type a new message, and send it. **Branch in new chat** appears only on response messages.
+
+N> You cannot branch while a response is being generated. Wait for the response to finish, or stop it, and then branch.
+
+When the message is sent, the control does the following:
+
+- Marks the response with a branch divider that shows the conversation title.
+- Creates a conversation that contains the messages up to and including the response. This conversation keeps the original title. Messages after the response are not copied.
+- Renames the conversation that you continue to `Branch · <title>`, adds your new message to it, and shows a **Continued from** label with the original title.
+
+N> Branching requires `ShowTimeBreak` to be `true`. This property is `true` by default. When it is `false`, the branch divider is hidden, and sending a message does not create a new conversation.
+
+### Return to the source conversation
+
+Tap the **Continued from** label, or the branch divider on a response, to open the source conversation. The control switches to the source conversation and scrolls to the response where the branch started. If the source conversation is no longer in the conversation history, the control shows a warning toast instead.
+
+### Setting the maximum number of versions per message
+
+When conversation branching is enabled, the control records a version each time the user edits a request and sends it, or retries a response. The new text is stored as another version of the original message. [MaxVersionsPerMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_MaxVersionsPerMessage) sets the number of versions kept for each message. The default value is `10`. When a new version exceeds the limit, the control removes the oldest version that is not active.
+
+The following example limits each message to five versions.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           EnableConversationBranching="True"
+                           MaxVersionsPerMessage="5" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.EnableConversationBranching = true;
+        sfAIAssistView.MaxVersionsPerMessage = 5;
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+N> .NET MAUI AI AssistView does not show a version switcher in this release. A retried response appears as a new response item below the previous response.
+
+### Events
+
+`SfAIAssistView` raises three events for branching:
+
+- **[ConversationBranching](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ConversationBranching)**: Runs before a branch is created. Set `ProposedTitle` to change the title of the conversation that you continue, or `InheritedAgent` to set the agent for the new conversation. Set `Cancel` to `true` to stop the branch.
+- **[ConversationBranched](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ConversationBranched)**: Runs after a branch is created. It is not raised when `ConversationBranching` is canceled.
+- **[ConversationProvenanceTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ConversationProvenanceTapped)**: Runs when the user taps the **Continued from** label or a branch divider. Set `Handled` to `true` to stop the default navigation to the source conversation.
+
+{% tabs %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 10 11 12" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.EnableConversationBranching = true;
+        sfAIAssistView.ConversationBranching += OnConversationBranching;
+        sfAIAssistView.ConversationBranched += OnConversationBranched;
+        sfAIAssistView.ConversationProvenanceTapped += OnProvenanceTapped;
+        this.Content = sfAIAssistView;
+    }
+
+    private void OnConversationBranching(object? sender, ConversationBranchingEventArgs e)
+    {
+        e.ProposedTitle = "Alternative · " + e.SourceConversation?.Title;
+        e.InheritedAgent = null;
+        System.Diagnostics.Debug.WriteLine($"Branching from: {e.ProposedTitle}");
+    }
+
+    private void OnConversationBranched(object? sender, ConversationBranchedEventArgs e)
+    {
+        System.Diagnostics.Debug.WriteLine($"Branched to: {e.BranchedConversation.Title}");
+    }
+
+    private void OnProvenanceTapped(object? sender, ConversationProvenanceTappedEventArgs e)
+    {
+        // Handle the navigation in the app instead of the default switch.
+        e.Handled = true;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Export options
+
+The toolbar can export the current conversation as Markdown or JSON. Set [EnableExport](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EnableExport) to `true` to show the **Export this chat** button on the right side of the toolbar. The default value is `false`.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           EnableExport="True" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.EnableExport = true;
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+N> The export button is part of the toolbar, so it is hidden when [ShowToolbar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ShowToolbar) is `false`.
+
+### Export formats
+
+Select **Export this chat**, and then choose one of the following options:
+
+- **Copy as Markdown**: Copies the conversation to the clipboard as Markdown. It includes prompts, responses and sources.
+- **Copy as JSON**: Copies the full message tree to the clipboard as JSON. It includes retained branches.
+- **Download Markdown**: Saves the conversation as a Markdown file.
+- **Download JSON**: Saves the conversation as a JSON file. It includes retained branches.
+
+Each export includes the conversation title, the disclosure text from [DisclaimerText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_DisclaimerText), and the messages. Attachments appear as names, types and sizes, without their contents. Feedback is not included. If preparing the export takes more than one second, a progress popup appears with a **Cancel** button.
+
+**Download** options save to a location that depends on the platform. On Windows and on Android 10 and later, the file is saved to the Downloads folder. On iOS and on Android 9 and earlier, the system file picker opens so that the user chooses the location. On Mac Catalyst, the file is saved to the Downloads folder, and the file picker opens when that folder is not available.
+
+### Events
+
+The control raises two events around each export. The built-in format identifiers are `markdown` and `json`.
+
+- **[Exporting](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_Exporting)**: Runs before the conversation is captured. Read `FormatId` to find the format and `IsTemporaryChat` to check for a temporary chat. Set `Cancel` to `true` to stop the export. The handler cannot change the format, the scope or the destination.
+- **[Exported](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_Exported)**: Runs when the export ends, including when it is cancelled or fails. Read `FileName` and `SizeInBytes` for the output. `FileName` is empty and `SizeInBytes` is `0` when the export is cancelled or fails.
+
+{% tabs %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11 12 19" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.EnableExport = true;
+        sfAIAssistView.Exporting += OnExporting;
+        sfAIAssistView.Exported += OnExported;
+        this.Content = sfAIAssistView;
+    }
+
+    private void OnExporting(object? sender, ExportingEventArgs e)
+    {
+        // Skip the export while the user is in a temporary chat.
+        e.Cancel = e.IsTemporaryChat;
+    }
+
+    private void OnExported(object? sender, ExportedEventArgs e)
+    {
+        Console.WriteLine($"{e.FormatId}: {e.FileName}, {e.SizeInBytes} bytes");
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}

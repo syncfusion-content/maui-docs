@@ -283,3 +283,17 @@ public partial class MainPage : ContentPage
 }
 {% endhighlight %}
 {% endtabs %}
+
+## Clipboard paste and drag-and-drop files
+
+Users can add images and files to the attachment area without opening the file picker. They paste items from the clipboard, or they drag files from the file manager onto the assist view. Both routes add the items to the [Attachments](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_Attachments) collection, so the attachment preview and your bindings treat them like any other attachment. Both routes also respect the [MaxAttachmentCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_MaxAttachmentCount) limit and the [PreventDuplicateAttachments](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_PreventDuplicateAttachments) setting.
+
+### Clipboard paste
+
+Clipboard paste adds the images and files that the user copied from another app or from the file system. Pasted text stays in the message as normal text.
+
+To paste, place the caret in the message input and press Ctrl+V. On MacCatalyst with a hardware keyboard, Cmd+V works too. The Paste action in the context menu also adds attachments on Android, iOS, Mac Catalyst, and Windows.
+
+### Drag-and-drop files
+
+Drag-and-drop lets users drag files from the file manager onto the assist view. While a drag is over the banner or the chat, the assist view shows a drop overlay with the file limits. Releasing the files adds the accepted files to the attachment area. The feature works on Windows and MacCatalyst. Android and iOS does not accept dropped files.
