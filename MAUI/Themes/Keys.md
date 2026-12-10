@@ -17309,6 +17309,89 @@ This page lists the keys associated with each control and the respective UI elem
     </tr>    
 </table>
 
+## SfSurface Chart
+
+<table>
+    <tr>
+        <th>Theme Dictionary <br/> <br/> </th>
+        <th>Keys <br/> <br/> </th>
+        <th>Description <br/> <br/> </th>
+    </tr>
+    <tr>
+        <td rowspan="12">
+            SfSurfaceChartStyles <br/> <br/>
+        </td>
+        <td>SfSurfaceChartTheme <br/> <br/></td>
+        <td>
+            By merging this key in application resources, you can customize the appearance of SfSurfaceChart without merging common theme resource and control style resource dictionaries.
+
+{% highlight xaml %}
+<Application xmlns:syncTheme="clr-namespace:Syncfusion.Maui.Themes;assembly=Syncfusion.Maui.Core"
+             ...>
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <syncTheme:SyncfusionThemeResourceDictionary />
+        <ResourceDictionary>
+          <x:String x:Key="SfSurfaceChartTheme">CommonTheme</x:String>
+          <Color x:Key="SfSurfaceChartTitleTextColor">Blue</Color>
+          <Color x:Key="SfSurfaceChartAxisLineStroke">Gray</Color>
+        </ResourceDictionary>
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </Application.Resources>
+</Application>
+{% endhighlight %}
+            <br/>
+            <br/>
+        </td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartTitleTextColor<br/><br/></td>
+        <td>Text color of the chart title.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartAxisLabelTextColor<br/><br/></td>
+        <td>Text color of the axis labels.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartAxisTitleTextColor<br/><br/></td>
+        <td>Text color of the axis titles.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartColorBarLabelTextColor<br/><br/></td>
+        <td>Text color of the color bar labels.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartMajorGridLineStroke<br/><br/></td>
+        <td>Stroke of the major grid lines.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartMinorGridLineStroke<br/><br/></td>
+        <td>Stroke of the minor grid lines.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartMajorTickLineStroke<br/><br/></td>
+        <td>Stroke of the major tick lines.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartMinorTickLineStroke<br/><br/></td>
+        <td>Stroke of the minor tick lines.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartColorBarTickLineStroke<br/><br/></td>
+        <td>Stroke of the color bar tick lines.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartAxisLineStroke<br/><br/></td>
+        <td>Stroke of the axis lines.<br/><br/></td>
+    </tr>
+    <tr>
+        <td>SfSurfaceChartWireframeStroke<br/><br/></td>
+        <td>Stroke of the wireframe mesh.<br/><br/></td>
+    </tr>
+</table>
+
 ## SfSwitch
 
 <table>
