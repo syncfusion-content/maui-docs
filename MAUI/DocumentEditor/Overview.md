@@ -12,8 +12,6 @@ keywords: .net maui document editor, maui word processor, maui docx editor, sfdo
 
 The [`.NET MAUI Document Editor`]() lets users create, edit, format, review, and print Word documents inside .NET MAUI apps. It provides a familiar Word-style editing experience with a built-in ribbon on Android, iOS, Mac Catalyst, and Windows, making it ideal for contracts, reports, forms, and other document-centric workflows.
 
-![overview-in.net-maui-document-editor](){:width="313" .lazy .shadow-effect}
-
 ## Business use cases
 
 - Contract and legal applications for drafting, editing, and reviewing agreements with numbered clauses, tables, and tracked changes.
