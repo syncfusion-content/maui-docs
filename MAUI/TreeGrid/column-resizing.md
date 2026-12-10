@@ -256,4 +256,4 @@ this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
-<img alt="Customize Column Resizing Indicator Appearance" src="Images\column-resizing\columnresizing-indicator-customization.gif" width="404" Height = "396"/> 
+<img alt="Customize Column Resizing Indicator Appearance" src="Images\column-resizing\columnresizing-indicator-customization.gif" width="404" Height = "396"/>
