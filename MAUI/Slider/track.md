@@ -269,7 +269,7 @@ this.Content = stackLayout;
 
 ## Track stroke
 
-Customize the appearance of the active and inactive tracks by using the ActiveStroke, InactiveStroke, ActiveStrokeWidth, InactiveStrokeWidth, ActiveCornerRadius, and InactiveCornerRadius properties of the TrackStyle class. These properties allow you to apply outline styling and customize the track shape.
+Customize the appearance of the active and inactive tracks by using the `ActiveStroke`, `InactiveStroke`, `ActiveStrokeWidth`, `InactiveStrokeWidth`, `ActiveCornerRadius`, and `InactiveCornerRadius` properties of the TrackStyle class. These properties allow you to apply outline styling and customize the track shape.
 
 Use the following properties to customize the track appearance:
 
