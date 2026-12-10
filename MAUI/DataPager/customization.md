@@ -443,10 +443,10 @@ this.Content = grid;
 
 The `SfDataPager` allows you to replace the default icons of the first, previous, next, and last page buttons with your own content using the following properties. Each property accepts a [DataTemplate](https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/datatemplate) whose root element is a `View`.
 
-* [FirstPageButtonTemplate]() - Customizes the first page button.
-* [PreviousPageButtonTemplate]() - Customizes the previous page button.
-* [NextPageButtonTemplate]() - Customizes the next page button.
-* [LastPageButtonTemplate]() - Customizes the last page button.
+* [FirstPageButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_FirstPageButtonTemplate) - Customizes the first page button.
+* [PreviousPageButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_PreviousPageButtonTemplate) - Customizes the previous page button.
+* [NextPageButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_NextPageButtonTemplate) - Customizes the next page button.
+* [LastPageButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_LastPageButtonTemplate) - Customizes the last page button.
 
 The default value of each property is `null`, which renders the built-in icon. The button itself, including its tap handling, enabled and disabled states, and background, is still provided by the pager. Only the content inside the button is replaced.
 
@@ -540,9 +540,9 @@ N> The icon color settings of [DataPagerStyle](https://help.syncfusion.com/cr/ma
 
 ## Numeric button template
 
-The [NumericButtonTemplate]() property customizes the content of every numeric page button. The default value is `null`, which renders the built-in page number text.
+The [NumericButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.SfDataPager.html#Syncfusion_Maui_DataPager_SfDataPager_NumericButtonTemplate) property customizes the content of every numeric page button. The default value is `null`, which renders the built-in page number text.
 
-The `BindingContext` of the template content is a [BindingContextHelper]() object. Its `PageNumber` property holds the one-based page number shown by that button, so you can bind to it with `{Binding PageNumber}`. When the numeric buttons are recycled during scrolling, `PageNumber` is updated and the binding refreshes automatically.
+The `BindingContext` of the template content is a [BindingContextHelper](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataPager.BindingContextHelper.html) object. Its `PageNumber` property holds the one-based page number shown by that button, so you can bind to it with `{Binding PageNumber}`. When the numeric buttons are recycled during scrolling, `PageNumber` is updated and the binding refreshes automatically.
 
 {% tabs %}
 {% highlight xaml %}
