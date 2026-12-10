@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Color Bar in .NET MAUI Surface Chart | Syncfusion®
-description: Color Bar in .NET MAUI Surface Chart explains how to show, place, and customize the color bar.
+description: Color Bar in .NET MAUI Surface Chart explains how to show, place, and customize the color bar, which maps data values to colors.
 platform: maui
 control: SfSurfaceChart
 documentation: ug
