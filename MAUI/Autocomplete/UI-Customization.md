@@ -2319,6 +2319,43 @@ The following image illustrates the result of the above code:
 
 ![TextAlignment](Images/UICustomization/TextAlignment.png)
 
+## Wrap selected text in single selection mode
+
+The [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html) supports displaying the selected text across multiple lines in single-selection mode using the `IsTextWrappingEnabled` property. This property is of type `bool` and its default value is `false`.
+
+When `IsTextWrappingEnabled` is set to true, the selected text wraps to multiple lines if it exceeds the available width. The Autocomplete height is automatically adjusted to display the complete selected value.
+
+{% tabs %}
+{% highlight xaml %}
+
+<editors:SfAutocomplete x:Name="countryAutoComplete"
+                        FontSize="16"
+                        IsClearButtonVisible="False"
+                        ItemsSource="{Binding CountryList}"
+                        MaxDropDownHeight="150"
+                        Placeholder="Enter Country Name"
+                        IsTextWrappingEnabled="True"
+                        SelectionMode="Single"
+                        VerticalOptions="Center" />
+
+{% endhighlight %}
+{% highlight c# %}
+
+SfAutocomplete autoComplete = new SfAutocomplete()
+{
+    FontSize = 16,
+    IsClearButtonVisible = false,
+    ItemsSource = viewModel.CountryList,
+    MaxDropDownHeight = 150,
+    Placeholder = "Enter Country Name",
+    IsTextWrappingEnabled = true,
+    SelectionMode = SelectionMode.Single,
+    VerticalOptions = LayoutOptions.Center
+};
+
+{% endhighlight %}
+{% endtabs %}
+
 ## ReturnType
 
 The `ReturnType` property specifies the return button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action button is pressed.
