@@ -13,24 +13,79 @@ Demonstrates how to combine Azure OpenAI with the Syncfusion® [.NET MAUI Diagra
 
 The sample converts that description into a structured workflow, validates the response, and renders it as a diagram. The AI service returns workflow structure only; the sample creates the final diagram layout locally by building nodes and connectors for the Syncfusion diagram control.
 
-## Prerequisites
+## Integrating Azure AI for Diagram Drafting
 
-Before implementing the draft generation flow, complete the shared [AI solution prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [Diagram getting started](https://help.syncfusion.com/maui/diagram/getting-started) steps.
+Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) and complete the required setup steps. Also complete the [Diagram getting started](https://help.syncfusion.com/maui/diagram/getting-started) steps.
 
-## Define the AI service contract
+The `GetResultsFromAI` method sends the process description to the Azure OpenAI chat completions endpoint through `HttpClient`, with the `api-key` header, a zero temperature, and a JSON response format. It returns the workflow nodes and connectors that the model produces. The sample then builds the Syncfusion diagram locally.
 
-The ViewModel depends on an interface so the workflow extraction service can be replaced with a fake implementation for testing or with an Azure OpenAI implementation in production.
+The method throws an `InvalidOperationException` when the request fails, when the HTTP response is not successful, when the response contains invalid workflow JSON, or when the deserialized workflow is empty.
 
 {% tabs %}
 {% highlight c# %}
-namespace AIProcessDiagramDrafting.Services;
 
-public interface IWorkflowExtractionService
+public async Task<WorkflowResponse> GetResultsFromAI(string processDescription, CancellationToken cancellationToken = default)
 {
-    Task<WorkflowResponse> ExtractAsync(
-        string processDescription,
-        CancellationToken cancellationToken = default);
+    ArgumentException.ThrowIfNullOrWhiteSpace(processDescription);
+
+    var request = new HttpRequestMessage(HttpMethod.Post, GetChatCompletionsUri());
+    request.Headers.TryAddWithoutValidation("api-key", ApiKey);
+
+    var payload = new
+    {
+        model = DeploymentName,
+        messages = new object[]
+        {
+            new { role = "system", content = SystemPrompt },
+            new { role = "user", content = processDescription }
+        },
+        temperature = 0f,
+        max_completion_tokens = 2048,
+        response_format = new { type = "json_object" }
+    };
+
+    request.Content = new StringContent(JsonSerializer.Serialize(payload), Encoding.UTF8, "application/json");
+
+    HttpResponseMessage response;
+    try
+    {
+        response = await HttpClient.SendAsync(request, cancellationToken);
+    }
+    catch (HttpRequestException ex)
+    {
+        throw new InvalidOperationException($"Azure OpenAI request failed: {ex.Message}", ex);
+    }
+
+    using (response)
+    {
+        var responseBody = await response.Content.ReadAsStringAsync(cancellationToken);
+
+        if (!response.IsSuccessStatusCode)
+        {
+            throw new InvalidOperationException($"Azure OpenAI request failed: HTTP {(int)response.StatusCode} ({response.ReasonPhrase}): {responseBody}");
+        }
+
+        using var responseDocument = JsonDocument.Parse(responseBody);
+        var content = responseDocument.RootElement
+            .GetProperty("choices")[0]
+            .GetProperty("message")
+            .GetProperty("content")
+            .GetString() ?? string.Empty;
+
+        var json = ExtractJsonPayload(content);
+
+        try
+        {
+            return JsonSerializer.Deserialize<WorkflowResponse>(json, JsonOptions)
+                ?? throw new InvalidOperationException("Azure OpenAI returned an empty workflow response.");
+        }
+        catch (JsonException ex)
+        {
+            throw new InvalidOperationException("Azure OpenAI returned an invalid workflow response.", ex);
+        }
+    }
 }
+
 {% endhighlight %}
 {% endtabs %}
 
@@ -73,72 +128,6 @@ public static class WorkflowLimits
     public const int Connectors = 30;
     public const int NodeLabel = 60;
     public const int ConnectorLabel = 30;
-}
-{% endhighlight %}
-{% endtabs %}
-
-## Create the Azure OpenAI service
-
-The Azure OpenAI service sends the process description to the model and asks it to return JSON only. The response must contain workflow nodes and connectors, but it must not contain coordinates.
-
-{% tabs %}
-{% highlight c# %}
-using System.Text.Json;
-using Azure.AI.OpenAI;
-using AIProcessDiagramDrafting.Models;
-
-namespace AIProcessDiagramDrafting.Services;
-
-public sealed class AzureOpenAIWorkflowExtractionService : AzureBaseService, IWorkflowExtractionService
-{
-    private static readonly JsonSerializerOptions JsonOptions = new()
-    {
-        PropertyNameCaseInsensitive = true
-    };
-
-    private const string SystemPrompt = """
-        You extract a process workflow from a short business description.
-        Return JSON only.
-        Do not include markdown, code fences, or explanations.
-        The response must match this shape:
-        {
-          "title": "string",
-          "nodes": [{ "id": "string", "type": "start|process|decision|end", "label": "string" }],
-          "connectors": [{ "id": "string", "sourceId": "string", "targetId": "string", "label": "string" }],
-          "warnings": ["string"]
-        }
-        Do not generate coordinates.
-        Do not add unsupported workflow steps.
-        """;
-
-    public async Task<WorkflowResponse> ExtractAsync(
-        string processDescription,
-        CancellationToken cancellationToken = default)
-    {
-        ArgumentException.ThrowIfNullOrWhiteSpace(processDescription);
-
-        var client = CreateClient();
-        var chatClient = client.GetChatClient(DeploymentName);
-
-        var messages = new List<OpenAI.Chat.ChatMessage>
-        {
-            new OpenAI.Chat.SystemChatMessage(SystemPrompt),
-            new OpenAI.Chat.UserChatMessage(processDescription)
-        };
-
-        var options = new OpenAI.Chat.ChatCompletionOptions
-        {
-            Temperature = 0f,
-            ResponseFormat = OpenAI.Chat.ChatResponseFormat.CreateJsonObjectFormat(),
-            MaxOutputTokenCount = 2048
-        };
-
-        var completion = await chatClient.CompleteChatAsync(messages, options, cancellationToken);
-        var json = string.Concat(completion.Value.Content.Select(content => content.Text ?? string.Empty));
-
-        return JsonSerializer.Deserialize<WorkflowResponse>(json, JsonOptions)
-            ?? throw new InvalidOperationException("Azure OpenAI returned an empty workflow response.");
-    }
 }
 {% endhighlight %}
 {% endtabs %}
@@ -232,7 +221,7 @@ public async Task GenerateDraftAsync()
 
     try
     {
-        var workflow = await workflowExtractionService.ExtractAsync(description);
+        var workflow = await workflowExtractionService.GetResultsFromAI(description);
         if (!validator.Validate(workflow, out var errorMessage))
         {
             StatusMessage = errorMessage;

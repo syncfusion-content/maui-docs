@@ -13,9 +13,65 @@ This article demonstrates how to combine Azure OpenAI with the Syncfusion® [.NE
 
 The sample uses the Azure OpenAI .NET SDK, dependency injection (DI), and a ViewModel that owns the request, selection, loading state, and errors. The page hosts the query field and MultiSelect ComboBox, and delegates selection changes to the ViewModel.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrating Azure AI for Smart Selection
 
-Before implementing the selection flow, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [ComboBox getting started](https://help.syncfusion.com/maui/combobox/getting-started) steps.
+Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) and complete the required setup steps. Also complete the [ComboBox getting started](https://help.syncfusion.com/maui/combobox/getting-started) steps.
+
+The `GetResultsFromAI` method sends the user's natural-language request to Azure OpenAI with a system message that restricts the model to exact fruit names from the menu. It returns the trimmed model response, which contains one fruit name per line, and the ViewModel uses that response to select the matching fruits.
+
+The method throws an `InvalidOperationException` when the API key is still the placeholder value, when Azure OpenAI returns HTTP 401 or 404, or when the response has no content.
+
+{% tabs %}
+{% highlight c# %}
+
+public async Task<string> GetResultsFromAI(
+    string prompt,
+    CancellationToken cancellationToken = default)
+{
+    if (ApiKey == "REPLACE_WITH_ROTATED_AZURE_OPENAI_API_KEY")
+        throw new InvalidOperationException(
+            "Set a rotated Azure OpenAI API key in FruitSelectionAzureAIService before running the sample.");
+
+    var client = new AzureOpenAIClient(new Uri(Endpoint), new AzureKeyCredential(ApiKey));
+    var chatClient = client.GetChatClient(DeploymentName);
+    var messages = new List<ChatMessage>
+    {
+        new SystemChatMessage(
+            "You are an AI fruit-selection assistant for a MultiSelect fruit menu. " +
+            "Choose fruits from the provided menu that match the user's natural-language request. " +
+            "Return ONLY the exact fruit Names from the menu, one per line. " +
+            "Do NOT include tags, numbers, dashes, bullets, explanations, or any preamble. " +
+            "If no fruit matches, return exactly the word: Empty"),
+        new UserChatMessage(prompt)
+    };
+
+    ChatCompletion completion;
+    try
+    {
+        completion = await chatClient.CompleteChatAsync(
+            messages,
+            cancellationToken: cancellationToken);
+    }
+    catch (ClientResultException ex) when (ex.Status == 401)
+    {
+        throw new InvalidOperationException(
+            "Azure OpenAI returned 401. Verify that the API key belongs to the resource at the configured endpoint.", ex);
+    }
+    catch (ClientResultException ex) when (ex.Status == 404)
+    {
+        throw new InvalidOperationException(
+            $"Azure OpenAI returned 404. Verify that deployment '{DeploymentName}' exists on the configured resource.", ex);
+    }
+
+    var content = string.Concat(completion.Content.Select(part => part.Text));
+    if (string.IsNullOrWhiteSpace(content))
+        throw new InvalidOperationException("Azure OpenAI returned empty content.");
+
+    return content.Trim();
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Implementing AI-Powered Multi-Selection
 
@@ -32,92 +88,7 @@ dotnet add package Azure.AI.OpenAI --version 2.1.0
 {% endhighlight %}
 {% endtabs %}
 
-**Step 2: Define the AI service contract**
-
-The ViewModel depends on an interface so that the AI service can be replaced with a test implementation.
-
-{% tabs %}
-{% highlight c# %}
-namespace SmartAIComboBox;
-
-public interface IFruitSelectionAIService
-{
-    Task<string> GetCompletionAsync(
-        string prompt,
-        CancellationToken cancellationToken = default);
-}
-{% endhighlight %}
-{% endtabs %}
-
-**Step 3: Create the Azure OpenAI service**
-
-The service uses `AzureOpenAIClient` and `ChatClient` from `Azure.AI.OpenAI`. Replace the endpoint, deployment name, and API key with the values for your Azure OpenAI resource. The system message instructs the model to return only exact fruit names from the menu supplied by the ViewModel.
-
-{% tabs %}
-{% highlight c# %}
-using System.ClientModel;
-using Azure;
-using Azure.AI.OpenAI;
-using OpenAI.Chat;
-
-namespace SmartAIComboBox;
-
-public sealed class FruitSelectionAzureAIService : IFruitSelectionAIService
-{
-    private const string Endpoint = "YOUR_ENDPOINT";
-    private const string DeploymentName = "YOUR_DEPLOYMENT_NAME";
-    private const string ApiKey = "YOUR_API_KEY";
-
-    public async Task<string> GetCompletionAsync(
-        string prompt,
-        CancellationToken cancellationToken = default)
-    {
-        var client = new AzureOpenAIClient(
-            new Uri(Endpoint),
-            new AzureKeyCredential(ApiKey));
-        var chatClient = client.GetChatClient(DeploymentName);
-        var messages = new List<ChatMessage>
-        {
-            new SystemChatMessage(
-                "You are an AI fruit-selection assistant for a MultiSelect fruit menu. " +
-                "Choose matching fruits from the provided menu. Return only exact fruit names, " +
-                "one per line, without bullets or explanations. If none match, return Empty."),
-            new UserChatMessage(prompt)
-        };
-
-        ChatCompletion completion;
-        try
-        {
-            completion = await chatClient.CompleteChatAsync(
-                messages,
-                cancellationToken: cancellationToken);
-        }
-        catch (ClientResultException ex) when (ex.Status == 401)
-        {
-            throw new InvalidOperationException(
-                "Azure OpenAI returned 401. Verify the API key for the configured endpoint.", ex);
-        }
-        catch (ClientResultException ex) when (ex.Status == 404)
-        {
-            throw new InvalidOperationException(
-                $"Azure OpenAI returned 404. Verify that deployment '{DeploymentName}' exists.", ex);
-        }
-
-        var content = string.Concat(completion.Content.Select(part => part.Text));
-        if (string.IsNullOrWhiteSpace(content))
-            throw new InvalidOperationException("Azure OpenAI returned empty content.");
-
-        return content.Trim();
-    }
-}
-{% endhighlight %}
-{% endtabs %}
-
-The service throws on request failures. The ViewModel catches exceptions and publishes an error message for the page; it does not interpret error text as a list of fruit names.
-
-N> Do not store a production API key in source code. The placeholders above are for illustration; load credentials from a secure configuration provider or secret store at runtime.
-
-**Step 4: Create the fruit model**
+**Step 2: Create the fruit model**
 
 Each item in the menu is represented by `FruitModel`. The `Diet` property contains the nutrition and health tags sent to Azure OpenAI with each fruit name. `IsSelected` keeps the checkbox and selected-item tokens in sync.
 
@@ -154,7 +125,7 @@ public class FruitModel : INotifyPropertyChanged
 
 The sample ViewModel builds a menu of 50 fruit entries. Each entry includes a name, price, category, and tag string such as `VitaminC`, `LowSugar`, `Fiber`, or `Immunity`.
 
-**Step 5: Implement the selection ViewModel**
+**Step 3: Implement the selection ViewModel**
 
 The ViewModel receives `IFruitSelectionAIService` through DI and exposes the fruit list, `SelectedItems`, query, busy and error states, and commands for searching and clearing. It builds a prompt from the current fruit names and their health tags. The prompt asks Azure OpenAI to interpret the user's request, return exact menu names one per line, and return no more than 10 matches.
 
@@ -205,7 +176,7 @@ public async Task AskAIAsync(string? query)
             "Menu (Name | Tags):\n" + menu + "\n\n" +
             "User request: " + query + "\n\n" +
             "Matching fruits (one per line, exact names from the menu):";
-        var completion = await _aiService.GetCompletionAsync(prompt, requestCts.Token)
+        var completion = await _aiService.GetResultsFromAI(prompt, requestCts.Token)
                 .WaitAsync(requestCts.Token);
         requestCts.Token.ThrowIfCancellationRequested();
 
@@ -245,7 +216,7 @@ public async Task AskAIAsync(string? query)
 
 The response parsing splits the text into lines, trims list markers, removes duplicates, ignores `Empty` and introductory text, and limits the result to 10 names. `ApplyAISelection` resets the prior selection before selecting the new matches. Manual checkbox changes use `SetSelection` so the same ViewModel state drives both checkboxes and ComboBox tokens.
 
-**Step 6: Register the service, ViewModel, and page**
+**Step 4: Register the service, ViewModel, and page**
 
 Register the service, ViewModel, and page in `MauiProgram.cs`. The app resolves the page through DI, and the page constructor assigns the injected ViewModel as its `BindingContext`.
 
@@ -257,7 +228,7 @@ builder.Services.AddSingleton<SmartAIComboBoxPage>();
 {% endhighlight %}
 {% endtabs %}
 
-**Step 7: Build the selection page**
+**Step 5: Build the selection page**
 
 The page places an `Entry` in `SfTextInputLayout`. Its trailing view shows a search icon before a search, a loading indicator during the request, and a clear icon after results are available. Pressing Enter or tapping search starts the same ViewModel request. An error banner displays `ErrorMessage` and offers a dismiss command.
 
@@ -306,7 +277,7 @@ The MultiSelect ComboBox binds its item source and selection to the ViewModel. I
 {% endhighlight %}
 {% endtabs %}
 
-**Step 8: Connect page interactions to the ViewModel**
+**Step 6: Connect page interactions to the ViewModel**
 
 The code-behind handles UI-only actions: it invokes a search from the keyboard or search icon, closes the dropdown on clear, and opens it after the ViewModel applies AI results. Checkbox changes are delegated to `SetSelection` rather than mutating `SelectedItems` in the page.
 

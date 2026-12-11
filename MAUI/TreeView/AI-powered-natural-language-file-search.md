@@ -11,9 +11,67 @@ documentation: ug
 
 This sample uses Azure OpenAI to match a natural-language query with files in a hierarchical data source and display the matching files in the Syncfusion [.NET MAUI TreeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeView.SfTreeView.html). The search considers each file's name, path, type, keywords, and dates rather than requiring an exact filename match.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrating Azure AI for Natural Language File Search
 
-Before implementing the file search flow, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [TreeView getting started](https://help.syncfusion.com/maui/treeview/getting-started) steps.
+Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) and complete the required setup steps. Also complete the [TreeView getting started](https://help.syncfusion.com/maui/treeview/getting-started) steps.
+
+The `GetResultsFromAI` method sends the user's query and the file metadata records to the configured chat deployment. It parses the model response into file paths and keeps only the paths that match the supplied file records, in the order the model returns them.
+
+The method returns an empty list when the client is not configured, the query is blank, or no file metadata is supplied. When a request fails, it writes the error to the debug output and returns an empty list. It rethrows `OperationCanceledException` so that a superseded search can be cancelled.
+
+{% tabs %}
+{% highlight c# %}
+
+public async Task<List<string>> GetResultsFromAI(
+    string query,
+    List<FileMetadataContext> fileMetadata,
+    CancellationToken cancellationToken = default)
+{
+    if (_client is null || string.IsNullOrWhiteSpace(query) || fileMetadata.Count == 0)
+    {
+        return new List<string>();
+    }
+
+    try
+    {
+        var messages = new List<ChatMessage>
+        {
+            new SystemChatMessage(SystemPrompt),
+            new UserChatMessage(BuildUserPrompt(query, fileMetadata))
+        };
+
+        var response = await _client
+            .GetChatClient(_deploymentName)
+            .CompleteChatAsync(messages, cancellationToken: cancellationToken);
+
+        var content = string.Join(
+            Environment.NewLine,
+            response.Value.Content
+                .Select(part => part.Text)
+                .Where(text => !string.IsNullOrWhiteSpace(text)));
+
+        return ValidateReturnedPaths(ParseSearchResults(content), fileMetadata);
+    }
+    catch (OperationCanceledException)
+    {
+        throw;
+    }
+    catch (RequestFailedException ex)
+    {
+        // Surface the real Azure error in debug output; the UI just shows
+        // "No matches found" because a failed call has no matches to render.
+        Debug.WriteLine($"Semantic search failed (HTTP {(int)ex.Status} {ex.Status}): {ex.Message}");
+        return new List<string>();
+    }
+    catch (Exception ex)
+    {
+        Debug.WriteLine($"Semantic search failed: {ex.Message}");
+        return new List<string>();
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Implementing AI-Powered Natural Language File Search
 
@@ -97,7 +155,7 @@ private static string BuildUserPrompt(string query, IEnumerable<FileMetadataCont
 
 The page waits 350 milliseconds after the latest text change before starting a search. A new query cancels the previous request. A request-version check also ensures that a response from an older search cannot replace the latest results.
 
-The view model passes the cancellation token and current file metadata to `SearchFilesSemanticAsync`. Empty input clears the search instead of sending a query to Azure OpenAI.
+The view model passes the cancellation token and current file metadata to `GetResultsFromAI`. Empty input clears the search instead of sending a query to Azure OpenAI.
 
 **Step 5: Validate the Returned Paths**
 

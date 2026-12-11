@@ -13,9 +13,56 @@ This article demonstrates how to build an AI-powered tag generator with the Sync
 
 The sample uses the Azure OpenAI .NET SDK, dependency injection (DI), and a ViewModel that owns the query, results, loading state, and errors. The page appends generated tags one at a time to create a staggered appearance.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrating Azure AI for Smart Tag Generation
 
-Before implementing tag generation, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [ChipGroup getting started](https://help.syncfusion.com/maui/chips/getting-started) steps.
+Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) and complete the required setup steps. Also complete the [ChipGroup getting started](https://help.syncfusion.com/maui/chips/getting-started) steps.
+
+The `GetResultsFromAI` method sends the user's feature description, together with a system prompt that contains the curated tag vocabulary, to Azure OpenAI. It returns the trimmed model response, which lists one applicable tag per line. The ViewModel validates these tags against the vocabulary before it displays them.
+
+The method maps HTTP 401 and 404 responses to errors that identify the API key or deployment name. It throws an `InvalidOperationException` when the response has no content.
+
+{% tabs %}
+{% highlight c# %}
+
+public async Task<string> GetResultsFromAI(
+    string prompt,
+    CancellationToken cancellationToken = default)
+{
+    var client = new AzureOpenAIClient(new Uri(Endpoint), new AzureKeyCredential(ApiKey));
+    var chatClient = client.GetChatClient(DeploymentName);
+    var messages = new List<ChatMessage>
+    {
+        new SystemChatMessage(SystemPrompt),
+        new UserChatMessage(prompt)
+    };
+
+    ChatCompletion completion;
+    try
+    {
+        completion = await chatClient.CompleteChatAsync(
+            messages,
+            cancellationToken: cancellationToken);
+    }
+    catch (ClientResultException ex) when (ex.Status == 401)
+    {
+        throw new InvalidOperationException(
+            "Azure OpenAI returned 401. Verify that the API key belongs to the resource at the configured endpoint.", ex);
+    }
+    catch (ClientResultException ex) when (ex.Status == 404)
+    {
+        throw new InvalidOperationException(
+            $"Azure OpenAI returned 404. Verify that deployment '{DeploymentName}' exists on the configured resource.", ex);
+    }
+
+    var content = string.Concat(completion.Content.Select(part => part.Text));
+    if (string.IsNullOrWhiteSpace(content))
+        throw new InvalidOperationException("Azure OpenAI returned empty content.");
+
+    return content.Trim();
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Implementing AI-Powered Smart Tag Generation
 
@@ -32,126 +79,7 @@ dotnet add package Azure.AI.OpenAI --version 2.1.0
 {% endhighlight %}
 {% endtabs %}
 
-**Step 2: Define the tag service contract**
-
-Keep the Azure OpenAI call behind an interface so the ViewModel can be tested with a substitute service.
-
-{% tabs %}
-{% highlight c# %}
-namespace SmartAITags;
-
-public interface IAzureTagService
-{
-    Task<string> GetCompletionAsync(
-        string prompt,
-        CancellationToken cancellationToken = default);
-}
-{% endhighlight %}
-{% endtabs %}
-
-**Step 3: Create the Azure OpenAI service**
-
-The service uses `AzureOpenAIClient` and `ChatClient` from `Azure.AI.OpenAI`. Configure the endpoint, deployment name, and API key for your Azure OpenAI resource. The system prompt includes the curated tag vocabulary and requests one applicable tag per line. The ViewModel validates the response against that vocabulary before displaying results.
-
-{% tabs %}
-{% highlight c# %}
-using System.ClientModel;
-using Azure;
-using Azure.AI.OpenAI;
-using OpenAI.Chat;
-
-namespace SmartAITags;
-
-public sealed class AzureOpenAITagService : IAzureTagService
-{
-    private const string Endpoint = "YOUR_ENDPOINT";
-    private const string DeploymentName = "YOUR_DEPLOYMENT_NAME";
-    private const string ApiKey = "YOUR_API_KEY";
-
-    public static readonly string[] TagVocabulary =
-    {
-        "Login", "Logout", "Authentication", "Authorization", "Biometric",
-        "Fingerprint", "FaceID", "TouchID", "Security", "Encryption",
-        "Password", "OTP", "MFA", "TwoFactor", "Session", "Token",
-        "OAuth", "SSO", "Captcha", "PIN", "Roles", "Permissions", "Access",
-        "Audit", "Compliance", "GDPR", "Privacy", "RBAC", "UI", "UX",
-        "Dashboard", "Profile", "Settings", "Search", "Filter", "Sorting",
-        "Navigation", "Sidebar", "Drawer", "Tabs", "Modal", "Carousel",
-        "Grid", "List", "Cards", "Accordion", "Stepper", "Wizard", "Onboarding",
-        "Splash", "Theme", "DarkMode", "Localization", "Accessibility", "Responsive",
-        "Animation", "Transitions", "Gestures", "Swipe", "Tooltips", "ContextMenu",
-        "Breadcrumbs", "Pagination", "Snackbar", "Badges", "Forms", "Database",
-        "SQLite", "Storage", "Cache", "CRUD", "Migration", "Backup", "Sync",
-        "Offline", "OfflineFirst", "Export", "Import", "Repository", "Validation",
-        "Entities", "Chat", "Messaging", "Email", "Notifications", "Push", "SMS",
-        "Comments", "Feedback", "Contacts", "Upload", "Download", "Gallery", "Camera",
-        "Video", "Audio", "Image", "Player", "Streaming", "Recorder", "Files",
-        "Documents", "Scanner", "QRCode", "Payment", "Cart", "Checkout", "Subscription",
-        "Invoices", "Wallet", "Refund", "Pricing", "Billing", "Taxes", "Maps",
-        "Geolocation", "Location", "Tracking", "Routing", "Geofencing", "Sharing",
-        "Likes", "Follow", "Reviews", "Ratings", "Posts", "Feed", "Analytics",
-        "Reports", "Charts", "Metrics", "Insights", "Telemetry", "Realtime", "WebSocket",
-        "Live", "API", "REST", "GraphQL", "Webhook", "Integration", "ThirdParty", "SDK",
-        "CI", "CD", "Wishlist", "Bookings", "Calendar", "Scheduler", "Tasks", "Todos",
-        "Reminder", "Survey", "Quiz", "FAQ", "Help", "Support", "Tickets", "Loyalty",
-        "Rewards", "Coupons", "Bluetooth", "NFC", "Sensors", "VoIP", "Calls", "Favorites",
-        "History", "Bookmarks"
-    };
-
-    private static readonly string SystemPrompt =
-        "Analyze the meaning and intent of the software feature description. " +
-        "Return only relevant tags from the provided vocabulary, one per line, in its exact casing. " +
-        "Return all applicable tags without bullets or explanations. " +
-        "If no vocabulary tag applies, return Empty.\nVocabulary: " +
-        string.Join(", ", TagVocabulary);
-
-    public async Task<string> GetCompletionAsync(
-        string prompt,
-        CancellationToken cancellationToken = default)
-    {
-        var client = new AzureOpenAIClient(
-            new Uri(Endpoint),
-            new AzureKeyCredential(ApiKey));
-        var chatClient = client.GetChatClient(DeploymentName);
-        var messages = new List<ChatMessage>
-        {
-            new SystemChatMessage(SystemPrompt),
-            new UserChatMessage(prompt)
-        };
-
-        ChatCompletion completion;
-        try
-        {
-            completion = await chatClient.CompleteChatAsync(
-                messages,
-                cancellationToken: cancellationToken);
-        }
-        catch (ClientResultException ex) when (ex.Status == 401)
-        {
-            throw new InvalidOperationException(
-                "Azure OpenAI returned 401. Verify the API key for the configured endpoint.", ex);
-        }
-        catch (ClientResultException ex) when (ex.Status == 404)
-        {
-            throw new InvalidOperationException(
-                $"Azure OpenAI returned 404. Verify that deployment '{DeploymentName}' exists.", ex);
-        }
-
-        var content = string.Concat(completion.Content.Select(part => part.Text));
-        if (string.IsNullOrWhiteSpace(content))
-            throw new InvalidOperationException("Azure OpenAI returned empty content.");
-
-        return content.Trim();
-    }
-}
-{% endhighlight %}
-{% endtabs %}
-
-The service throws request failures instead of returning error text as a tag. The ViewModel catches these exceptions and exposes a user-facing message through `ErrorMessage`.
-
-N> Never store a production API key in source code. The placeholders above are for illustration; load credentials from a secure configuration provider or secret store at runtime.
-
-**Step 4: Create the tag model**
+**Step 2: Create the tag model**
 
 The `TagModel` exposes a `Name` property that the ChipGroup uses to display each generated tag.
 
@@ -183,7 +111,7 @@ public class TagModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-**Step 5: Create the tag-generation ViewModel**
+**Step 3: Create the tag-generation ViewModel**
 
 The ViewModel receives `IAzureTagService` through its constructor. It clears old chips before a new request, supports cancellation, validates returned values against `AzureOpenAITagService.TagVocabulary`, removes duplicates, and limits the results to 12 tags. It raises `TagsReady` with canonical tag names; the page appends those names to the observable collection for the staggered display.
 
@@ -208,7 +136,7 @@ public async Task GenerateTagsAsync(string? query)
 
     try
     {
-        var completion = await _aiService.GetCompletionAsync(query, token);
+        var completion = await _aiService.GetResultsFromAI(query, token);
         token.ThrowIfCancellationRequested();
         TagsReady?.Invoke(this, ParseAndFilterTags(completion));
     }
@@ -259,7 +187,7 @@ private static List<string> ParseAndFilterTags(string completion)
 {% endhighlight %}
 {% endtabs %}
 
-**Step 6: Register the dependencies and build the page**
+**Step 4: Register the dependencies and build the page**
 
 Register the service, ViewModel, and page in `MauiProgram.cs`. The app resolves the page from DI, and the page constructor sets the injected ViewModel as the `BindingContext`.
 
@@ -309,7 +237,7 @@ The page uses a multiline `Editor` inside `SfTextInputLayout`, a labeled **Gener
 {% endhighlight %}
 {% endtabs %}
 
-**Step 7: Display the generated tags**
+**Step 5: Display the generated tags**
 
 The page subscribes to `TagsReady` and appends each item through `TagViewModel.AppendTag`. A short delay between items gives the chips their staggered appearance. The page does not directly clear or mutate the `Tags` collection.
 
