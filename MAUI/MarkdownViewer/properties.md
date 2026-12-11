@@ -28,6 +28,24 @@ documentation: ug
     <td><a href="https://learn.microsoft.com/en-us/dotnet/api/system.string" aria-label="View String type in API reference">string</a></td>
     <td>Renders the supplied <code>markdown</code> and displays its supported elements such as <code>headings</code>, <code>lists</code>, <code>links</code>, <code>tables</code>, and formatted text.</td>
   </tr>
+
+   <tr valign="top">
+    <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html#Syncfusion_Maui_MarkdownViewer_SfMarkdownViewer_IsAbbreviationsEnabled" aria-label="View Source property in API reference">IsAbbreviationsEnabled</a></td>
+    <td><a href="https://learn.microsoft.com/en-us/dotnet/api/system.boolean?view=net-11.0" aria-label="View String type in API reference">bool</a></td>
+    <td>Enables or disables abbreviation parsing and tooltip rendering for abbreviation definitions in the rendered markdown.</td>
+  </tr>
+
+  <tr valign="top">
+    <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html#Syncfusion_Maui_MarkdownViewer_SfMarkdownViewer_IsFootnotesEnabled" aria-label="View Source property in API reference">IsFootnotesEnabled</a></td>
+    <td><a href="https://learn.microsoft.com/en-us/dotnet/api/system.boolean?view=net-11.0" aria-label="View String type in API reference">bool</a></td>
+    <td>Enables or disables rendering of footnote references as clickable superscripts with preview popups in the rendered markdown.</td>
+  </tr>
+
+  <tr valign="top">
+    <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html#Syncfusion_Maui_MarkdownViewer_SfMarkdownViewer_IsTextHighlightEnabled" aria-label="View Source property in API reference">IsTextHighlightEnabled</a></td>
+    <td><a href="https://learn.microsoft.com/en-us/dotnet/api/system.boolean?view=net-11.0" aria-label="View String type in API reference">bool</a></td>
+    <td>Enables or disables highlighted text rendering for the ==text== and <mark>text</mark> syntax in the rendered markdown.</td>
+  </tr>
 </table>
 
 ## Methods
