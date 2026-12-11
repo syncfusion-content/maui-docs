@@ -146,7 +146,7 @@ cardView.Content = new Label()
 
 The following screenshot illustrates the result of the above code.
 
-![MAUI SfCardView image](images/maui-card-initial.png)
+![MAUI Card View image](images/maui-card-initial.png)
 
 ### Define the Card layout
 
@@ -185,7 +185,7 @@ cardLayout.Children.Add(new SfCardView() { Content = new Label() { Text = "Light
 
 The following screenshot illustrates the result of the above code.
 
-![MAUI SfCardView image](images/maui-card-cardlayout.gif)
+![MAUI Card View image](images/maui-card-cardlayout.gif)
 
 You can download the Card Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/dotnet-maui-cards-sample)
 

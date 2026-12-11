@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties of .NET MAUI Carousel View control | Syncfusion®
-description: This section explains the properties, events, and methods with Syncfusion® MAUI Carousel View (SfCarousel) control.
+description: This section explains the properties, events, and methods with Syncfusion® MAUI Carousel View control.
 platform: maui
 control: SfCarousel
 documentation: ug

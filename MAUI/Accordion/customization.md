@@ -11,7 +11,7 @@ documentation: ug
 
 ## Animation duration
 
-The `SfAccordion` allows you to customize the expanding and collapsing duration of accordion items by using the [AnimationDuration](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_AnimationDuration) property. By default, the animation duration is set to `200 milliseconds`. 
+The Accordion allows you to customize the expanding and collapsing duration of accordion items by using the [AnimationDuration](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_AnimationDuration) property. By default, the animation duration is set to `200 milliseconds`. 
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -45,7 +45,7 @@ accordion.AnimationEasing = Easing.SinOut;
 
 ## Auto scroll position
 
-The `SfAccordion` allows you to customize the scroll position of the expanded accordion item using the [AutoScrollPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_AutoScrollPosition) property. By default, the auto-scroll position is set to `MakeVisible`.  
+The Accordion allows you to customize the scroll position of the expanded accordion item using the [AutoScrollPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_AutoScrollPosition) property. By default, the auto-scroll position is set to `MakeVisible`.  
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -59,7 +59,7 @@ accordion.AutoScrollPosition = AccordionAutoScrollPosition.Top;
 {% endhighlight %}
 {% endtabs %}
 
-## Bring an accordion item into view
+## Bring an Accordion item into view
 
 The `BringIntoView` method is used to bring a specific item into view by scrolling to it programmatically.
 
@@ -88,9 +88,9 @@ accordion.ExpandMode = AccordionExpandMode.Multiple;
 {% endhighlight %}
 {% endtabs %}
 
-## Item spacing 
+## Item spacing
 
-The `SfAccordion` allows you to customize the vertical spacing between the accordion items by using the [ItemSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_ItemSpacing) property. 
+The Accordion allows you to customize the vertical spacing between the accordion items by using the [ItemSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Accordion.SfAccordion.html#Syncfusion_Maui_Accordion_SfAccordion_ItemSpacing) property. 
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}

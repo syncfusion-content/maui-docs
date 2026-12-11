@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Getting Started with .NET MAUI Bottom Sheet Control | Syncfusion®
-description: Learn how to get started with the Syncfusion® .NET MAUI Bottom Sheet (SfBottomSheet) control and more.
+description: Get started with the Syncfusion® .NET MAUI Bottom Sheet control by adding it to your app and configuring its essential properties.
 platform: maui
 control: SfBottomSheet
 documentation: UG
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Create Model
+## Step 4: Create model
 
 The following code demonstrates how to add a Bottom Sheet that displays detailed book information. It uses a ViewModel for effective data binding to ensure seamless updates and interaction.
 
@@ -124,7 +124,7 @@ public class Book
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Initialize View Model
+## Step 5: Initialize view model
 Create a model repository class with a `Books` collection property initialized with a set of data objects, and save it as `BookViewModel.cs` file:
 
 {% tabs %}

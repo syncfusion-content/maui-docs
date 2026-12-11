@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Bottom Sheet | Syncfusion®
-description: Learn how to customize the appearance of the Syncfusion® .NET MAUI Bottom Sheet (SfBottomSheet) control and more.
+description: Learn how to customize the appearance of the Syncfusion® .NET MAUI Bottom Sheet control, including its colors, shapes, and visual states.
 platform: maui
 control: SfBottomSheet
 documentation: UG
@@ -318,7 +318,7 @@ SfBottomSheet bottomSheet = new SfBottomSheet
 {% endhighlight %}
 {% endtabs %}
 
-### Grabber width and Grabber height
+### Grabber width and grabber height
 
 The [GrabberWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_GrabberWidth) and [GrabberHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_GrabberHeight) properties of the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) specify the width and height of the grabber element. By default, the GrabberWidth property is set to `32`, and the GrabberHeight property is set to `4`.
 

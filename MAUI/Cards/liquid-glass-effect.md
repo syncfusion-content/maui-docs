@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Liquid Glass Effect in .NET MAUI Cards | Syncfusion®
-description: Learn how to enable liquid glass effect in Syncfusion® .NET MAUI Cards (SfCards) control for modern, translucent design with adaptive color tinting.
+description: Learn how to enable liquid glass effect in Syncfusion® .NET MAUI Cards control for modern, translucent design with adaptive color tinting.
 platform: MAUI
 control: SfCardView
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Liquid Glass Effect in .NET MAUI Cards
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Cards (SfCards) control.
+The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Cards control.
 
 ## Apply liquid glass effect
 
@@ -17,13 +17,13 @@ Follow these steps to enable and configure the Liquid Glass Effect in the Card V
 
 ### Step 1: Enable the liquid glass effect on Card View
 
-Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_EnableLiquidGlassEffect) property to `true` in the [SfCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html) to apply the Liquid Glass Effect.
+Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html#Syncfusion_Maui_Cards_SfCardView_EnableLiquidGlassEffect) property to `true` in the [Card View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html) to apply the Liquid Glass Effect.
 
 ### Step 2: Customize the background
 
 To achieve a glass like background in the Card view, set the `Background` property to `Transparent`. The background will then be treated as a tinted color, ensuring a consistent glass effect across the controls.
 
-The following code snippet demonstrates how to apply the Liquid Glass Effect to the [SfCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html):
+The following code snippet demonstrates how to apply the Liquid Glass Effect to the [Card View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html):
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

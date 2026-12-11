@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Data binding in .NET MAUI Chat  | Syncfusion
-description: Learn here all about how to bind data in Syncfusion® .NET Chat (SfChat) control, its elements and more.
+description: Learn how to bind data to the Syncfusion® .NET MAUI Chat control and customize its messages, items, and conversation elements.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -9,9 +9,9 @@ documentation: ug
 
 # Data Binding in .NET MAUI Chat
 
-The `SfChat` control allows you to bind any existing collection of data objects as a data collection and display them as chat messages using the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ItemsSource) and [ItemsSourceConverter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ItemsSourceConverter) properties as follows.
+The Chat control allows you to bind any existing collection of data objects as a data collection and display them as chat messages using the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ItemsSource) and [ItemsSourceConverter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ItemsSourceConverter) properties as follows.
 
-Create the following data collection of objects that will be converted to chat messages and displayed in SfChat.
+Create the following data collection of objects that will be converted to chat messages and displayed in Chat.
 
 {% tabs %}
 {% highlight c# tabtitle="Model.cs" %}
@@ -170,11 +170,11 @@ namespace DataBinding
 
 Next, create a class that implements the [IChatMessageConverter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IChatMessageConverter.html) interface and assign it to the [ItemsSourceConverter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ItemsSourceConverter) property as shown below. The `IChatMessageConverter` interface provides the [ConvertToChatMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IChatMessageConverter.html#Syncfusion_Maui_Chat_IChatMessageConverter_ConvertToChatMessage_System_Object_Syncfusion_Maui_Chat_SfChat_) and [ConvertToData](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.IChatMessageConverter.html#Syncfusion_Maui_Chat_IChatMessageConverter_ConvertToData_System_Object_Syncfusion_Maui_Chat_SfChat_) methods to convert data collection items into chat messages and chat messages back into data collection items. These methods are triggered whenever an item is added, removed, or replaced in either the data collection or the chat message collection.
 
-N>  The ConvertToData method uses `SfChat.CurrentUser` and `SfChat.Suggestions` to populate the User and Suggestions properties of the converted MessageModel. Ensure that these properties are set on the `SfChat` instance before data conversion occurs; otherwise, the resulting MessageModel may contain `null` values.
+N>  The ConvertToData method uses `SfChat.CurrentUser` and `SfChat.Suggestions` to populate the User and Suggestions properties of the converted MessageModel. Ensure that these properties are set on the Chat instance before data conversion occurs; otherwise, the resulting MessageModel may contain `null` values.
 
 Implementation of a custom message converter class with conversion logic to convert from data to message and vice versa.
 
-N> The `ConvertToChatMessage` method must return an `IMessage` object, such as `TextMessage`, which is displayed by the `SfChat` control. The `ConvertToData` method must return an object of the underlying data type, such as `MessageModel`, to synchronize changes from the chat message collection back to the original data source. For more information, refer to the `IMessage` API documentation.
+N> The `ConvertToChatMessage` method must return an `IMessage` object, such as `TextMessage`, which is displayed by the Chat control. The `ConvertToData` method must return an object of the underlying data type, such as `MessageModel`, to synchronize changes from the chat message collection back to the original data source. For more information, refer to the `IMessage` API documentation.
 
 {% tabs %}
 {% highlight c# tabtitle="Converter.cs" %}

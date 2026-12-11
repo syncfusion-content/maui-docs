@@ -1,7 +1,7 @@
 ---
 layout: post
 title: About .NET MAUI Chat Control | Syncfusion®
-description: Learn here all about introduction of the Syncfusion® .NET MAUI Chat (SfChat) control, its elements, and more.
+description: Learn here all about introduction of the Syncfusion® .NET MAUI Chat control, its elements, and more.
 platform: MAUI
 control: Chat
 documentation: ug
@@ -69,7 +69,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/chat/overview">Chat</a></td>
+<td><a href="/maui/chat/overview" aria-label="Learn about the Chat control">Chat</a></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
@@ -78,13 +78,13 @@ The following table summarizes the globalization support available in this contr
 </tr> 
 </table>
 
-## Related Controls
+## Related controls
 
 - [The AI AssistView](https://help.syncfusion.com/maui/aiassistview/overview) enhances conversations with AI‑driven suggestions and guided responses. 
 - [Autocomplete](https://help.syncfusion.com/maui/autocomplete/overview) speeds up message composition with predictive text input.
 - [ComboBox](https://help.syncfusion.com/maui/combobox/overview) provides flexible selection options within chat workflows.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/chat/getting-started) shows how to begin using the Chat control step by step.
 - [Styles in .NET MAUI Chat](https://help.syncfusion.com/maui/chat/styles) shows how to customize message styles, editor appearance, and layout.

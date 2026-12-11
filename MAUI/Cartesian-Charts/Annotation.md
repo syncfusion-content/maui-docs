@@ -11,19 +11,19 @@ appliesto: UI Component Suite, Chart SDK
 
 # Annotations in .NET MAUI Cartesian Chart
 
-[SfCartesianChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html) provides annotation support that allows you to mark specific areas of interest in the chart area. This feature enables you to add text, images, and custom views using the following annotations.
+[Cartesian Chart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html) provides annotation support that allows you to mark specific areas of interest in the chart area. This feature enables you to add text, images, and custom views using the following annotations.
 
 * Text annotation
 * Shape annotation
 * View annotation
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
 
 To learn how to add and customize annotations in .NET MAUI Cartesian Charts quickly, you can check the below video.
 
 <style>#MAUICartesianChartVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUICartesianChartVideoTutorial' src='https://www.youtube.com/embed/v1u774lp9pQ'></iframe>
 
-## Adding Annotations
+## Adding annotations
 
 To add annotations, create an instance of any type of annotation and add it to the [Annotations](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html#Syncfusion_Maui_Charts_SfCartesianChart_Annotations) collection. For example, the [EllipseAnnotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.EllipseAnnotation.html) can be added.
 
@@ -194,7 +194,7 @@ this.Content = chart;
 
 ![Text annotation in .NET MAUI Cartesian Chart](Annotation_image/Text_annotation.png)
 
-## Text Customization
+## Text customization
 
 The [TextAnnotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.TextAnnotation.html) can be customized using the [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.TextAnnotation.html#Syncfusion_Maui_Charts_TextAnnotation_LabelStyle) property. The [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.TextAnnotation.html#Syncfusion_Maui_Charts_TextAnnotation_LabelStyle) property provides options to customize the font-family, font-size, font-attributes, and text color of axis labels. The following properties are used to customize the text:
 
@@ -347,7 +347,7 @@ this.Content = chart;
    
 ![Line Annotation in .NET MAUI Cartesian Chart](Annotation_image/Line_annotation.png)
 
-## Vertical and Horizontal line annotations
+## Vertical and horizontal line annotations
 
 The [VerticalLineAnnotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.VerticalLineAnnotation.html) and [HorizontalLineAnnotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.HorizontalLineAnnotation.html) are used to draw vertical and horizontal lines at specific points in the chart area.
 
@@ -582,7 +582,7 @@ this.Content = chart;
 
 ![View Annotation in .NET MAUI Cartesian Chart](Annotation_image/View_annotation.png)
 
-## Annotation Visibility
+## Annotation visibility
 
 The [IsVisible](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAnnotation.html#Syncfusion_Maui_Charts_ChartAnnotation_IsVisible) property of [ChartAnnotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAnnotation.html) is used to toggle the visibility of the annotation.
 
@@ -620,7 +620,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Annotation Z-Index
+## Annotation Z-index
 
 The [ZIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAnnotation.html#Syncfusion_Maui_Charts_ChartAnnotation_ZIndex) property of [ChartAnnotation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAnnotation.html) is used to control the rendering order of annotations. Annotations with a higher [ZIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAnnotation.html#Syncfusion_Maui_Charts_ChartAnnotation_ZIndex) value are displayed above annotations with lower [ZIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAnnotation.html#Syncfusion_Maui_Charts_ChartAnnotation_ZIndex) values. Setting [ZIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAnnotation.html#Syncfusion_Maui_Charts_ChartAnnotation_ZIndex) to `-1` renders the annotation behind the chart series.
 

@@ -11,7 +11,7 @@ documentation: ug
 
 Visual states let you change the appearance of [.NET MAUI Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html) in response to user interaction. Use them to apply different colors, borders, or other properties for each state without writing code-behind handlers.
 
-`SfButton` supports the following visual states through the [`VisualStateManager`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/visual-states?view=net-maui-10.0):
+Button supports the following visual states through the [`VisualStateManager`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/visual-states?view=net-maui-10.0):
 
 * `Normal` - The default resting state of the button.
 * `Hovered` - The pointer is over the button (desktop platforms).
@@ -23,7 +23,7 @@ N> The `Checked` and `Unchecked` states are only applied when the `IsCheckable` 
 
 ## Prerequisites
 
-Before using the [SfButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Buttons`
 
@@ -31,7 +31,7 @@ For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion
 
 ## Defining visual states
 
-`SfButton` exposes its states through a single `VisualStateGroup` named `CommonStates`. Each `VisualState` contains a list of `Setter` objects that target bindable properties on the Button. Common target properties are `Background`, `TextColor`, `Stroke`, `StrokeThickness`, and `CornerRadius`.
+Button exposes its states through a single `VisualStateGroup` named `CommonStates`. Each `VisualState` contains a list of `Setter` objects that target bindable properties on the Button. Common target properties are `Background`, `TextColor`, `Stroke`, `StrokeThickness`, and `CornerRadius`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -146,9 +146,9 @@ Content = button;
 
 The following image shows the `Button` with the visual states applied:
 
-![SfButton visual states](Images/visual-states/VisualStates.png)
+![Button visual states](Images/visual-states/VisualStates.png)
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/button/customization)
 - [Right-to-Left](https://help.syncfusion.com/maui/button/right-to-left)

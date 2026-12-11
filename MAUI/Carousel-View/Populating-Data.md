@@ -1,7 +1,7 @@
 ---
 layout : post
 title: Populating Data in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about populating data support in Syncfusion® .NET MAUI Carousel  (SfCarousel) control and more.
+description: Learn how to populate the Syncfusion® .NET MAUI Carousel control with data and display items from a collection in your app.
 platform : maui
 control : Carousel
 documentation : ug
@@ -13,28 +13,28 @@ The [.NET MAUI Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Car
 
 ## Prerequisites
 
-Before using the [SfCarousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Carousel`
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/carousel-view/getting-started) documentation.
 
-## Choosing an Approach
+## Choosing an approach
 
-`SfCarousel` supports two ways to populate items:
+Carousel supports two ways to populate items:
 
 | Approach | When to use | Key API |
 | --- | --- | --- |
 | Through Binding | You have a view model and want data binding with a reusable `DataTemplate` for all items. | `ItemsSource`, `ItemTemplate` |
 | Through Carousel Item | Each item needs a different view, or you want to display only an image without writing a template. | `SfCarouselItem.ImageName`, `SfCarouselItem.ItemContent` |
 
-## Through Binding
+## Through binding
 
-Populate the [SfCarousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html) by setting `ItemsSource` to a collection and applying a custom [ItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_ItemTemplate). This approach is recommended when the same view should be rendered for every item.
+Populate the [Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html) by setting `ItemsSource` to a collection and applying a custom [ItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_ItemTemplate). This approach is recommended when the same view should be rendered for every item.
 
-### Create a Model with Data
+### Create a model with data
 
-`SfCarousel` items can be populated with a collection of image data. For example, a user may want to create a Carousel control, which will display a list of images.
+Carousel items can be populated with a collection of image data. For example, a user may want to create a Carousel control, which will display a list of images.
 
 {% highlight C# %}
 
@@ -83,7 +83,7 @@ public class CarouselViewModel
 {% endhighlight %}
 
 
-### Binding the Data with a Custom Template
+### Binding the data with a custom template
 
 The [ItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_ItemTemplate) defines a custom view that is applied to every item. Item data is bound through the `BindingContext` of the templated view.
 
@@ -133,9 +133,9 @@ SfCarousel carousel = new SfCarousel()
 {% endhighlight %}
 {% endtabs %}
 
-## Through Carousel Item
+## Through Carousel item
 
-The [SfCarouselItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarouselItem.html) class represents a single carousel item. Use its `ItemContent` or `ImageName` property to provide a view for each item.
+The [Carousel item](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarouselItem.html) class represents a single carousel item. Use its `ItemContent` or `ImageName` property to provide a view for each item.
 
 ### Using ItemContent
 
@@ -265,7 +265,7 @@ carousel.ItemsSource = carouselItems;
 
 {% endtabs %}
 
-You can also create and customize each `SfCarouselItem` individually when a different view is required for each carousel item.
+You can also create and customize each Carousel item individually when a different view is required for each carousel item.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Legend and styles in .NET MAUI Cartesian Chart | Syncfusion®
-description: This section lists the public API members for Legend in the Syncfusion® .NET MAUI Cartesian Chart (SfCartesianChart).(SfCartesianChart).
+description: This section lists the public API members for Legend in the Syncfusion® .NET MAUI Cartesian Chart.(Cartesian Chart).
 platform: maui
 control: SfCartesianChart
 documentation: ug

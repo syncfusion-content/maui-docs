@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Events in .NET MAUI Bottom Sheet | Syncfusion®
-description: Learn about event support in the Syncfusion® .NET MAUI Bottom Sheet (SfBottomSheet) control and more.
+description: Learn about the events exposed by the Syncfusion® .NET MAUI Bottom Sheet control and respond to sheet interactions in your app.
 platform: maui
 control: SfBottomSheet
 documentation: UG

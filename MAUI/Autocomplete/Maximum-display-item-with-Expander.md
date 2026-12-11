@@ -11,7 +11,7 @@ documentation: ug
 
 ## Prerequisites
 
-Before using the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Inputs`
 
@@ -19,7 +19,7 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 
 ## Overview
 
-You can restrict the number of suggestions shown in the drop-down of the `SfAutocomplete` and let users load the remaining items by tapping a LoadMore button. This page covers the `MaximumSuggestion` property, the `LoadMoreText` and `LoadMoreTemplate` customizations, and the `LoadMoreButtonTapped` event.
+You can restrict the number of suggestions shown in the drop-down of the Autocomplete and let users load the remaining items by tapping a LoadMore button. This page covers the `MaximumSuggestion` property, the `LoadMoreText` and `LoadMoreTemplate` customizations, and the `LoadMoreButtonTapped` event.
 
 ### Properties
 
@@ -155,11 +155,11 @@ public class SocialMedia
 
 The following image illustrates a customized LoadMore text:
 
-![Customized LoadMore text in the SfAutocomplete drop-down](Images/Maximum-display-item-with-Expander/LoadMoreText.png)
+![Customized LoadMore text in the Autocomplete drop-down](Images/Maximum-display-item-with-Expander/LoadMoreText.png)
 
 ## LoadMore view customization
 
-SfAutocomplete allows you to customize the user interface (UI) of the LoadMore view. To customize the LoadMore button, provide a custom UI by setting the [LoadMoreTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_LoadMoreTemplate) property.
+Autocomplete allows you to customize the user interface (UI) of the LoadMore view. To customize the LoadMore button, provide a custom UI by setting the [LoadMoreTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_LoadMoreTemplate) property.
 
 {% tabs %}
 {% highlight xaml %}
@@ -244,7 +244,7 @@ public class SocialMedia
 
 The following image illustrates a customized LoadMore template:
 
-![Customized LoadMore template in the SfAutocomplete drop-down](Images/Maximum-display-item-with-Expander/LoadMoreTemplate.png)
+![Customized LoadMore template in the Autocomplete drop-down](Images/Maximum-display-item-with-Expander/LoadMoreTemplate.png)
 
 ## LoadMore button tapped event
 

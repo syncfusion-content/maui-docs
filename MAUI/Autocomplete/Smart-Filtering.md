@@ -1,6 +1,6 @@
 ---
 layout: post
-title: AI-Powered Smart Filtering in SfAutocomplete Control | Syncfusion®
+title: Smart Filtering in .NET MAUI Autocomplete | Syncfusion®
 description: Learn about how to implement AI-powered smart filter using Syncfusion® .NET MAUI Autocomplete control.
 platform: maui
 control: SfAutocomplete

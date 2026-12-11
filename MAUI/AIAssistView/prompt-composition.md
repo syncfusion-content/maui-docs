@@ -1,19 +1,19 @@
 ---
 layout: post
 title: Prompt Composition in .NET MAUI AI AssistView control | Syncfusion®
-description: Learn about prompt composition support in Syncfusion® .NET MAUI AI AssistView (SfAIAssistView) control, its composition order, prompt parts, and more.
+description: Learn about prompt composition support in Syncfusion® .NET MAUI AI AssistView control, its composition order, prompt parts, and more.
 platform: MAUI
 control: SfAIAssistView
 documentation: ug
 ---
 
-# Prompt Composition in .NET MAUI AI AssistView (SfAIAssistView)
+# Prompt Composition in .NET MAUI AI AssistView
 
-The `SfAIAssistView` control supports prompt composition by combining system instructions, application context, prompt parts, and user input into a single prompt before sending it to the AI service.
+The AI AssistView control supports prompt composition by combining system instructions, application context, prompt parts, and user input into a single prompt before sending it to the AI service.
 
 ## Composition order
 
-When a request is submitted, `SfAIAssistView` combines the available prompt sources in the following order:
+When a request is submitted, AI AssistView combines the available prompt sources in the following order:
 
 - `SystemPrompt` - Included when the value is not null or empty.
 - Selected agent context - Includes the context from the selected `AssistAgent`, when available.

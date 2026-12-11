@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Styles customization in .NET MAUI Chat control | Syncfusion®
-description: Learn here all about styles customization in Syncfusion® .NET MAUI Chat (SfChat) control, its elements, and more.
+description: Learn here all about styles customization in Syncfusion® .NET MAUI Chat control, its elements, and more.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -9,11 +9,11 @@ documentation: ug
 
 # Styles in .NET MAUI Chat
 
-You can style the elements of the `SfChat` control by creating resource dictionaries and assigning values to the built-in keys assigned for each individual element.
+You can style the elements of the Chat control by creating resource dictionaries and assigning values to the built-in keys assigned for each individual element.
 
 ## Chat background
 
-You can set any solid color as background for `SfChat` by setting any color to the `SfChat.Background` property. However, if you want the solid color to be applied to the message input view area, also set the background color of the message input view as transparent, as shown in the code sample below.
+You can set any solid color as background for Chat by setting any color to the `SfChat.Background` property. However, if you want the solid color to be applied to the message input view area, also set the background color of the message input view as transparent, as shown in the code sample below.
 
 {% tabs %}
 {% highlight xaml hl_lines="18 28" %}
@@ -75,7 +75,7 @@ public partial class MainPage : ContentPage
 
 ### Set background image
 
-You can set any image as the background for the `SfChat` by setting the `SfChat.Background` as `Colors.Transparent` and adding an image below the `SfChat` control. However, if you want the image to be applied to the message input view area as well, set the message input view's background to Transparent, as shown in the code sample below.
+You can set any image as the background for the Chat by setting the `SfChat.Background` as `Colors.Transparent` and adding an image below the Chat control. However, if you want the image to be applied to the message input view area as well, set the message input view's background to Transparent, as shown in the code sample below.
 
 N> Place the respective image file in the `Resources/Images/` folder of your .NET MAUI project and ensure its build action is set to `MauiImage` so that it is included in the application package.
 
@@ -148,7 +148,7 @@ public partial class MainPage : ContentPage
 
 ### Set gradient background
 
-You can set a `LinearGradientBrush` as the `Background` of `SfChat` by setting the `SfChat.Background` property to the gradient colors. However, if you want the gradient to be applied to the message input view area, also set the message input view's background to Transparent as shown in the code sample below.
+You can set a `LinearGradientBrush` as the `Background` of Chat by setting the `SfChat.Background` property to the gradient colors. However, if you want the gradient to be applied to the message input view area, also set the message input view's background to Transparent as shown in the code sample below.
 
 {% tabs %}
 {% highlight xaml %}
@@ -518,7 +518,7 @@ public MainPage()
 {% endhighlight %}
 {% endtabs %}
 
-N> In addition to this, you can also apply styles to the inner elements of the calendar using the `SfCalendar` control's styling keys, like the selection background color, foreground color, etc.
+N> In addition to this, you can also apply styles to the inner elements of the calendar using the Calendar control's styling keys, like the selection background color, foreground color, etc.
 
 ## Hyperlink message styling
 
@@ -788,7 +788,7 @@ public MainPage()
 
 ![Syncfusion .NET MAUI Chat Time picker message style](images/styles/maui-chat-timepicker-message-style.png)
 
-## Delivery State styling
+## Delivery state styling
 You can style the delivery state by setting values to the built-in keys of the delivery state in the resource dictionary.
 
 <table>

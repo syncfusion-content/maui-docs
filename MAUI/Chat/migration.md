@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Migrate from Xamarin.Forms SfChat to .NET MAUI SfChat | Syncfusion® 
+title: Migrate from Xamarin.Forms Chat to .NET MAUI Chat | Syncfusion® 
 description: Learn here all about Migrating from Syncfusion® Xamarin Chat to Syncfusion® .NET MAUI Chat control and more.
 platform: MAUI
 control: SfChat
@@ -9,14 +9,14 @@ documentation: ug
 
 # Migrate from Xamarin.Forms Chat to .NET MAUI Chat
 
-To make migration easier, we have retained most of the Xamarin SfChat APIs in MAUI [SfChat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html). However, to maintain the consistency of API naming in MAUI SfChat, we renamed some of the APIs. The APIs that have changed in MAUI SfChat (compared with Xamarin SfChat) are detailed below.
+To make migration easier, we have retained most of the Xamarin Chat APIs in MAUI [Chat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html). However, to maintain the consistency of API naming in MAUI Chat, we renamed some of the APIs. The APIs that have changed in MAUI Chat (compared with Xamarin Chat) are detailed below.
 
 ## Namespaces
 
 <table>
 <tr>
-<th>Xamarin SfChat </th>
-<th>.NET MAUI SfChat</th></tr>
+<th>Xamarin Chat </th>
+<th>.NET MAUI Chat</th></tr>
 <tr>
 <td>Syncfusion.XForms.SfChat</td>
 <td>Syncfusion.Maui.Chat</td></tr>
@@ -26,8 +26,8 @@ To make migration easier, we have retained most of the Xamarin SfChat APIs in MA
 
 <table> 
     <tr>
-        <th>Xamarin SfChat</th>
-        <th>.NET MAUI SfChat</th>
+        <th>Xamarin Chat</th>
+        <th>.NET MAUI Chat</th>
         <th>Description</th>
     </tr>
     <tr>

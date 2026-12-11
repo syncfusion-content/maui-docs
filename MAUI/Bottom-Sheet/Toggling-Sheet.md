@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Toggle Methods in .NET MAUI Bottom Sheet | Syncfusion®
-description: Learn about toggle methods support in the Syncfusion® .NET MAUI Bottom Sheet (SfBottomSheet) control.
+description: Learn how to use the toggle methods in the Syncfusion® .NET MAUI Bottom Sheet control to open, close, and manage the sheet state.
 platform: maui
 control: SfBottomSheet
 documentation: UG

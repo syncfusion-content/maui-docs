@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Attachment button in .NET MAUI Chat control | Syncfusion®
-description: Learn here all about Attachment button support in Syncfusion® .NET MAUI Chat (SfChat) control, and more.
+description: Learn how to configure and use the attachment button in the Syncfusion® .NET MAUI Chat control to share files in conversations.
 platform: MAUI
 control: SfChat
 documentation: ug
@@ -9,9 +9,9 @@ documentation: ug
 
 # Attachment button in .NET MAUI Chat
 
-In `SfChat`, you can show the attachment button by setting the [ShowAttachmentButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ShowAttachmentButton) property to `true`. The default value of `ShowAttachmentButton` is `false`, so the attachment button is hidden until you opt in.
+In Chat, you can show the attachment button by setting the [ShowAttachmentButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_ShowAttachmentButton) property to `true`. The default value of `ShowAttachmentButton` is `false`, so the attachment button is hidden until you opt in.
 
-N> `ShowAttachmentButton`, `AttachmentButtonClicked`, `AttachmentButtonCommand`, `AttachmentButtonCommandParameter`, and `AttachmentButtonTemplate` are available starting in Syncfusion® MAUI Chat (`SfChat`) v25.2.7 and later.
+N> `ShowAttachmentButton`, `AttachmentButtonClicked`, `AttachmentButtonCommand`, `AttachmentButtonCommandParameter`, and `AttachmentButtonTemplate` are available starting in Syncfusion® MAUI Chat v25.2.7 and later.
 
 {% tabs %}
 {% highlight xaml hl_lines="12" %}
@@ -112,7 +112,7 @@ N> Place the image assets (`Car1.jpg`, `People_Circle23.png`, `AttachmentIcon.jp
 
 ## Event and command
 
-The [AttachmentButtonClicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AttachmentButtonClicked) event and [AttachmentButtonCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AttachmentButtonCommand) will be executed upon tapping the attachment button. The event uses the standard `EventHandler` signature — the `sender` argument is the `SfChat` instance, and the `EventArgs` payload carries no additional data. You can pass a parameter to the `AttachmentButtonCommand` using the [AttachmentButtonCommandParameter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AttachmentButtonCommandParameter). You can provide options for users to upload files, images, PDF, and other media as messages in SfChat from the `AttachmentButtonClicked` event handler and the `AttachmentButtonCommand` action.
+The [AttachmentButtonClicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AttachmentButtonClicked) event and [AttachmentButtonCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AttachmentButtonCommand) will be executed upon tapping the attachment button. The event uses the standard `EventHandler` signature — the `sender` argument is the Chat instance, and the `EventArgs` payload carries no additional data. You can pass a parameter to the `AttachmentButtonCommand` using the [AttachmentButtonCommandParameter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AttachmentButtonCommandParameter). You can provide options for users to upload files, images, PDF, and other media as messages in Chat from the `AttachmentButtonClicked` event handler and the `AttachmentButtonCommand` action.
 
 In the examples below, the uploaded media is added to the chat as an [ImageMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.ImageMessage.html), which is a message type that renders an image with an optional caption via the `Text` property.
 
@@ -351,10 +351,10 @@ public class ViewModel : INotifyPropertyChanged
 
 ## Attachment button template
 
-In SfChat, you can load a custom view or buttons as the attachment button using the [AttachmentButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AttachmentButtonTemplate) property. The template accepts any single .NET MAUI `View` (for example, a `StackLayout`, `Grid`, `Image`, or `Button`) and is hosted in the composer area next to the message input box.
+In Chat, you can load a custom view or buttons as the attachment button using the [AttachmentButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Chat.SfChat.html#Syncfusion_Maui_Chat_SfChat_AttachmentButtonTemplate) property. The template accepts any single .NET MAUI `View` (for example, a `StackLayout`, `Grid`, `Image`, or `Button`) and is hosted in the composer area next to the message input box.
 
 N> **Template expectations:**
-> - The template's `BindingContext` is the `SfChat` instance, not the `ViewModel` bound to the page.
+> - The template's `BindingContext` is the Chat instance, not the `ViewModel` bound to the page.
 > - Use a layout (such as `StackLayout` or `Grid`) when you want to host more than one child view.
 > - The built-in default attachment icon occupies a width of 22 device-independent units. To host two icons with spacing (for example, an attachment icon plus a camera icon) without clipping, set the template root's `WidthRequest` to roughly **2 × 22 + spacing**. The `58` used in the sample below accommodates two 22-unit icons plus an 8-unit margin between them with a small safety buffer.
 > - Tap handling for the custom view is not wired up automatically; attach a `TapGestureRecognizer` (or use a `Button`) on the children if you need a click action.

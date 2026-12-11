@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Transformation in .NET MAUI Carousel | Syncfusion®
-description: Learn about the transformation options available in the Syncfusion® .NET MAUI Carousel (SfCarousel) control.
+description: Learn how to apply transformation options in the Syncfusion® .NET MAUI Carousel control to change item size, position, and visual effects.
 platform: maui
 control: Carousel
 documentation: ug
@@ -13,7 +13,7 @@ documentation: ug
 
 The [.NET MAUI Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html) provides several transformation options to customize the appearance and layout of its items. You can tilt the unselected items, adjust the spacing between the selected and unselected items, and scale items to a specified value. Most of these properties apply in the [Default](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Carousel.ViewMode.html#Syncfusion_Maui_Core_Carousel_ViewMode_Default) [ViewMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Carousel.ViewMode.html); spacing in the `Linear` mode is configured using a dedicated property.
 
-## Properties Overview
+## Properties overview
 
 | Property | Type | Default Value | Applies To | Description |
 |----------|------|---------------|------------|-------------|
@@ -25,13 +25,13 @@ The [.NET MAUI Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Car
 
 ## Prerequisites
 
-Before using the [SfCarousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Carousel`
 
 For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/carousel-view/getting-started) documentation.
 
-## Tilt Non-Selected Items
+## Tilt non-selected items
 
 The [RotationAngle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_RotationAngle) property in the `Carousel` control is used to tilt all unselected items at a specified angle in the [Default](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Carousel.ViewMode.html#Syncfusion_Maui_Core_Carousel_ViewMode_Default) mode. The default value is `0`.
 
@@ -121,7 +121,7 @@ public class CarouselViewModel
 
 ![Rotation angle in .NET MAUI Carousel](Images/net-maui-carousel-view-rotationangle.png)
 
-## Set Gap between the Selected Item
+## Set gap between the selected item
 
 The distance between the selected item and other items can be customized by using the [SelectedItemOffset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_SelectedItemOffset) property of the `Carousel` control in the `Default` mode. The default value is `40`.
 
@@ -209,7 +209,7 @@ public class CarouselViewModel
 
 ![SelectedItemOffset in .NET MAUI Carousel.](Images/net-maui-carousel-view-selectedoffset.png)
 
-## Set Gap between Unselected Items
+## Set gap between unselected items
 
 The [Offset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_Offset) property is used to define the distance between unselected items in the `Carousel` panel in the `Default` mode.
 
@@ -298,7 +298,7 @@ public class CarouselViewModel
 
 ![Offset in .NET MAUI Carousel](Images/net-maui-carousel-view-offset.png)
 
-## Set Scaling for Carousel Items
+## Set scaling for Carousel items
 
 The [ScaleOffset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_ScaleOffset) property in the `Carousel` control is used to scale all items to the specified scale value in the Default mode. The valid range is from `0` to `1` and the default value is `0`.
 
@@ -387,7 +387,7 @@ public class CarouselViewModel
 
 ![Scale offset in .NET MAUI Carousel](Images/net-maui-carousel-view-scaleoffset.png)
 
-## Set Item Spacing in Linear Mode
+## Set item spacing in linear mode
 
 The spacing of all items in Linear mode can be configured by using the [ItemSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html#Syncfusion_Maui_Carousel_SfCarousel_ItemSpacing) property. The default value is `0`.
 
@@ -478,7 +478,7 @@ public class CarouselViewModel
 
 ![ItemSpacing in .NET MAUI Carousel](Images/net-maui-carousel-view-itemspacing.png)
 
-## See Also
+## See also
 
 - [Populating Items in .NET MAUI Carousel](https://help.syncfusion.com/maui/carousel-view/populating-data)
 - [UIVirtualization in .NET MAUI Carousel](https://help.syncfusion.com/maui/carousel-view/uivirtualization)

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Axis API in .NET MAUI Cartesian Chart | Syncfusion®
-description: This section lists the public API members for Axis in the Syncfusion® .NET MAUI Cartesian Chart (SfCartesianChart).
+description: Review the public API members for axes in the Syncfusion® .NET MAUI Cartesian Chart and learn how to configure axis behavior and appearance.
 platform: maui
 control: SfCartesianChart
 documentation: ug

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: BindableLayout in .NET MAUI Cards | Syncfusion®
-description: Learn about BindableLayout support in Syncfusion® .NET MAUI Cards (SfCards) control. Explore data binding and template features.
+description: Learn about BindableLayout support in Syncfusion® .NET MAUI Cards control. Explore data binding and template features.
 platform: MAUI
 control: Cards
 documentation: ug
@@ -11,11 +11,11 @@ documentation: ug
 
 Layout&lt;T&gt; introduces a feature called `BindableLayout`, which works with all layouts derived from Layout&lt;T&gt;. By simply setting the ItemTemplate and ItemsSource, BindableLayout automatically generates a group of UI elements (based on the provided ItemTemplate) for each data item in the ItemsSource and adds them as children.
 
-Since [`SfCardLayout`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html) is an extended class of Layout&lt;T&gt;, this approach is also possible for `SfCardLayout`.
+Since [Card Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html) is an extended class of Layout&lt;T&gt;, this approach is also possible for Card Layout.
 
 ## Initialize view model
 
-Define a simple data model that represents data to be populated for [`SfCardLayout`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html).
+Define a simple data model that represents data to be populated for [Card Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html).
 
 {% highlight c# %}
 
@@ -48,7 +48,7 @@ public class ViewModel
 
 {% endhighlight %} 
 
-Set the ViewModel instance as BindingContext of your page to bind properties of ViewModel to [`SfCardLayout`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html). 
+Set the ViewModel instance as BindingContext of your page to bind properties of ViewModel to [Card Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html). 
 
 N> Add namespace of ViewModel class in your XAML page if you prefer to set BindingContext in XAML. 
 
@@ -74,7 +74,7 @@ this.BindingContext = new ViewModel();
 
 ## Populate CardLayout with data
 
-[`SfCardLayout`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html) can be populated with data by setting the ItemSource property of BindableLayout to a collection of items that can be used in [`SfCardView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html).
+[Card Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html) can be populated with data by setting the ItemSource property of BindableLayout to a collection of items that can be used in [Card View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html).
 
 {% tabs %} 
 
@@ -95,9 +95,9 @@ BindableLayout.SetItemsSource(cardLayout, viewModel.Model.Colors);
 
 {% endtabs %}
 
-## Define the appearance of SfCardView
+## Define the appearance of Card View
 
-[`SfCardLayout`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html) accepts only [`SfCardView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html) as its child. The appearance of each [`SfCardView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html) can be defined by setting the `BindableLayout.ItemTemplate` property.
+[Card Layout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardLayout.html) accepts only [Card View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html) as its child. The appearance of each [Card View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Cards.SfCardView.html) can be defined by setting the `BindableLayout.ItemTemplate` property.
 
 {% tabs %} 
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Events in .NET MAUI Button | Syncfusion®
-description: Learn about the clicked event in the Syncfusion® .NET MAUI Button (SfButton) control and how to handle it.
+description: Learn how to handle the Clicked event in the Syncfusion® .NET MAUI Button control and respond when users activate a button in your app.
 platform: maui
 control: SfButton
 documentation: ug
@@ -13,13 +13,13 @@ The [.NET MAUI Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Butto
 
 ## Prerequisites
 
-Before using the [SfButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Button](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Buttons.SfButton.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Buttons`
 
 For a step-by-step setup, refer to the [Getting Started](https://help.syncfusion.com/maui/button/getting-started) documentation.
 
-## Clicked Event
+## Clicked event
 
 The [Clicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ButtonBase.html#Syncfusion_Maui_Core_ButtonBase_Clicked) event is raised when the user taps or clicks the `Button`. The event handler receives an `EventArgs` argument and is invoked once per tap.
 
@@ -59,7 +59,7 @@ private void OnButtonClicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Customization](https://help.syncfusion.com/maui/button/customization)
 - [Visual States](https://help.syncfusion.com/maui/button/visual-states)

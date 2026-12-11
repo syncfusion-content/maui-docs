@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties in .NET MAUI Cartesian Chart | Syncfusion®
-description: This section lists the public API members in the Syncfusion® .NET MAUI Cartesian Chart (SfCartesianChart).
+description: Browse the public API members of the Syncfusion® .NET MAUI Cartesian Chart and learn how its properties configure chart features.
 platform: maui
 control: SfCartesianChart
 documentation: ug
@@ -19,8 +19,8 @@ The Cartesian Chart API is documented across the pages below. Each page lists th
 </tr>
 
 <tr valign="top">
-    <td><a href="chart" aria-label="SfCartesianChart API reference - top-level chart configuration">Chart</a></td>
-    <td>Provides access to members of the <code>SfCartesianChart</code> itself and its <code>ChartBase</code> base class, covering the <code>top-level initialization</code>, <code>axis collection wiring</code>, and <code>visual layout metadata</code> required to host Cartesian series. Use this reference when configuring the <code>chart container</code> rather than its child series.</td>
+    <td><a href="chart" aria-label="Cartesian Chart API reference - top-level chart configuration">Chart</a></td>
+    <td>Provides access to members of the <code>Cartesian Chart</code> itself and its <code>ChartBase</code> base class, covering the <code>top-level initialization</code>, <code>axis collection wiring</code>, and <code>visual layout metadata</code> required to host Cartesian series. Use this reference when configuring the <code>chart container</code> rather than its child series.</td>
 </tr>
 
 <tr valign="top">

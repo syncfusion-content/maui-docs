@@ -9,7 +9,7 @@ documentation: UG
 
 # Getting Started with .NET MAUI Badge View
 
-This section guides you through setting up and configuring a [SfBadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) in your .NET MAUI application. Follow the steps below to add a basic Badge View to your project.
+This section guides you through setting up and configuring a [Badge View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) in your .NET MAUI application. Follow the steps below to add a basic Badge View to your project.
 
 To quickly get started with the .NET MAUI Badge View, watch this video.
 

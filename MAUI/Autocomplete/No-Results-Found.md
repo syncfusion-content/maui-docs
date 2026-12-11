@@ -11,7 +11,7 @@ documentation: ug
 
 ## Prerequisites
 
-Before using the [SfAutocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Autocomplete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfAutocomplete.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Inputs`
 
@@ -19,7 +19,7 @@ For step-by-step setup, refer to the [Getting Started](https://help.syncfusion.c
 
 ## Overview
 
-When the entered text does not match any item in the `SfAutocomplete` drop-down, the control displays a no-results-found message. You can customize the message text with the [NoResultsFoundText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_NoResultsFoundText) property, or provide a fully custom UI with the [NoResultsFoundTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_NoResultsFoundTemplate) property.
+When the entered text does not match any item in the Autocomplete drop-down, the control displays a no-results-found message. You can customize the message text with the [NoResultsFoundText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_NoResultsFoundText) property, or provide a fully custom UI with the [NoResultsFoundTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.DropDownControls.DropDownListBase.html#Syncfusion_Maui_Inputs_DropDownControls_DropDownListBase_NoResultsFoundTemplate) property.
 
 ### Properties
 
@@ -89,7 +89,7 @@ public class SocialMedia
 
 The following image illustrates a customized no-results-found message:
 
-![Customized no-results-found message in the SfAutocomplete drop-down](Images/NoResultsFound/NoResultsFoundText.png)
+![Customized no-results-found message in the Autocomplete drop-down](Images/NoResultsFound/NoResultsFoundText.png)
 
 ## NoResultsFoundTemplate
 
@@ -170,7 +170,7 @@ public class SocialMedia
 
 The following image illustrates a customized no-results-found template:
 
-![Customized no-results-found template in the SfAutocomplete drop-down](Images/NoResultsFound/NoResultsFoundTemplate.png)
+![Customized no-results-found template in the Autocomplete drop-down](Images/NoResultsFound/NoResultsFoundTemplate.png)
 
 ## See also
 

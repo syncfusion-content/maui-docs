@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Animation in .NET MAUI Badge View | Syncfusion®
-description: Learn about animation support in Syncfusion® .NET MAUI Badge View (SfBadgeView) with configurable animation effects and duration.
+description: Learn about animation support in Syncfusion® .NET MAUI Badge View with configurable animation effects and duration.
 platform: maui
 control: SfBadgeView
 documentation: ug
@@ -9,7 +9,7 @@ documentation: ug
 
 # Animation in .NET MAUI Badge View
 
-## Enable Animation
+## Enable animation
 
 You can enable or disable the animation of the Badge View text using [Scale](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.BadgeAnimation.html#Syncfusion_Maui_Core_BadgeAnimation_Scale) or [None](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.BadgeAnimation.html#Syncfusion_Maui_Core_BadgeAnimation_None) enum values of the `BadgeAnimation` property. The animation becomes visible when you change the Badge View text.
 

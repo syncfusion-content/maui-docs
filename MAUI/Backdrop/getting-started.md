@@ -121,7 +121,7 @@ using Syncfusion.Maui.Backdrop;
 
 ## Step 5: Add the Backdrop page component
 
-Create an instance for the Backdrop page control. Configure the layout and content structure of the [SfBackdropPage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Backdrop.SfBackdropPage.html) by defining the back layer and front layer.
+Create an instance for the Backdrop page control. Configure the layout and content structure of the [Backdrop page](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Backdrop.SfBackdropPage.html) by defining the back layer and front layer.
 
 Reveals the back layer by setting the [`IsBackLayerRevealed`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Backdrop.SfBackdropPage.html#Syncfusion_Maui_Backdrop_SfBackdropPage_IsBackLayerRevealed) property to true. By default, it is set to false.
 

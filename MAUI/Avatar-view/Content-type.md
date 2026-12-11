@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Content Types in .NET MAUI Avatar View | Syncfusion®
-description: Learn about supported avatar content types in Syncfusion® .NET MAUI Avatar View (SfAvatarView) including text, initials, and image options.
+description: Learn about supported avatar content types in Syncfusion® .NET MAUI Avatar View including text, initials, and image options.
 platform: maui
 control: SfAvatarView
 documentation: ug
@@ -11,7 +11,7 @@ documentation: ug
 
 ## Avatar types
 
-The [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) control allows you to display the view in five different ways:
+The [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html?tabs=tabid-1) control allows you to display the view in five different ways:
 
 * [Default](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ContentType.html#Syncfusion_Maui_Core_ContentType_Default) - Displays the default image when initializing without any other source such as image and group.
 
@@ -67,7 +67,7 @@ this.Content = mainGrid;
 
 ![Default](ContentType_Images/Default.jpg)
 
-## Initials 
+## Initials
 
 When using [ContentType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_ContentType) as initials, set the initial character using the following properties:
 
@@ -178,7 +178,7 @@ this.Content = mainGrid;
 
 ## Custom image
 
-You can add a custom user image by setting the [ImageSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_ImageSource) property. Refer to the Getting Started Documentation in [SfAvatarView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html).
+You can add a custom user image by setting the [ImageSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html#Syncfusion_Maui_Core_SfAvatarView_ImageSource) property. Refer to the Getting Started Documentation in [Avatar View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfAvatarView.html).
 
 ## Avatar characters
 
@@ -222,7 +222,7 @@ this.Content = mainGrid;
 
 ![AvatarCharacter](ContentType_Images/AvatarCharacter.jpg)
 
-## Group view 
+## Group view
 
 Add up to three images or initials in the same view using the group view type.
 
@@ -432,6 +432,6 @@ public class EmployeeViewModel : INotifyPropertyChanged
 
 ![Group view for both image and initials](ContentType_Images/GroupView_InitialAndImage.png)
 
-## See also 
+## See also
 
 [How to load the online images in .NET MAUI Avatar View?](https://support.syncfusion.com/kb/article/17110/how-to-load-the-online-images-in-net-maui-avatarview)

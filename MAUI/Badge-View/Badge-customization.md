@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customization in .NET MAUI Badge View | Syncfusion®
-description: Learn how to customize appearance, colors, fonts, and text in Syncfusion® .NET MAUI Badge View (SfBadgeView) control.
+description: Learn how to customize appearance, colors, fonts, and text in Syncfusion® .NET MAUI Badge View control.
 platform: maui
 control: SfBadgeView
 documentation: ug
@@ -343,13 +343,13 @@ Content = sfBadgeView;
 
 ![Alignment](badge-customization_images/badge_alignment.png)
 
-## Badge Alignment and Sizing
+## Badge alignment and sizing
 
-The [BadgeAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.BadgeSettings.html#Syncfusion_Maui_Core_BadgeSettings_BadgeAlignment) property positions the Badge View text relative to the [SfBadgeView's](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) content. You can set this to Start, Center, or End. However, the final visual position of the Badge View is also dependent on how the [SfBadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) and its Content are sized. The following scenarios explain how alignment behaves based on different size configurations.
+The [BadgeAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.BadgeSettings.html#Syncfusion_Maui_Core_BadgeSettings_BadgeAlignment) property positions the Badge View text relative to the [Badge View's](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) content. You can set this to Start, Center, or End. However, the final visual position of the Badge View is also dependent on how the [Badge View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) and its Content are sized. The following scenarios explain how alignment behaves based on different size configurations.
 
-### 1. Alignment with a Fixed Size on SfBadgeView
+### 1. Alignment with a fixed size on Badge View
 
-When an explicit WidthRequest and HeightRequest are set directly on the [SfBadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1), the Badge View is aligned relative to these fixed dimensions. The size of the inner Content does not influence the Badge View's position. This approach is useful when you need the Badge View to appear at the edge of a specific, defined area, regardless of the content inside.
+When an explicit WidthRequest and HeightRequest are set directly on the [Badge View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1), the Badge View is aligned relative to these fixed dimensions. The size of the inner Content does not influence the Badge View's position. This approach is useful when you need the Badge View to appear at the edge of a specific, defined area, regardless of the content inside.
 
 {% tabs %}
 
@@ -392,9 +392,9 @@ Content = sfBadgeView;
 
 ![BadgeAlignment](badge-customization_images\WidthForBadgeView.png)
 
-### 2. Alignment with a Fixed Size on the Content
+### 2. Alignment with a fixed size on the content
 
-When the [SfBadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) has no explicit size, but its Content does, the [SfBadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) wraps itself around the content. In this case, the Badge View is aligned relative to the bounds of the Content. This is a common scenario when you want to place a Badge View on a specific control like a Button or a larger Label.
+When the [Badge View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) has no explicit size, but its Content does, the [Badge View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) wraps itself around the content. In this case, the Badge View is aligned relative to the bounds of the Content. This is a common scenario when you want to place a Badge View on a specific control like a Button or a larger Label.
 
 {% tabs %}
 
@@ -435,9 +435,9 @@ Content = sfBadgeView;
 
 ![BadgeAlignment](badge-customization_images\WidthForContent.png)
 
-### 3. Alignment with Automatic Sizing
+### 3. Alignment with automatic sizing
 
-When neither the [SfBadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) nor its Content has an explicit size, both controls size themselves automatically based on their content. The [SfBadgeView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) wraps its Content, and the Badge View is then aligned relative to the final calculated bounds of that Content.
+When neither the [Badge View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) nor its Content has an explicit size, both controls size themselves automatically based on their content. The [Badge View](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) wraps its Content, and the Badge View is then aligned relative to the final calculated bounds of that Content.
 
 {% tabs %}
 
@@ -478,7 +478,7 @@ Content = sfBadgeView;
 
 ## Keeping multiple badges aligned uniformly
 
-When placing several [SfBadgeView's](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) in the same row or grid, you can keep the visual alignment consistent across items whether a Badge View is present or not by using AutoHide. When [BadgeText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html#Syncfusion_Maui_Core_SfBadgeView_BadgeText) is 0 and AutoHide=True, the Badge View is not rendered. The content area remains uniformly aligned, so layouts stay consistent for items with and without Badge Views.
+When placing several [Badge View's](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html?tabs=tabid-1) in the same row or grid, you can keep the visual alignment consistent across items whether a Badge View is present or not by using AutoHide. When [BadgeText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfBadgeView.html#Syncfusion_Maui_Core_SfBadgeView_BadgeText) is 0 and AutoHide=True, the Badge View is not rendered. The content area remains uniformly aligned, so layouts stay consistent for items with and without Badge Views.
 
 {% tabs %}
 

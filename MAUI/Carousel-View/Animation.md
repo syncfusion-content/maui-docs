@@ -1,7 +1,7 @@
 ---
 layout : post
 title: Animation in .NET MAUI Carousel | Syncfusion®
-description: Learn here all about animation support in Syncfusion® .NET MAUI Carousel (SfCarousel) control and more.
+description: Learn how to configure animation effects in the Syncfusion® .NET MAUI Carousel control to customize transitions between carousel items.
 platform : maui
 control : Carousel
 documentation : ug
@@ -11,7 +11,7 @@ documentation : ug
 
 ## Prerequisites
 
-Before using the [SfCarousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
+Before using the [Carousel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Carousel.SfCarousel.html), ensure the following NuGet package is installed in your .NET MAUI project:
 
 - `Syncfusion.Maui.Carousel`
 
@@ -103,7 +103,7 @@ public class CarouselViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
 - [Populating Data in .NET MAUI Carousel](https://help.syncfusion.com/maui/carousel-view/populating-data)
 - [LoadMore in .NET MAUI Carousel](https://help.syncfusion.com/maui/carousel-view/loadmore)

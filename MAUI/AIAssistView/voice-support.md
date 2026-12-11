@@ -9,11 +9,11 @@ documentation: ug
 
 # Voice support in .NET MAUI AI AssistView
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control provides built-in voice input and text-to-speech capabilities. Voice input allows users to interact using speech through a microphone button, while text-to-speech enables users to listen to AI responses.
+The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control provides built-in voice input and text-to-speech capabilities. Voice input allows users to interact using speech through a microphone button, while text-to-speech enables users to listen to AI responses.
 
-## Voice Input Support in SfAIAssistView
+## Voice input support in AI AssistView
 
-The `SfAIAssistView` control provides built-in voice input support through a microphone button in the editor. By default, the microphone button is visible. To hide it, set the `EnableVoiceInput` property to `false`.
+The AI AssistView control provides built-in voice input support through a microphone button in the editor. By default, the microphone button is visible. To hide it, set the `EnableVoiceInput` property to `false`.
 
 ### Permission Required for Voice Input
 
@@ -93,6 +93,6 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Text-to-Speech Support in SfAIAssistView
+## Text-to-speech support in AI AssistView
 
-The `SfAIAssistView` control provides built-in text-to-speech support for each response. This allows users to listen to generated responses and to control playback using actions such as play, pause, and stop.
+The AI AssistView control provides built-in text-to-speech support for each response. This allows users to listen to generated responses and to control playback using actions such as play, pause, and stop.

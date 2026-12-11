@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties of .NET MAUI Barcode Generator control | Syncfusion®
-description: This section explains the properties and methods with Syncfusion® MAUI Barcode Generator (SfBarcodeGenerator) control.
+description: Explore the properties and methods of the Syncfusion® .NET MAUI Barcode Generator control to configure barcode generation and appearance.
 platform: MAUI
 control: SfBarcodeGenerator
 documentation: ug

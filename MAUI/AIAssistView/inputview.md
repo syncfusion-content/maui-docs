@@ -9,15 +9,15 @@ documentation: ug
 
 # Customizing input view in .NET MAUI AI AssistView
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) allows you to customize the InputView to enhance the message input interface and improve user interaction in chat experiences.
+The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) allows you to customize the InputView to enhance the message input interface and improve user interaction in chat experiences.
 
 ## Editor
 
-The Editor in `SfAIAssistView` is the input area where users compose and send their requests. It can be customized using templates or by modifying its properties programmatically.
+The Editor in AI AssistView is the input area where users compose and send their requests. It can be customized using templates or by modifying its properties programmatically.
 
 ### Editor view customization
 
-The `SfAIAssistView` control allows you to fully customize the editor's appearance by using the [EditorViewTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EditorViewTemplate) property. This property lets you define a custom layout and style for the editor.
+The AI AssistView control allows you to fully customize the editor's appearance by using the [EditorViewTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EditorViewTemplate) property. This property lets you define a custom layout and style for the editor.
 
 {% tabs %}
 {% highlight xaml hl_lines="12" %}
@@ -71,11 +71,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView editor view template customization](Images/inputview/maui-aiassistview-editorviewtemplate.png)
+![Syncfusion .NET MAUI AI AssistView editor view template customization](Images/inputview/maui-aiassistview-editorviewtemplate.png)
 
 ### Editor expansion button in view
 
-The `SfAIAssistView` control allows for expanding the editor view based on its `MaximumHeightRequest` property. To enable editor expansion, set the [AllowEditorExpansion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AllowEditorExpansion) property to `true`.
+The AI AssistView control allows for expanding the editor view based on its `MaximumHeightRequest` property. To enable editor expansion, set the [AllowEditorExpansion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AllowEditorExpansion) property to `true`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2 4" %}
@@ -113,7 +113,7 @@ N> The editor expansion button is only visible when the content reaches the thir
 
 ### Customizing the editor appearance using RequestEditor
 
-The `SfAIAssistView` allows users to customize the editor’s visual surface by accessing the [RequestEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestEditor) property, which is only available in code-behind C#.
+The AI AssistView allows users to customize the editor’s visual surface by accessing the [RequestEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestEditor) property, which is only available in code-behind C#.
 
 {% tabs %}
 {% highlight c# hl_lines="9" %}
@@ -134,15 +134,15 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-<img src="Images/inputview/maui-aiassitview-Editor-customization.png" alt="Syncfusion .NET MAUI SfAIAssistView editor customization" width="444"/>
+<img src="Images/inputview/maui-aiassitview-Editor-customization.png" alt="Syncfusion .NET MAUI AI AssistView editor customization" width="444"/>
 
 ### Accessing the editor in AssistView
 
-The `SfAIAssistView` allows you to access the editor by using the [RequestEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestEditor) property, which helps you customize the editor’s visual elements and overall appearance wherever it is used.
+The AI AssistView allows you to access the editor by using the [RequestEditor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestEditor) property, which helps you customize the editor’s visual elements and overall appearance wherever it is used.
 
 ## StopResponding Button
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control includes a built-in StopResponding button that allows users to cancel an ongoing AI response. This gives users better control by letting them stop a response that is no longer needed.
+The [AI AssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control includes a built-in StopResponding button that allows users to cancel an ongoing AI response. This gives users better control by letting them stop a response that is no longer needed.
 By default, the StopResponding button is visible. To hide this button, set the [EnableStopResponding](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EnableStopResponding) property to `false`.
 
 {% tabs %}
@@ -172,7 +172,7 @@ public partial class MainPage : ContentPage
 
 ### Customizing the StopResponding icon
 
-The `SfAIAssistView` control allows you to set a custom icon for the StopResponding button using the [StopRespondingIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_StopRespondingIcon) property.
+The AI AssistView control allows you to set a custom icon for the StopResponding button using the [StopRespondingIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_StopRespondingIcon) property.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -210,7 +210,7 @@ public partial class MainPage : ContentPage
 
 ### StopResponding UI customization
 
-The `SfAIAssistView` control allows you to fully customize the StopResponding view appearance by using the [StopRespondingTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_StopRespondingTemplate) property. This property lets you define a custom layout and style for the StopResponding UI.
+The AI AssistView control allows you to fully customize the StopResponding view appearance by using the [StopRespondingTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_StopRespondingTemplate) property. This property lets you define a custom layout and style for the StopResponding UI.
 
 {% tabs %}
 {% highlight xaml hl_lines="12" %}
@@ -264,11 +264,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView stop responding template customization](Images/inputview/maui-aiassitview-stoprespondingtemplate.gif)
+![Syncfusion .NET MAUI AI AssistView stop responding template customization](Images/inputview/maui-aiassitview-stoprespondingtemplate.gif)
 
 ## Action buttons in the editor
 
-The `SfAIAssistView` can display a quick action icon inside the editor. To enable the action button, set the [ShowActionButtons](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ShowActionButtons) property to `true`.
+The AI AssistView can display a quick action icon inside the editor. To enable the action button, set the [ShowActionButtons](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ShowActionButtons) property to `true`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -361,7 +361,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView action buttons in input view](Images/inputview/maui-aiassistview-actionbuttons.gif)
+![Syncfusion .NET MAUI AI AssistView action buttons in input view](Images/inputview/maui-aiassistview-actionbuttons.gif)
 
 ### Action button customization
 
@@ -430,13 +430,13 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView action button customization in input view](Images/inputview/maui-aiassitview-actionbutton-customization.png)
+![Syncfusion .NET MAUI AI AssistView action button customization in input view](Images/inputview/maui-aiassitview-actionbutton-customization.png)
 
 ## Request button customization
 
 ### Request button icon
 
-The `SfAIAssistView` control allows you to customize the request button icon by setting an `ImageSource` to the [RequestButtonIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestButtonIcon) property.
+The AI AssistView control allows you to customize the request button icon by setting an `ImageSource` to the [RequestButtonIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestButtonIcon) property.
 
 {% tabs %}
 {% highlight xaml hl_lines="6" %}
@@ -477,11 +477,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView request button icon](Images/inputview/maui-aiassistview-requestbutton.png)
+![Syncfusion .NET MAUI AI AssistView request button icon](Images/inputview/maui-aiassistview-requestbutton.png)
 
 ### Request button template
 
-The `SfAIAssistView` control allows you to fully customize the request button's appearance using the [RequestButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestButtonTemplate) property. This property lets you define a custom layout and style for the request button.
+The AI AssistView control allows you to fully customize the request button's appearance using the [RequestButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_RequestButtonTemplate) property. This property lets you define a custom layout and style for the request button.
 
 {% tabs %}
 {% highlight xaml hl_lines="22" %}
@@ -548,6 +548,6 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView request button template customization](Images/inputview/maui-aiassistview-SendButtonCustomization.png)
+![Syncfusion .NET MAUI AI AssistView request button template customization](Images/inputview/maui-aiassistview-SendButtonCustomization.png)
 
-N> The [InputText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_InputText) property is used to get or set the text of the editor in the `SfAIAssistView`.
+N> The [InputText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_InputText) property is used to get or set the text of the editor in the AI AssistView.

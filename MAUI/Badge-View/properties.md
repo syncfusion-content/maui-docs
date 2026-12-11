@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Properties of .NET MAUI Badge View control | Syncfusion®
-description: This section explains the properties with Syncfusion<sup>&reg;</sup> MAUI Badge View (SfBadgeView) control.
+description: Review the properties available in the Syncfusion® .NET MAUI Badge View control and learn how they configure badge appearance and behavior.
 platform: MAUI
 control: SfBadgeView
 documentation: ug
@@ -37,7 +37,7 @@ documentation: ug
 </tr>
 </table>
 
-## BadgeSettings Properties
+## BadgeSettings properties
 
 <table>
 <tr>
