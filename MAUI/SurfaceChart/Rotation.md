@@ -15,8 +15,6 @@ The Surface Chart lets you explore three-dimensional data from different angles.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-![Rotation in .NET MAUI Surface Chart.](Images/rotation.gif)
-
 ## Enable Rotation
 
 The [EnableRotation]() property controls whether the user can rotate the chart by dragging. The default value is `true`. Set the property to `false` to lock the view. The `Rotate` and `Tilt` properties still apply when rotation is disabled.
@@ -91,3 +89,5 @@ this.Content = surfaceChart;
 {% endhighlight %}
 
 {% endtabs %}
+
+![Rotation in .NET MAUI Surface Chart.](Images/rotation.gif)

@@ -17,7 +17,7 @@ To customize how colors represent values on the surface, see [Appearance]().
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-## Show or hide the color bar
+## Enable Colorbar
 
 The [ShowColorBar]() property controls whether the chart shows the color bar. The default value is `true`.
 

@@ -15,7 +15,7 @@ Grid lines extend across the chart from axis ticks, helping users compare data v
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
 
-## Show or Hide Grid Lines
+## Enable Gridlines
 
 By default, major grid lines are visible at major tick positions. Use the [ShowMajorGridLines]() property to control their visibility; its default value is `true`. Use the [ShowMinorGridLines]() property to control minor grid line visibility; its default value is `false`.
 

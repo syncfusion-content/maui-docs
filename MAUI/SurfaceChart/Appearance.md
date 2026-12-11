@@ -25,10 +25,9 @@ The [PaletteBrushes]() property sets the brushes that the chart spreads evenly o
 
 <chart:SfSurfaceChart>
     <chart:SfSurfaceChart.PaletteBrushes>
-        <SolidColorBrush Color="Blue" />
-        <SolidColorBrush Color="Green" />
-        <SolidColorBrush Color="Yellow" />
-        <SolidColorBrush Color="Red" />
+        <SolidColorBrush Color="Aqua" />
+        <SolidColorBrush Color="DodgerBlue" />
+        <SolidColorBrush Color="Indigo" />
     </chart:SfSurfaceChart.PaletteBrushes>
 </chart:SfSurfaceChart>
 
@@ -39,10 +38,9 @@ The [PaletteBrushes]() property sets the brushes that the chart spreads evenly o
 SfSurfaceChart surfaceChart = new SfSurfaceChart();
 surfaceChart.PaletteBrushes = new List<Brush>
 {
-    new SolidColorBrush(Colors.Blue),
-    new SolidColorBrush(Colors.Green),
-    new SolidColorBrush(Colors.Yellow),
-    new SolidColorBrush(Colors.Red)
+    new SolidColorBrush(Colors.Aqua),
+    new SolidColorBrush(Colors.DodgerBlue),
+    new SolidColorBrush(Colors.Indigo)
 };
 
 this.Content = surfaceChart;
@@ -51,7 +49,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Palette brushes in .NET MAUI Surface Chart.](Images/ColorBar_Images/paletteBrushes.png)
+![Palette brushes in .NET MAUI Surface Chart.](Images/Appearance_Images/paletteBrushes.png)
 
 ## Color Minimum and Maximum
 
@@ -119,7 +117,7 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Color ranges in .NET MAUI Surface Chart.](Images/ColorBar_Images/colorRanges.png)
+![Color ranges in .NET MAUI Surface Chart.](Images/Appearance_Images/colorRanges.png)
 
 ## Lighting
 
@@ -154,4 +152,4 @@ this.Content = surfaceChart;
 
 {% endtabs %}
 
-![Lighting in .NET MAUI Surface Chart.](Images/Types_Images/enable_lighting_false.png)
+![Lighting in .NET MAUI Surface Chart.](Images/Appearance_Images/enable_lighting_false.png)
