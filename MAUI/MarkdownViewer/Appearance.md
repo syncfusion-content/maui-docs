@@ -47,6 +47,14 @@ The appearance of headings, body content, and tables in SfMarkdownViewer can be 
 - [TableBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_TableBackground) – Gets or sets the background color for the entire table area.
 - [CssStyleRules](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_CssStyleRules) – Gets or sets raw CSS styles to override or extend default markdown rendering behavior.
 
+- [FootnotesReferenceColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_FootnotesReferenceColor) - Gets or sets the color of footnote reference markers.
+
+- [AbbreviationsUnderlineColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_AbbreviationsUnderlineColor) - Gets or sets the underline color of abbreviated text.
+
+- [AbbreviationsUnderlineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_AbbreviationsUnderlineStyle) - Gets or sets the underline style of abbreviated text.
+
+- [TextHighlightBackgroundColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.MarkdownStyleSettings.html#Syncfusion_Maui_MarkdownViewer_MarkdownStyleSettings_TextHighlightBackgroundColor) - Gets or sets the background color of highlighted text.
+
 ### Apply style settings
 
 The following example shows how to apply style settings to the [Settings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html#Syncfusion_Maui_MarkdownViewer_SfMarkdownViewer_Settings) property of `Markdown Viewer`.
