@@ -26,7 +26,7 @@ To arrange the nodes in a hierarchical structure, specify the layout [`Type`]() 
 {% highlight xaml %}
     <diagram:SfDiagram x:Name="Diagram">
         <diagram:SfDiagram.Layout>
-            <diagram:DiagramLayout Type="OrganizationalChart"
+            <diagram:DiagramLayout Type="HierarchicalTree"
                                    VerticalSpacing="50" />
         </diagram:SfDiagram.Layout>
     </diagram:SfDiagram>
@@ -107,7 +107,7 @@ You can create a hierarchical layout with data Source. The following code demons
 {% highlight xaml %}
     <diagram:SfDiagram x:Name="Diagram">
         <diagram:SfDiagram.Layout>
-            <diagram:DiagramLayout Type="OrganizationalChart"
+            <diagram:DiagramLayout Type="HierarchicalTree"
                                    VerticalSpacing="50" />
         </diagram:SfDiagram.Layout>
     </diagram:SfDiagram>
