@@ -5,7 +5,7 @@ description: Axis Tick Lines in .NET MAUI Surface Chart explains how to customiz
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart tick lines, sfSurfaceChart major tick style, surface chart minor ticks, syncfusion surface chart maui.
+keywords: .net maui surface chart tick lines, surface chart major tick style, surface chart minor ticks, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 
