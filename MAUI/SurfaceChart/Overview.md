@@ -5,7 +5,7 @@ description: Learn about the overview of Syncfusion® .NET MAUI Surface Chart co
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart overview, introduction to SfSurfaceChart in .net maui, exploring sfSurfaceChart in .net maui, maui 3d chart.
+keywords: .net maui surface chart overview, introduction to surface chart in .net maui, exploring surface chart in .net maui, maui 3d chart.
 appliesto: UI Component Suite, Chart SDK
 ---
 

@@ -5,7 +5,7 @@ description: Axis Grid Lines in .NET MAUI Surface Chart explains how to show, hi
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart grid lines, sfSurfaceChart major grid lines, surface chart minor grid lines, syncfusion surface chart maui.
+keywords: .net maui surface chart grid lines, surface chart major grid lines, surface chart minor grid lines, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 

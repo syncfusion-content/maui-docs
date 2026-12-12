@@ -5,7 +5,7 @@ description: Axis in .NET MAUI Surface Chart explains the X, Y, and Z axes and t
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart axis, sfSurfaceChart xaxis yaxis zaxis, surface chart axis customization, syncfusion surface chart maui.
+keywords: .net maui surface chart axis, surface chart xaxis yaxis zaxis, surface chart axis customization, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 

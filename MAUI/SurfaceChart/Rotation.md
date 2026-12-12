@@ -5,7 +5,7 @@ description: Rotation in .NET MAUI Surface Chart explains how to rotate and tilt
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart rotation, sfSurfaceChart rotate tilt, surface chart enable rotation, syncfusion surface chart maui.
+keywords: .net maui surface chart rotation, surface chart rotate tilt, surface chart enable rotation, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 
