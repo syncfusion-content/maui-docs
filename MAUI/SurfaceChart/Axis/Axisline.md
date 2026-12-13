@@ -5,7 +5,7 @@ description: Axis Line in .NET MAUI Surface Chart explains how to customize the 
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart axis line, sfSurfaceChart axis line style, surface chart axis customization, syncfusion surface chart maui.
+keywords: .net maui surface chart axis line, surface chart axis line style, surface chart axis customization, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 

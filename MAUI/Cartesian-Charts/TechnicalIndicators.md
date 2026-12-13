@@ -174,7 +174,7 @@ All technical indicators inherit from [`FinancialTechnicalIndicator`]() and shar
 | `TrackballLabelTemplate` | Gets or sets the custom data template used to format and style the indicator value in the trackball tooltip. |
 | `EnableAnimation` | Gets or sets a value indicating whether to animate the indicator line when it is first rendered. The default value is `false`. |
 
-### Associating with Multiple Axes
+## Associating with Multiple Axes
 
 Oscillators and momentum indicators (such as RSI, MACD, and Stochastic) calculate values on independent scales (e.g., 0 to 100) and should be plotted against a secondary Y-axis using [`YAxisName`]().
 

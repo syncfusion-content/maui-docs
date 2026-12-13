@@ -5,7 +5,7 @@ description: Axis Labels in .NET MAUI Surface Chart explains how to customize th
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart axis labels, sfSurfaceChart label style, surface chart label format, syncfusion surface chart maui.
+keywords: .net maui surface chart axis labels, surface chart label style, surface chart label format, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 

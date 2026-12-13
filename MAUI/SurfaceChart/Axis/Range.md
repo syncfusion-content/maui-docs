@@ -5,7 +5,7 @@ description: Axis Range in .NET MAUI Surface Chart explains how to set the minim
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart axis range, sfSurfaceChart minimum maximum, surface chart axis interval, surface chart range padding, syncfusion surface chart maui.
+keywords: .net maui surface chart axis range, surface chart minimum maximum, surface chart axis interval, surface chart range padding, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 

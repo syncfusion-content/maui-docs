@@ -5,7 +5,7 @@ description: Axis Title in .NET MAUI Surface Chart provides descriptive text for
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart axis title, sfSurfaceChart axis title, surface chart axis labeling, syncfusion surface chart maui.
+keywords: .net maui surface chart axis title, surface chart axis title, surface chart axis labeling, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 

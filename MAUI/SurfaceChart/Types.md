@@ -5,7 +5,7 @@ description: Types in .NET MAUI Surface Chart explains how to render data as a s
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart types, surface chart wireframe, surface chart contour, sfSurfaceChart type, syncfusion surface chart maui.
+keywords: .net maui surface chart types, surface chart wireframe, surface chart contour, surface chart type, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 

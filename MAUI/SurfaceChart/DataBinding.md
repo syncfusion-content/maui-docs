@@ -5,7 +5,7 @@ description: Learn supported data values, complex binding paths for nested and i
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart data binding, sfSurfaceChart itemssource, surface chart binding path, surface chart complex binding, surface chart nested property binding, surface chart empty points, syncfusion surface chart maui.
+keywords: .net maui surface chart data binding, surface chart itemssource, surface chart binding path, surface chart complex binding, surface chart nested property binding, surface chart empty points, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 
