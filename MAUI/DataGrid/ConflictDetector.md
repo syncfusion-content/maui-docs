@@ -1,6 +1,6 @@
 ---
 layout: post
-title: AI-Powered Requirement Conflict Detection in .NET MAUI DataGrid | Syncfusion®
+title: AI-Powered Conflict Detection in .NET MAUI DataGrid | Syncfusion®
 description: Learn how to find contradictory requirements with Azure OpenAI and show only the conflicting pairs in the Syncfusion® .NET MAUI DataGrid.
 platform: MAUI
 control: SfDataGrid
@@ -216,7 +216,7 @@ The conflict pairs are displayed in the Syncfusion® .NET MAUI DataGrid, with a 
 
 ![.NET MAUI DataGrid with AI-powered requirement conflict detection](Images/smart-ai-solutions/conflict-detector-datagrid.gif)
 
-You can find the complete sample in the [MAUI AI use-case demos repository](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/DataGrid/ConflictDetector).
+You can find the complete sample in the [MAUI AI use-case demos repository](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/DataGrid).
 
 ## Troubleshooting
 
