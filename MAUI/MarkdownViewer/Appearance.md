@@ -169,22 +169,16 @@ Users can also interact with Mermaid diagrams using mouse and touch gestures.
 
 {% tabs %} 
 {% highlight xaml %}
-
-<StackLayout Padding="0" Spacing="0">
-        <Border Margin="16,16,16,8" Padding="0" CornerRadius="8" BorderColor="#E0E0E0" HasShadow="True">
-            <StackLayout Spacing="8" Padding="12">
-                <Label Text="Test 1: Simple Flowchart Diagram" FontSize="14" FontAttributes="Bold"/>
-                <sync:SfMarkdownViewer ShowMermaidToolbar="True"
-                    HeightRequest="400"
-                    Source="{Binding SimpleFlowchartMarkdown}">
-                    <sync:SfMarkdownViewer.Settings>
-                        <sync:MarkdownStyleSettings />
-                    </sync:SfMarkdownViewer.Settings>
-                </sync:SfMarkdownViewer>
-            </StackLayout>
-        </Border>
+<StackLayout Spacing="8" Padding="12">
+    <Label Text="Test 1: Simple Flowchart Diagram" FontSize="14" FontAttributes="Bold"/>
+    <sync:SfMarkdownViewer ShowMermaidToolbar="True"
+        HeightRequest="400"
+        Source="{Binding SimpleFlowchartMarkdown}">
+        <sync:SfMarkdownViewer.Settings>
+            <sync:MarkdownStyleSettings />
+        </sync:SfMarkdownViewer.Settings>
+    </sync:SfMarkdownViewer>
 </StackLayout>
-
 {% endhighlight %}
 {% highlight C# %}
 
