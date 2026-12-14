@@ -92,7 +92,7 @@ When the pointer rests on an item for about one second, the screen tip appears b
 
 ## Customize the ScreenTip title and text
 
-The appearance of the title and the text can be customized by using the `TitleTemplate` and `TextTemplate` properties. The binding context of each template is the corresponding `Title` or `Text` string, so bind to it with `{Binding}` in XAML or `"."` in code.
+The appearance of the title and the text can be customized by using the `TitleTemplate` and `TextTemplate` properties. The binding context of each template is the corresponding `Title` or `Text` string, so bind to it with `{Binding}` in XAML or `Binding.SelfPath` (or `"."`) in code-behind.
 
 {% tabs %}
 {% highlight XAML %}
