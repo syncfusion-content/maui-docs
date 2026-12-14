@@ -550,6 +550,8 @@ public class ViewModel : INotifyPropertyChanged
 
 Call [AddAlternativeResponse](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) with the group and the new response. The control appends the response to the group and displays it. The navigator shows the position, for example `2 / 3`, and the user moves between responses with its previous and next buttons.
 
+![Syncfusion .NET MAUI SfAIAssistView markdown viewer](Images/maui-aiassistview-alternate-response.gif)
+
 ## Response log
 
 The response log shows measurements for a finished response, such as its duration, token usage and model name. The control does not measure anything. The host app measures each response attempt, creates an [AssistResponseLog](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistResponseLog.html) snapshot, and assigns it to the response item. The feature does not send network requests, estimate token usage, store data or export data.

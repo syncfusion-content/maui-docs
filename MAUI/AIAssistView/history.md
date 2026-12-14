@@ -306,6 +306,8 @@ public partial class MainPage : ContentPage
 
 N> The `ConversationArchiveChanged` event is triggered only through UI interactions.
 
+![Syncfusion .NET MAUI AI AssistView History](Images/history/maui-assistview-conversation-archive.gif)
+
 ## Conversation branching
 
 The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control lets users branch a conversation from an earlier AI response. Choosing **Branch in new chat** on a response and sending the next message creates a new conversation with the messages up to that response. Both conversations stay in the history.
@@ -487,6 +489,8 @@ public partial class MainPage : ContentPage
 
 {% endhighlight %}
 {% endtabs %}
+
+![Syncfusion .NET MAUI AI AssistView History](Images/history/maui-assistview-conversation-branching.gif)
 
 ## Export options
 
