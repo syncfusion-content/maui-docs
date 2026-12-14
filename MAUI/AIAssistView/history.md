@@ -236,7 +236,7 @@ Each conversation item shows a More option that opens a small menu with four act
 
 Archiving moves a conversation out of the active list without deleting it. Select **Archive** from the More option to move the conversation to the **Archived** group at the end of the list. The control shows a toast to confirm the change. The group header shows the number of archived conversations, for example **Archived · 2**. Tap the header to expand or collapse the group.
 
-Select **Unarchive** from the More option to restore a conversation. Tapping an archived conversation also unarchives it and loads its messages. Archived conversations are excluded from search and date-filter results.
+Select **Unarchive** from the More option to restore a conversation. Tapping an archived conversation also restores it and loads its messages. Archived conversations are excluded from search and date-filter results.
 
 To archive or restore a conversation in code, set the `IsArchived` property of an `AssistConversationItem`. Set it to `true` to move the conversation to the **Archived** group, and to `false` to restore it. The list updates when the value changes.
 
@@ -278,19 +278,19 @@ The [ConversationArchiveChanged](https://help.syncfusion.com/cr/maui/Syncfusion.
                            ConversationArchiveChanged="OnConversationArchiveChanged" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12 13 19" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 17" %}
 
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
 {
-    private readonly SfAIAssistView sfAIAssistView = new SfAIAssistView();
-
     public MainPage()
     {
         InitializeComponent();
-        BindingContext = new ViewModel();
-        sfAIAssistView.SetBinding(SfAIAssistView.ConversationItemsSourceProperty, "ConversationItems");
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        sfAIAssistView.ConversationItemsSource = viewModel.ConversationItems;
         sfAIAssistView.ConversationArchiveChanged += OnConversationArchiveChanged;
         this.Content = sfAIAssistView;
     }
@@ -328,7 +328,7 @@ Set `EnableConversationBranching` to `true`. The control adds branched conversat
                            EnableConversationBranching="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -337,9 +337,10 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        BindingContext = new ViewModel();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        sfAIAssistView.SetBinding(SfAIAssistView.ConversationItemsSourceProperty, "ConversationItems");
+        ViewModel viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        sfAIAssistView.ConversationItemsSource = viewModel.ConversationItems;
         sfAIAssistView.EnableConversationBranching = true;
         this.Content = sfAIAssistView;
     }

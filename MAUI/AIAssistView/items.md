@@ -513,9 +513,6 @@ The following example binds the command in XAML and handles it in the view model
                            ItemRetryCommand="{Binding ItemRetryCommand}" />
 
 {% endhighlight %}
-{% endtabs %}
-
-{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="6 9 11 22" %}
 
 public class ViewModel : INotifyPropertyChanged
