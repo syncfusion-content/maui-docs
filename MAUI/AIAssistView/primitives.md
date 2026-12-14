@@ -9,7 +9,7 @@ documentation: ug
 
 # Primitives in .NET MAUI AI AssistView
 
-A primitive is a control that works on its own, outside `SfAIAssistView`. This page covers ten primitives: the model picker, the prompt input view, the conversation view, the context usage indicator, the citation viewer, the agent activity view, the agent selector, the agent trace, the approval card, and the tool call card. Place any of them in a layout, such as a settings page or a status bar, and configure it with its own properties, templates, and events.
+Primitive controls provide standalone functionality without requiring SfAIAssistView. These controls can be used independently in different parts of an application and configured using their respective properties, templates, and events.
 
 ## Prompt input view
 
@@ -40,7 +40,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-The following table lists the main properties of `SfPromptInputView`. Each property is a bindable property, so you can set it in XAML or bind it to a view model.
+The following table lists the properties of `SfPromptInputView`. Each property is a bindable property, so you can set it in XAML or bind it to a view model.
 
 <table>
 <tr>
@@ -405,7 +405,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Templates
+### Prompt input view customization
 
 #### Stop responding template
 
@@ -437,7 +437,7 @@ Set `TooltipTemplate` to replace the tooltip content. The binding context of the
 
 Set `AutoSuggestionTemplate` on the `PromptAutoSuggestionOverlay` to replace the content of each suggestion row. The binding context of each row is the `PromptSuggestion` for that row. Set `GroupHeaderTemplate` to replace the group header when `AllowGrouping` is `true`.
 
-#### All templates
+#### Full customization
 
 The following example sets every template on the prompt input view. Each template keeps the binding context described above.
 
@@ -644,7 +644,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-The following table lists the main properties of `SfConversationView`.
+The following table lists the properties of `SfConversationView`.
 
 <table>
 <tr>
@@ -814,7 +814,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Templates
+### Conversation view customization
 
 #### Tooltip template
 
@@ -1080,7 +1080,7 @@ public class ViewModel
 
 The [SfModelPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html) shows the models your app offers. It appears as a button that displays the selected model. Tapping the button opens a popup list, and the user chooses a model from it. The picker hides itself when the `Models` collection has no items. When `GroupByProvider` is `true`, it also hides when it has fewer than two models.
 
-The same picker also appears in the editor of `SfAIAssistView`. The input view page describes that use.
+The same picker also appears in the editor of `SfAIAssistView`. The input view customization page describes that use.
 
 ### Models
 
@@ -1265,7 +1265,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Templates
+### Model picker customization
 
 #### Selected model template
 
@@ -1363,7 +1363,7 @@ public partial class MainPage : ContentPage
 
 ##### Model changed event
 
-[ModelChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanged) is raised after the new model is set on `SelectedModel`. The [ModelChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangedEventArgs.html) provide `PreviousModel` and `NewModel`. The event cannot be canceled.
+[ModelChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanged) is raised after the new model is set on `SelectedModel`. The [ModelChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangedEventArgs.html) provide `PreviousModel` and `NewModel`. The event cannot be cancelled.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
@@ -1402,8 +1402,6 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-The model picker has no commands.
-
 #### Commands
 
 The model picker has no commands.
@@ -1412,9 +1410,9 @@ The model picker has no commands.
 
 The [SfContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html) shows how much of the model's context window the conversation uses. It displays a compact meter and count. Tapping the indicator opens a details panel. When the user has a pointer, such as a mouse, hovering over the indicator also opens the panel. The indicator stays hidden until its `Usage` snapshot carries a context window.
 
-`SfAIAssistView` hosts an indicator in its composer. The input view page describes that use.
+`SfAIAssistView` hosts an indicator in its composer. The input view customization page describes that use.
 
-#### Usage
+### Usage
 
 [Usage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_Usage) holds an [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) snapshot. Assign a new snapshot when the usage changes. A snapshot with a `ContextWindow` above zero shows the indicator. A `null` value, or a snapshot without a window, hides it and closes the details panel.
 
@@ -1489,7 +1487,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Warning threshold
+### Warning threshold
 
 [WarningThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_WarningThreshold) is the occupancy percentage at which the indicator shows a warning. The default is `80`. The value must be finite, above zero, and below `CriticalThreshold`. Otherwise the control uses the default, and it writes the rejected value to the debug trace.
 
@@ -1525,7 +1523,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Critical threshold
+### Critical threshold
 
 [CriticalThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_CriticalThreshold) is the occupancy percentage at which the indicator shows a critical state. The default is `95`. The value must be finite, above `WarningThreshold`, and at most `100`. Otherwise the control uses the default, and it writes the rejected value to the debug trace.
 
@@ -1561,7 +1559,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Usage percentage
+### Usage percentage
 
 [UsagePercentage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage) returns the occupied share of the context window as a percentage. The value can exceed `100`. It returns `null` when the occupied tokens or the window are unknown.
 
@@ -1603,7 +1601,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Is open
+### Is open
 
 [IsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IsOpen) reports whether the details panel is open. The default is `false`. The binding is two-way. Setting the value to `true` opens the panel, and setting it to `false` closes the panel. The following example binds it to the view model from the previous section:
 
@@ -1639,7 +1637,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Open and close
+### Open and close
 
 `Open` shows the details panel, and `Close` hides it. Both methods are public, and you call them from code-behind. `Close` does not change the usage or any other state, and you can call it more than once.
 
@@ -1699,7 +1697,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Restore usage
+### Restore usage
 
 `RestoreUsage` replaces the current snapshot with a saved one. It closes the details panel, and it does not announce a threshold crossing. The method still raises the `UsageUpdated` event. The control does not store snapshots, so keep the saved value in your own storage. The method is called from code-behind.
 
@@ -1725,7 +1723,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Templates
+### Context usage indicator customization
 
 #### Indicator template
 
@@ -1836,7 +1834,7 @@ The control raises these events.
 
 ##### Usage updated event
 
-[UsageUpdated](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdated) is raised after the `Usage` snapshot is replaced with a different one. It is not raised when the new snapshot equals the current one. It is also skipped when `UsageUpdatedCommand` is set and can execute. The [UsageUpdatedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UsageUpdatedEventArgs.html) provide `OldUsage` and `NewUsage`. The event cannot be canceled.
+[UsageUpdated](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdated) is raised after the `Usage` snapshot is replaced with a different one. It is not raised when the new snapshot equals the current one. It is also skipped when `UsageUpdatedCommand` is set and can execute. The [UsageUpdatedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UsageUpdatedEventArgs.html) provide `OldUsage` and `NewUsage`. The event cannot be cancelled.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
@@ -1951,7 +1949,7 @@ The [SfCitationViewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAss
 
 `SfAIAssistView` uses this chip inside its responses. This section covers the standalone chip, which you place in your own layout.
 
-#### Sources
+### Sources
 
 [Sources](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Sources) is a list of [SourceInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SourceInfo.html) objects. Each source has a `Url` and a `Title`. Use an `ObservableCollection<SourceInfo>` so that the chip updates when you add or remove sources. Setting `Sources` to `null` stores an empty collection.
 
@@ -2008,7 +2006,7 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-#### Source preview view
+### Source preview view
 
 [SourcePreviewView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_SourcePreviewView) is the view that lists the sources. The chip creates the view and keeps it up to date as `Sources` changes. The chip does not place the view in its own layout, so add it to your page to show the list. Tapping a source in the list raises the `Clicked` event with that source.
 
@@ -2230,7 +2228,7 @@ The citation viewer has no commands.
 
 The [AssistAgentActivityContainerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html) shows the activity of one agent message: its tool calls, approval requests, and text. Place it in any layout to show agent activity outside `SfAIAssistView`. Give the view an `x:Name` in XAML so that code-behind can call its methods.
 
-#### Render activity message
+### Render activity message
 
 [RenderActivityMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_RenderActivityMessage_Syncfusion_Maui_AIAssistView_IAssistItem_System_Action_Syncfusion_Maui_AIAssistView_AssistMessagePartItem_System_String_System_Object__) draws each part of an `IAssistItem` in order. Each part is routed to the view that suits its type. The optional handler receives the part, the name of the action, and a payload when the user interacts with a part.
 
@@ -2265,7 +2263,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Show approval request
+### Show approval request
 
 [ShowApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_ShowApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) adds an approval card for a tool call to the container. The `offeredScopes` argument sets the choices the user can pick. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback runs when the user decides.
 
@@ -2294,7 +2292,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Clear
+### Clear
 
 [Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_Clear) removes all activity views from the container. Call it before the container shows a new run.
 
@@ -2325,7 +2323,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-agentactivity.gif)
 
-#### Safe template presenter
+### Safe template presenter
 
 The [SafeTemplatePresenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html) wraps a custom template or dynamic content. When the content fails to render, the view shows its `FallbackContent` in place of the content. `HasFailed` reports whether the last render failed, and `TryRecover()` renders the original content again. Set `SuppressErrors` to `true` to show the fallback without reporting the error.
 
@@ -2353,11 +2351,20 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Agent selector
+### Events and commands
 
+#### Events
+
+The agent activity view raises no events.
+
+#### Commands
+
+The agent activity view has no commands.
+
+## Agent selector
 The [SfAgentSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html) lets the user choose an agent. It adds the built-in agents `Agent`, `Ask`, and `Plan` before the agents your app supplies. Set `Display` to `Dropdown` to show a button that opens a popup, or to `List` to show the agents as a list.
 
-#### Agents
+### Agents
 
 [Agents](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Agents) is an `IList<AssistAgent>` that holds the agents your app supplies. Each [AssistAgent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgent.html) has a `Name`, a `Description`, a `Role`, and other fields that the selector displays.
 
@@ -2389,7 +2396,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Selected agent
+### Selected agent
 
 [SelectedAgent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_SelectedAgent) is the agent the user has chosen. Set it in code to choose an agent when the page opens. Bind it with two-way mode to keep the view model and the selector in step.
 
@@ -2415,7 +2422,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Display
+### Display
 
 [Display](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Display) sets the presentation. `Dropdown` is the default. `List` shows the agents as a list.
 
@@ -2444,7 +2451,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Unavailable agent behavior
+### Unavailable agent behavior
 
 [UnavailableAgentBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_UnavailableAgentBehavior) sets how the selector shows an agent whose `Availability` is not `Available`. `Disable` shows the agent but does not let the user select it. `Hide` removes the agent from the list. The default is `Disable`.
 
@@ -2473,7 +2480,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Show role
+### Show role
 
 [ShowRole](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowRole) shows the role of each agent. The default is `true`.
 
@@ -2502,7 +2509,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Show availability
+### Show availability
 
 [ShowAvailability](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowAvailability) shows the availability of each agent. The default is `false`.
 
@@ -2531,7 +2538,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Show model
+### Show model
 
 [ShowModel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowModel) shows the model that each agent uses. The default is `false`.
 
@@ -2560,7 +2567,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Show capabilities
+### Show capabilities
 
 [ShowCapabilities](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowCapabilities) shows the capabilities of each agent. The default is `false`.
 
@@ -2589,7 +2596,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Max capabilities
+### Max capabilities
 
 [MaxCapabilities](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_MaxCapabilities) sets how many capabilities the selector shows for each agent when `ShowCapabilities` is `true`. The default is `3`.
 
@@ -2620,7 +2627,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Placeholder
+### Placeholder
 
 [Placeholder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Placeholder) sets the text the selector shows before the user chooses an agent.
 
@@ -2649,7 +2656,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Anchor view
+### Anchor view
 
 [AnchorView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AnchorView) sets the view that the popup opens beside. It changes only the position of the popup.
 
@@ -2677,7 +2684,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Is open
+### Is open
 
 [IsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_IsOpen) returns `true` while the popup is open. Check it before you open or close the popup.
 
@@ -2709,7 +2716,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Open and close
+### Open and close
 
 [Open](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Open) shows the popup, and [Close](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Close) hides it.
 
@@ -2972,7 +2979,7 @@ The agent selector has no commands.
 
 The [SfAgentTrace](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html) shows the steps of one agent run as a list of spans. A span is one step, such as a model call, a tool call, or an approval. The user opens a span to see its details.
 
-#### Trace
+### Trace
 
 [Trace](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Trace) is the [AgentTrace](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTrace.html) that the view shows. The trace holds the run status, the token counts, and a list of [AgentTraceSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html) items.
 
@@ -3007,7 +3014,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Show content
+### Show content
 
 [ShowContent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowContent) shows the input, output, and error previews of each span. Set it to `true` to show the previews. The default is `false`.
 
@@ -3036,7 +3043,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Is loading
+### Is loading
 
 [IsLoading](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_IsLoading) shows a loading state while the spans of a run arrive. When the trace is expanded and has no spans, it shows a skeleton. When it is expanded and has spans, it shows a progress strip at the bottom.
 
@@ -3065,7 +3072,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Follow live
+### Follow live
 
 [FollowLive](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_FollowLive) scrolls a newly added span of a running trace into view. The default is `true`.
 
@@ -3094,7 +3101,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Motion enabled
+### Motion enabled
 
 [MotionEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_MotionEnabled) turns the trace animations on or off. Set it to `false` when the user asks for reduced motion. The default is `true`.
 
@@ -3123,7 +3130,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Title
+### Title
 
 [Title](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Title) sets the text in the header. When it is empty, the header shows the name of the first top-level span.
 
@@ -3152,7 +3159,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Expanded
+### Expanded
 
 [Expanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Expanded) shows the spans. When it is `false`, the trace shows only the header totals and the toolbar. The default is `true`.
 
@@ -3181,7 +3188,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Show slowest span marker
+### Show slowest span marker
 
 [ShowSlowestSpanMarker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowSlowestSpanMarker) marks the slowest finished model or tool span. The default is `false`.
 
@@ -3210,7 +3217,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Is details open
+### Is details open
 
 [IsDetailsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_IsDetailsOpen) returns `true` while the details panel shows a span.
 
@@ -3241,7 +3248,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Show span details
+### Show span details
 
 [ShowSpanDetails](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowSpanDetails_System_String_) opens the details panel for the span with the given `Id`. It returns `true` when the span exists.
 
@@ -3270,7 +3277,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Hide span details
+### Hide span details
 
 [HideSpanDetails](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_HideSpanDetails) closes the details panel.
 
@@ -3299,7 +3306,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Merge spans
+### Merge spans
 
 [MergeSpans](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_MergeSpans_System_Collections_Generic_IEnumerable_Syncfusion_Maui_AIAssistView_AgentTraceSpan__) adds new spans to the trace and updates the spans that already exist. Use it to show a run as it progresses, without replacing the whole trace.
 
@@ -3328,7 +3335,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Scroll to span
+### Scroll to span
 
 [ScrollToSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ScrollToSpan_System_String_) scrolls the span with the given `Id` into view. It returns `true` when the span is found.
 
@@ -3357,7 +3364,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Select span
+### Select span
 
 [SelectSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SelectSpan_System_String_) selects the span with the given `Id` and opens its details. It has the same effect as `ShowSpanDetails`.
 
@@ -3386,7 +3393,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Next error
+### Next error
 
 [NextError](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_NextError) moves to the next span that has an error and returns `true` when it finds one. After the last error, it wraps around to the first.
 
@@ -3415,7 +3422,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Expand all and collapse all
+### Expand all and collapse all
 
 [ExpandAll](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ExpandAll) opens every span that has child spans. [CollapseAll](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_CollapseAll) closes them.
 
@@ -3451,7 +3458,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-agenttrace.gif)
 
-### Templates
+### Agent trace customization
 
 #### Row template
 
@@ -3725,7 +3732,7 @@ The agent trace has no commands.
 
 The [ToolApprovalCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html) asks the user to approve or deny a tool call. It shows the tool name, the risk, and the fields that the tool will change. The user picks one of the scopes the app offers: `Once`, `ThisConversation`, or `Always`.
 
-#### Bind to approval request
+### Bind to approval request
 
 [BindToApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html#Syncfusion_Maui_AIAssistView_ToolApprovalCardView_BindToApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) connects the card to a tool call. The `offeredScopes` argument sets the choices. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback receives the result, the scope, and the reason when the user decides.
 
@@ -3761,7 +3768,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-approvalcard.gif)
 
-#### Group view
+### Group view
 
 The [ToolApprovalGroupView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalGroupView.html) shows several pending tool calls in one card. Its `ItemsSource` takes the tool calls to show, and its `Clear()` method removes them from the card. The card also offers one action to allow all the requests and one action to deny all of them.
 
@@ -3794,11 +3801,20 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Tool call
+### Events and commands
 
+#### Events
+
+The approval card raises no events.
+
+#### Commands
+
+The approval card has no commands.
+
+## Tool call
 The [ToolCallCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html) shows one tool call: the tool name, its arguments, its state, and its result. The data comes from an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html), which describes the call.
 
-#### Assist tool call part item
+### Assist tool call part item
 
 Create an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html) with the tool call ID, the tool name, and the display name. Pass it to a card, or add it to the `Parts` of an assist item.
 
@@ -3823,7 +3839,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Bind to tool call part
+### Bind to tool call part
 
 [BindToToolCallPart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html#Syncfusion_Maui_AIAssistView_ToolCallCardView_BindToToolCallPart_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_) shows the tool call in the card.
 
@@ -3854,3 +3870,13 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 ![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-toolcall.gif)
+
+### Events and commands
+
+#### Events
+
+The tool call card raises no events.
+
+#### Commands
+
+The tool call card has no commands.

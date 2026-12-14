@@ -1308,3 +1308,34 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 N> The `ImageTapped` and `AttachmentTapped` callbacks remain functional when `AllowImagePreview` is set to `false`.
+
+## Show tooltips
+
+The AI AssistView control displays tooltips for certain buttons and icons to help users understand their functions. You can use the ShowTooltip property to enable or disable these tooltips. By default, this property is set to true.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           ShowTooltip="False" />
+
+{% endhighlight %}
+{% endtabs %}
+
+### Tooltip customization
+
+The AI AssistView control allows you to customize the appearance and content of tooltips using the `TooltipTemplate` property. 
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView">
+    <syncfusion:SfAIAssistView.TooltipTemplate>
+        <DataTemplate>
+            <Label Text="{Binding}" Padding="8,4" BackgroundColor="Black" TextColor="White" />
+        </DataTemplate>
+    </syncfusion:SfAIAssistView.TooltipTemplate>
+</syncfusion:SfAIAssistView>
+
+{% endhighlight %}
+{% endtabs %}

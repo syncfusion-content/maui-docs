@@ -461,6 +461,90 @@ public class ViewModel
 
 ![Syncfusion .NET MAUI SfAIAssistView markdown viewer](Images/maui-aiassistview-markdown.gif)
 
+## Show the reasoning summary
+
+Some AI models share a summary of how they reason before they write the answer. Set the `ShowReasoning` property to `true` to show this summary in the response item. The summary header shows the reasoning state and the time spent. The summary collapses when the answer starts. The default is `false`.
+
+Set the `ReasoningEffort` property to ask the provider for more or less reasoning. The values are `Low`, `Medium`, and `High`. The default is `Medium`. The [Request](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_Request) event argument reports the effort used for each request.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           ShowReasoning="True"
+                           ReasoningEffort="High" />
+
+{% endhighlight %}
+{% endtabs %}
+
+### Stream the reasoning summary
+
+Call the `StreamResponseAsync` method with a stream of `AIResponseChunk` values. A chunk with the `Reasoning` kind adds to the summary. A chunk with the `Text` kind adds to the answer, and the summary completes before the first answer chunk is shown. Call the method on the UI thread after you add the response item.
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="16" %}
+
+using Syncfusion.Maui.AIAssistView;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+
+public class ViewModel
+{
+    public async Task ShowStreamedResponseAsync(SfAIAssistView assistView, IAsyncEnumerable<AIResponseChunk> chunks)
+    {
+        AssistItem responseItem = new AssistItem()
+        {
+            IsRequested = false,
+        };
+
+        assistView.AssistItems.Add(responseItem);
+        await assistView.StreamResponseAsync(responseItem, chunks);
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Control the reasoning summary manually
+
+Use the `StartReasoning`, `AppendReasoning`, and `CompleteReasoningAsync` methods to build the summary yourself. The `StartReasoning` and `AppendReasoning` methods do nothing unless `ShowReasoning` is `true`, and they skip request items. Call `StartReasoning` first, because `AppendReasoning` ignores text until the summary starts.
+
+The methods depend on these items:
+
+- `ShowReasoning`: Turns the summary on. Set it to `true` before you call the methods. The default is `false`.
+- `Reasoning.State`: Shows the current phase of the summary. The `Reasoning` property belongs to each `AssistItem`.
+
+`CompleteReasoningAsync` returns a task that completes after the queued text is shown. `CompleteReasoning` starts the same completion without waiting for it.
+
+The summary moves through these states:
+
+- `Idle`: No summary exists, and the summary section is hidden. This is the state before `StartReasoning` runs.
+- `Thinking`: The summary has started and no text is shown yet. The header reads "Thinking...", and the summary is expanded.
+- `Streaming`: `AppendReasoning` text is being revealed. The text appears in small pieces as the summary grows.
+- `Completed`: The summary has finished. The header reads "Thought for 5s", with the time rounded to whole seconds, and the summary collapses.
+
+The `IsBusy` property is `true` only in `Thinking` and `Streaming`. The `IsSectionVisible` property is `false` only in `Idle`. A summary can move from `Thinking` to `Completed` when no text arrives. Calling `StartReasoning` again clears the earlier text and starts a new summary in `Thinking`.
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="9 10 11 12" %}
+
+using Syncfusion.Maui.AIAssistView;
+using System.Threading.Tasks;
+
+public class ViewModel
+{
+    public async Task ShowManualReasoningAsync(SfAIAssistView assistView, AssistItem responseItem)
+    {
+        assistView.StartReasoning(responseItem);
+        assistView.AppendReasoning(responseItem, "Compare the two options. ");
+        assistView.AppendReasoning(responseItem, "Choose the option with the lower cost.");
+        await assistView.CompleteReasoningAsync(responseItem);
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
 ## Alternative responses
 
 By default, a retried response appears as a separate item. Set the [EnableAlternativeResponses](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EnableAlternativeResponses) property to `True` to keep every retried response to one request in a single group. The group shows one response at a time, and the user moves between them with a navigator. The default is `False`.

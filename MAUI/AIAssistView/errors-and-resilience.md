@@ -39,13 +39,13 @@ this.Content = assistView;
 {% endhighlight %}
 {% endtabs %}
 
-The default error view shows localized text for the category. It does not show `Exception.Message`, provider status text, or stack traces. Set `AssistError.Message` only when you supply localized text that is safe for end users.
+The default error view shows only the localized text for the category. Set `AssistError.Message` only when you supply localized text that is safe for end users.
 
 To clear an error, set `Error` to `null`.
 
 ## Assist error
 
-An `AssistError` describes one failure. Create it with an `AssistErrorCategory`. The constructor accepts one category only. It throws an `ArgumentOutOfRangeException` for an undefined value or a combination of flags.
+An `AssistError` describes one failure. Create it with one defined `AssistErrorCategory` value. Combined flags are not allowed.
 
 - [Category](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistError.html): The `AssistErrorCategory` of the failure. The constructor sets it. The category selects the default `AllowRetry` value, the default message, and whether the error appears inline. See the Error categories section.
 - [AllowRetry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistError.html): A `bool` that states whether the host can retry the failed request. Each category sets a default. Set this property to override the default. The automatic retry reads it.
@@ -108,7 +108,7 @@ The **AllowRetry default** column shows the value that each category sets in the
 | `BadRequest` | The service rejected the request parameters. | No |
 | `ContextLengthExceeded` | The input exceeds the model context window. | No |
 | `ContentFiltered` | A safety policy prevented the response. | No |
-| `Server` | The service reported an internal error. | Yes |
+| `Server` | The service failed while it handled the request. | Yes |
 | `ServiceUnavailable` | The service is temporarily unavailable. | Yes |
 | `MalformedStream` | The response stream is invalid or incomplete. | Yes |
 | `Client` | A host handler or hook failed. | No |
@@ -353,10 +353,11 @@ The view announces each new error, each retry, and the moment a retry becomes av
 
 N> Test the announcements with the screen reader on each target platform. The results depend on the platform and the assistive technology.
 
-## Error template customization
+## Error handling customization
 
-The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control allows you to replace the default error view by using the [ErrorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ErrorTemplate) property. The template receives the `AssistError` as its binding context, so you can bind to its `Message` and other properties.
+Set the [ErrorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ErrorTemplate) property to replace the default error view. The template receives the `AssistError` as its binding context, so you can bind to its `Message` and other properties.
 
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="14" %}
 
 <ContentPage.Resources>
@@ -383,6 +384,7 @@ The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssis
                            ErrorTemplate="{StaticResource errorTemplate}" />
 
 {% endhighlight %}
+{% endtabs %}
 
 Set `Message` to localized, user-safe text when you use this template.
 
@@ -392,7 +394,9 @@ N> A custom template replaces the whole error part. The view does not show its d
 
 The view raises three events for failures, retries, and connectivity changes. Use them for logging, diagnostics, and host-side decisions.
 
-### Error occurred event
+### Events
+
+#### Error occurred event
 
 The [ErrorOccurred](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) event is raised when the view reports an error. The [ErrorOccurredEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ErrorOccurredEventArgs.html) provide the `Error`, the `Item` that failed, and the `Stage` where the failure occurred. The `Stage` is one of `Submit`, `Generation`, `Render`, `Handler`, `Template`, `Storage`, `Speech`, or `Clipboard`. If a handler throws an exception, the view reports a `Client` error to the other handlers.
 
@@ -431,7 +435,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Item retrying event
+#### Item retrying event
 
 The [ItemRetrying](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) event is raised before the view starts a retry. It is raised only when `ItemRetryCommand` is set and the command's `CanExecute` returns `true`. The [ItemRetryingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ItemRetryingEventArgs.html) provide the `Item`, the `Trigger` (`User`, `Automatic`, or `Reconnect`), the `Attempt` number, and the `Delay` before the retry. The first retry has the attempt number `2`. Set `Cancel` to `true` to stop the retry.
 
@@ -470,7 +474,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Connectivity changed event
+#### Connectivity changed event
 
 The [ConnectivityChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) event is raised when the view goes offline or comes back online. The [ConnectivityChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ConnectivityChangedEventArgs.html) provide `IsOffline` and the `Source` of the change. The `Source` is one of `Platform`, `RequestFailure`, `RequestSuccess`, or `Host`.
 
@@ -505,14 +509,16 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
+### Commands
+
 The view runs two commands for recovery actions. Bind each command to a command in your view model. The view runs the command when the user selects the matching action, and it checks `CanExecute` first. Each command has its snippet in the section that explains its feature, so the setup code stays next to the rules that apply to it.
 
-### Item retry command
+#### Item retry command
 
 The [ItemRetryCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ItemRetryCommand) runs when the user selects **Retry** or when an automatic retry starts. It receives a `RetryContext`. See the Retry a response section for the XAML and C# setup and the `RetryContext` values.
 
 Keep request cancellation, idempotency, and retry safety in your own code. The control cannot tell whether a provider already ran a side effect.
 
-### Item continue command
+#### Item continue command
 
 The [ItemContinueCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ItemContinueCommand) runs when the user selects **Continue**. It receives a `ContinueContext`. The view offers the action only when the response has `CanContinue` set to `true`. See the Continue an interrupted response section for the XAML and C# setup.
