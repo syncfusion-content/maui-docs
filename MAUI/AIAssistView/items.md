@@ -434,6 +434,33 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
+## Streaming the response
+
+By default, response content is rendered immediately. To stream and display response content in real time while it is being generated, set the `IsStreamingEnabled` property to `true`.
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="11" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    public void CreateResponseItem()
+    {
+        AssistItem responseItem = new AssistItem()
+        {
+            Text = "Types of Listening: For good communication, it is not only enough to convey the information efficiently, but it also needs to include good listening skills. Common types of Listening are Active listening and Passive listening.",
+            IsRequested = false,
+            IsStreamingEnabled = true,
+        };
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![Syncfusion .NET MAUI SfAIAssistView markdown viewer](Images/maui-aiassistview-markdown.gif)
+
 ## Alternative responses
 
 By default, a retried response appears as a separate item. Set the [EnableAlternativeResponses](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EnableAlternativeResponses) property to `True` to keep every retried response to one request in a single group. The group shows one response at a time, and the user moves between them with a navigator. The default is `False`.
@@ -443,6 +470,22 @@ By default, a retried response appears as a separate item. Set the [EnableAltern
 
 <syncfusion:SfAIAssistView x:Name="assistView"
                            EnableAlternativeResponses="True" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.EnableAlternativeResponses = true;
+        this.Content = assistView;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
@@ -470,6 +513,29 @@ The following example binds the command in XAML and handles it in the view model
                            ItemRetryCommand="{Binding ItemRetryCommand}" />
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12 14" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        viewModel.AssistView = sfAIAssistView;
+        sfAIAssistView.EnableAlternativeResponses = true;
+        sfAIAssistView.BindingContext = viewModel;
+        sfAIAssistView.SetBinding(SfAIAssistView.ItemRetryCommandProperty, "ItemRetryCommand");
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="6 9 11 22" %}
 
 public class ViewModel : INotifyPropertyChanged
@@ -518,6 +584,22 @@ Set the [ShowResponseLog](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AI
 
 <syncfusion:SfAIAssistView x:Name="assistView"
                            ShowResponseLog="True" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ShowResponseLog = true;
+        this.Content = assistView;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
@@ -643,7 +725,7 @@ The details panel shows these rows, when the data exists:
 
 Set [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogTemplate) to replace the content of the pill. The control keeps the tap and hover handling and the hit area. Set [ResponseLogDetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogDetailsTemplate) to replace the body of the panel. In both templates, the binding context is the `AssistResponseLog` for the response. The app keeps control of dismissal and focus.
 
-#### ResponseLogTemplate
+#### Response log template
 
 The [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogTemplate) replaces the pill content. The following example shows the model name in the pill:
 
@@ -660,9 +742,31 @@ The [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AI
 </syncfusion:SfAIAssistView>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 14" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ShowResponseLog = true;
+        assistView.ResponseLogTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { FontSize = 12 };
+            label.SetBinding(Label.TextProperty, "Model");
+            return label;
+        });
+        this.Content = assistView;
+    }
+}
+
+{% endhighlight %}
 {% endtabs %}
 
-#### ResponseLogDetailsTemplate
+#### Response log details template
 
 The [ResponseLogDetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogDetailsTemplate) replaces the body of the details panel. The following example shows the provider and the model name in the panel:
 
@@ -682,86 +786,143 @@ The [ResponseLogDetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.
 </syncfusion:SfAIAssistView>
 
 {% endhighlight %}
-{% endtabs %}
-
-### Events
-
-The view raises three events around the details panel. Each event has its own example.
-
-#### ResponseLogOpening event
-
-The [ResponseLogOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogOpening) event is raised before the panel opens. The [ResponseLogOpeningEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseLogOpeningEventArgs.html) provide the `AssistItem` and the `ResponseLog` for the response. Set `Cancel` to `true` to keep the panel closed. The handler runs synchronously, so it cannot wait for asynchronous work. The following example keeps the panel closed for responses without a model name.
-
-{% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="6" %}
-
-assistView.ResponseLogOpening += (s, args) =>
-{
-    if (string.IsNullOrEmpty(args.ResponseLog.Model))
-    {
-        args.Cancel = true;
-    }
-};
-
-{% endhighlight %}
-{% endtabs %}
-
-#### ResponseLogOpened event
-
-The [ResponseLogOpened](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogOpened) event is raised after the panel opens. The [ResponseLogEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseLogEventArgs.html) provide the `AssistItem` and the `ResponseLog` for the response. The following example writes the run identifier to the debug output when a panel opens.
-
-{% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="4" %}
-
-assistView.ResponseLogOpened += (s, args) =>
-{
-    System.Diagnostics.Debug.WriteLine($"Opened the log for run {args.ResponseLog.RunId}");
-};
-
-{% endhighlight %}
-{% endtabs %}
-
-#### ResponseLogClosed event
-
-The [ResponseLogClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogClosed) event is raised once each time an opened panel closes. The [ResponseLogClosedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseLogClosedEventArgs.html) provide the `AssistItem` and the last `ResponseLog` that the panel displayed. The following example writes the run identifier to the debug output when a panel closes.
-
-{% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="4" %}
-
-assistView.ResponseLogClosed += (s, args) =>
-{
-    System.Diagnostics.Debug.WriteLine($"Closed the log for run {args.ResponseLog.RunId}");
-};
-
-{% endhighlight %}
-{% endtabs %}
-
-## Streaming the response
-
-By default, response content is rendered immediately. To stream and display response content in real time while it is being generated, set the `IsStreamingEnabled` property to `true`.
-
-{% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="11" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14 15 16 17" %}
 
 using Syncfusion.Maui.AIAssistView;
 
-public class ViewModel
+public partial class MainPage : ContentPage
 {
-    public void CreateResponseItem()
+    public MainPage()
     {
-        AssistItem responseItem = new AssistItem()
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ShowResponseLog = true;
+        assistView.ResponseLogDetailsTemplate = new DataTemplate(() =>
         {
-            Text = "Types of Listening: For good communication, it is not only enough to convey the information efficiently, but it also needs to include good listening skills. Common types of Listening are Active listening and Passive listening.",
-            IsRequested = false,
-            IsStreamingEnabled = true,
-        };
+            var layout = new VerticalStackLayout { Spacing = 6 };
+            var provider = new Label();
+            provider.SetBinding(Label.TextProperty, "Provider");
+            var model = new Label();
+            model.SetBinding(Label.TextProperty, "Model");
+            layout.Children.Add(provider);
+            layout.Children.Add(model);
+            return layout;
+        });
+        this.Content = assistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView markdown viewer](Images/maui-aiassistview-markdown.gif)
+### Events
+
+The view raises three events around the details panel. Each event has its own example.
+
+#### Response log opening event
+
+The [ResponseLogOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogOpening) event is raised before the panel opens. The [ResponseLogOpeningEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseLogOpeningEventArgs.html) provide the `AssistItem` and the `ResponseLog` for the response. Set `Cancel` to `true` to keep the panel closed. The handler runs synchronously, so it cannot wait for asynchronous work. The following example keeps the panel closed for responses without a model name.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           ResponseLogOpening="OnResponseLogOpening" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 16" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ResponseLogOpening += OnResponseLogOpening;
+        this.Content = assistView;
+    }
+
+    private void OnResponseLogOpening(object sender, ResponseLogOpeningEventArgs args)
+    {
+        if (string.IsNullOrEmpty(args.ResponseLog.Model))
+        {
+            args.Cancel = true;
+        }
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+#### Response log opened event
+
+The [ResponseLogOpened](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogOpened) event is raised after the panel opens. The [ResponseLogEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseLogEventArgs.html) provide the `AssistItem` and the `ResponseLog` for the response. The following example writes the run identifier to the debug output when a panel opens.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           ResponseLogOpened="OnResponseLogOpened" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 16" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ResponseLogOpened += OnResponseLogOpened;
+        this.Content = assistView;
+    }
+
+    private void OnResponseLogOpened(object sender, ResponseLogEventArgs args)
+    {
+        System.Diagnostics.Debug.WriteLine($"Opened the log for run {args.ResponseLog.RunId}");
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+#### Response log closed event
+
+The [ResponseLogClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogClosed) event is raised once each time an opened panel closes. The [ResponseLogClosedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseLogClosedEventArgs.html) provide the `AssistItem` and the last `ResponseLog` that the panel displayed. The following example writes the run identifier to the debug output when a panel closes.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           ResponseLogClosed="OnResponseLogClosed" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 16" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ResponseLogClosed += OnResponseLogClosed;
+        this.Content = assistView;
+    }
+
+    private void OnResponseLogClosed(object sender, ResponseLogClosedEventArgs args)
+    {
+        System.Diagnostics.Debug.WriteLine($"Closed the log for run {args.ResponseLog.RunId}");
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Show error response
 

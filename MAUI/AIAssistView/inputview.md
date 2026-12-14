@@ -564,19 +564,23 @@ Type `/` at the start of the editor, or after a space or a new line, to open the
 
 Set the [PromptCommandItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_PromptCommandItemsSource) property to a collection of [PromptCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommand.html) objects. Each command has these properties:
 
-- [Name](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommand.html#Syncfusion_Maui_AIAssistView_PromptCommand_Name): The name shown in the list and inserted after the `/`.
-- [Description](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommand.html#Syncfusion_Maui_AIAssistView_PromptCommand_Description): The editor placeholder shown while the command is active.
-- [Context](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommand.html#Syncfusion_Maui_AIAssistView_PromptCommand_Context): The instruction that your code uses when it builds the prompt. The list does not show it.
+- [Name](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommand.html#Syncfusion_Maui_AIAssistView_PromptCommand_Name): The name shown in the list and inserted after the `/`. The default value is an empty string.
+- [Description](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommand.html#Syncfusion_Maui_AIAssistView_PromptCommand_Description): The editor placeholder shown while the command is active. The default value is an empty string.
+- [Context](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommand.html#Syncfusion_Maui_AIAssistView_PromptCommand_Context): The instruction that your code uses when it builds the prompt. The list does not show it. The default value is an empty string.
 
 The following example defines the commands in the ViewModel:
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="10 11 12 13 14 15 16 17 18 19 20 21 22 23" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="14 15 16 17 18 19 20 21 22 23 24 25 26 27 28" %}
 
-using Syncfusion.Maui.AIAssistView;
+using System;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
+using System.Linq;
+using System.Threading.Tasks;
 using System.Windows.Input;
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
 
 public class ViewModel : INotifyPropertyChanged
 {
@@ -591,7 +595,7 @@ public class ViewModel : INotifyPropertyChanged
         },
         new PromptCommand
         {
-            Name = "Translate",
+            Name = "translate",
             Description = "Translate the text to the requested language.",
             Context = "Translate the following text to the language specified by the user. Preserve formatting.",
         },
@@ -603,7 +607,14 @@ public class ViewModel : INotifyPropertyChanged
         this.RequestCommand = new Command<object>(OnRequest);
     }
 
+    public event PropertyChangedEventHandler? PropertyChanged;
+
     public ICommand RequestCommand { get; private set; }
+
+    private void RaisePropertyChanged(string propertyName)
+    {
+        this.PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+    }
 
     public ObservableCollection<IAssistItem> AssistItems
     {
@@ -666,13 +677,30 @@ The following example binds the command collection in XAML:
                            PromptCommandItemsSource="{Binding PromptCommands}" />
 
 {% endhighlight %}
-{% endtabs %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
 
+using Syncfusion.Maui.AIAssistView;
 
-The [SelectedPromptCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_SelectedPromptCommand) property returns the active command, or `null` when no command is active. The control sets it when the user selects a command, and it stays set until the user edits the command text away.
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        sfAIAssistView.SetBinding(SfAIAssistView.AssistItemsProperty, "AssistItems");
+        sfAIAssistView.SetBinding(SfAIAssistView.RequestCommandProperty, "RequestCommand");
+        sfAIAssistView.SetBinding(SfAIAssistView.PromptCommandItemsSourceProperty, "PromptCommands");
+        this.Content = sfAIAssistView;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
+
+
+The [SelectedPromptCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_SelectedPromptCommand) property returns the active command, or `null` when no command is active. The control sets it when the user selects a command, and it stays set until the user edits or deletes that text.
 
 The following example binds the selected command in XAML:
 
@@ -687,9 +715,34 @@ The following example binds the selected command in XAML:
                            AssistItems="{Binding AssistItems}"
                            RequestCommand="{Binding RequestCommand}"
                            PromptCommandItemsSource="{Binding PromptCommands}"
-                           SelectedPromptCommand="{Binding SelectedCommand}" />
+                           SelectedPromptCommand="{Binding SelectedCommand, Mode=OneWay}" />
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
+
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        sfAIAssistView.SetBinding(SfAIAssistView.AssistItemsProperty, "AssistItems");
+        sfAIAssistView.SetBinding(SfAIAssistView.RequestCommandProperty, "RequestCommand");
+        sfAIAssistView.SetBinding(SfAIAssistView.PromptCommandItemsSourceProperty, "PromptCommands");
+        sfAIAssistView.SetBinding(SfAIAssistView.SelectedPromptCommandProperty, new Binding("SelectedCommand", BindingMode.OneWay));
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" %}
 
 using System.Collections.Generic;
@@ -707,12 +760,18 @@ The editor placeholder shows the description of the active command. When no comm
 
 N> Pressing Enter while the command list is open, with no command highlighted, does not send the request. The control blocks the send, so a request never contains only `/`.
 
-#### Event
+#### Prompt command selected event
 
-The [PromptCommandSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_PromptCommandSelected) event is raised each time the selected command changes. It fires when the user selects a command, and when the active command is cleared. The command is cleared when the user edits or deletes its text, or clears the prompt. The [PromptCommandSelectedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommandSelectedEventArgs.html) provide the `Command`, which is `null` when the command was cleared. The following example reads the command context when the selection changes:
+The [PromptCommandSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_PromptCommandSelected) event is raised each time the selected command changes. It fires when the user selects a command, and when the active command is cleared. The command is cleared when the user edits or deletes its text, or clears the prompt. The [PromptCommandSelectedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.PromptCommandSelectedEventArgs.html) provides the `Command`, which is `null` when the command was cleared. The following example reads the command context when the selection changes:
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 11" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           PromptCommandSelected="OnPromptCommandSelected" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 16" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -721,11 +780,15 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.PromptCommandSelected += (s, args) =>
-        {
-            string instruction = args.Command?.Context ?? string.Empty;
-            System.Diagnostics.Debug.WriteLine($"Command context: {instruction}");
-        };
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.PromptCommandSelected += OnPromptCommandSelected;
+        this.Content = sfAIAssistView;
+    }
+
+    private void OnPromptCommandSelected(object sender, PromptCommandSelectedEventArgs args)
+    {
+        string instruction = args.Command?.Context ?? string.Empty;
+        System.Diagnostics.Debug.WriteLine($"Command context: {instruction}");
     }
 }
 
@@ -736,7 +799,7 @@ public partial class MainPage : ContentPage
 
 A topic mention is a named subject that users add to a request. Use topics for content the response should draw on, such as a report or a product catalog. Without topics, users must describe that content in every request. A mention tells the assistant which subject the request refers to, and the view model supplies the matching context.
 
-Type `#` at the start of the editor, or after a space, to open the topic list.
+Type `#` at the start of the editor, or after a space or a new line, to open the topic list.
 
 Set the [TopicItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_TopicItemsSource) property to a collection of [TopicItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.TopicItem.html) objects. Each topic has these properties:
 
@@ -747,14 +810,36 @@ Set the [TopicItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.A
 The following example binds the topic collection in XAML:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8 9" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
 </ContentPage.BindingContext>
 
 <syncfusion:SfAIAssistView x:Name="assistView"
-                           TopicItemsSource="{Binding Topics}" />
+                           TopicItemsSource="{Binding Topics}"
+                           AssistItems="{Binding AssistItems}"
+                           RequestCommand="{Binding RequestCommand}" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 13 14" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        sfAIAssistView.SetBinding(SfAIAssistView.TopicItemsSourceProperty, "Topics");
+        sfAIAssistView.SetBinding(SfAIAssistView.AssistItemsProperty, "AssistItems");
+        sfAIAssistView.SetBinding(SfAIAssistView.RequestCommandProperty, "RequestCommand");
+        this.Content = sfAIAssistView;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
@@ -762,9 +847,11 @@ The following example binds the topic collection in XAML:
 The following example defines the topics in the view model:
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="17 18 19 20 21 22 23 24 25 26 27 28 29 30 31" %}
 
+using System;
 using System.Collections.ObjectModel;
+using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Input;
 using Microsoft.Maui.Controls;
@@ -785,13 +872,12 @@ public class ViewModel
             Description = "Figures and trends from the latest quarterly report",
             Context = "Use the quarterly report figures to answer the question.",
         },
-        new TopicItem()
+        new TopicItem
         {
-            Id = "payment",
             Text = "Payments",
             Description = "Payment related topics.",
-            Context = "Payments include gateways, transactions and settlements."
-        };
+            Context = "Payments include gateways, transactions and settlements.",
+        },
     };
 
     public ObservableCollection<IAssistItem> AssistItems { get; } = new ObservableCollection<IAssistItem>();
@@ -829,12 +915,18 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-#### Event
+#### Topic selected event
 
-The [TopicSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_TopicSelected) event is raised after the user selects a topic from the list. The [TopicSelectedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.TopicSelectedEventArgs.html) provide the `Topic`, which is the selected `TopicItem`. The event has no cancel option. The following example writes the topic name to the debug output:
+The [TopicSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_TopicSelected) event is raised after the user selects a topic from the list. The [TopicSelectedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.TopicSelectedEventArgs.html) provides the `Topic`, which is the selected `TopicItem`. The event has no cancel option. The following example writes the topic name to the debug output:
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 11" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           TopicSelected="OnTopicSelected" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 16" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -843,10 +935,14 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.TopicSelected += (s, args) =>
-        {
-            System.Diagnostics.Debug.WriteLine($"Selected topic: {args.Topic.Text}");
-        };
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.TopicSelected += OnTopicSelected;
+        this.Content = sfAIAssistView;
+    }
+
+    private void OnTopicSelected(object sender, TopicSelectedEventArgs args)
+    {
+        System.Diagnostics.Debug.WriteLine($"Selected topic: {args.Topic.Text}");
     }
 }
 
@@ -883,6 +979,28 @@ The following example binds the options in XAML and defines them in the view mod
                            ThinkingModePlacement="Toolbar" />
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 13" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        sfAIAssistView.SetBinding(SfAIAssistView.ThinkingModesProperty, "ThinkingModes");
+        sfAIAssistView.ThinkingModePlacement = AssistThinkingModePlacement.Toolbar;
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="7" %}
 
 using System.Collections.Generic;
@@ -918,21 +1036,54 @@ The following example binds the selected option in XAML and sets the first optio
                            SelectedThinkingMode="{Binding SelectedThinkingMode}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
+
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        sfAIAssistView.SetBinding(SfAIAssistView.ThinkingModesProperty, "ThinkingModes");
+        sfAIAssistView.SetBinding(SfAIAssistView.SelectedThinkingModeProperty, new Binding("SelectedThinkingMode", BindingMode.TwoWay));
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="9 18" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
 
 public class ViewModel
 {
-    public AssistThinkingMode? SelectedThinkingMode => this.ThinkingModes[0];
+    public ViewModel()
+    {
+        this.SelectedThinkingMode = this.ThinkingModes[0];
+    }
+
+    public IList<AssistThinkingMode> ThinkingModes { get; } = new List<AssistThinkingMode>
+    {
+        new AssistThinkingMode { Text = "Auto", Description = "Fast, concise answer" },
+        new AssistThinkingMode { Text = "Deep", Description = "Detailed reasoning" },
+    };
+
+    public AssistThinkingMode? SelectedThinkingMode { get; set; }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### Templates
-#### ThinkingModePickerTemplate
+#### Thinking mode picker template
 
 The [ThinkingModePickerTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ThinkingModePickerTemplate) replaces the content of the button that opens the option list. Its binding context is the `SfAIAssistView`, so a binding reaches `SelectedThinkingMode`. The default content is the selected option label followed by a chevron.
 
@@ -947,9 +1098,31 @@ The [ThinkingModePickerTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.
 </syncfusion:SfAIAssistView.ThinkingModePickerTemplate>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
+
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ThinkingModePickerTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { VerticalOptions = LayoutOptions.Center };
+            label.SetBinding(Label.TextProperty, "SelectedThinkingMode.Text");
+            return label;
+        });
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
 {% endtabs %}
 
-#### ThinkingModeItemTemplate
+#### Thinking mode item template
 
 The [ThinkingModeItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ThinkingModeItemTemplate) replaces the content of each row in the option list. Its binding context is that row's `AssistThinkingMode`, so a binding reaches `Text` and `Description`. The default content is the label with its description beneath it.
 
@@ -968,14 +1141,48 @@ The [ThinkingModeItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Ma
 </syncfusion:SfAIAssistView.ThinkingModeItemTemplate>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16 18" %}
+
+using Microsoft.Maui;
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ThinkingModeItemTemplate = new DataTemplate(() =>
+        {
+            var stack = new VerticalStackLayout { Padding = new Thickness(16, 8) };
+            var title = new Label { FontAttributes = FontAttributes.Bold };
+            title.SetBinding(Label.TextProperty, "Text");
+            var description = new Label { FontSize = 12 };
+            description.SetBinding(Label.TextProperty, "Description");
+            stack.Children.Add(title);
+            stack.Children.Add(description);
+            return stack;
+        });
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
 {% endtabs %}
 
-#### Event
+#### Thinking mode selection changed event
 
-The [ThinkingModeSelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ThinkingModeSelectionChanged) event is raised after the selected option changes, and it is not raised when the same option is assigned again. The [ThinkingModeSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ThinkingModeSelectionChangedEventArgs.html) provide `OldValue` and `NewValue`, which are detached copies of the previous and the current option. The following example logs the new selection:
+The [ThinkingModeSelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ThinkingModeSelectionChanged) event is raised after the selected option changes, and it is not raised when the same option is assigned again. The [ThinkingModeSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ThinkingModeSelectionChangedEventArgs.html) provides `OldValue` and `NewValue`, which are detached copies of the previous and the current option. The following example logs the new selection:
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 11" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           ThinkingModeSelectionChanged="OnThinkingModeSelectionChanged" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 16" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -984,11 +1191,15 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ThinkingModeSelectionChanged += (s, args) =>
-        {
-            string mode = args.NewValue?.Text ?? "None";
-            System.Diagnostics.Debug.WriteLine($"Thinking mode: {mode}");
-        };
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ThinkingModeSelectionChanged += OnThinkingModeSelectionChanged;
+        this.Content = sfAIAssistView;
+    }
+
+    private void OnThinkingModeSelectionChanged(object sender, ThinkingModeSelectionChangedEventArgs args)
+    {
+        string mode = args.NewValue?.Text ?? "None";
+        System.Diagnostics.Debug.WriteLine($"Thinking mode: {mode}");
     }
 }
 
@@ -1030,7 +1241,7 @@ public class ViewModel
 }
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1039,20 +1250,23 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        var assistView = new SfAIAssistView();
-        var viewModel = new ViewModel();
-        assistView.ModelPicker.Models = viewModel.Models;
-        assistView.ModelPicker.SelectedModel = viewModel.Models[0];
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        SfModelPicker? modelPicker = sfAIAssistView.ModelPicker;
+        if (modelPicker is not null)
+        {
+            modelPicker.Models = viewModel.Models;
+            modelPicker.SelectedModel = viewModel.Models[0];
+        }
 
-        this.Content = assistView;
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### Templates
-#### SelectedModelTemplate
+#### Selected model template
 
 The [SelectedModelTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModelTemplate) replaces the content that shows the current model. Its binding context is the selected `ModelInfo`, and it is `null` while no model is selected. The default content is the display name followed by a chevron.
 
@@ -1073,8 +1287,9 @@ The [SelectedModelTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.
 </ContentPage.Resources>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
 
+using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
@@ -1082,14 +1297,21 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ModelPicker.SelectedModelTemplate = (DataTemplate)this.Resources["selectedModelTemplate"]
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        SfModelPicker? modelPicker = sfAIAssistView.ModelPicker;
+        if (modelPicker is not null)
+        {
+            modelPicker.SelectedModelTemplate = (DataTemplate)this.Resources["selectedModelTemplate"];
+        }
+
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### ModelItemTemplate
+#### Model item template
 
 The [ModelItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelItemTemplate) replaces the content of each row in the model list. Its binding context is that row's `ModelInfo`, so a binding reaches `DisplayName`, `Description`, `Icon`, and `Consumption`.
 
@@ -1107,8 +1329,10 @@ The [ModelItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
 </DataTemplate>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="18 20" %}
 
+using Microsoft.Maui;
+using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
@@ -1116,20 +1340,40 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ModelPicker.ModelItemTemplate = (DataTemplate)this.Resources["modelItemTemplate"];
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        DataTemplate itemTemplate = new DataTemplate(() =>
+        {
+            var grid = new Grid { Padding = new Thickness(16, 8) };
+            grid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Star });
+            grid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
+            var nameLabel = new Label { VerticalOptions = LayoutOptions.Center };
+            nameLabel.SetBinding(Label.TextProperty, "DisplayName");
+            var consumptionLabel = new Label();
+            consumptionLabel.SetBinding(Label.TextProperty, "Consumption");
+            Grid.SetColumn(consumptionLabel, 1);
+            grid.Children.Add(nameLabel);
+            grid.Children.Add(consumptionLabel);
+            return grid;
+        });
+        SfModelPicker? modelPicker = sfAIAssistView.ModelPicker;
+        if (modelPicker is not null)
+        {
+            modelPicker.ModelItemTemplate = itemTemplate;
+        }
+
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### Events
-#### ModelChanging event
+#### Model changing event
 
-The [ModelChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanging) event is raised before the selected model changes, and it is cancellable. The [ModelChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangingEventArgs.html) provide `PreviousModel` and `ProposedModel`. Set `Cancel` to `true` to keep the current model. The event is not raised when the user picks the model that is already selected.
+The [ModelChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanging) event is raised before the selected model changes, and it is cancellable. The [ModelChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangingEventArgs.html) provides `PreviousModel` and `ProposedModel`. Set `Cancel` to `true` to keep the current model. The event is not raised when the user picks the model that is already selected.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 14" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 17" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1138,26 +1382,32 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        var picker = assistView.ModelPicker;
-        picker.ModelChanging += (s, args) =>
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        SfModelPicker? modelPicker = sfAIAssistView.ModelPicker;
+        if (modelPicker is not null)
         {
-            if (args.ProposedModel.Consumption == "3x")
+            modelPicker.ModelChanging += (s, args) =>
             {
-                args.Cancel = true;
-            }
-        };
+                if (args.ProposedModel.Consumption == "3x")
+                {
+                    args.Cancel = true;
+                }
+            };
+        }
+
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### ModelChanged event
+#### Model changed event
 
-The [ModelChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanged) event is raised after the new model is committed to `SelectedModel`. The [ModelChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangedEventArgs.html) provide `PreviousModel` and `NewModel`. The event has no cancel option. Use it when the app must react to the new model, for example by starting a new conversation. The following example writes the new model name to the debug output:
+The [ModelChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanged) event is raised after the new model is committed to `SelectedModel`. The [ModelChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangedEventArgs.html) provides `PreviousModel` and `NewModel`. The event has no cancel option. Use it when the app must react to the new model, for example by starting a new conversation. The following example writes the new model name to the debug output:
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1166,11 +1416,17 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        var picker = assistView.ModelPicker;
-        picker.ModelChanged += (s, args) =>
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        SfModelPicker? modelPicker = sfAIAssistView.ModelPicker;
+        if (modelPicker is not null)
         {
-            System.Diagnostics.Debug.WriteLine($"Model: {args.NewModel?.DisplayName}");
-        };
+            modelPicker.ModelChanged += (s, args) =>
+            {
+                System.Diagnostics.Debug.WriteLine($"Model: {args.NewModel?.DisplayName}");
+            };
+        }
+
+        this.Content = sfAIAssistView;
     }
 }
 
@@ -1181,17 +1437,19 @@ public partial class MainPage : ContentPage
 
 The context usage indicator shows how much of the model's context window the conversation uses. `SfAIAssistView` places it in the footer of the input area. It shows a compact meter and a count. Tap the indicator to open a details panel with the input, cached, output, and reasoning token counts. Tap it again to close the panel. On desktop, hovering over the indicator also opens the panel.
 
-The control does not count tokens. Your app supplies the numbers as an [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) value, and the indicator shows it. The indicator stays hidden until the value carries a context window above zero.
+The control does not count tokens. Your app supplies the numbers as an [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) value, and the indicator shows it.
 
-#### ContextUsageIndicator
+#### Context usage indicator
 
 The [ContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ContextUsageIndicator) property returns the indicator that `SfAIAssistView` hosts in its footer.
 
 #### Usage
 
-[Usage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_Usage) holds the current value. Assign a new value each time the conversation's usage changes. A value with a context window above zero shows the indicator. Assign `null`, or a value without a context window, to hide it. 
+[Usage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_Usage) holds the current value. Assign a new value each time the conversation's usage changes. A value with a context window above zero shows the indicator. Assign `null`, or a value without a context window, to hide it.
 
-#### AssistContextUsage
+N> If the indicator is missing, check the `contextWindow` value. The indicator stays hidden while that value is `null` or zero.
+
+#### Assist context usage
 
 [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) is the value that you pass to `Usage`. Its constructor takes the parameters below. Only `conversationId` is required. Pass `null` for a count that your app does not know, and the indicator omits that value.
 
@@ -1223,8 +1481,8 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        var assistView = new SfAIAssistView();
-        assistView.ContextUsageIndicator.Usage = new AssistContextUsage(
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.Usage = new AssistContextUsage(
             conversationId: "conversation-1",
             runId: "run-42",
             messageId: "message-7",
@@ -1239,7 +1497,7 @@ public partial class MainPage : ContentPage
             reasoningTokens: 0,
             isEstimated: false);
 
-        this.Content = assistView;
+        this.Content = sfAIAssistView;
     }
 }
 
@@ -1248,18 +1506,25 @@ public partial class MainPage : ContentPage
 
 #### Estimating usage from requests
 
-The control does not count tokens, so this example estimates them from the text. Each request adds its estimated tokens to the input count, and the simulated reply adds its tokens to the output count. The context count sums the estimated tokens of every item in the conversation, capped at the context window. The example uses the default indicator and popup templates.
+This example estimates tokens from the text, because the control does not count them. Each request adds its estimated tokens to the input count, and the simulated reply adds its tokens to the output count. The context count sums the estimated tokens of every item in the conversation, capped at the context window. The example uses the default indicator and popup templates.
 
 The XAML binding reads the page's `RequestCommand`, so the `ContentPage` needs `x:Name="PageRoot"`:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 7 8" %}
 
-<syncfusion:SfAIAssistView x:Name="AssistView"
-                           RequestCommand="{Binding RequestCommand, Source={x:Reference PageRoot}}" />
+<ContentPage x:Name="PageRoot"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.AIAssistView;assembly=Syncfusion.Maui.AIAssistView">
+
+    <syncfusion:SfAIAssistView x:Name="AssistView"
+                               RequestCommand="{Binding RequestCommand, Source={x:Reference PageRoot}}" />
+
+</ContentPage>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="70 71 72 73 74 75 76 77 78" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="74 75 76 77 78 79 80 81 82" %}
 
 using System;
 using System.Threading.Tasks;
@@ -1273,11 +1538,12 @@ public partial class MainPage : ContentPage
     private const string ModelId = "gpt-4o-mini";
     private const string ModelDisplayName = "GPT-4o mini";
     private const long ContextWindow = 128000;
-    private const string ResponseText = "This simulated reply stands in for a provider response, ";
+    private const string ResponseText = "This simulated reply stands in for a provider response, and shows the counts grow as the conversation continues.";
 
     // Assigned in the initializer so the value exists while InitializeComponent resolves the XAML binding.
     private readonly ICommand requestCommand;
 
+    private readonly SfAIAssistView sfAIAssistView;
     private readonly SfContextUsageIndicator indicator;
     private long inputTokens;
     private long outputTokens;
@@ -1288,7 +1554,10 @@ public partial class MainPage : ContentPage
         InitializeComponent();
 
         // The assist view owns the indicator; the default indicator and popup templates are used.
-        this.indicator = AssistView.ContextUsageIndicator;
+        this.sfAIAssistView = new SfAIAssistView();
+        this.sfAIAssistView.SetBinding(SfAIAssistView.RequestCommandProperty, new Binding(nameof(RequestCommand), source: this));
+        this.Content = this.sfAIAssistView;
+        this.indicator = this.sfAIAssistView.ContextUsageIndicator;
         this.UpdateContextUsage();
     }
 
@@ -1309,7 +1578,7 @@ public partial class MainPage : ContentPage
         await Task.Delay(800).ConfigureAwait(true);
 
         this.outputTokens = EstimateTokens(ResponseText);
-        AssistView.AssistItems.Add(new AssistItem { Text = ResponseText, IsRequested = false });
+        this.sfAIAssistView.AssistItems.Add(new AssistItem { Text = ResponseText, IsRequested = false });
         this.UpdateContextUsage();
     }
 
@@ -1324,7 +1593,7 @@ public partial class MainPage : ContentPage
     private void UpdateContextUsage()
     {
         long contextTokens = 0;
-        foreach (var item in AssistView.AssistItems)
+        foreach (var item in this.sfAIAssistView.AssistItems)
         {
             contextTokens += EstimateTokens(item.Text);
         }
@@ -1343,12 +1612,13 @@ public partial class MainPage : ContentPage
 
 {% endhighlight %}
 {% endtabs %}
-#### WarningThreshold
 
-[WarningThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_WarningThreshold) sets the occupancy percentage at which the indicator shows a warning. The default value is 80. The value must be above zero and below `CriticalThreshold`.
+#### Warning threshold
+
+[WarningThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_WarningThreshold) sets the occupancy percentage at which the indicator shows a warning. The default value is 80. The value must be above zero and below `CriticalThreshold`. A value outside that range is replaced by the default, and the control writes the rejected value to the debug trace.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1357,19 +1627,21 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ContextUsageIndicator.WarningThreshold = 70;
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.WarningThreshold = 70;
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### CriticalThreshold
+#### Critical threshold
 
 [CriticalThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_CriticalThreshold) sets the occupancy percentage at which the indicator shows a critical state. The default is 95. The value must be above `WarningThreshold` and at most 100. A value outside that range is replaced by the default, and the control writes the rejected value to the debug trace.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1378,19 +1650,21 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ContextUsageIndicator.CriticalThreshold = 90;
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.CriticalThreshold = 90;
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### UsagePercentage
+#### Usage percentage
 
 [UsagePercentage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage) returns the occupied share of the context window as a percentage. For example, 2500 tokens in a 128000-token window give about 1.95. The value can exceed 100 when the conversation is larger than the window. It is `null` when the occupied tokens or the window are unknown.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1399,21 +1673,23 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ContextUsageIndicator.Usage = new AssistContextUsage("conversation-1", contextTokens: 2500, contextWindow: 128000);
-        double? percentage = assistView.ContextUsageIndicator.UsagePercentage;
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.Usage = new AssistContextUsage("conversation-1", contextTokens: 2500, contextWindow: 128000);
+        double? percentage = sfAIAssistView.ContextUsageIndicator.UsagePercentage;
         System.Diagnostics.Debug.WriteLine($"Context used: {percentage:F2}%");
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### RestoreUsage
+#### Restore usage
 
-[RestoreUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_RestoreUsage) sets a saved value as the current usage. It closes the details panel. The `UsageUpdated` event still fires. The control does not save values, so keep the values in your own storage and pass them back when the page loads.
+[RestoreUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_RestoreUsage) sets a saved value as the current usage. It closes the details panel. The change is reported as usual, through the `UsageUpdated` event or the `UsageUpdatedCommand`. The control does not save the value, so keep it in your own storage and pass it back when the page loads.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1422,17 +1698,18 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
         // Load the value that your app saved for this conversation.
         AssistContextUsage? savedUsage = new AssistContextUsage("conversation-1", contextTokens: 2500, contextWindow: 128000);
-        assistView.ContextUsageIndicator.RestoreUsage(savedUsage);
+        sfAIAssistView.ContextUsageIndicator.RestoreUsage(savedUsage);
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### Templates
-#### IndicatorTemplate
+#### Indicator template
 
 The [IndicatorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IndicatorTemplate) replaces the compact content in the footer. Its binding context is the indicator, so bindings start at `Usage` or `UsagePercentage`. The default content is a compact meter with the occupancy count.
 
@@ -1452,8 +1729,9 @@ The following example defines the template as a resource in XAML, then assigns i
 </ContentPage.Resources>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
+using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
@@ -1461,14 +1739,16 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ContextUsageIndicator.IndicatorTemplate = (DataTemplate)Resources["indicatorTemplate"];
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.IndicatorTemplate = (DataTemplate)Resources["indicatorTemplate"];
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### PopupTemplate
+#### Popup template
 
 The [PopupTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_PopupTemplate) replaces the content of the details panel. Its binding context is the indicator. The default content shows the occupancy with a progress bar, the input, cached, output, and reasoning counts, and the model with its window.
 
@@ -1492,8 +1772,9 @@ The following example defines a panel that shows the model name and the token co
 </ContentPage.Resources>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
+using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
@@ -1501,20 +1782,21 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ContextUsageIndicator.PopupTemplate = (DataTemplate)Resources["popupTemplate"];
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.PopupTemplate = (DataTemplate)Resources["popupTemplate"];
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### Event and Command
-#### Event
+#### Usage updated event
 
-The [UsageUpdated](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdated) event is raised after the value is replaced with a different one. It is not raised when the new value equals the current one. It is also skipped when `UsageUpdatedCommand` is set and can execute. The [UsageUpdatedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UsageUpdatedEventArgs.html) provide `OldUsage` and `NewUsage`. The event has no cancel option.
+The [UsageUpdated](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdated) event is raised after the value is replaced with a different one. It is not raised when the new value equals the current one. It is also skipped when `UsageUpdatedCommand` is set and can execute. The [UsageUpdatedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UsageUpdatedEventArgs.html) provides `OldUsage` and `NewUsage`. The event has no cancel option.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 11" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1523,23 +1805,25 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        assistView.ContextUsageIndicator.UsageUpdated += (s, args) =>
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.UsageUpdated += (s, args) =>
         {
             long? occupied = args.NewUsage?.ContextTokens;
             System.Diagnostics.Debug.WriteLine($"Context tokens: {occupied}");
         };
+        this.Content = sfAIAssistView;
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-#### Command
+#### Usage updated command
 
 The [UsageUpdatedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdatedCommand) runs when the value is replaced, and it receives the same `UsageUpdatedEventArgs`. When the command is set and its `CanExecute` returns `true`, the command runs and the `UsageUpdated` event does not fire. Use one or the other for the same reaction. The following example sets the command in code-behind:
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 10" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1548,8 +1832,10 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        var viewModel = new ViewModel();
-        assistView.ContextUsageIndicator.UsageUpdatedCommand = viewModel.UsageUpdatedCommand;
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        ViewModel viewModel = new ViewModel();
+        sfAIAssistView.ContextUsageIndicator.UsageUpdatedCommand = viewModel.UsageUpdatedCommand;
+        this.Content = sfAIAssistView;
     }
 }
 

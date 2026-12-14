@@ -238,12 +238,47 @@ Archiving moves a conversation out of the active list without deleting it. Selec
 
 Select **Unarchive** from the More option to restore a conversation. Tapping an archived conversation also unarchives it and loads its messages. Archived conversations are excluded from search and date-filter results.
 
+To archive or restore a conversation in code, set the `IsArchived` property of an `AssistConversationItem`. Set it to `true` to move the conversation to the **Archived** group, and to `false` to restore it. The list updates when the value changes.
+
+In the following view model, `ArchiveFirstConversation` archives the first item in the collection.
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" %}
+
+using System.Collections.ObjectModel;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    public ObservableCollection<AssistConversationItem> ConversationItems { get; } = new ObservableCollection<AssistConversationItem>();
+
+    public void ArchiveFirstConversation()
+    {
+        AssistConversationItem conversation = this.ConversationItems[0];
+        conversation.IsArchived = true;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
 #### Event
 
 The [ConversationArchiveChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ConversationArchiveChanged) event runs when a conversation is archived or unarchived from the More option or by a tap. Its `ConversationArchiveChangedEventArgs` provides the conversation in `Item` and the new state in `IsArchived`.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 22" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           ConversationItemsSource="{Binding ConversationItems}"
+                           ConversationArchiveChanged="OnConversationArchiveChanged" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12 13 19" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -254,6 +289,8 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
+        BindingContext = new ViewModel();
+        sfAIAssistView.SetBinding(SfAIAssistView.ConversationItemsSourceProperty, "ConversationItems");
         sfAIAssistView.ConversationArchiveChanged += OnConversationArchiveChanged;
         this.Content = sfAIAssistView;
     }
@@ -262,18 +299,12 @@ public partial class MainPage : ContentPage
     {
         System.Diagnostics.Debug.WriteLine($"{e.Item.Title} archived: {e.IsArchived}");
     }
-
-    private void ArchiveFirstConversation()
-    {
-        AssistConversationItem conversation = sfAIAssistView.ConversationItemsSource[0];
-        conversation.IsArchived = true;
-    }
 }
 
 {% endhighlight %}
 {% endtabs %}
 
-N> Setting `IsArchived` in code moves the conversation to the **Archived** group, but it does not raise `ConversationArchiveChanged`.
+N> The `ConversationArchiveChanged` event is triggered only through UI interactions.
 
 ## Conversation branching
 
@@ -286,14 +317,18 @@ Branching is off by default. To enable it, set the [EnableConversationBranching]
 Set `EnableConversationBranching` to `true`. The control adds branched conversations to this collection, and it creates an empty collection by default. Bind the property to keep the branched conversations in your own view model.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
 
 <syncfusion:SfAIAssistView x:Name="sfAIAssistView"
                            ConversationItemsSource="{Binding ConversationItems}"
                            EnableConversationBranching="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -302,7 +337,9 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
+        BindingContext = new ViewModel();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.SetBinding(SfAIAssistView.ConversationItemsSourceProperty, "ConversationItems");
         sfAIAssistView.EnableConversationBranching = true;
         this.Content = sfAIAssistView;
     }
@@ -311,7 +348,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Show or hide the Branch in new chat option
+### Show or hide the branch in new chat option
 
 The **Branch in new chat** option appears in the response menu when both `EnableConversationBranching` and [AllowBranchToNewChat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AllowBranchToNewChat) are `true`. The default value of `AllowBranchToNewChat` is `true`. To hide the option, set `AllowBranchToNewChat` to `false`. Edited requests and retried responses still record versions while the option is hidden.
 
@@ -353,8 +390,6 @@ When the message is sent, the control does the following:
 - Marks the response with a branch divider that shows the conversation title.
 - Creates a conversation that contains the messages up to and including the response. This conversation keeps the original title. Messages after the response are not copied.
 - Renames the conversation that you continue to `Branch · <title>`, adds your new message to it, and shows a **Continued from** label with the original title.
-
-N> Branching requires `ShowTimeBreak` to be `true`. This property is `true` by default. When it is `false`, the branch divider is hidden, and sending a message does not create a new conversation.
 
 ### Return to the source conversation
 
@@ -404,6 +439,15 @@ N> .NET MAUI AI AssistView does not show a version switcher in this release. A r
 - **[ConversationProvenanceTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ConversationProvenanceTapped)**: Runs when the user taps the **Continued from** label or a branch divider. Set `Handled` to `true` to stop the default navigation to the source conversation.
 
 {% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           EnableConversationBranching="True"
+                           ConversationBranching="OnConversationBranching"
+                           ConversationBranched="OnConversationBranched"
+                           ConversationProvenanceTapped="OnProvenanceTapped" />
+
+{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 10 11 12" %}
 
 using Syncfusion.Maui.AIAssistView;
@@ -495,6 +539,14 @@ The control raises two events around each export. The built-in format identifier
 - **[Exported](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_Exported)**: Runs when the export ends, including when it is cancelled or fails. Read `FileName` and `SizeInBytes` for the output. `FileName` is empty and `SizeInBytes` is `0` when the export is cancelled or fails.
 
 {% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           EnableExport="True"
+                           Exporting="OnExporting"
+                           Exported="OnExported" />
+
+{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11 12 19" %}
 
 using Syncfusion.Maui.AIAssistView;
