@@ -570,7 +570,21 @@ Set the [PromptCommandItemsSource](https://help.syncfusion.com/cr/maui/Syncfusio
 
 The following example defines the commands in the ViewModel:
 
+The following example binds the command collection in XAML:
+
 {% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="9" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           AssistItems="{Binding AssistItems}"
+                           RequestCommand="{Binding RequestCommand}"
+                           PromptCommandItemsSource="{Binding PromptCommands}" />
+
+{% endhighlight %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="14 15 16 17 18 19 20 21 22 23 24 25 26 27 28" %}
 
 using System;
@@ -662,43 +676,6 @@ public class ViewModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-The following example binds the command collection in XAML:
-
-{% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="9" %}
-
-<ContentPage.BindingContext>
-    <local:ViewModel />
-</ContentPage.BindingContext>
-
-<syncfusion:SfAIAssistView x:Name="assistView"
-                           AssistItems="{Binding AssistItems}"
-                           RequestCommand="{Binding RequestCommand}"
-                           PromptCommandItemsSource="{Binding PromptCommands}" />
-
-{% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        ViewModel viewModel = new ViewModel();
-        sfAIAssistView.BindingContext = viewModel;
-        sfAIAssistView.SetBinding(SfAIAssistView.AssistItemsProperty, "AssistItems");
-        sfAIAssistView.SetBinding(SfAIAssistView.RequestCommandProperty, "RequestCommand");
-        sfAIAssistView.SetBinding(SfAIAssistView.PromptCommandItemsSourceProperty, "PromptCommands");
-        this.Content = sfAIAssistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
 
 The [SelectedPromptCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_SelectedPromptCommand) property returns the active command, or `null` when no command is active. The control sets it when the user selects a command, and it stays set until the user edits or deletes that text.
 
@@ -718,31 +695,6 @@ The following example binds the selected command in XAML:
                            SelectedPromptCommand="{Binding SelectedCommand, Mode=OneWay}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
-
-using Microsoft.Maui.Controls;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        ViewModel viewModel = new ViewModel();
-        sfAIAssistView.BindingContext = viewModel;
-        sfAIAssistView.SetBinding(SfAIAssistView.AssistItemsProperty, "AssistItems");
-        sfAIAssistView.SetBinding(SfAIAssistView.RequestCommandProperty, "RequestCommand");
-        sfAIAssistView.SetBinding(SfAIAssistView.PromptCommandItemsSourceProperty, "PromptCommands");
-        sfAIAssistView.SetBinding(SfAIAssistView.SelectedPromptCommandProperty, new Binding("SelectedCommand", BindingMode.OneWay));
-        this.Content = sfAIAssistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" %}
 
 using System.Collections.Generic;
@@ -1087,7 +1039,6 @@ public class ViewModel
 
 The [ThinkingModePickerTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ThinkingModePickerTemplate) replaces the content of the button that opens the option list. Its binding context is the `SfAIAssistView`, so a binding reaches `SelectedThinkingMode`. The default content is the selected option label followed by a chevron.
 
-{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="4" %}
 
 <syncfusion:SfAIAssistView.ThinkingModePickerTemplate>
@@ -1098,35 +1049,11 @@ The [ThinkingModePickerTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.
 </syncfusion:SfAIAssistView.ThinkingModePickerTemplate>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
-
-using Microsoft.Maui.Controls;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        sfAIAssistView.ThinkingModePickerTemplate = new DataTemplate(() =>
-        {
-            var label = new Label { VerticalOptions = LayoutOptions.Center };
-            label.SetBinding(Label.TextProperty, "SelectedThinkingMode.Text");
-            return label;
-        });
-        this.Content = sfAIAssistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
 
 #### Thinking mode item template
 
 The [ThinkingModeItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ThinkingModeItemTemplate) replaces the content of each row in the option list. Its binding context is that row's `AssistThinkingMode`, so a binding reaches `Text` and `Description`. The default content is the label with its description beneath it.
 
-{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="5 7" %}
 
 <syncfusion:SfAIAssistView.ThinkingModeItemTemplate>
@@ -1141,35 +1068,6 @@ The [ThinkingModeItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Ma
 </syncfusion:SfAIAssistView.ThinkingModeItemTemplate>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16 18" %}
-
-using Microsoft.Maui;
-using Microsoft.Maui.Controls;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        sfAIAssistView.ThinkingModeItemTemplate = new DataTemplate(() =>
-        {
-            var stack = new VerticalStackLayout { Padding = new Thickness(16, 8) };
-            var title = new Label { FontAttributes = FontAttributes.Bold };
-            title.SetBinding(Label.TextProperty, "Text");
-            var description = new Label { FontSize = 12 };
-            description.SetBinding(Label.TextProperty, "Description");
-            stack.Children.Add(title);
-            stack.Children.Add(description);
-            return stack;
-        });
-        this.Content = sfAIAssistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
 
 #### Thinking mode selection changed event
 
@@ -1270,7 +1168,6 @@ public partial class MainPage : ContentPage
 
 The [SelectedModelTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModelTemplate) replaces the content that shows the current model. Its binding context is the selected `ModelInfo`, and it is `null` while no model is selected. The default content is the display name followed by a chevron.
 
-{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="6 8" %}
 
 <ContentPage.Resources>
@@ -1287,35 +1184,11 @@ The [SelectedModelTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.
 </ContentPage.Resources>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
-
-using Microsoft.Maui.Controls;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        SfModelPicker? modelPicker = sfAIAssistView.ModelPicker;
-        if (modelPicker is not null)
-        {
-            modelPicker.SelectedModelTemplate = (DataTemplate)this.Resources["selectedModelTemplate"];
-        }
-
-        this.Content = sfAIAssistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
 
 #### Model item template
 
 The [ModelItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelItemTemplate) replaces the content of each row in the model list. Its binding context is that row's `ModelInfo`, so a binding reaches `DisplayName`, `Description`, `Icon`, and `Consumption`.
 
-{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="5 8" %}
 
 <DataTemplate x:Key="modelItemTemplate">
@@ -1329,44 +1202,6 @@ The [ModelItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
 </DataTemplate>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="18 20" %}
-
-using Microsoft.Maui;
-using Microsoft.Maui.Controls;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        DataTemplate itemTemplate = new DataTemplate(() =>
-        {
-            var grid = new Grid { Padding = new Thickness(16, 8) };
-            grid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Star });
-            grid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
-            var nameLabel = new Label { VerticalOptions = LayoutOptions.Center };
-            nameLabel.SetBinding(Label.TextProperty, "DisplayName");
-            var consumptionLabel = new Label();
-            consumptionLabel.SetBinding(Label.TextProperty, "Consumption");
-            Grid.SetColumn(consumptionLabel, 1);
-            grid.Children.Add(nameLabel);
-            grid.Children.Add(consumptionLabel);
-            return grid;
-        });
-        SfModelPicker? modelPicker = sfAIAssistView.ModelPicker;
-        if (modelPicker is not null)
-        {
-            modelPicker.ModelItemTemplate = itemTemplate;
-        }
-
-        this.Content = sfAIAssistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
 
 #### Model changing event
 

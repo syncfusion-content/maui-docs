@@ -513,26 +513,6 @@ The following example binds the command in XAML and handles it in the view model
                            ItemRetryCommand="{Binding ItemRetryCommand}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12 14" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        ViewModel viewModel = new ViewModel();
-        viewModel.AssistView = sfAIAssistView;
-        sfAIAssistView.EnableAlternativeResponses = true;
-        sfAIAssistView.BindingContext = viewModel;
-        sfAIAssistView.SetBinding(SfAIAssistView.ItemRetryCommandProperty, "ItemRetryCommand");
-        this.Content = sfAIAssistView;
-    }
-}
-
-{% endhighlight %}
 {% endtabs %}
 
 {% tabs %}
@@ -729,7 +709,6 @@ Set [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AI
 
 The [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogTemplate) replaces the pill content. The following example shows the model name in the pill:
 
-{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
 
 <syncfusion:SfAIAssistView x:Name="assistView"
@@ -742,35 +721,11 @@ The [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AI
 </syncfusion:SfAIAssistView>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 14" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView assistView = new SfAIAssistView();
-        assistView.ShowResponseLog = true;
-        assistView.ResponseLogTemplate = new DataTemplate(() =>
-        {
-            var label = new Label { FontSize = 12 };
-            label.SetBinding(Label.TextProperty, "Model");
-            return label;
-        });
-        this.Content = assistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
 
 #### Response log details template
 
 The [ResponseLogDetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogDetailsTemplate) replaces the body of the details panel. The following example shows the provider and the model name in the panel:
 
-{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
 
 <syncfusion:SfAIAssistView x:Name="assistView"
@@ -786,34 +741,6 @@ The [ResponseLogDetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.
 </syncfusion:SfAIAssistView>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14 15 16 17" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView assistView = new SfAIAssistView();
-        assistView.ShowResponseLog = true;
-        assistView.ResponseLogDetailsTemplate = new DataTemplate(() =>
-        {
-            var layout = new VerticalStackLayout { Spacing = 6 };
-            var provider = new Label();
-            provider.SetBinding(Label.TextProperty, "Provider");
-            var model = new Label();
-            model.SetBinding(Label.TextProperty, "Model");
-            layout.Children.Add(provider);
-            layout.Children.Add(model);
-            return layout;
-        });
-        this.Content = assistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
 
 ### Events
 
