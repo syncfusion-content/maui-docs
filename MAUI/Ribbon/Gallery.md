@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Gallery in .NET MAUI Ribbon control | Syncfusion®
-description: Learn how to add, group, select, and customize gallery items in the Syncfusion® .NET MAUI Ribbon (SfRibbon) by using the SfRibbonGallery control.
+description: Learn how to add, group, select, and customize gallery items in the Syncfusion® .NET MAUI Ribbon (SfRibbon) control.
 platform: maui
 control: SfRibbon
 documentation: ug
