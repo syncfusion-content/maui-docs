@@ -1,40 +1,27 @@
 ---
 layout: post
-title: AI-Driven Requirement Conflict Detection in .NET MAUI DataGrid | Syncfusion®
-description: Learn how to detect contradictory requirements in a .NET MAUI DataGrid with Azure OpenAI, and review conflict pairs, details, and exported reports.
+title: AI-Powered Requirement Conflict Detection in .NET MAUI DataGrid | Syncfusion®
+description: Learn how to detect contradictory requirements with Azure OpenAI and review the conflict pairs in the Syncfusion® .NET MAUI DataGrid.
 platform: maui
 control: SfDataGrid
 documentation: ug
-appliesto: UI Component Suite, Grid SDK
 ---
 
-# AI-Driven Requirement Conflict Detection in .NET MAUI DataGrid
+# AI-Powered Requirement Conflict Detection in .NET MAUI DataGrid
 
-This article shows how to build a requirement conflict detector with the Syncfusion® [.NET MAUI DataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html) and Azure OpenAI. The app imports a set of requirements from an Excel or CSV file, asks the AI model to find requirements that contradict each other, and shows only the conflicting pairs in the grid. Users can filter and search the pairs, open a pair for full detail, and export the results to Excel or PDF.
+This article demonstrates how to combine Azure OpenAI with the Syncfusion® [.NET MAUI DataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html) to find contradictory requirements. The app imports requirements from an Excel or CSV file, asks the model to find pairs that contradict each other, and shows only the conflicting pairs in the grid.
 
-The sample is a complete project named `ConflictDetector`. It uses the MVVM pattern with CommunityToolkit.Mvvm, and it keeps all imported requirements and results in memory for the current session. The app does not use a database.
+The sample uses the Azure OpenAI .NET SDK, dependency injection (DI), and a ViewModel that owns the imported requirements, the analysis state, and the errors. The page binds the DataGrid to the conflict pairs and opens a pair when the user taps a row.
 
 ## Integrating Azure OpenAI with the .NET MAUI App
 
-Before you implement the conflict analysis, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [DataGrid getting started](https://help.syncfusion.com/maui/datagrid/getting-started) steps.
+Before implementing conflict detection, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [DataGrid getting started](https://help.syncfusion.com/maui/datagrid/getting-started) steps.
 
-The sample reads the Azure OpenAI endpoint, API key, and deployment name from environment variables. Set these variables on your development machine before you run the app:
+## Implementing AI-Powered Requirement Conflict Detection
 
-| Environment variable | Value |
-| --- | --- |
-| `AZURE_OPENAI_ENDPOINT` | The endpoint of your Azure OpenAI resource, for example `https://your-resource.openai.azure.com` |
-| `AZURE_OPENAI_API_KEY` | An API key from the same Azure OpenAI resource as the endpoint |
-| `AZURE_OPENAI_DEPLOYMENT` | The name of a chat model deployment, for example a GPT-4o deployment |
+**Step 1: Install the required packages**
 
-Environment variables take precedence over the values in `AzureOpenAISettings.Direct`. Do not commit a real API key to source control.
-
-## Implementing the Conflict Detector
-
-The implementation follows the same flow as the sample: install the packages, define the requirement model and the AI service, bind the DataGrid, run the analysis, and review the results.
-
-### Step 1: Install the required packages
-
-The sample uses `Syncfusion.Maui.DataGrid` for the grid, `Syncfusion.XlsIO.Net.Core` and `Syncfusion.Pdf.Net.Core` for the exports, `CsvHelper` for CSV import, and `Azure.AI.OpenAI` for the Azure OpenAI integration. Install the Azure OpenAI SDK version used by the sample:
+The sample uses `Syncfusion.Maui.DataGrid` for the grid and `Azure.AI.OpenAI` to connect to Azure OpenAI. Install the Azure OpenAI SDK version used by the sample:
 
 {% tabs %}
 {% highlight powershell %}
@@ -45,13 +32,12 @@ dotnet add package Azure.AI.OpenAI --version 2.1.0
 {% endhighlight %}
 {% endtabs %}
 
-### Step 2: Define the requirement and result models
+**Step 2: Define the requirement and conflict models**
 
-A requirement has an ID and a text. A conflict result links two requirement IDs and carries the explanation and the suggested resolution that the AI model returns.
+A requirement has an ID and a text. A conflict result links two requirement IDs and carries the explanation and suggested resolution from the model.
 
 {% tabs %}
 {% highlight c# %}
-
 namespace ConflictDetector.Models;
 
 public sealed class Requirement
@@ -68,40 +54,91 @@ public sealed class ConflictResult
     public string Explanation { get; set; } = string.Empty;
     public string SuggestedResolution { get; set; } = string.Empty;
 }
-
 {% endhighlight %}
 {% endtabs %}
 
-### Step 3: Create the Azure OpenAI analyzer
+**Step 3: Define the AI service contract**
 
-The analyzer sends the requirements to the chat model with a system prompt that limits the task to finding contradictions. The request sets `Temperature` to `0` and asks for a JSON object response. The analyzer parses the JSON into conflict pairs. A response that is not valid JSON is treated as a failure.
+The ViewModel depends on an interface so that the analyzer can be replaced with a test implementation.
 
 {% tabs %}
 {% highlight c# %}
+namespace ConflictDetector.Services;
 
+public interface IConflictAnalyzer
+{
+    Task<IReadOnlyList<ConflictResult>> AnalyzeAsync(
+        IReadOnlyList<Requirement> requirements,
+        CancellationToken cancellationToken = default);
+}
+{% endhighlight %}
+{% endtabs %}
+
+**Step 4: Create the Azure OpenAI analyzer**
+
+The analyzer uses `AzureOpenAIClient` and `ChatClient` from `Azure.AI.OpenAI`. Set the endpoint, API key, and deployment name through the environment variables `AZURE_OPENAI_ENDPOINT`, `AZURE_OPENAI_API_KEY`, and `AZURE_OPENAI_DEPLOYMENT`. Do not hard-code the API key in source code.
+
+The system prompt limits the model to finding contradictions and asks for a JSON object. `Temperature` is set to `0` so that the results are repeatable.
+
+{% tabs %}
+{% highlight c# %}
 using System.ClientModel;
 using Azure;
 using Azure.AI.OpenAI;
+using ConflictDetector.Models;
 using OpenAI.Chat;
 
-public sealed class AzureOpenAIConflictAnalyzer
-{
-    private readonly string _endpoint;
-    private readonly string _apiKey;
-    private readonly string _deployment;
+namespace ConflictDetector.Services;
 
-    public AzureOpenAIConflictAnalyzer(string endpoint, string apiKey, string deployment)
+public sealed class AzureOpenAIConflictAnalyzer : IConflictAnalyzer
+{
+    private readonly AzureOpenAISettings _settings;
+
+    public AzureOpenAIConflictAnalyzer() : this(AzureOpenAISettings.Load()) { }
+
+    public AzureOpenAIConflictAnalyzer(AzureOpenAISettings settings) => _settings = settings;
+
+    private const int CandidateThreshold = 40;
+
+    public async Task<IReadOnlyList<ConflictResult>> AnalyzeAsync(
+        IReadOnlyList<Requirement> requirements,
+        CancellationToken cancellationToken = default)
     {
-        _endpoint = endpoint;
-        _apiKey = apiKey;
-        _deployment = deployment;
+        if (!_settings.IsConfigured)
+            throw new InvalidOperationException(
+                $"Azure OpenAI is not configured. Set {AzureOpenAISettings.EndpointVariable}, {AzureOpenAISettings.ApiKeyVariable} and {AzureOpenAISettings.DeploymentVariable}, or edit AzureOpenAISettings.Direct.");
+
+        var ids = requirements.Select(r => r.Id).ToArray();
+        if (requirements.Count <= CandidateThreshold)
+        {
+            var json = await CompleteAsync(ConflictPromptBuilder.BuildUserMessage(requirements), cancellationToken);
+            return ConflictResultNormalizer.Parse(json, ids);
+        }
+
+        var candidateJson = await CompleteAsync(
+            "This is a large set. Identify potentially conflicting requirement pairs only. "
+            + "Return the same JSON conflicts array. A later step will validate the pairs.\n"
+            + ConflictPromptBuilder.BuildUserMessage(requirements),
+            cancellationToken);
+        var candidates = ConflictResultNormalizer.Parse(candidateJson, ids);
+        if (candidates.Count == 0)
+            return candidates;
+
+        var subsetIds = candidates
+            .SelectMany(c => new[] { c.RequirementId, c.ConflictingRequirementId })
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var subset = requirements.Where(r => subsetIds.Contains(r.Id)).ToList();
+        var validated = await CompleteAsync(
+            "Validate only genuine contradictions in this candidate set. Drop pairs that do not conflict.\n"
+            + ConflictPromptBuilder.BuildUserMessage(subset),
+            cancellationToken);
+        return ConflictResultNormalizer.Parse(validated, ids);
     }
 
     private async Task<string> CompleteAsync(string userMessage, CancellationToken cancellationToken)
     {
-        var client = new AzureOpenAIClient(new Uri(_endpoint), new AzureKeyCredential(_apiKey));
-        var chat = client.GetChatClient(_deployment);
-
+        var client = new AzureOpenAIClient(new Uri(_settings.Endpoint), new AzureKeyCredential(_settings.ApiKey));
+        var chat = client.GetChatClient(_settings.Deployment);
         var messages = new List<ChatMessage>
         {
             new SystemChatMessage(ConflictPromptBuilder.SystemPrompt),
@@ -118,80 +155,70 @@ public sealed class AzureOpenAIConflictAnalyzer
         return string.Concat(completion.Content.Select(p => p.Text ?? ""));
     }
 }
-
 {% endhighlight %}
 {% endtabs %}
 
-The system prompt tells the model to report only contradictions, opposing business rules, and mutually exclusive requirements. It also defines the JSON shape that the parser expects:
+The sample also includes `AzureOpenAISettings`, which reads the three environment variables, and `ConflictPromptBuilder`, which holds the system prompt. The complete files are in the sample repository linked at the end of this article.
 
-{% tabs %}
-{% highlight json %}
+**Step 5: Parse the model response**
 
-{
-  "conflicts": [
-    {
-      "requirementA": "R001",
-      "requirementB": "R015",
-      "status": "Conflict",
-      "explanation": "Guest access to reports contradicts the rule that authentication is required.",
-      "suggestedResolution": "Decide whether guest users can view reports, and update one of the two requirements."
-    }
-  ]
-}
+The model must return JSON in the shape `{"conflicts":[{"requirementA":"R001","requirementB":"R015",...}]}`. The normalizer treats a response that is not valid JSON as a failure. It also drops any pair that refers to an ID outside the imported set, and it stores each pair once, so `R001`/`R015` and `R015`/`R001` count as one conflict. A response of `{"conflicts":[]}` means the analysis succeeded and found no conflicts.
 
-{% endhighlight %}
-{% endtabs %}
+**Step 6: Create the conflict ViewModel**
 
-If the model returns `{"conflicts":[]}`, the run succeeds with zero conflicts.
-
-### Step 4: Handle large requirement sets
-
-For up to 40 requirements, the analyzer sends the full set in one request. For larger sets, it first asks the model for candidate pairs. It then sends only the requirements in those candidate pairs for a second validation pass. The result has the same conflict-pair shape in both paths.
+The ViewModel receives the analyzer through its constructor. The **Detect Conflicts** command runs the analysis on the imported requirements and publishes the conflict pairs to the grid. The command is enabled only when at least two requirements are loaded.
 
 {% tabs %}
 {% highlight c# %}
+public bool CanDetect => !IsBusy && TotalRequirements >= 2;
 
-private const int CandidateThreshold = 40;
-
-public async Task<IReadOnlyList<ConflictResult>> AnalyzeAsync(
-    IReadOnlyList<Requirement> requirements,
-    CancellationToken cancellationToken = default)
+[RelayCommand(CanExecute = nameof(CanDetect))]
+private async Task DetectConflictsAsync()
 {
-    var ids = requirements.Select(r => r.Id).ToArray();
-    if (requirements.Count <= CandidateThreshold)
+    try
     {
-        var json = await CompleteAsync(ConflictPromptBuilder.BuildUserMessage(requirements), cancellationToken);
-        return ConflictResultNormalizer.Parse(json, ids);
+        IsBusy = true;
+        StatusMessage = "Detecting conflicts…";
+        var results = await _analyzer.AnalyzeAsync(_repository.GetAll());
+        _repository.ReplaceConflicts(results);
+        PublishPairs(results);
+        StatusMessage = results.Count == 0
+            ? "Analysis complete. No conflicts found."
+            : $"Analysis complete. {results.Count} conflict pair(s).";
     }
-
-    var candidateJson = await CompleteAsync(BuildCandidatePrompt(requirements), cancellationToken);
-    var candidates = ConflictResultNormalizer.Parse(candidateJson, ids);
-    if (candidates.Count == 0)
-        return candidates;
-
-    var subsetIds = candidates
-        .SelectMany(c => new[] { c.RequirementId, c.ConflictingRequirementId })
-        .ToHashSet(StringComparer.OrdinalIgnoreCase);
-    var subset = requirements.Where(r => subsetIds.Contains(r.Id)).ToList();
-    var validated = await CompleteAsync(
-        "Validate only genuine contradictions in this candidate set. Drop pairs that do not conflict.\n"
-        + ConflictPromptBuilder.BuildUserMessage(subset),
-        cancellationToken);
-    return ConflictResultNormalizer.Parse(validated, ids);
+    catch (Exception ex)
+    {
+        StatusMessage = ex.Message;
+    }
+    finally
+    {
+        IsBusy = false;
+    }
 }
-
 {% endhighlight %}
 {% endtabs %}
 
-The normalizer drops any pair that refers to an ID outside the imported set. It also stores each pair once, so `R001` against `R015` and `R015` against `R001` count as one conflict.
+If the model call fails, the imported requirements stay loaded, so the user can run the analysis again.
 
-### Step 5: Bind the DataGrid to the conflict pairs
+**Step 7: Register the services, ViewModel, and page**
 
-The page shows one DataGrid for the imported requirements and one DataGrid for the conflict pairs. Before analysis, the app shows the imported requirements so that users can confirm the data. After a successful analysis, the app shows only the conflict pairs. Each row has the columns Req A, Req B, Status, and Explanation. Every row in the conflict grid has the status `Conflict`, and the grid uses a red row background to mark conflicts.
+Register the analyzer, repository, ViewModel, and page in `MauiProgram.cs`. The app resolves the page through DI, and the page assigns the injected ViewModel as its `BindingContext`.
+
+{% tabs %}
+{% highlight c# %}
+builder.Services.AddSingleton<IRequirementRepository, InMemoryRequirementRepository>();
+builder.Services.AddSingleton<IConflictAnalyzer, AzureOpenAIConflictAnalyzer>();
+builder.Services.AddSingleton<ConflictDetectorViewModel>();
+builder.Services.AddSingleton<MainPage>();
+{% endhighlight %}
+{% endtabs %}
+
+**Step 8: Build the conflict DataGrid**
+
+Bind an `SfDataGrid` to the conflict pairs. Each row shows Req A, Req B, Status, and Explanation. The row background is red to mark conflicts.
 
 {% tabs %}
 {% highlight xaml %}
-
 <syncfusion:SfDataGrid ItemsSource="{Binding VisiblePairs}"
                        AutoGenerateColumnsMode="None"
                        SelectionMode="Single"
@@ -207,91 +234,37 @@ The page shows one DataGrid for the imported requirements and one DataGrid for t
         <syncfusion:DataGridTextColumn MappingName="Explanation" HeaderText="Explanation" />
     </syncfusion:SfDataGrid.Columns>
 </syncfusion:SfDataGrid>
-
 {% endhighlight %}
 {% endtabs %}
 
-The code-behind handler passes the tapped row to the ViewModel, which opens the conflict details:
+The code-behind handler opens the conflict details for the tapped row:
 
 {% tabs %}
 {% highlight c# %}
-
 private void OnConflictCellTapped(object? sender, DataGridCellTappedEventArgs e)
 {
     if (BindingContext is ConflictDetectorViewModel viewModel && e.RowData is ConflictPairRow row)
         viewModel.SelectPairCommand.Execute(row);
 }
-
 {% endhighlight %}
 {% endtabs %}
 
-### Step 6: Run the analysis from the ViewModel
+## How It Works
 
-The ViewModel owns the imported requirements, the analysis state, and the commands. The **Detect Conflicts** command is enabled only when at least two requirements are loaded. While the analysis runs, the ViewModel sets a busy state. If the call fails, the imported requirements stay loaded, so the user can retry.
+For up to 40 requirements, the app sends the full set to the model in one request. For a larger set, the model first lists candidate pairs, and a second request validates only the requirements in those pairs. The model reports only contradictions, opposing business rules, and mutually exclusive requirements. The app stores the pairs in memory for the current session and shows only those pairs in the grid. Requirements with no conflict do not appear in the output.
 
-{% tabs %}
-{% highlight c# %}
+Each row shows the two requirement IDs, the status, and the explanation. Tap a row to see the original text of both requirements, the explanation, and the suggested resolution. The sample also includes search, import from `.xlsx` and `.csv` files, and export to Excel or PDF.
 
-[RelayCommand(CanExecute = nameof(CanDetect))]
-private async Task DetectConflictsAsync()
-{
-    try
-    {
-        IsBusy = true;
-        AnalysisState = AnalysisState.Running;
-        StatusMessage = "Detecting conflicts…";
-        var results = await _analyzer.AnalyzeAsync(_repository.GetAll());
-        _repository.ReplaceConflicts(results);
-        AnalysisState = AnalysisState.Succeeded;
-        RequirementsReviewed = TotalRequirements;
-        PublishPairs(results);
-        StatusMessage = results.Count == 0
-            ? "Analysis complete. No conflicts found."
-            : $"Analysis complete. {results.Count} conflict pair(s).";
-    }
-    catch (Exception ex)
-    {
-        AnalysisState = AnalysisState.Failed;
-        StatusMessage = ex.Message;
-    }
-    finally
-    {
-        IsBusy = false;
-    }
-}
+## Output
 
-{% endhighlight %}
-{% endtabs %}
+After a successful analysis, the grid lists each conflict pair. A requirement that conflicts with two other requirements appears in two rows.
 
-### Step 7: Import requirements
-
-The **Import** command accepts `.xlsx` and `.csv` files. The file must have the columns **Requirement ID** and **Requirement Text**. The header match is case-insensitive, and extra columns are ignored. Rows with a blank ID or blank text are skipped. When an ID appears more than once in a file, the first row wins. A successful import replaces the current requirement set and clears the previous results.
-
-The sample also includes a **Load sample** command that loads a built-in set of requirements. Use it to try the app without a file.
-
-### Step 8: Filter, search, and open a conflict
-
-The search box filters the conflict pairs by requirement ID, requirement text, and explanation. Tap a row to open the conflict details. The details panel shows:
-
-- Requirement A: ID and original text
-- Requirement B: ID and original text
-- AI explanation
-- Suggested resolution
-
-### Step 9: Export the report
-
-**Export Report** is enabled after a successful analysis. The user chooses PDF or Excel, and the app saves the report to the Downloads folder. After the save, the app asks whether to open the file. Both formats include each conflict pair with the requirement IDs and texts, the explanation, and the suggested resolution.
-
-## Limitations
-
-- The AI model decides which requirements conflict. Review each result before you act on it.
-- Results and imported requirements exist only in memory. Closing the app clears them.
-- Analysis depends on the Azure OpenAI deployment and network connection. A failed call shows the error message in the status bar.
+You can find the complete sample in the [MAUI AI use-case demos repository](https://github.com/syncfusion/maui-ai-usecase-demos/tree/conflict/AI%20Solutions/DataGrid/ConflictDetector/ConflictDetector).
 
 ## See Also
 
-- [Syncfusion® Essential Studio® for .NET MAUI](https://help.syncfusion.com/maui/introduction/overview)
-
-- [Syncfusion® Licensing in .NET MAUI](https://help.syncfusion.com/maui/licensing/overview)
-
-- [Essential Studio UI Kit for .NET MAUI](https://help.syncfusion.com/maui/uikit/overview)
+- [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites)
+- [DataGrid getting started](https://help.syncfusion.com/maui/datagrid/getting-started)
+- [Sorting](https://help.syncfusion.com/maui/datagrid/sorting)
+- [Filtering](https://help.syncfusion.com/maui/datagrid/filtering)
+- [Azure OpenAI overview](https://azure.microsoft.com/en-us/products/ai-foundry/models/openai#ProductOverview)
