@@ -2328,7 +2328,7 @@ When `IsTextWrappingEnabled` is set to true, the selected text wraps to multiple
 {% tabs %}
 {% highlight xaml %}
 
-<editors:SfAutocomplete x:Name="countryAutoComplete"
+<editors:SfAutocomplete x:Name="countryAutocomplete"
                         FontSize="16"
                         IsClearButtonVisible="False"
                         ItemsSource="{Binding CountryList}"
@@ -2341,7 +2341,7 @@ When `IsTextWrappingEnabled` is set to true, the selected text wraps to multiple
 {% endhighlight %}
 {% highlight c# %}
 
-SfAutocomplete autoComplete = new SfAutocomplete()
+SfAutocomplete autocomplete = new SfAutocomplete()
 {
     FontSize = 16,
     IsClearButtonVisible = false,

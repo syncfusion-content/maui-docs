@@ -149,9 +149,9 @@ With [MarkdownStyleSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
 
 N> Always specify the font size with the "px" unit (e.g., H1FontSize="32px") to ensure consistent rendering across all platforms.
 
-## Customize mermaid diagram navigation
+## Show mermaid toolbar
 
-The [].NET MAUI Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) provides an interactive navigation toolbar for Mermaid diagrams through the `ShowMermaidToolbar` property. This property is of type `bool` and the default value is `false`.
+The [.NET MAUI Markdown Viewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.MarkdownViewer.SfMarkdownViewer.html) provides an interactive navigation toolbar for Mermaid diagrams through the `ShowMermaidToolbar` property. This property is of type `bool` and the default value is `false`.
 
 When ShowMermaidToolbar is enabled, a floating toolbar is displayed for Mermaid diagrams, allowing users to zoom, pan, and reset the diagram view. The toolbar is displayed only when the markdown content contains one or more Mermaid diagrams.
 
@@ -171,7 +171,7 @@ Users can also interact with Mermaid diagrams using mouse and touch gestures.
 {% highlight xaml %}
 
 <StackLayout Padding="0" Spacing="0">
-        <Frame Margin="16,16,16,8" Padding="0" CornerRadius="8" BorderColor="#E0E0E0" HasShadow="True">
+        <Border Margin="16,16,16,8" Padding="0" CornerRadius="8" BorderColor="#E0E0E0" HasShadow="True">
             <StackLayout Spacing="8" Padding="12">
                 <Label Text="Test 1: Simple Flowchart Diagram" FontSize="14" FontAttributes="Bold"/>
                 <sync:SfMarkdownViewer ShowMermaidToolbar="True"
@@ -182,7 +182,7 @@ Users can also interact with Mermaid diagrams using mouse and touch gestures.
                     </sync:SfMarkdownViewer.Settings>
                 </sync:SfMarkdownViewer>
             </StackLayout>
-        </Frame>
+        </Border>
 </StackLayout>
 
 {% endhighlight %}
