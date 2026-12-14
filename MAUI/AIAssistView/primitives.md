@@ -25,12 +25,21 @@ The following example sets the placeholder and handles the prompt that the user 
                               SendPrompt="OnSendPrompt" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="7" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
 {
+    public MainPage()
+    {
+        InitializeComponent();
+        SfPromptInputView promptInputView = new SfPromptInputView();
+        promptInputView.Placeholder = "Ask a question";
+        promptInputView.SendPrompt += OnSendPrompt;
+        this.Content = promptInputView;
+    }
+
     private void OnSendPrompt(object sender, SendPromptEventArgs e)
     {
         string prompt = e.Text;
@@ -431,6 +440,28 @@ Set `TooltipTemplate` to replace the tooltip content. The binding context of the
 </syncfusion:SfPromptInputView>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 14" %}
+
+using Microsoft.Maui.Graphics;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfPromptInputView promptInputView = new SfPromptInputView();
+        promptInputView.TooltipTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { Padding = new Thickness(8, 4), BackgroundColor = Colors.Black, TextColor = Colors.White };
+            label.SetBinding(Label.TextProperty, ".");
+            return label;
+        });
+        this.Content = promptInputView;
+    }
+}
+
+{% endhighlight %}
 {% endtabs %}
 
 #### Auto suggestion template
@@ -481,6 +512,51 @@ The following example sets every template on the prompt input view. Each templat
         </syncfusion:PromptAutoSuggestionOverlay>
     </syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
 </syncfusion:SfPromptInputView>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="26 39" %}
+
+using Microsoft.Maui.Graphics;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfPromptInputView promptInputView = new SfPromptInputView();
+        promptInputView.SendButtonTemplate = new DataTemplate(() => new Label { Text = "Send", VerticalOptions = LayoutOptions.Center });
+        promptInputView.StopRespondingTemplate = new DataTemplate(() => new Label { Text = "Stop", VerticalOptions = LayoutOptions.Center });
+        promptInputView.AttachmentItemTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { VerticalOptions = LayoutOptions.Center };
+            label.SetBinding(Label.TextProperty, "FileName");
+            return label;
+        });
+        promptInputView.TooltipTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { Padding = new Thickness(8, 4), BackgroundColor = Colors.Black, TextColor = Colors.White };
+            label.SetBinding(Label.TextProperty, ".");
+            return label;
+        });
+
+        PromptAutoSuggestionOverlay overlay = new PromptAutoSuggestionOverlay();
+        overlay.AutoSuggestionTemplate = new DataTemplate(() =>
+        {
+            var label = new Label();
+            label.SetBinding(Label.TextProperty, "Text");
+            return label;
+        });
+        overlay.GroupHeaderTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { FontAttributes = FontAttributes.Bold };
+            label.SetBinding(Label.TextProperty, ".");
+            return label;
+        });
+        promptInputView.PromptAutoSuggestionOverlay = overlay;
+        this.Content = promptInputView;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
@@ -830,6 +906,28 @@ Set `TooltipTemplate` to replace the default tooltip content. When it is `null`,
         </DataTemplate>
     </syncfusion:SfConversationView.TooltipTemplate>
 </syncfusion:SfConversationView>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 14" %}
+
+using Microsoft.Maui.Graphics;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfConversationView conversationView = new SfConversationView();
+        conversationView.TooltipTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { Padding = new Thickness(8, 4), BackgroundColor = Colors.Black, TextColor = Colors.White };
+            label.SetBinding(Label.TextProperty, ".");
+            return label;
+        });
+        this.Content = conversationView;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
@@ -1271,6 +1369,7 @@ public partial class MainPage : ContentPage
 
 [SelectedModelTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModelTemplate) replaces the content that shows the selected model on the picker button. Its binding context is the selected `ModelInfo`, or `null` when no model is selected.
 
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="9" %}
 
 <ContentPage.BindingContext>
@@ -1287,11 +1386,37 @@ public partial class MainPage : ContentPage
 </syncfusion:SfModelPicker>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfModelPicker picker = new SfModelPicker();
+        ViewModel viewModel = new ViewModel();
+        picker.BindingContext = viewModel;
+        picker.SetBinding(SfModelPicker.ModelsProperty, "Models");
+        picker.SelectedModelTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { VerticalOptions = LayoutOptions.Center };
+            label.SetBinding(Label.TextProperty, "DisplayName");
+            return label;
+        });
+        this.Content = picker;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 #### Model item template
 
 [ModelItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelItemTemplate) replaces each row in the model list. Its binding context is the `ModelInfo` of that row, so bindings reach `DisplayName`, `Consumption`, and the other `ModelInfo` properties.
 
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="10 11" %}
 
 <ContentPage.BindingContext>
@@ -1310,6 +1435,39 @@ public partial class MainPage : ContentPage
 </syncfusion:SfModelPicker>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="19 21 22" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfModelPicker picker = new SfModelPicker();
+        ViewModel viewModel = new ViewModel();
+        picker.BindingContext = viewModel;
+        picker.SetBinding(SfModelPicker.ModelsProperty, "Models");
+        picker.ModelItemTemplate = new DataTemplate(() =>
+        {
+            var grid = new Grid { Padding = new Thickness(16, 8) };
+            grid.ColumnDefinitions.Add(new ColumnDefinition(GridLength.Star));
+            grid.ColumnDefinitions.Add(new ColumnDefinition(GridLength.Auto));
+            var nameLabel = new Label { VerticalOptions = LayoutOptions.Center };
+            nameLabel.SetBinding(Label.TextProperty, "DisplayName");
+            var consumptionLabel = new Label { VerticalOptions = LayoutOptions.Center };
+            consumptionLabel.SetBinding(Label.TextProperty, "Consumption");
+            Grid.SetColumn(consumptionLabel, 1);
+            grid.Children.Add(nameLabel);
+            grid.Children.Add(consumptionLabel);
+            return grid;
+        });
+        this.Content = picker;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ### Events and commands
 
@@ -3464,6 +3622,7 @@ public partial class MainPage : ContentPage
 
 [RowTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_RowTemplate) replaces the content of each span row. Its binding context is the [AgentTraceSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html) of the row.
 
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6 7" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace">
@@ -3475,11 +3634,34 @@ public partial class MainPage : ContentPage
 </syncfusion:SfAgentTrace>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11 12 13 14 15" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAgentTrace agentTrace = new SfAgentTrace();
+        agentTrace.RowTemplate = new DataTemplate(() =>
+        {
+            var label = new Label();
+            label.SetBinding(Label.TextProperty, "Name");
+            return label;
+        });
+        this.Content = agentTrace;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 #### Details template
 
 [DetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_DetailsTemplate) replaces the details panel that opens for a span. Its binding context is the [AgentTraceSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html) that the user opened.
 
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6 7" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace">
@@ -3491,11 +3673,34 @@ public partial class MainPage : ContentPage
 </syncfusion:SfAgentTrace>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11 12 13 14 15" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAgentTrace agentTrace = new SfAgentTrace();
+        agentTrace.DetailsTemplate = new DataTemplate(() =>
+        {
+            var label = new Label();
+            label.SetBinding(Label.TextProperty, "Detail");
+            return label;
+        });
+        this.Content = agentTrace;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 #### Empty template
 
 [EmptyTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_EmptyTemplate) replaces the view that the trace shows when it has no spans. Its binding context is an [AgentTraceTemplateContext](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceTemplateContext.html), which gives the trace data and its state.
 
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6 7" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace">
@@ -3507,6 +3712,23 @@ public partial class MainPage : ContentPage
 </syncfusion:SfAgentTrace>
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAgentTrace agentTrace = new SfAgentTrace();
+        agentTrace.EmptyTemplate = new DataTemplate(() => new Label { Text = "No activity yet." });
+        this.Content = agentTrace;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ### Events and commands
 
@@ -3777,6 +3999,27 @@ The [ToolApprovalGroupView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.
 
 <syncfusion:ToolApprovalGroupView x:Name="approvalGroup"
                                   ItemsSource="{Binding PendingToolCalls}" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12 13 14 15" %}
+
+using Syncfusion.Maui.AIAssistView;
+using System.Collections.ObjectModel;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        ToolApprovalGroupView approvalGroup = new ToolApprovalGroupView();
+        approvalGroup.ItemsSource = new ObservableCollection<AssistToolCallPartItem>
+        {
+            new AssistToolCallPartItem(toolCallId: "call-3", toolName: "delete_file", displayName: "Delete file"),
+            new AssistToolCallPartItem(toolCallId: "call-4", toolName: "send_email", displayName: "Send email"),
+        };
+        this.Content = approvalGroup;
+    }
+}
 
 {% endhighlight %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="9 10 11 12" %}

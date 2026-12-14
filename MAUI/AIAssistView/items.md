@@ -475,6 +475,23 @@ Set the `ReasoningEffort` property to ask the provider for more or less reasonin
                            ReasoningEffort="High" />
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ShowReasoning = true;
+        assistView.ReasoningEffort = ReasoningEffort.High;
+        this.Content = assistView;
+    }
+}
+
+{% endhighlight %}
 {% endtabs %}
 
 ### Stream the reasoning summary

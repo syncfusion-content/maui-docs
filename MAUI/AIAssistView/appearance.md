@@ -1320,6 +1320,22 @@ The AI AssistView control displays tooltips for certain buttons and icons to hel
                            ShowTooltip="False" />
 
 {% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ShowTooltip = false;
+        this.Content = assistView;
+    }
+}
+
+{% endhighlight %}
 {% endtabs %}
 
 ### Tooltip customization
@@ -1336,6 +1352,28 @@ The AI AssistView control allows you to customize the appearance and content of 
         </DataTemplate>
     </syncfusion:SfAIAssistView.TooltipTemplate>
 </syncfusion:SfAIAssistView>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 14" %}
+
+using Microsoft.Maui.Graphics;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.TooltipTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { Padding = new Thickness(8, 4), BackgroundColor = Colors.Black, TextColor = Colors.White };
+            label.SetBinding(Label.TextProperty, ".");
+            return label;
+        });
+        this.Content = assistView;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
