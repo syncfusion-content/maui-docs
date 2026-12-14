@@ -1,7 +1,7 @@
 ---
 layout: post
 title: ScreenTip in .NET MAUI Ribbon control | Syncfusion®
-description: Learn how to show a ScreenTip with a title and description on the ribbon items of the Syncfusion® .NET MAUI Ribbon (SfRibbon) control and customize it using templates.
+description: Learn how to show a ScreenTip with a title and text on items in the Syncfusion® .NET MAUI Ribbon (SfRibbon) and customize it with templates.
 platform: maui
 control: SfRibbon
 documentation: ug
