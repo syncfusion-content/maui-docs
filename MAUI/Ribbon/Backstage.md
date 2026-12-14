@@ -190,7 +190,9 @@ An `SfRibbonBackstageSeparator` draws a divider between items. It can be added t
 
 ## Open and close the backstage
 
-The `IsBackstageOpen` property of the `SfRibbon` gets or sets whether the backstage is open. It takes effect only when the `Backstage` property is set. When the backstage opens, the first enabled tab item is selected.
+The backstage can be opened or closed programmatically using the `IsBackstageOpen` property of the `SfRibbon` control. Set this property to `True` to open the backstage and `False` to close it.
+
+The `IsBackstageOpen` property works only when the `Backstage` property is configured. When the backstage opens, the first enabled tab item is selected.
 
 {% tabs %}
 {% highlight XAML %}
@@ -274,7 +276,9 @@ The back button is displayed above the navigation pane and closes the backstage 
 * **BackButtonCommand**: Specifies the command that is executed when the back button is clicked. If the command cannot execute, the backstage stays open.
 * **BackButtonCommandParameter**: Specifies the parameter that is passed to the `BackButtonCommand`.
 
-The `BackButtonClick` event is raised after the `BackButtonCommand` is executed. Set the `Handled` property of the `SfRibbonBackstageBackButtonEventArgs` to `true` to keep the backstage open.
+The `BackButtonClick` event is raised when the back button is clicked, after the `BackButtonCommand` is executed. This event allows you to customize the back button behavior, such as preventing the backstage from closing when there are unsaved changes. Set the `Handled` property of the `SfRibbonBackstageBackButtonEventArgs` to `true` to keep the backstage open.
+
+By default, clicking the back button closes the backstage. To keep it open, set the `Handled` property of the `SfRibbonBackstageBackButtonEventArgs` to `true` in the event handler.
 
 {% tabs %}
 {% highlight XAML %}
