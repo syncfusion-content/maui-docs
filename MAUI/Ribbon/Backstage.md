@@ -302,7 +302,7 @@ private void OnBackButtonClick(object? sender, SfRibbonBackstageBackButtonEventA
 
 ## Platform behavior
 
-The backstage is displayed in place of the ribbon content on Windows, MacCatalyst, Android, and iOS. The item types, selection, and back button work the same way on all these platforms. Pressing the Escape key to close the backstage applies to devices that have a keyboard.
+The backstage is displayed in place of the ribbon content on Windows, MacCatalyst, Android, and iOS. The item types, selection, and back button work the same way on all these platforms.
 
 ## See also
 
