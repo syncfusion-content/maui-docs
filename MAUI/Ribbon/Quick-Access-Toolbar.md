@@ -48,7 +48,15 @@ Items can be added to the Quick Access Toolbar in the following ways:
 * Pinning ribbon items through code.
 * Pinning ribbon items through the user interface at run time.
 
-N> The `SfRibbonGallery`, `SfRibbonItemHost`, and `SfRibbonItemsHost` items cannot be pinned to the Quick Access Toolbar.
+N> The `SfRibbonGallery`, `SfRibbonItemHost`, `SfRibbonItemsHost`, and `SfRibbonComboBox` items are not supported in the Quick Access Toolbar.
+
+### Add items of the SfRibbonItemsHost
+
+The items inside an `SfRibbonItemsHost` must be added to the Quick Access Toolbar manually, by adding them to the `Items` collection of the toolbar as shown in the previous section. Note the following behavior:
+
+* These items are not listed in the customize menu of the toolbar, so they cannot be selected there.
+* These items are available in the **Customize quick access toolbar** dialog.
+* If these items are removed from the toolbar, they must be added again manually.
 
 ### Add items using the Items collection
 
@@ -126,7 +134,7 @@ bool isUnpinned = ribbon.QuickAccessToolbar.Unpin(pasteButton);
 
 The copy uses the command of the source item. It also stays in sync with the `Text`, `Icon`, and `IsEnabled` values of the source item. For a toggle button, the `IsChecked` state is kept in sync in both directions.
 
-N> An item is not pinned when it is already pinned, when its type is not supported, or when its text matches the text of a pinned item (ignoring case). For an `SfRibbonComboBox`, the `Header` is used for the match when it is set. Set the `Text` property on the items to avoid duplicates.
+N> An item is not pinned when it is already pinned, when its type is not supported, or when its text matches the text of a pinned item (ignoring case). Set the `Text` property on the items to avoid duplicates.
 
 ### Pin and unpin items using the context menu
 
@@ -135,6 +143,8 @@ At run time, users can right-click a ribbon item and select **Add to Quick Acces
 ### Pin and unpin items using the customize menu
 
 The Quick Access Toolbar has a customize menu. The menu lists the pinnable ribbon items that have text. Selecting an entry pins the item, or unpins it if it is already pinned.
+
+A check mark is shown beside the items that are already pinned.
 
 The menu can also contain the following entries:
 
@@ -172,7 +182,7 @@ quickAccessToolbar.MenuItems.Add(new SfRibbonMenuItem
 
 #### Handle the More Commands entry
 
-When the user selects **More Commands**, the ribbon opens its own customize dialog. To open your own dialog instead, handle the `MoreCommandsRequested` event. To hide the entry, set the `ShowMoreCommands` property to `false`.
+When the user selects **More Commands**, the ribbon opens its own **Customize quick access toolbar** dialog. In this dialog, users can choose commands from the ribbon, add or remove them by using the **Add** and **Remove** buttons, change their order by using the **Up** and **Down** buttons, restore the toolbar by using **Reset**, and change the toolbar position and the **Always show command labels** option. The changes are applied when the user selects **OK**. To open your own dialog instead, handle the `MoreCommandsRequested` event. To hide the entry, set the `ShowMoreCommands` property to `false`.
 
 {% tabs %}
 {% highlight XAML %}
