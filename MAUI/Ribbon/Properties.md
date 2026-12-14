@@ -201,18 +201,6 @@ keywords: .net maui ribbon, maui ribbon properties, sfribbon properties, ribbon 
 </tr>
 
 <tr>
-<td><a href="" aria-label="View LauncherButtonCommand property in API reference">LauncherButtonCommand</a></td>
-<td><a href="" aria-label="View ICommand type in API reference">ICommand</a></td>
-<td>Gets or sets the command executed when the launcher button of the group is clicked. The command is executed after the <code>LauncherButtonClick</code> event is raised, and only when its <code>CanExecute</code> method returns <code>true</code>. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
-<td><a href="" aria-label="View LauncherButtonCommandParameter property in API reference">LauncherButtonCommandParameter</a></td>
-<td><a href="" aria-label="View object type in API reference">object</a></td>
-<td>Gets or sets the parameter passed to the <code>LauncherButtonCommand</code>. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
 <td><a href="" aria-label="View OverflowItemDisplayMode property in API reference">OverflowItemDisplayMode</a></td>
 <td><a href="" aria-label="View RibbonOverflowMode enum in API reference">RibbonOverflowMode</a></td>
 <td>Gets or sets where the overflow items of the group are displayed in the Simplified layout. Use <code>TabLevel</code> to list them in the overflow flyout of the tab, or <code>GroupLevel</code> to list them in an overflow flyout of the group. The default value is <code>TabLevel</code>. This property is supported on Windows and MacCatalyst only.</td>
@@ -288,18 +276,6 @@ keywords: .net maui ribbon, maui ribbon properties, sfribbon properties, ribbon 
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
-
-<tr>
-<td><a href="" aria-label="View Command property in API reference">Command</a></td>
-<td><a href="" aria-label="View ICommand type in API reference">ICommand</a></td>
-<td>Gets or sets the command executed when the item is clicked. The command is executed only when its <code>CanExecute</code> method returns <code>true</code>, and it is shared with the copy of the item in the quick access toolbar. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
-<td><a href="" aria-label="View CommandParameter property in API reference">CommandParameter</a></td>
-<td><a href="" aria-label="View object type in API reference">object</a></td>
-<td>Gets or sets the parameter passed to the <code>Command</code>. The default value is <code>null</code>.</td>
 </tr>
 
 <tr>
@@ -429,18 +405,6 @@ The following properties are available on <code>SfRibbonDropDownButton</code> an
 </tr>
 
 <tr>
-<td><a href="" aria-label="View Command property in API reference">Command</a></td>
-<td><a href="" aria-label="View ICommand type in API reference">ICommand</a></td>
-<td>Gets or sets the command executed when the menu item is clicked. The command is executed only when its <code>CanExecute</code> method returns <code>true</code>. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
-<td><a href="" aria-label="View CommandParameter property in API reference">CommandParameter</a></td>
-<td><a href="" aria-label="View object type in API reference">object</a></td>
-<td>Gets or sets the parameter passed to the <code>Command</code>. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
 <td><a href="" aria-label="View Icon property in API reference">Icon</a></td>
 <td><a href="" aria-label="View ImageSource type in API reference">ImageSource</a></td>
 <td>Gets or sets the icon displayed in the menu item. The default value is <code>null</code>.</td>
@@ -449,7 +413,7 @@ The following properties are available on <code>SfRibbonDropDownButton</code> an
 <tr>
 <td><a href="" aria-label="View IsEnabled property in API reference">IsEnabled</a></td>
 <td><a href="" aria-label="View bool type in API reference">bool</a></td>
-<td>Determines whether the menu item is enabled. A disabled menu item cannot be clicked, and its <code>Command</code> is not executed. The default value is <code>true</code>.</td>
+<td>Determines whether the menu item is enabled. A disabled menu item cannot be clicked. The default value is <code>true</code>.</td>
 </tr>
 
 <tr>
@@ -779,18 +743,6 @@ The quick access toolbar is supported on Windows and MacCatalyst only.
 </tr>
 
 <tr>
-<td><a href="" aria-label="View BackButtonCommand property in API reference">BackButtonCommand</a></td>
-<td><a href="" aria-label="View ICommand type in API reference">ICommand</a></td>
-<td>Gets or sets the command executed when the back button is clicked. When the command cannot execute, clicking the back button does nothing, and the backstage stays open. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
-<td><a href="" aria-label="View BackButtonCommandParameter property in API reference">BackButtonCommandParameter</a></td>
-<td><a href="" aria-label="View object type in API reference">object</a></td>
-<td>Gets or sets the parameter passed to the <code>BackButtonCommand</code>. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
 <td><a href="" aria-label="View FooterItems property in API reference">FooterItems</a></td>
 <td><a href="" aria-label="View ObservableCollection&lt;SfRibbonBackstageItem&gt; type in API reference">ObservableCollection&lt;SfRibbonBackstageItem&gt;</a></td>
 <td>Gets the collection of items displayed at the bottom of the navigation pane. The collection does not accept tab items.</td>
@@ -873,18 +825,6 @@ The quick access toolbar is supported on Windows and MacCatalyst only.
 </tr>
 
 <tr>
-<td><a href="" aria-label="View Command property in API reference">Command</a></td>
-<td><a href="" aria-label="View ICommand type in API reference">ICommand</a></td>
-<td>Gets or sets the command executed when the button item is clicked. The command is executed only when its <code>CanExecute</code> method returns <code>true</code>. The <code>Click</code> event is raised in either case. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
-<td><a href="" aria-label="View CommandParameter property in API reference">CommandParameter</a></td>
-<td><a href="" aria-label="View object type in API reference">object</a></td>
-<td>Gets or sets the parameter passed to the <code>Command</code>. The default value is <code>null</code>.</td>
-</tr>
-
-<tr>
 <td><a href="" aria-label="View Icon property in API reference">Icon</a></td>
 <td><a href="" aria-label="View ImageSource type in API reference">ImageSource</a></td>
 <td>Gets or sets the icon displayed in the button item. The default value is <code>null</code>.</td>
@@ -893,7 +833,7 @@ The quick access toolbar is supported on Windows and MacCatalyst only.
 <tr>
 <td><a href="" aria-label="View IsEnabled property in API reference">IsEnabled</a></td>
 <td><a href="" aria-label="View bool type in API reference">bool</a></td>
-<td>Determines whether the button item is enabled. A disabled item cannot be clicked, its <code>Command</code> is not executed, and the <code>Click</code> event is not raised. The default value is <code>true</code>.</td>
+<td>Determines whether the button item is enabled. A disabled item cannot be clicked. The default value is <code>true</code>.</td>
 </tr>
 
 <tr>
