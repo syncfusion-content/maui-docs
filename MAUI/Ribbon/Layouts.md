@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui ribbon, maui ribbon simplified layout, maui ribbon normal layout, layoutmodeoptions, activelayoutmode, ribbon displayoptions.
 ---
 
-# Simplified Layout in .NET MAUI Ribbon (SfRibbon)
+# Simplified Layout in .NET MAUI Ribbon
 
 The .NET MAUI Ribbon (SfRibbon) supports two layouts. The Normal layout arranges the items of each group in up to three rows. The Simplified layout arranges the items in a single row, which uses less vertical space. Items that do not fit in the single row can be listed in an overflow menu.
 
@@ -30,13 +30,11 @@ The `LayoutModeOptions` property of the `SfRibbon` specifies the layouts that us
 * `Simplified`: Allows only the Simplified layout.
 * `Normal, Simplified`: Allows both layouts. This is the default value.
 
-The value must contain at least one layout. Otherwise, an `ArgumentOutOfRangeException` is thrown.
-
 N> If the active layout is removed from `LayoutModeOptions`, the remaining layout becomes active.
 
 ## Set the layout at startup
 
-The `ActiveLayoutMode` property of type `RibbonLayoutMode` specifies the layout that the Ribbon uses. Its default value is `Normal`. The value must be allowed by `LayoutModeOptions`. Otherwise, an `ArgumentOutOfRangeException` is thrown.
+The `ActiveLayoutMode` property of type `RibbonLayoutMode` specifies the layout that the Ribbon uses. Its default value is `Normal`.
 
 The following code example loads the Ribbon in the Simplified layout only.
 

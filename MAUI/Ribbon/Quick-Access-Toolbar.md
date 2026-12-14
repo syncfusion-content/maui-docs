@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui ribbon, maui ribbon quick access toolbar, sfribbonquickaccesstoolbar, ribbon qat, maui ribbon pin items.
 ---
 
-# Quick Access Toolbar in .NET MAUI Ribbon (SfRibbon)
+# Quick Access Toolbar in .NET MAUI Ribbon
 
 The Quick Access Toolbar (QAT) holds copies of the ribbon items that are used most often, so users can run them with one click. It is shown above or below the ribbon. In the .NET MAUI Ribbon, the QAT is defined by using the `SfRibbonQuickAccessToolbar` class.
 

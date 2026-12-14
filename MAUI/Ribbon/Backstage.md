@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui ribbon, maui ribbon backstage, sfribbonbackstage, ribbon file menu, maui backstage view.
 ---
 
-# Backstage in .NET MAUI Ribbon (SfRibbon)
+# Backstage in .NET MAUI Ribbon
 
 The backstage is a full-size view that is displayed in place of the ribbon content. It hosts application-level tasks such as opening, saving, printing, and managing settings. In the .NET MAUI Ribbon, the backstage is defined by using the `SfRibbonBackstage` class and is assigned to the `Backstage` property of the `SfRibbon`.
 
@@ -299,7 +299,3 @@ private void OnBackButtonClick(object? sender, SfRibbonBackstageBackButtonEventA
 
 {% endhighlight %}
 {% endtabs %}
-
-## Platform behavior
-
-The backstage is displayed in place of the ribbon content on Windows, MacCatalyst, Android, and iOS. The item types, selection, and back button work the same way on all these platforms.

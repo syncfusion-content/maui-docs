@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui ribbon, maui ribbon gallery, sfribbongallery, sfribbongalleryitem, ribbon gallery grouping, ribbon gallery selection.
 ---
 
-# Gallery in .NET MAUI Ribbon (SfRibbon)
+# Gallery in .NET MAUI Ribbon
 
 The `SfRibbonGallery` displays a list of selectable items in a grid inside a ribbon group. The gallery shows a limited number of rows, and you can use the scroll buttons to move through the items. The expand button opens a popup that shows all the items, grouped by category.
 

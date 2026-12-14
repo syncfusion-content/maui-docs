@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui ribbon, maui ribbon screentip, sfribbonscreentip, ribbon tooltip, maui ribbon hover tip.
 ---
 
-# ScreenTip in .NET MAUI Ribbon (SfRibbon)
+# ScreenTip in .NET MAUI Ribbon
 
 A `ScreenTip` is an enhanced tooltip that shows a popup when the pointer rests on a ribbon item. The popup gives a title and a short description of what the item does. In the .NET MAUI Ribbon, a screen tip is defined by using the `SfRibbonScreenTip`class.
 
