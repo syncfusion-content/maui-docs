@@ -19,8 +19,6 @@ Before proceeding, ensure that Azure OpenAI is configured and integrated with yo
 
 The `GetResultsFromAI` method sends the user's natural-language request to Azure OpenAI with a system message that restricts the model to exact fruit names from the menu. It returns the trimmed model response, which contains one fruit name per line, and the ViewModel uses that response to select the matching fruits.
 
-The method throws an `InvalidOperationException` when the API key is still the placeholder value, when Azure OpenAI returns HTTP 401 or 404, or when the response has no content.
-
 {% tabs %}
 {% highlight c# %}
 
@@ -75,20 +73,7 @@ public async Task<string> GetResultsFromAI(
 
 ## Implementing AI-Powered Multi-Selection
 
-**Step 1: Install the required packages**
-
-The sample uses `Syncfusion.Maui.Inputs` for `SfComboBox`, `Syncfusion.Maui.Core` for `SfTextInputLayout`, and `Azure.AI.OpenAI` for Azure OpenAI integration. Install the Azure OpenAI SDK version used by the sample:
-
-{% tabs %}
-{% highlight powershell %}
-Install-Package Azure.AI.OpenAI -Version 2.1.0
-{% endhighlight %}
-{% highlight bash %}
-dotnet add package Azure.AI.OpenAI --version 2.1.0
-{% endhighlight %}
-{% endtabs %}
-
-**Step 2: Create the fruit model**
+**Step 1: Create the fruit model**
 
 Each item in the menu is represented by `FruitModel`. The `Diet` property contains the nutrition and health tags sent to Azure OpenAI with each fruit name. `IsSelected` keeps the checkbox and selected-item tokens in sync.
 
@@ -125,7 +110,7 @@ public class FruitModel : INotifyPropertyChanged
 
 The sample ViewModel builds a menu of 50 fruit entries. Each entry includes a name, price, category, and tag string such as `VitaminC`, `LowSugar`, `Fiber`, or `Immunity`.
 
-**Step 3: Implement the selection ViewModel**
+**Step 2: Implement the selection ViewModel**
 
 The ViewModel receives `IFruitSelectionAIService` through DI and exposes the fruit list, `SelectedItems`, query, busy and error states, and commands for searching and clearing. It builds a prompt from the current fruit names and their health tags. The prompt asks Azure OpenAI to interpret the user's request, return exact menu names one per line, and return no more than 10 matches.
 
@@ -216,7 +201,7 @@ public async Task AskAIAsync(string? query)
 
 The response parsing splits the text into lines, trims list markers, removes duplicates, ignores `Empty` and introductory text, and limits the result to 10 names. `ApplyAISelection` resets the prior selection before selecting the new matches. Manual checkbox changes use `SetSelection` so the same ViewModel state drives both checkboxes and ComboBox tokens.
 
-**Step 4: Register the service, ViewModel, and page**
+**Step 3: Register the service, ViewModel, and page**
 
 Register the service, ViewModel, and page in `MauiProgram.cs`. The app resolves the page through DI, and the page constructor assigns the injected ViewModel as its `BindingContext`.
 
@@ -228,7 +213,7 @@ builder.Services.AddSingleton<SmartAIComboBoxPage>();
 {% endhighlight %}
 {% endtabs %}
 
-**Step 5: Build the selection page**
+**Step 4: Build the selection page**
 
 The page places an `Entry` in `SfTextInputLayout`. Its trailing view shows a search icon before a search, a loading indicator during the request, and a clear icon after results are available. Pressing Enter or tapping search starts the same ViewModel request. An error banner displays `ErrorMessage` and offers a dismiss command.
 
@@ -277,7 +262,7 @@ The MultiSelect ComboBox binds its item source and selection to the ViewModel. I
 {% endhighlight %}
 {% endtabs %}
 
-**Step 6: Connect page interactions to the ViewModel**
+**Step 5: Connect page interactions to the ViewModel**
 
 The code-behind handles UI-only actions: it invokes a search from the keyboard or search icon, closes the dropdown on clear, and opens it after the ViewModel applies AI results. Checkbox changes are delegated to `SetSelection` rather than mutating `SelectedItems` in the page.
 

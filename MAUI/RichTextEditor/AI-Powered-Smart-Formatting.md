@@ -19,8 +19,6 @@ Before proceeding, ensure that Azure OpenAI is configured and integrated with yo
 
 The `GetResultsFromAI` method sends the source content to the Azure OpenAI chat completions endpoint through `HttpClient`, with the `api-key` header and the structured-documentation prompt. It parses the JSON response into a `FormattedDocument` and converts that document to HTML. The method does not use a timeout of its own, so the caller controls cancellation through the `HttpClient` configuration.
 
-The method throws an `InvalidOperationException` when the endpoint or API key is still a placeholder, when the response has no content, or when the document is invalid. It throws an `HttpRequestException` when the HTTP response is not successful.
-
 {% tabs %}
 {% highlight c# %}
 
@@ -153,17 +151,7 @@ For this sample, the app can be structured in a simple way:
 
 This keeps the sample easy to follow and makes it easier for beginners to understand the responsibilities of each file. The sample follows the MVVM (Model-View-ViewModel) pattern, which is the recommended approach for building maintainable .NET MAUI applications.
 
-**Step 2:** Install the required packages
-
-This sample uses the Syncfusion Rich Text Editor control and the built-in .NET HTTP stack to call the Azure OpenAI REST endpoint.
-
-Install the following package if it is not already available in the project:
-
-- Syncfusion .NET MAUI Rich Text Editor package
-
-You do not need a large AI SDK for this example because the code calls the Azure OpenAI chat completions API directly using `HttpClient`.
-
-**Step 3:** Create the model for the AI response
+**Step 2:** Create the model for the AI response
 
 The AI service returns JSON data in a strict format. To make that response easy to handle, create a model that matches the JSON structure expected by the app.
 
@@ -246,7 +234,7 @@ public sealed class FormattingResult
 
 This model is simple and clear. It keeps the application logic readable and helps avoid errors when parsing the response returned by Azure OpenAI. The `Keywords`, `Notes`, `Quotes`, `CodeSnippets`, and `Tables` collections are available for future extensions. The current prompt and HTML conversion use the title, section headings, paragraphs, bullet items, numbered items, and action items defined in the JSON contract.
 
-**Step 4:** Register the formatter and page in the app
+**Step 3:** Register the formatter and page in the app
 
 In a .NET MAUI app, the simplest and most maintainable pattern is dependency injection. Register the formatter service, the `MainPageViewModel`, and the `MainPage` in `MauiProgram.cs` so that they can be resolved and injected automatically.
 
@@ -276,7 +264,7 @@ public static class MauiProgram
 
 This step is important because the `MainPage` constructor expects an instance of `MainPageViewModel`, which in turn expects an instance of `IAIFormattingService`.
 
-**Step 5:** Create the page ViewModel
+**Step 4:** Create the page ViewModel
 
 With MVVM, the page logic lives in a ViewModel instead of the code-behind file. Create a `MainPageViewModel` class that holds the input text, the formatted HTML, a busy flag, and an error message, and exposes a `FormatCommand` that the button binds to.
 
@@ -406,7 +394,7 @@ public sealed class MainPageViewModel : INotifyPropertyChanged
 
 The `FormatCommand` is disabled automatically while a request is in progress or when the input is empty, so the button cannot be tapped twice or with no content. The `IsFormatButtonVisible` property hides the button and reveals the busy indicator while the AI call is running. `RawOutput` retains the formatted document JSON returned by the service; the current page does not bind it to a visual element, but it is available for diagnostics, storage, or a future JSON preview.
 
-**Step 6:** Add the Rich Text Editor input page
+**Step 5:** Add the Rich Text Editor input page
 
 Create the page layout with the `SfRichTextEditor` control bound directly to the ViewModel. The editor's `Text` property is bound two-way to `InputText` so the raw content the user types is captured, and its `HtmlText` property is bound to `FormattedHtml` so the AI-generated document replaces the content once formatting completes.
 
@@ -458,7 +446,7 @@ Create the page layout with the `SfRichTextEditor` control bound directly to the
 
 This layout is intentionally simple so that beginners can focus on the AI data flow instead of being distracted by complex UI logic. Notice that the `Format text` button and busy indicator toggle visibility purely through data binding, without any code-behind event handlers.
 
-**Step 7:** Connect the page to the ViewModel
+**Step 6:** Connect the page to the ViewModel
 
 With the `MainPageViewModel` registered in dependency injection, the code-behind file only needs to set the `BindingContext`. All the formatting logic already lives in the ViewModel from the previous step.
 
@@ -486,7 +474,7 @@ This is the core interaction of the sample. The flow is simple:
 4. Azure OpenAI returns a well-structured JSON document, which the service converts to HTML.
 5. The ViewModel updates `FormattedHtml`, and the `SfRichTextEditor` displays the formatted result through its `HtmlText` binding.
 
-**Step 8:** Understand what the sample produces
+**Step 7:** Understand what the sample produces
 
 When the user enters unstructured notes, the AI service organizes the content into a clean document structure.
 
@@ -507,7 +495,7 @@ This is useful for workflows such as:
 - technical documentation drafting
 - internal knowledge base articles
 
-**Step 9:** Run the sample
+**Step 8:** Run the sample
 
 After assembling the files and configuring the Azure OpenAI credentials, run the application on an emulator, simulator, or device.
 

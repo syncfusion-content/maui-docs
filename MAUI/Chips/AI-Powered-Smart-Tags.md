@@ -19,8 +19,6 @@ Before proceeding, ensure that Azure OpenAI is configured and integrated with yo
 
 The `GetResultsFromAI` method sends the user's feature description, together with a system prompt that contains the curated tag vocabulary, to Azure OpenAI. It returns the trimmed model response, which lists one applicable tag per line. The ViewModel validates these tags against the vocabulary before it displays them.
 
-The method maps HTTP 401 and 404 responses to errors that identify the API key or deployment name. It throws an `InvalidOperationException` when the response has no content.
-
 {% tabs %}
 {% highlight c# %}
 
@@ -66,20 +64,7 @@ public async Task<string> GetResultsFromAI(
 
 ## Implementing AI-Powered Smart Tag Generation
 
-**Step 1: Install the required packages**
-
-The sample uses `Syncfusion.Maui.Core` for `SfChipGroup` and `Azure.AI.OpenAI` to connect to Azure OpenAI. Install the Azure OpenAI SDK version used by the sample:
-
-{% tabs %}
-{% highlight powershell %}
-Install-Package Azure.AI.OpenAI -Version 2.1.0
-{% endhighlight %}
-{% highlight bash %}
-dotnet add package Azure.AI.OpenAI --version 2.1.0
-{% endhighlight %}
-{% endtabs %}
-
-**Step 2: Create the tag model**
+**Step 1: Create the tag model**
 
 The `TagModel` exposes a `Name` property that the ChipGroup uses to display each generated tag.
 
@@ -111,7 +96,7 @@ public class TagModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-**Step 3: Create the tag-generation ViewModel**
+**Step 2: Create the tag-generation ViewModel**
 
 The ViewModel receives `IAzureTagService` through its constructor. It clears old chips before a new request, supports cancellation, validates returned values against `AzureOpenAITagService.TagVocabulary`, removes duplicates, and limits the results to 12 tags. It raises `TagsReady` with canonical tag names; the page appends those names to the observable collection for the staggered display.
 
@@ -187,7 +172,7 @@ private static List<string> ParseAndFilterTags(string completion)
 {% endhighlight %}
 {% endtabs %}
 
-**Step 4: Register the dependencies and build the page**
+**Step 3: Register the dependencies and build the page**
 
 Register the service, ViewModel, and page in `MauiProgram.cs`. The app resolves the page from DI, and the page constructor sets the injected ViewModel as the `BindingContext`.
 
@@ -237,7 +222,7 @@ The page uses a multiline `Editor` inside `SfTextInputLayout`, a labeled **Gener
 {% endhighlight %}
 {% endtabs %}
 
-**Step 5: Display the generated tags**
+**Step 4: Display the generated tags**
 
 The page subscribes to `TagsReady` and appends each item through `TagViewModel.AppendTag`. A short delay between items gives the chips their staggered appearance. The page does not directly clear or mutate the `Tags` collection.
 

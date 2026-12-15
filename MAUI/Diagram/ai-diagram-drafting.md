@@ -19,8 +19,6 @@ Before proceeding, ensure that Azure OpenAI is configured and integrated with yo
 
 The `GetResultsFromAI` method sends the process description to the Azure OpenAI chat completions endpoint through `HttpClient`, with the `api-key` header, a zero temperature, and a JSON response format. It returns the workflow nodes and connectors that the model produces. The sample then builds the Syncfusion diagram locally.
 
-The method throws an `InvalidOperationException` when the request fails, when the HTTP response is not successful, when the response contains invalid workflow JSON, or when the deserialized workflow is empty.
-
 {% tabs %}
 {% highlight c# %}
 
