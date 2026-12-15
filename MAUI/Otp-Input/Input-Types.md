@@ -11,11 +11,11 @@ documentation: UG
 
 ## Types
 
-This section explains the various types of the OTP (One-Time Password) Input component, their default behaviors, and suitable use cases.
+This section explains the various types of the [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput), their default behaviors, and suitable use cases.
 
 ### Number type
 
-The Type property can be set to Number , prompting the input to handle numeric-only codes. This is ideal for scenarios demanding numeric OTP's. By default, the `Type` property is set to `Number`.
+The Type property can be set to `Number` , prompting the input to handle numeric-only codes. This is ideal for scenarios demanding numeric OTP's. By default, the `Type` property is set to `Number`.
 
 {% tabs %}	
 {% highlight xaml %}
@@ -38,7 +38,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ### Text type
 
-Set the Type property to Text  for inputs that may include both letters and numbers, making it suitable for alphanumeric OTP's.
+Set the `Type` property to `Text`  for inputs that may include both letters and numbers, making it suitable for alphanumeric OTP's.
 
 {% tabs %}	
 {% highlight xaml %}
@@ -61,7 +61,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ### Password type
 
-Set the Type property to Password to use this input type as a password in the OTP Input, hiding user input for privacy.
+Set the `Type` property to `Password` to use this input type as a password in the OTP Input, hiding user input for privacy.
 
 {% tabs %}	
 {% highlight xaml %}
