@@ -292,8 +292,8 @@ Users can add images and files to the attachment area without opening the file p
 
 Clipboard paste adds the images and files that the user copied from another app or from the file system. Pasted text stays in the message as normal text.
 
-To paste, place the caret in the message input and press Ctrl+V. On MacCatalyst with a hardware keyboard, Cmd+V works too. The Paste action in the context menu also adds attachments on Android, iOS, Mac Catalyst, and Windows.
+To paste, place the caret in the message input and press `Ctrl+V`. On `MacCatalyst` with a hardware keyboard, `Cmd+V` works too. The paste action in the context menu also adds attachments on `Android`, `iOS`, `Mac Catalyst`, and `Windows`.
 
 ### Drag-and-drop files
 
-Drag-and-drop lets users drag files from the file manager onto the assist view. While a drag is over the banner or the chat, the assist view shows a drop overlay with the file limits. Releasing the files adds the accepted files to the attachment area. The feature works on Windows and MacCatalyst. Android and iOS does not accept dropped files.
+Drag-and-drop lets users drag files from the file manager onto the assist view. While a drag is over the banner or the chat, the assist view shows a drop overlay with the file limits. Releasing the files adds the accepted files to the attachment area. The feature works on `Windows` and `MacCatalyst`. `Android` and iOS does not accept dropped files.

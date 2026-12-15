@@ -16,32 +16,38 @@ The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssis
 Set the `Error` property of an `AssistItem` to an `AssistError` that describes the failure. The control shows the error below the partial response, if any, and raises the `ErrorOccurred` event.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 14 15 16" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="15" %}
 
 using Syncfusion.Maui.AIAssistView;
 
-InitializeComponent();
-SfAIAssistView assistView = new SfAIAssistView();
-
-var request = new AssistItem { Text = "Explain this result", IsRequested = true };
-assistView.AssistItems.Add(request);
-
-var response = new AssistItem { RequestItem = request, Text = "Partial response" };
-assistView.AssistItems.Add(response);
-
-response.Error = new AssistError(AssistErrorCategory.Timeout)
+public partial class MainPage : ContentPage
 {
-    RunId = runId,
-    Exception = exception,
-};
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
 
-this.Content = assistView;
+        var request = new AssistItem { Text = "Explain this result", IsRequested = true };
+        assistView.AssistItems.Add(request);
+
+        var response = new AssistItem { RequestItem = request, Text = "Partial response" };
+        assistView.AssistItems.Add(response);
+
+        response.Error = new AssistError(AssistErrorCategory.Timeout)
+        {
+            RunId = runId,
+            Exception = exception,
+        };
+
+        this.Content = assistView;
+    }
+}
 {% endhighlight %}
 {% endtabs %}
 
 The default error view shows only the localized text for the category. Set `AssistError.Message` only when you supply localized text that is safe for end users.
 
-To clear an error, set `Error` to `null`.
+N> To clear an error, set `Error` to `null`.
 
 ## Assist error
 
@@ -60,32 +66,38 @@ An `AssistError` describes one failure. Create it with one defined `AssistErrorC
 The following example sets the properties for a rate-limited request:
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12 13 14" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 20 26" %}
 
 using Syncfusion.Maui.AIAssistView;
 
-InitializeComponent();
-SfAIAssistView assistView = new SfAIAssistView();
-AssistItem response = new AssistItem();
-assistView.AssistItems.Add(response);
-
-var error = new AssistError(AssistErrorCategory.RateLimited)
+public partial class MainPage : ContentPage
 {
-    RetryAfter = AssistError.ParseRetryAfter(retryAfterHeader),
-    HttpStatus = 429,
-    RunId = runId,
-    Exception = exception,
-};
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        AssistItem response = new AssistItem();
+        assistView.AssistItems.Add(response);
 
-error.Actions.Add(new AssistErrorAction
-{
-    Text = "Change plan",
-    Command = changePlanCommand,
-});
+        var error = new AssistError(AssistErrorCategory.RateLimited)
+        {
+            RetryAfter = AssistError.ParseRetryAfter(retryAfterHeader),
+            HttpStatus = 429,
+            RunId = runId,
+            Exception = exception,
+        };
 
-response.Error = error;
+        error.Actions.Add(new AssistErrorAction
+        {
+            Text = "Change plan",
+            Command = changePlanCommand,
+        });
 
-this.Content = assistView;
+        response.Error = error;
+
+        this.Content = assistView;
+    }
+}
 {% endhighlight %}
 {% endtabs %}
 
