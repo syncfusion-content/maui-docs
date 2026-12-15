@@ -722,6 +722,12 @@ The following table lists the properties of `SfConversationView`.
 <td> The template for the tooltip content. See the templates subsection of this view. </td>
 </tr>
 <tr>
+<td> ConversationHistoryPanel </td>
+<td> <code>ConversationHistoryPanel</code> </td>
+<td> Created by the view </td>
+<td> The history panel of the drawer. The view creates it, and you can read it to reach the panel. </td>
+</tr>
+<tr>
 <td> ConversationItemSelectedCommand </td>
 <td> <code>ICommand</code> </td>
 <td> <code>null</code> </td>
