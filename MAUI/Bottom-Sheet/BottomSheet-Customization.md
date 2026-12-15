@@ -9,7 +9,7 @@ documentation: UG
 
 # Customization in .NET MAUI Bottom Sheet
 
-A [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) consists of several elements that can be customized to enhance its appearance and functionality.
+A [.NET MAUI Bottom Sheet](https://www.syncfusion.com/maui-controls/maui-bottomsheet) consists of several elements that can be customized to enhance its appearance and functionality.
 
 ## Popup mode
 
