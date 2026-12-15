@@ -301,7 +301,7 @@ private void OnBoldChanged(object? sender, EventArgs e)
 
 `SfRibbonSplitButton` has two parts. The primary part runs a default action, and the secondary part opens a flyout with more related options. For example, **Paste** pastes immediately, and its arrow lists **Paste Special**.
 
-The split button raises `Click` and runs its `Command` when the primary part is clicked. Add `SfRibbonMenuItem` objects to `MenuItems` to fill the flyout. For more information, refer to [SfRibbonMenuItem](#sfribbonmenuitem).
+The split button raises `Click` and runs its `Command` when the primary part is clicked. Add `SfRibbonMenuItem` objects to `MenuItems` to fill the flyout. For more information, refer to `SfRibbonMenuItem`.
 
 {% tabs %}
 {% highlight XAML %}
