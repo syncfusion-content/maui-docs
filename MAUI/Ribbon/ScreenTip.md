@@ -88,6 +88,8 @@ Content = ribbon;
 {% endhighlight %}
 {% endtabs %}
 
+![ScreenTip in .NET MAUI Ribbon control](images/screentip/ribbon-screentip.png)
+
 When the pointer rests on an item for about one second, the screen tip appears below the item. It is hidden when the pointer leaves the item. An item whose screen tip has no `Title` and no `Text` does not show a tip.
 
 ## Customize the ScreenTip title and text

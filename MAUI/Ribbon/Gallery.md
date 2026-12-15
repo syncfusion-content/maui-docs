@@ -76,6 +76,8 @@ ribbon.Tabs.Add(homeTab);
 {% endhighlight %}
 {% endtabs %}
 
+![Gallery in .NET MAUI Ribbon control](images/gallery/ribbon-gallery.png)
+
 N> The `Text` and `Icon` properties of the `SfRibbonGallery` are used only when the ribbon is in the `Simplified` layout on desktop platforms (Windows and MacCatalyst). In this layout, the gallery is shown as a single button with the text, icon, and a drop-down arrow, and clicking it opens the popup with all items. In the `Normal` layout, and on Android and iOS, the gallery shows the inline grid of items, and these properties are not displayed. The gallery does not switch to the button when the ribbon is resized.
 
 ## Item size and columns
@@ -125,6 +127,8 @@ SfRibbonGallery gallery = new SfRibbonGallery
 
 {% endhighlight %}
 {% endtabs %}
+
+![Expanded Gallery in .NET MAUI Ribbon control](images/gallery/ribbon-gallery-expanded.png)
 
 ## Group gallery items
 
@@ -188,6 +192,8 @@ gallery.SelectedItem = heading;
 
 {% endhighlight %}
 {% endtabs %}
+
+![Gallery Selection in .NET MAUI Ribbon control](images/gallery/ribbon-gallery-default-selection.png)
 
 ### Selection changed event
 
@@ -257,6 +263,8 @@ SfRibbonGallery gallery = new SfRibbonGallery
 {% endhighlight %}
 {% endtabs %}
 
+![Gallery Selection Customizatio in .NET MAUI Ribbon control](images/gallery/ribbon-gallery-selection-customization.png)
+
 ## Disable a gallery item
 
 Set the `IsEnabled` property of an `SfRibbonGalleryItem` to `false` to prevent users from selecting it.
@@ -278,6 +286,8 @@ SfRibbonGalleryItem item = new SfRibbonGalleryItem
 
 {% endhighlight %}
 {% endtabs %}
+
+![Disabled Gallery Item  in .NET MAUI Ribbon control](images/gallery/ribbon-gallery-disabled.png)
 
 ## Bind to a data source
 
