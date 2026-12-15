@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Support Reply AI Drafting in .NET MAUI Chat | Syncfusion®
+title: AI-Powered Reply Drafting in .NET MAUI Chat | Syncfusion®
 description: Learn how to draft support replies with Azure OpenAI and let agents review, edit, and send them in the Syncfusion® .NET MAUI Chat (SfChat) control.
 platform: maui
 control: SfChat
@@ -8,7 +8,7 @@ documentation: ug
 keywords: maui chat, sfchat, azure openai, ai reply draft, support reply, customer support, suggestions, mvvm
 ---
 
-# Support Reply AI Drafting in .NET MAUI Chat
+# AI-Powered Reply Drafting in .NET MAUI Chat
 
 This article demonstrates how to draft customer support replies with Azure OpenAI in a .NET MAUI app. Azure OpenAI generates a contextual support reply draft for the customer message that a support agent selects. The Syncfusion® [.NET MAUI Chat](https://help.syncfusion.com/maui/chat/overview) (`SfChat`) control shows the conversation and the composer, where the agent reviews, edits, and sends the draft.
 
@@ -1389,7 +1389,7 @@ The sample demonstrates this drafting workflow.
 
 The following animation shows the workflow in the sample.
 
-![AI-powered draft reply workflow](images/support-reply-ai-draft.gif)
+![AI-powered draft reply workflow](images/reply-drafting.gif)
 
 ### User capabilities
 
