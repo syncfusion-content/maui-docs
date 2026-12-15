@@ -230,6 +230,8 @@ this.Content = chart;
 
 {% endtabs %}
 
+![Doughnut chart CapStyle customization in .NET MAUI Circular Chart](Chart-types_images/maui_doughnut_chart_capstyle.png)
+
 ## Segment Spacing
 
 The `GapRatio` property defines the gap between individual doughnut segments. By default, its value is set to `0`, meaning there is no gap between the segments. The value can range from 0 to 1, where 0 represents 0% spacing and 1 represents 100% spacing.
@@ -263,3 +265,6 @@ this.Content = chart;
 {% endhighlight %}
 
 {% endtabs %}
+
+![Doughnut chart segment spacing in .NET MAUI Circular Chart](Chart-types_images/maui_doughnut_chart_spacing.png)
+

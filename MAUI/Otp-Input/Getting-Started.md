@@ -9,7 +9,7 @@ documentation: UG
 
 # Getting Started with .NET MAUI OTP Input
 
-This section provides a detailed guide on how to get started with the OTP Input for .NET MAUI and includes a walkthrough to configure the .NET MAUI OTP Input in a real-time scenario. Follow the steps below to add the .NET MAUI OTP Input to your project.
+This section provides a detailed guide on how to get started with the [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput) and includes a walkthrough to configure the .NET MAUI OTP Input in a real-time scenario. Follow the steps below to add the .NET MAUI OTP Input to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -140,5 +140,3 @@ SfOtpInput otpInput = new SfOtpInput()
 {% endtabs %}
 
 ![Value](images/value.png)
-
-You can download the OTP Input getting started sample from [here]().

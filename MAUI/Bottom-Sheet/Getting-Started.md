@@ -9,7 +9,7 @@ documentation: UG
 
 # Getting Started with .NET MAUI Bottom Sheet
 
-This section provides a comprehensive overview of how to get started with the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) for .NET MAUI and illustrates how to configure the .NET MAUI Bottom Sheet in a real-time scenario. Follow the steps below to add the .NET MAUI Bottom Sheet to your project.
+This section provides a comprehensive overview of how to get started with the [.NET MAUI Bottom Sheet](https://www.syncfusion.com/maui-controls/maui-bottomsheet) and illustrates how to configure the .NET MAUI Bottom Sheet in a real-time scenario. Follow the steps below to add the .NET MAUI Bottom Sheet to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -390,5 +390,3 @@ private void OnListViewItemTapped(object? sender, ItemTappedEventArgs e)
 N> Using [Content](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_Content), place the main content inside the Bottom Sheet's 'Content' property. Without using `Content`, place the main content outside the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html), ensuring that the Bottom Sheet is the last element in the Grid layout.
 
 ![Getting Started with Bottom Sheet](images/gettingStarted.png)
-
-You can download the Bottom Sheet Getting Started sample from [here]().

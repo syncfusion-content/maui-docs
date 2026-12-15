@@ -9,13 +9,13 @@ documentation: UG
 
 # Customization in .NET MAUI OTP Input
 
-An OTP Input consists of multiple customizable elements to enhance its appearance and functionality.
+An [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput) consists of multiple customizable elements to enhance its appearance and functionality.
 
 ## Placeholder
 
-The placeholder specifies the hint text that appears until the user enters a value
+The `placeholder` specifies the hint text that appears until the user enters a value
 
-Use the Placeholder property to set this text. If a single character is assigned, each input field will display the same character.
+Use the `Placeholder` property to set this text. If a single character is assigned, each input field will display the same character.
 
 {% tabs %}	
 {% highlight xaml %}
@@ -35,7 +35,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ![Placeholder](images/placeholder.png)
 
-For placeholders with multiple characters, available input fields will sequentially display each character.
+For `placeholder` with multiple characters, available input fields will sequentially display each character.
 
 {% tabs %}	
 {% highlight xaml %}
@@ -57,7 +57,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ### Placeholder color
 
-The color of placeholder text can be changed using the PlaceholderColor property.
+The color of `placeholder` text can be changed using the `PlaceholderColor` property.
 
 {% tabs %}
 {% highlight xaml %}
@@ -80,7 +80,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Separator
 
-The Separator property defines a character or symbol used to separate each input field, visually distinguishing inputs.
+The `Separator` property defines a character or symbol used to separate each input field, visually distinguishing inputs.
 
 {% tabs %}
 {% highlight xaml %}
@@ -102,7 +102,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Setting input length
 
-You can specify the number of input fields to match the desired OTP code length by using the Length property. The default value is `4`.
+You can specify the number of input fields to match the desired OTP code length by using the `Length` property. The default value is `4`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -124,7 +124,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Input box size
 
-You can specify the width and height of each input box by using the BoxWidth and BoxHeight properties. This customization allows you to tailor the OTP input appearance to match your application's design. The default values are 40 for both width and height.
+You can specify the width and height of each input box by using the `BoxWidth` and `BoxHeight` properties. This customization allows you to tailor the OTP input appearance to match your application's design. The default values are 40 for both width and height.
 
 {% tabs %} 
 {% highlight xaml %} 
@@ -145,7 +145,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Input background
 
-The InputBackground property customizes the appearance of input fields. This property works when StylingMode is set to Filled.
+The `InputBackground` property customizes the appearance of input fields. This property works when StylingMode is set to Filled.
 
 {% tabs %}
 {% highlight xaml %}
@@ -168,7 +168,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Stroke
 
-You can set the Stroke property to any color to customize the border appearance of the input fields. 
+You can set the `Stroke` property to any color to customize the border appearance of the input fields. 
 
 {% tabs %}
 {% highlight xaml %}
@@ -190,7 +190,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Text color
 
-You can set the TextColor property to any color to customize the text appearance of the input fields. 
+You can set the `TextColor` property to any color to customize the text appearance of the input fields. 
 
 {% tabs %}
 {% highlight xaml %}
@@ -212,7 +212,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Mask character
 
-Set the MaskCharacter property to any character to define how the masked input is displayed, enhancing security by obscuring sensitive information. The `MaskCharacter` property applies only when Type is set to Password.
+Set the `MaskCharacter` property to any character to define how the masked input is displayed, enhancing security by obscuring sensitive information. The `MaskCharacter` property applies only when Type is set to Password.
 
 {% tabs %}
 {% highlight xaml %}
@@ -235,11 +235,11 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Input state
 
-The InputState property visually represent the validation status of the input fields.
+The `InputState` property visually represent the validation status of the input fields.
 
 ### Success
 
-The InputState can be set to Success to indicate that the input is correct. When the `InputState` is set to `Success`, the stroke of the OTP Input turns green.
+The `InputState` can be set to `Success` to indicate that the input is correct. When the `InputState` is set to `Success`, the stroke of the OTP Input turns green.
 
 {% tabs %}
 {% highlight xaml %}
@@ -261,7 +261,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ### Warning
 
-The InputState can be set to Warning to indicate a potential issue with the input, prompting the user to correct it. The stroke of the OTP Input turns orange-brown when `InputState` is set to `Warning`.
+The `InputState` can be set to `Warning` to indicate a potential issue with the input, prompting the user to correct it. The stroke of the OTP Input turns orange-brown when `InputState` is set to `Warning`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -283,7 +283,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ### Error
 
-The InputState can be set to Error to indicate that the input is invalid or requires correction. The stroke of OTP Input turns red when `InputState` is set to `Error`.
+The `InputState` can be set to `Error` to indicate that the input is invalid or requires correction. The stroke of OTP Input turns red when `InputState` is set to `Error`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -305,7 +305,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Auto focus
 
-The AutoFocus property in SfOtpInput is used to automatically set focus to the first input field when the control is loaded. This improves usability by allowing users to start entering the OTP immediately without manually selecting a field.
+The `AutoFocus` property in SfOtpInput is used to automatically set focus to the first input field when the control is loaded. This improves usability by allowing users to start entering the OTP immediately without manually selecting a field.
 
 {% tabs %}
 {% highlight xaml %}
