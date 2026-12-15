@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Items in .NET MAUI Ribbon control | Syncfusion®
-description: Learn how to add tabs, groups, buttons, toggle buttons, split buttons, drop-down buttons, menu items, combo boxes, and hosted controls to the Syncfusion® .NET MAUI Ribbon (SfRibbon).
+description: Learn about tabs, groups, buttons, toggle, split and drop-down buttons, menu items, combo boxes, and hosted controls to Syncfusion® .NET MAUI Ribbon (SfRibbon).
 platform: maui
 control: SfRibbon
 documentation: ug
@@ -118,7 +118,7 @@ N> A disabled tab cannot be selected with the pointer or keyboard. You can still
 
 N> A group cannot be added to a tab twice, and a group that already belongs to another tab cannot be added to a second tab. The same rule applies to tabs in the ribbon.
 
-To group tabs under a colored header that appears only when needed, such as a picture editing tab, refer to the contextual tab group properties in [API Reference](https://help.syncfusion.com/maui/ribbon/properties).
+To group tabs under a colored header that appears only when needed, such as a picture editing tab, refer to the contextual tab group properties in `API Reference`.
 
 ## Ribbon groups
 
@@ -163,7 +163,7 @@ private void OnFontLauncherClick(object? sender, SfRibbonLauncherClickedEventArg
 {% endhighlight %}
 {% endtabs %}
 
-N> `Priority` and `OverflowItemDisplayMode` apply to the resizing and Simplified layout behavior of the ribbon on Windows and MacCatalyst. For details, refer to [Layouts](https://help.syncfusion.com/maui/ribbon/layouts).
+N> `Priority` and `OverflowItemDisplayMode` apply to the resizing and Simplified layout behavior of the ribbon on Windows and MacCatalyst. For details, refer to `Layouts`.
 
 ## Common item properties
 
@@ -173,8 +173,8 @@ All the ribbon items, from `SfRibbonButton` to `SfRibbonItemsHost`, derive from 
 * **Icon**: Specifies the `ImageSource` shown in the item.
 * **IsEnabled**: Determines whether the item can be used. A disabled item cannot be invoked by pointer, keyboard, or key tip. The default value is `true`.
 * **Command** and **CommandParameter**: Specify the command to run when the item is invoked, and its parameter. The command runs only when its `CanExecute` method returns `true`. The quick access toolbar copy of an item runs the same command.
-* **DisplayOptions**: Specifies where the item is shown in the Simplified layout. This property is supported on Windows and MacCatalyst only. Refer to [Layouts](https://help.syncfusion.com/maui/ribbon/layouts) for details.
-* **ScreenTip**: Specifies the tooltip popup of the item. This property is supported on Windows and MacCatalyst only. Refer to [ScreenTip](https://help.syncfusion.com/maui/ribbon/screentip) for details.
+* **DisplayOptions**: Specifies where the item is shown in the Simplified layout. This property is supported on Windows and MacCatalyst only. Refer to `Layouts` for details.
+* **ScreenTip**: Specifies the tooltip popup of the item. This property is supported on Windows and MacCatalyst only. Refer to `ScreenTip` for details.
 
 ### Item size modes
 

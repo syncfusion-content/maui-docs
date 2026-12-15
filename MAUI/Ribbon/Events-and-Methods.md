@@ -98,7 +98,7 @@ The `Click` event occurs when a button of the Ribbon is clicked. It is available
 
 * **SfRibbonButton**: Occurs when the button is clicked.
 * **SfRibbonSplitButton**: Occurs when the primary part of the split button is clicked. Opening the drop-down menu does not raise the event.
-* **SfRibbonBackstageButtonItem**: Occurs when the backstage button item is clicked. For more information, refer to the [Button item](https://help.syncfusion.com/maui/ribbon/backstage#button-item) section.
+* **SfRibbonBackstageButtonItem**: Occurs when the backstage button item is clicked. For more information, refer to the `Button item` section.
 
 The event handler receives an `EventArgs` argument. For the `SfRibbonButton` and `SfRibbonSplitButton`, the event occurs before the command is executed. For the `SfRibbonBackstageButtonItem`, the event occurs after the command is executed. The event does not occur when the element is disabled.
 
@@ -226,7 +226,7 @@ private void OnBackstageSelectionChanged(object? sender, SfRibbonBackstageSelect
 {% endhighlight %}
 {% endtabs %}
 
-N> For more information about the selection, refer to the [Gallery](https://help.syncfusion.com/maui/ribbon/gallery#selection-changed-event) and [Backstage](https://help.syncfusion.com/maui/ribbon/backstage#selection) documentation.
+N> For more information about the selection, refer to the `Gallery` and `Backstage` documentation.
 
 ### ItemPointerEnter and ItemPointerExit
 
@@ -263,7 +263,7 @@ private void OnItemPointerExit(object? sender, SfRibbonGalleryItemPointerEventAr
 {% endhighlight %}
 {% endtabs %}
 
-N> The `ItemPointerEnter` and `ItemPointerExit` events are supported only on desktop platforms (Windows and MacCatalyst). They are not applicable on Android and iOS. For more information, refer to the [Gallery](https://help.syncfusion.com/maui/ribbon/gallery#preview-an-item-on-pointer-hover) documentation.
+N> The `ItemPointerEnter` and `ItemPointerExit` events are supported only on desktop platforms (Windows and MacCatalyst). They are not applicable on Android and iOS. For more information, refer to the `Gallery` documentation.
 
 ### MoreCommandsRequested
 
@@ -290,7 +290,7 @@ private void OnMoreCommandsRequested(object? sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-N> The quick access toolbar is supported only on desktop platforms (Windows and MacCatalyst). For more information, refer to the [Quick Access Toolbar](https://help.syncfusion.com/maui/ribbon/quick-access-toolbar#handle-the-more-commands-entry) documentation.
+N> The quick access toolbar is supported only on desktop platforms (Windows and MacCatalyst). For more information, refer to the `Quick Access Toolbar` documentation.
 
 ### BackButtonClick
 
@@ -320,7 +320,7 @@ private void OnBackButtonClick(object? sender, SfRibbonBackstageBackButtonEventA
 {% endhighlight %}
 {% endtabs %}
 
-N> For more information, refer to the [Backstage](https://help.syncfusion.com/maui/ribbon/backstage#back-button) documentation.
+N> For more information, refer to the `Backstage` documentation.
 
 ## Methods
 
@@ -383,7 +383,7 @@ bool isChanged = this.backstage.SelectItem(this.printItem);
 {% endhighlight %}
 {% endtabs %}
 
-N> For more information, refer to the [Backstage](https://help.syncfusion.com/maui/ribbon/backstage#selection) documentation.
+N> For more information, refer to the `Backstage` documentation.
 
 ### Pin, Unpin, and IsPinned
 
@@ -404,7 +404,7 @@ bool isUnpinned = this.ribbon.QuickAccessToolbar.Unpin(this.pasteButton);
 {% endhighlight %}
 {% endtabs %}
 
-N> The quick access toolbar is supported only on desktop platforms (Windows and MacCatalyst). For more information, refer to the [Quick Access Toolbar](https://help.syncfusion.com/maui/ribbon/quick-access-toolbar#pin-and-unpin-items-through-code) documentation.
+N> The quick access toolbar is supported only on desktop platforms (Windows and MacCatalyst). For more information, refer to the `Quick Access Toolbar` documentation.
 
 ## See Also
 
