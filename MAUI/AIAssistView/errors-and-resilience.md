@@ -16,7 +16,7 @@ The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssis
 Set the `Error` property of an `AssistItem` to an `AssistError` that describes the failure. The control shows the error below the partial response, if any, and raises the `ErrorOccurred` event.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="15" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -35,8 +35,8 @@ public partial class MainPage : ContentPage
 
         response.Error = new AssistError(AssistErrorCategory.Timeout)
         {
-            RunId = runId,
-            Exception = exception,
+            RunId = "run-1001",
+            Exception = new System.TimeoutException("The response stopped after 30 seconds."),
         };
 
         this.Content = assistView;
@@ -66,8 +66,9 @@ An `AssistError` describes one failure. Create it with one defined `AssistErrorC
 The following example sets the properties for a rate-limited request:
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 20 26" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 15 16 21 24 27" %}
 
+using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
@@ -81,16 +82,16 @@ public partial class MainPage : ContentPage
 
         var error = new AssistError(AssistErrorCategory.RateLimited)
         {
-            RetryAfter = AssistError.ParseRetryAfter(retryAfterHeader),
+            RetryAfter = AssistError.ParseRetryAfter("30"),
             HttpStatus = 429,
-            RunId = runId,
-            Exception = exception,
+            RunId = "run-1002",
+            Exception = new System.Exception("The service returned HTTP 429."),
         };
 
         error.Actions.Add(new AssistErrorAction
         {
             Text = "Change plan",
-            Command = changePlanCommand,
+            Command = new Command(() => System.Diagnostics.Debug.WriteLine("Change plan selected.")),
         });
 
         response.Error = error;
@@ -135,27 +136,27 @@ The **AllowRetry default** column shows the value that each category sets in the
 
 ## Retry a response
 
-Assign a command to the `ItemRetryCommand` property. The view runs this command when the user asks for a retry or when an automatic retry starts. The command receives a `RetryContext` that describes the request and the failed response. A retry does not add a new user message.
+Assign a command to the `ItemRetryCommand` property. The view runs this command when the user asks for a retry or when an automatic retry starts. The command receives a `RetryContext` when alternative responses are enabled and the retried response is eligible for grouping. Otherwise, it receives the retried response. A retry does not add a new user message.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" %}
+{% highlight xaml hl_lines="2 3" %}
 
-<aiassist:SfAIAssistView x:Name="assistView"
-                         EnableAlternativeResponses="True"
-                         ItemRetryCommand="{Binding RetryCommand}" />
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           EnableAlternativeResponses="True"
+                           ItemRetryCommand="{Binding RetryCommand}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
+{% highlight c# hl_lines="11 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
 {
-    public MainPage()
+    public MainPage(IChatService chatService)
     {
         InitializeComponent();
         SfAIAssistView assistView = new SfAIAssistView();
-        ViewModel viewModel = new ViewModel();
+        ViewModel viewModel = new ViewModel(assistView, chatService);
         assistView.BindingContext = viewModel;
         assistView.EnableAlternativeResponses = true;
         assistView.SetBinding(SfAIAssistView.ItemRetryCommandProperty, "RetryCommand");
@@ -166,18 +167,34 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
+The command calls `IChatService`, a service in your app that wraps your model and returns the response text for a prompt. The view model keeps a reference to the view because only `SfAIAssistView.AddAlternativeResponse` adds the new response to the response group.
+
 {% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" %}
 
-public ICommand RetryCommand { get; }
+using System.Windows.Input;
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
 
-public ViewModel()
+public class ViewModel
 {
-    RetryCommand = new Command<RetryContext>(async context =>
+    private readonly SfAIAssistView assistView;
+    private readonly IChatService chatService;
+
+    public ViewModel(SfAIAssistView assistView, IChatService chatService)
     {
-        IAssistItem response = await GenerateResponseAsync(context.Request);
-        assistView.AddAlternativeResponse(context.ResponseGroup, response);
-    });
+        this.assistView = assistView;
+        this.chatService = chatService;
+
+        RetryCommand = new Command<RetryContext>(async context =>
+        {
+            string text = await this.chatService.GetResponseTextAsync(context.Request.Text);
+            var response = new AssistItem { Text = text, RequestItem = context.Request };
+            this.assistView.AddAlternativeResponse(context.ResponseGroup, response);
+        });
+    }
+
+    public ICommand RetryCommand { get; }
 }
 
 {% endhighlight %}
@@ -186,7 +203,7 @@ public ViewModel()
 When `EnableAlternativeResponses` is `True`, the `RetryContext` provides these values:
 
 - `Trigger`: `User`, `Automatic`, or `Reconnect`.
-- `ReplacesCurrent`: Whether the new response replaces the current response.
+- `ReplacesCurrent`: Whether the new response replaces the current response. The control replaces only an empty failed response. Otherwise it adds the new response as another version.
 - `ResponseGroup`: The group that holds the response versions. Pass it to `AddAlternativeResponse` so later retries use the same group.
 
 ### Automatic retries
@@ -204,26 +221,58 @@ To stop automatic retries, cancel the `ItemRetrying` event for the `Automatic` t
 
 ## Reauthenticate
 
-Set the [ReAuthenticationHandler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ReAuthenticationHandler) property to a function that refreshes the user's sign-in. The function receives the `AssistError` and a `CancellationToken`. Return `true` to retry the request once. Return `false`, or let the call exceed `ReAuthenticationTimeout` (default `30` seconds), to keep the error on screen.
+Set the [ReAuthenticationHandler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ReAuthenticationHandler) property to a function that refreshes the user's sign-in. The function receives the `AssistError` and a `CancellationToken`, and returns a `Task<bool>`. Return `true` to retry the request once. Return `false`, or let the call exceed `ReAuthenticationTimeout` (default `30` seconds), to keep the error on screen.
+
+The handler is a delegate, so set it in code-behind. The following example sets the handler in the page constructor. The view model calls the app's own `IAuthService`, which returns `true` when the user signs in again.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
+{% highlight xaml %}
+
+<syncfusion:SfAIAssistView x:Name="assistView" />
+
+{% endhighlight %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
-InitializeComponent();
-SfAIAssistView assistView = new SfAIAssistView();
-assistView.ReAuthenticationHandler = async (error, cancellationToken) =>
+public partial class MainPage : ContentPage
 {
-    return await authService.SignInAsync(cancellationToken);
-};
-
-this.Content = assistView;
+    public MainPage(IAuthService authService)
+    {
+        InitializeComponent();
+        ViewModel viewModel = new ViewModel(authService);
+        assistView.ReAuthenticationHandler = viewModel.RefreshSignInAsync;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
 
-The view does not prompt for or store credentials. Your handler must do that work.
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="14" %}
+
+using System.Threading;
+using System.Threading.Tasks;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    private readonly IAuthService authService;
+
+    public ViewModel(IAuthService authService)
+    {
+        this.authService = authService;
+    }
+
+    public Task<bool> RefreshSignInAsync(AssistError error, CancellationToken cancellationToken)
+    {
+        System.Diagnostics.Debug.WriteLine($"Sign in again after the {error.Category} error.");
+        return this.authService.SignInAsync(cancellationToken);
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Offline queue
 
@@ -242,7 +291,7 @@ The view sends queued requests when the connection returns.
 Implement the `IAssistConnectivityProbe` interface to check that your service is reachable. The probe supplements the platform connectivity signal. It does not replace it. Keep the check lightweight and honor the cancellation token, because the view calls the probe repeatedly while it is offline.
 
 {% tabs %}
-{% highlight c# tabtitle="ServiceProbe.cs" hl_lines="20" %}
+{% highlight c# tabtitle="ServiceProbe.cs" hl_lines="15 19" %}
 
 using System.Net.Http;
 using System.Threading;
@@ -273,15 +322,22 @@ public class ServiceProbe : IAssistConnectivityProbe
 }
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
+using System.Net.Http;
 using Syncfusion.Maui.AIAssistView;
 
-InitializeComponent();
-SfAIAssistView assistView = new SfAIAssistView();
-assistView.ConnectivityProbe = new ServiceProbe(httpClient);
+public partial class MainPage : ContentPage
+{
+    public MainPage(HttpClient httpClient)
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ConnectivityProbe = new ServiceProbe(httpClient);
 
-this.Content = assistView;
+        this.Content = assistView;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
@@ -307,14 +363,20 @@ The [ItemContinueCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AI
 
 Before the command runs, the view clears the `Error` of the response and starts the timeout watch. The action is disabled while the view is offline or a response is being generated. The view does not create a new user message for the continuation.
 
+The view model calls `ChatService`, a class in your app that sends the request and the partial response to your model and returns the text that follows.
+
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
 
 <syncfusion:SfAIAssistView x:Name="sfAIAssistView"
                            ItemContinueCommand="{Binding ContinueCommand}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="14 19" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="11 18" %}
 
 using System.Windows.Input;
 using Microsoft.Maui.Controls;
@@ -322,12 +384,13 @@ using Syncfusion.Maui.AIAssistView;
 
 public class ViewModel
 {
+    private readonly ChatService chatService = new ChatService();
+
     public ViewModel()
     {
         ContinueCommand = new Command<ContinueContext>(async context =>
         {
-            // Send the request text and the text received so far to your service.
-            string remainingText = await GetRemainingTextAsync(context.Request?.Text, context.Response.Text);
+            string remainingText = await this.chatService.GetContinuationTextAsync(context.Request?.Text, context.Response.Text);
             context.Response.Text += remainingText;
 
             if (context.Response is AssistItem response)
@@ -370,7 +433,7 @@ N> Test the announcements with the screen reader on each target platform. The re
 Set the [ErrorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ErrorTemplate) property to replace the default error view. The template receives the `AssistError` as its binding context, so you can bind to its `Message` and other properties.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="14" %}
+{% highlight xaml hl_lines="13 22" %}
 
 <ContentPage.Resources>
     <ResourceDictionary>
@@ -396,31 +459,13 @@ Set the [ErrorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
                            ErrorTemplate="{StaticResource errorTemplate}" />
 
 {% endhighlight %}
-{% endtabs %}
 
-Set `Message` to localized, user-safe text when you use this template.
+{% highlight c# hl_lines="14 20" %}
 
-N> A custom template replaces the whole error part. The view does not show its default banner, the **Retry** and **Continue** buttons, or the `Actions` buttons. Add the buttons that the error needs to your template. The template cannot start the view's own retry, so bind its buttons to your own commands.
-
-## Events and commands
-
-The view raises three events for failures, retries, and connectivity changes. Use them for logging, diagnostics, and host-side decisions.
-
-### Events
-
-#### Error occurred event
-
-The [ErrorOccurred](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) event is raised when the view reports an error. The [ErrorOccurredEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ErrorOccurredEventArgs.html) provide the `Error`, the `Item` that failed, and the `Stage` where the failure occurred. The `Stage` is one of `Submit`, `Generation`, `Render`, `Handler`, `Template`, `Storage`, `Speech`, or `Clipboard`. If a handler throws an exception, the view reports a `Client` error to the other handlers.
-
-{% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
-
-<syncfusion:SfAIAssistView x:Name="assistView"
-                           ErrorOccurred="OnErrorOccurred" />
-
-{% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 18" %}
-
+using Microsoft.Maui;
+using Microsoft.Maui.Controls;
+using Microsoft.Maui.Controls.Shapes;
+using Microsoft.Maui.Graphics;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
@@ -430,16 +475,67 @@ public partial class MainPage : ContentPage
         InitializeComponent();
 
         SfAIAssistView assistView = new SfAIAssistView();
-        assistView.ErrorOccurred += OnErrorOccurred;
+        assistView.ErrorTemplate = new DataTemplate(() =>
+        {
+            Label message = new Label { FontAttributes = FontAttributes.Bold };
+            message.SetBinding(Label.TextProperty, "Message");
+
+            Button contactSupport = new Button { Text = "Contact support" };
+            contactSupport.SetBinding(Button.CommandProperty, new Binding("BindingContext.ContactSupportCommand", source: assistView));
+            contactSupport.SetBinding(Button.CommandParameterProperty, new Binding("."));
+
+            VerticalStackLayout content = new VerticalStackLayout { Spacing = 8 };
+            content.Children.Add(message);
+            content.Children.Add(contactSupport);
+
+            return new Border
+            {
+                Padding = new Thickness(12),
+                Stroke = Color.FromArgb("#C2410C"),
+                StrokeShape = new RoundRectangle { CornerRadius = new CornerRadius(8) },
+                Content = content
+            };
+        });
         this.Content = assistView;
+    }
+}
+{% endhighlight %}
+{% endtabs %}
+
+Set `Message` to localized, user-safe text when you use this template.
+
+N> A custom template replaces the whole error part. The view does not show its default banner, the **Retry** and **Continue** buttons, or the `Actions` buttons. Add the buttons that the error needs to your template. The template cannot start the view's own retry, so bind its buttons to your own commands.
+
+## Events and commands
+
+#### Error occurred event
+
+The [ErrorOccurred](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) event is raised when the view reports an error. The [ErrorOccurredEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ErrorOccurredEventArgs.html) provide the `Error`, the `Item` that failed, and the `Stage` where the failure occurred. The `Stage` is one of `Submit`, `Generation`, `Render`, `Handler`, `Template`, `Storage`, `Speech`, or `Clipboard`. If a handler throws an exception, the view reports a `Client` error to the other handlers.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           ErrorOccurred="OnErrorOccurred" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12 13" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
     }
 
     private void OnErrorOccurred(object sender, ErrorOccurredEventArgs args)
     {
-        // Log the category and stage. Do not show raw exception details.
+        System.Diagnostics.Debug.WriteLine($"Error {args.Error.Category} at stage {args.Stage}.");
         if (args.Error.Category == AssistErrorCategory.Timeout)
         {
-            // Cancel the model call that produced args.Item.
+            System.Diagnostics.Debug.WriteLine("Timeout reached. Cancel the model call for this response.");
         }
     }
 }
@@ -452,13 +548,13 @@ public partial class MainPage : ContentPage
 The [ItemRetrying](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) event is raised before the view starts a retry. It is raised only when `ItemRetryCommand` is set and the command's `CanExecute` returns `true`. The [ItemRetryingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ItemRetryingEventArgs.html) provide the `Item`, the `Trigger` (`User`, `Automatic`, or `Reconnect`), the `Attempt` number, and the `Delay` before the retry. The first retry has the attempt number `2`. Set `Cancel` to `true` to stop the retry.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAIAssistView x:Name="assistView"
                            ItemRetrying="OnItemRetrying" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 18" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 13 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -467,10 +563,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-
-        SfAIAssistView assistView = new SfAIAssistView();
-        assistView.ItemRetrying += OnItemRetrying;
-        this.Content = assistView;
     }
 
     private void OnItemRetrying(object sender, ItemRetryingEventArgs args)
@@ -491,13 +583,13 @@ public partial class MainPage : ContentPage
 The [ConnectivityChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) event is raised when the view goes offline or comes back online. The [ConnectivityChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ConnectivityChangedEventArgs.html) provide `IsOffline` and the `Source` of the change. The `Source` is one of `Platform`, `RequestFailure`, `RequestSuccess`, or `Host`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAIAssistView x:Name="assistView"
                            ConnectivityChanged="OnConnectivityChanged" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -506,10 +598,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-
-        SfAIAssistView assistView = new SfAIAssistView();
-        assistView.ConnectivityChanged += OnConnectivityChanged;
-        this.Content = assistView;
     }
 
     private void OnConnectivityChanged(object sender, ConnectivityChangedEventArgs args)
@@ -521,13 +609,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Commands
-
 The view runs two commands for recovery actions. Bind each command to a command in your view model. The view runs the command when the user selects the matching action, and it checks `CanExecute` first. Each command has its snippet in the section that explains its feature, so the setup code stays next to the rules that apply to it.
 
 #### Item retry command
 
-The [ItemRetryCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ItemRetryCommand) runs when the user selects **Retry** or when an automatic retry starts. It receives a `RetryContext`. See the Retry a response section for the XAML and C# setup and the `RetryContext` values.
+The [ItemRetryCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ItemRetryCommand) runs when the user selects **Retry** or when an automatic retry starts. It receives a `RetryContext` when alternative responses are enabled and the response is eligible for grouping. See the Retry a response section for the XAML and C# setup and the `RetryContext` values.
 
 Keep request cancellation, idempotency, and retry safety in your own code. The control cannot tell whether a provider already ran a side effect.
 

@@ -15,17 +15,20 @@ Primitive controls provide standalone functionality without requiring SfAIAssist
 
 The [SfPromptInputView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptInputView.html) is the editor where the user writes a prompt. It also provides the send button, the stop button, the action buttons, the attachment chips, and the context usage indicator. You can add input suggestions to it: auto suggestions, slash commands, and topic mentions. Each one is described in [Input suggestions](#input-suggestions).
 
-The following example sets the placeholder and handles the prompt that the user sends:
+The following example configures a standalone `SfPromptInputView` to set a placeholder, limit the editor to four lines, make the editor expandable, and limit attachments to three; for the prompt that the user sends, see [Send prompt event](#send-prompt-event).
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3 4" %}
+{% highlight xaml hl_lines="2 3 4 5 6" %}
 
 <syncfusion:SfPromptInputView x:Name="promptInputView"
                               Placeholder="Ask a question"
-                              SendPrompt="OnSendPrompt" />
+                              MaxLines="4"
+                              IsExpandable="True"
+                              ShowSpeechToTextButton="False"
+                              MaxAttachmentCount="3" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 10" %}
+{% highlight c# hl_lines="11 12 13 14 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -34,15 +37,16 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfPromptInputView promptInputView = new SfPromptInputView();
-        promptInputView.Placeholder = "Ask a question";
-        promptInputView.SendPrompt += OnSendPrompt;
-        this.Content = promptInputView;
-    }
 
-    private void OnSendPrompt(object sender, SendPromptEventArgs e)
-    {
-        string prompt = e.Text;
+        SfPromptInputView promptInputView = new SfPromptInputView
+        {
+            Placeholder = "Ask a question",
+            MaxLines = 4,
+            IsExpandable = true,
+            ShowSpeechToTextButton = false,
+            MaxAttachmentCount = 3,
+        };
+        this.Content = promptInputView;
     }
 }
 
@@ -236,108 +240,34 @@ The following table lists the properties of `SfPromptInputView`. Each property i
 
 ![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-promptinputview.gif)
 
-The `PromptAutoSuggestionOverlay` class holds the settings for the auto suggestion list. The following table lists its properties.
-
-<table>
-<tr>
-<th> Property </th>
-<th> Type </th>
-<th> Default </th>
-<th> Description </th>
-</tr>
-<tr>
-<td> AutoSuggestions </td>
-<td> <code>IList&lt;IPromptSuggestion&gt;</code> </td>
-<td> <code>null</code> </td>
-<td> The suggestions that the overlay shows. </td>
-</tr>
-<tr>
-<td> AutoSuggestionTemplate </td>
-<td> <code>DataTemplate</code> </td>
-<td> <code>null</code> </td>
-<td> The template for each suggestion row. </td>
-</tr>
-<tr>
-<td> ItemSelectedCommand </td>
-<td> <code>ICommand</code> </td>
-<td> <code>null</code> </td>
-<td> The command that runs when the user selects a suggestion. The parameter is the selected <code>IPromptSuggestion</code>. </td>
-</tr>
-<tr>
-<td> MinimumPrefixCharacters </td>
-<td> <code>int</code> </td>
-<td> <code>1</code> </td>
-<td> The number of characters the user types before the overlay requests suggestions. </td>
-</tr>
-<tr>
-<td> CancelRequest </td>
-<td> <code>bool</code> </td>
-<td> <code>true</code> </td>
-<td> When <code>true</code>, selecting a suggestion fills the editor and does not send the prompt. When <code>false</code>, selecting a suggestion sends it. </td>
-</tr>
-<tr>
-<td> IsOpen </td>
-<td> <code>bool</code> </td>
-<td> <code>false</code> </td>
-<td> Shows whether the overlay is open. Only the view sets this property. </td>
-</tr>
-<tr>
-<td> SuggestionOpenDelay </td>
-<td> <code>int</code> </td>
-<td> <code>200</code> </td>
-<td> The delay, in milliseconds, before the suggestion query runs. </td>
-</tr>
-<tr>
-<td> AllowGrouping </td>
-<td> <code>bool</code> </td>
-<td> <code>false</code> </td>
-<td> Groups the suggestions by their <code>Category</code> value. </td>
-</tr>
-<tr>
-<td> GroupHeaderTemplate </td>
-<td> <code>DataTemplate</code> </td>
-<td> <code>null</code> </td>
-<td> The template for each group header. When <code>null</code>, the view uses its default header. </td>
-</tr>
-</table>
-
-The item types have their own properties. The following table lists them.
-
-<table>
-<tr>
-<th> Type </th>
-<th> Properties </th>
-<th> Description </th>
-</tr>
-<tr>
-<td> <code>PromptSuggestion</code> </td>
-<td> <code>Text</code> (<code>string</code>, default <code>null</code>), <code>ImageSource</code> (<code>ImageSource</code>, default <code>null</code>), <code>Category</code> (<code>string</code>, default <code>string.Empty</code>) </td>
-<td> A suggestion row in the auto suggestion overlay. </td>
-</tr>
-<tr>
-<td> <code>PromptInputCommand</code> </td>
-<td> <code>Name</code> and <code>Description</code> (<code>string</code>, default <code>string.Empty</code>), <code>Context</code> (<code>string</code>) </td>
-<td> A slash command. </td>
-</tr>
-<tr>
-<td> <code>PromptTopicItem</code> </td>
-<td> <code>Id</code>, <code>Text</code>, <code>Description</code>, and <code>Context</code> (<code>string</code>, default <code>string.Empty</code>) </td>
-<td> A topic that the user can mention with <code>#</code>. </td>
-</tr>
-</table>
-
 ### Input suggestions
 
 Input suggestions help the user while they type. The view offers three kinds: auto suggestions, slash commands, and topic mentions.
 
 #### Auto suggestions
 
-Auto suggestions are a list of `PromptSuggestion` items that the overlay shows while the user types. Set the list on the `AutoSuggestions` property of the `PromptAutoSuggestionOverlay`. The overlay appears when the user has typed at least the number of characters set by `MinimumPrefixCharacters`, and the request waits for `SuggestionOpenDelay` milliseconds. Selecting a suggestion runs `ItemSelectedCommand`, and then the view applies `CancelRequest`.
+Auto suggestions are a list of `PromptSuggestion` items that the overlay shows while the user types. Set the list on the `AutoSuggestions` property of the `PromptAutoSuggestionOverlay`. The overlay appears when the user has typed at least the number of characters set by `MinimumPrefixCharacters`, and the request waits for `SuggestionOpenDelay` milliseconds. Selecting a suggestion runs `ItemSelectedCommand`. When `CancelRequest` is `true`, which is the default, the view places the suggestion text in the editor. When it is `false`, the view sends the suggestion as the prompt.
 
-The example assumes that the view is named `promptInputView` in XAML.
+The XAML and C# examples configure the same prompt input view.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11" %}
+{% highlight xaml hl_lines="3 4 5 6 7" %}
+
+<syncfusion:SfPromptInputView>
+    <syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
+        <syncfusion:PromptAutoSuggestionOverlay MinimumPrefixCharacters="2">
+            <syncfusion:PromptAutoSuggestionOverlay.AutoSuggestions>
+                <x:Array Type="{x:Type syncfusion:IPromptSuggestion}">
+                    <syncfusion:PromptSuggestion Text="Summarize this page" Category="Writing" />
+                    <syncfusion:PromptSuggestion Text="Translate to French" Category="Language" />
+                </x:Array>
+            </syncfusion:PromptAutoSuggestionOverlay.AutoSuggestions>
+        </syncfusion:PromptAutoSuggestionOverlay>
+    </syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
+</syncfusion:SfPromptInputView>
+
+{% endhighlight %}
+{% highlight c# hl_lines="11 12 14 15" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -348,12 +278,14 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
 
+        SfPromptInputView promptInputView = new SfPromptInputView();
         promptInputView.PromptAutoSuggestionOverlay.MinimumPrefixCharacters = 2;
         promptInputView.PromptAutoSuggestionOverlay.AutoSuggestions = new List<IPromptSuggestion>
         {
             new PromptSuggestion { Text = "Summarize this page", Category = "Writing" },
             new PromptSuggestion { Text = "Translate to French", Category = "Language" },
         };
+        this.Content = promptInputView;
     }
 }
 
@@ -362,10 +294,22 @@ public partial class MainPage : ContentPage
 
 #### Slash commands
 
-A slash command is a `PromptInputCommand`. The command list opens when the user types `/` at the start of the text or after a space or a new line. Set the list on the `PromptInputCommandItemsSource` property. When the user selects a command, the view inserts `/` followed by the `Name` of the command and a space, and it sets `SelectedPromptInputCommand`.
+A slash command is a `PromptInputCommand`. The command list opens when the user types `/` at the start of the text or after a space or a new line. Set the list on the `PromptInputCommandItemsSource` property. When the user selects a command, the view replaces the typed command text with `/` followed by the `Name` of the command, and it sets `SelectedPromptInputCommand`.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight xaml hl_lines="2 3 4 5" %}
+
+<syncfusion:SfPromptInputView>
+    <syncfusion:SfPromptInputView.PromptInputCommandItemsSource>
+        <x:Array Type="{x:Type syncfusion:PromptInputCommand}">
+            <syncfusion:PromptInputCommand Name="summarize" Description="Summarize the conversation" />
+            <syncfusion:PromptInputCommand Name="translate" Description="Translate the last reply" />
+        </x:Array>
+    </syncfusion:SfPromptInputView.PromptInputCommandItemsSource>
+</syncfusion:SfPromptInputView>
+
+{% endhighlight %}
+{% highlight c# hl_lines="11 13 14" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -376,11 +320,13 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
 
+        SfPromptInputView promptInputView = new SfPromptInputView();
         promptInputView.PromptInputCommandItemsSource = new List<PromptInputCommand>
         {
             new PromptInputCommand { Name = "summarize", Description = "Summarize the conversation" },
             new PromptInputCommand { Name = "translate", Description = "Translate the last reply" },
         };
+        this.Content = promptInputView;
     }
 }
 
@@ -392,7 +338,19 @@ public partial class MainPage : ContentPage
 A topic mention is a `PromptTopicItem`. The topic list opens when the user types `#`. Set the list on the `PromptTopicItemsSource` property. When the user selects a topic, the view inserts the topic into the prompt in place of the `#` mention, and it raises the `TopicSelected` event.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight xaml hl_lines="2 3 4 5" %}
+
+<syncfusion:SfPromptInputView>
+    <syncfusion:SfPromptInputView.PromptTopicItemsSource>
+        <x:Array Type="{x:Type syncfusion:PromptTopicItem}">
+            <syncfusion:PromptTopicItem Id="sales" Text="Sales report" Description="Q3 sales figures" />
+            <syncfusion:PromptTopicItem Id="users" Text="User survey" Description="Results of the July survey" />
+        </x:Array>
+    </syncfusion:SfPromptInputView.PromptTopicItemsSource>
+</syncfusion:SfPromptInputView>
+
+{% endhighlight %}
+{% highlight c# hl_lines="11 13 14" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -403,11 +361,13 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
 
+        SfPromptInputView promptInputView = new SfPromptInputView();
         promptInputView.PromptTopicItemsSource = new List<PromptTopicItem>
         {
             new PromptTopicItem { Id = "sales", Text = "Sales report", Description = "Q3 sales figures" },
             new PromptTopicItem { Id = "users", Text = "User survey", Description = "Results of the July survey" },
         };
+        this.Content = promptInputView;
     }
 }
 
@@ -426,54 +386,16 @@ Set `AttachmentItemTemplate` to replace the content of each attachment chip. Eac
 
 #### Tooltip template
 
-Set `TooltipTemplate` to replace the tooltip content. The binding context of the template is the tooltip text, so the template can bind to it with `{Binding}`.
-
-{% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}
-
-<syncfusion:SfPromptInputView x:Name="promptInputView">
-    <syncfusion:SfPromptInputView.TooltipTemplate>
-        <DataTemplate>
-            <Label Text="{Binding}" Padding="8,4" BackgroundColor="Black" TextColor="White" />
-        </DataTemplate>
-    </syncfusion:SfPromptInputView.TooltipTemplate>
-</syncfusion:SfPromptInputView>
-
-{% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 14" %}
-
-using Microsoft.Maui.Graphics;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfPromptInputView promptInputView = new SfPromptInputView();
-        promptInputView.TooltipTemplate = new DataTemplate(() =>
-        {
-            var label = new Label { Padding = new Thickness(8, 4), BackgroundColor = Colors.Black, TextColor = Colors.White };
-            label.SetBinding(Label.TextProperty, ".");
-            return label;
-        });
-        this.Content = promptInputView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
+Set `TooltipTemplate` to customize the tooltip content displayed by SfPromptInputView. This property allows you to define a custom layout and appearance for tooltips.
 
 #### Auto suggestion template
 
 Set `AutoSuggestionTemplate` on the `PromptAutoSuggestionOverlay` to replace the content of each suggestion row. The binding context of each row is the `PromptSuggestion` for that row. Set `GroupHeaderTemplate` to replace the group header when `AllowGrouping` is `true`.
 
-#### Full customization
-
 The following example sets every template on the prompt input view. Each template keeps the binding context described above.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="35 36" %}
+{% highlight xaml hl_lines="7 8 9 17 18 19" %}
 
 <syncfusion:SfPromptInputView x:Name="promptInputView">
     <syncfusion:SfPromptInputView.SendButtonTemplate>
@@ -514,8 +436,10 @@ The following example sets every template on the prompt input view. Each templat
 </syncfusion:SfPromptInputView>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="26 39" %}
+{% highlight c# hl_lines="13 20 22 23" %}
 
+using Microsoft.Maui;
+using Microsoft.Maui.Controls;
 using Microsoft.Maui.Graphics;
 using Syncfusion.Maui.AIAssistView;
 
@@ -563,10 +487,6 @@ public partial class MainPage : ContentPage
 
 ### Events and commands
 
-#### Events
-
-The control raises these events.
-
 ##### Send prompt event
 
 The `SendPrompt` event is raised when the user sends a prompt. The `SendPromptEventArgs` object provides `Text`, the submitted text, and `Attachments`, the list of `IPromptAttachment` objects, which can be `null`. The event is raised only when `SendPromptCommand` is not set or its `CanExecute` method returns `false`. The event cannot be cancelled.
@@ -584,7 +504,7 @@ The `TopicSelected` event is raised when the user selects a topic from the `#` t
 The `PromptInputCommandSelected` event is raised when the selected slash command changes. The `PromptInputCommandSelectedEventArgs` object provides `Command`, the selected `PromptInputCommand`. `Command` is `null` when the selection is cleared. The event has no matching command and cannot be cancelled.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3 4 5 6" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3 4 5" %}
 
 <syncfusion:SfPromptInputView x:Name="promptInputView"
                               SendPrompt="OnSendPrompt"
@@ -593,13 +513,18 @@ The `PromptInputCommandSelected` event is raised when the selected slash command
                               PromptInputCommandSelected="OnPromptInputCommandSelected" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 10 20 25" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17 22 27" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
 {
+    public MainPage()
+    {
+        InitializeComponent();
+    }
+
     private void OnSendPrompt(object sender, SendPromptEventArgs e)
     {
         string prompt = e.Text;
@@ -625,10 +550,6 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Commands
-
-The command parameter is the EventArgs object or value named in each entry.
-
 ##### Send prompt command
 
 The `SendPromptCommand` runs when the user sends a prompt, and its parameter is a `SendPromptEventArgs` object. The view runs the command only when its `CanExecute` method returns `true` for that object. The command runs in place of the `SendPrompt` event, so the event is raised only when the command does not run.
@@ -642,23 +563,36 @@ The `StopRespondingCommand` runs when the user taps the stop button, and its par
 The `ItemSelectedCommand` of the `PromptAutoSuggestionOverlay` runs when the user selects a suggestion, and its parameter is the selected `IPromptSuggestion`. The view runs it only when its `CanExecute` method returns `true`, and it runs before any prompt is sent. It does not run for slash command suggestions, which select the command instead. The view sends the suggestion as a prompt only when `CancelRequest` is `false`. When `CancelRequest` is `true`, which is the default, the view places the suggestion text in the editor instead.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5 6 10 11 13" %}
 
-<!-- In the code-behind, set BindingContext to a new ViewModel. -->
-<syncfusion:SfPromptInputView x:Name="promptInputView"
-                              SendPromptCommand="{Binding SendPromptCommand}"
-                              StopRespondingCommand="{Binding StopRespondingCommand}">
-    <syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
-        <syncfusion:PromptAutoSuggestionOverlay ItemSelectedCommand="{Binding Source={x:Reference promptInputView}, Path=BindingContext.ItemSelectedCommand}" />
-    </syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
-</syncfusion:SfPromptInputView>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MyApp"
+             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.AIAssistView;assembly=Syncfusion.Maui.AIAssistView">
+    <ContentPage.BindingContext>
+        <local:ViewModel />
+    </ContentPage.BindingContext>
+
+    <syncfusion:SfPromptInputView x:Name="promptInputView"
+                                  SendPromptCommand="{Binding SendPromptCommand}"
+                                  StopRespondingCommand="{Binding StopRespondingCommand}">
+        <syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
+            <syncfusion:PromptAutoSuggestionOverlay ItemSelectedCommand="{Binding Source={x:Reference promptInputView}, Path=BindingContext.ItemSelectedCommand}" />
+        </syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
+    </syncfusion:SfPromptInputView>
+</ContentPage>
 
 {% endhighlight %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="10 11 12 21 31" %}
+{% endtabs %}
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="11 12 13" %}
 
 using System.Windows.Input;
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
+
+namespace MyApp;
 
 public class ViewModel
 {
@@ -696,24 +630,34 @@ public class ViewModel
 
 The [SfConversationView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfConversationView.html) shows a drawer with the list of conversations, the agents, and the search and new chat buttons. The user taps a conversation to open it, and the view raises events and runs commands for each action.
 
-The following example handles a conversation that the user taps:
+The following example configures a standalone `SfConversationView` to set the drawer width, the default width request of the drawer view, and the text that the drawer shows when there are no conversations; to handle a conversation that the user taps, see [Conversation item selected event](#conversation-item-selected-event).
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2 3 4" %}
 
 <syncfusion:SfConversationView x:Name="conversationView"
-                               ConversationItemSelected="OnConversationItemSelected" />
+                               DrawerWidth="360"
+                               DefaultConversationDrawerViewWidthRequest="80"
+                               ConversationEmptyView="No conversations available" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="7" %}
+{% highlight c# hl_lines="11 12 13" %}
 
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
 {
-    private void OnConversationItemSelected(object sender, ConversationItemSelectedEventArgs e)
+    public MainPage()
     {
-        AssistConversationItem item = e.Item;
+        InitializeComponent();
+
+        SfConversationView conversationView = new SfConversationView
+        {
+            DrawerWidth = 360,
+            DefaultConversationDrawerViewWidthRequest = 80,
+            ConversationEmptyView = "No conversations available",
+        };
+        this.Content = conversationView;
     }
 }
 
@@ -868,7 +812,19 @@ An agent is an `AssistAgent`. The `Agents` property lists the agents that the us
 - `Icon`: An `ImageSource` for the agent. The default is `null`.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight xaml hl_lines="2 3 4 5" %}
+
+<syncfusion:SfConversationView x:Name="conversationView">
+    <syncfusion:SfConversationView.Agents>
+        <x:Array Type="{x:Type syncfusion:AssistAgent}">
+            <syncfusion:AssistAgent Name="Writer" Description="Drafts and edits text" Instructions="Write short, clear sentences." />
+            <syncfusion:AssistAgent Name="Analyst" Description="Explains data and trends" Instructions="Show the key numbers first." />
+        </x:Array>
+    </syncfusion:SfConversationView.Agents>
+</syncfusion:SfConversationView>
+
+{% endhighlight %}
+{% highlight c# hl_lines="12" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -879,11 +835,15 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
 
-        conversationView.Agents = new List<AssistAgent>
+        SfConversationView conversationView = new SfConversationView
         {
-            new AssistAgent { Name = "Writer", Description = "Drafts and edits text", Instructions = "Write short, clear sentences." },
-            new AssistAgent { Name = "Analyst", Description = "Explains data and trends", Instructions = "Show the key numbers first." },
+            Agents = new List<AssistAgent>
+            {
+                new AssistAgent { Name = "Writer", Description = "Drafts and edits text", Instructions = "Write short, clear sentences." },
+                new AssistAgent { Name = "Analyst", Description = "Explains data and trends", Instructions = "Show the key numbers first." },
+            },
         };
+        this.Content = conversationView;
     }
 }
 
@@ -897,7 +857,7 @@ public partial class MainPage : ContentPage
 Set `TooltipTemplate` to replace the default tooltip content. When it is `null`, the view uses a label that shows the tooltip text. The tooltip appears on hover on the desktop. Set `ShowTooltip` to `false` to turn off the tooltips.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}
+{% highlight xaml hl_lines="2 3 4" %}
 
 <syncfusion:SfConversationView x:Name="conversationView">
     <syncfusion:SfConversationView.TooltipTemplate>
@@ -908,8 +868,10 @@ Set `TooltipTemplate` to replace the default tooltip content. When it is `null`,
 </syncfusion:SfConversationView>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 14" %}
+{% highlight c# hl_lines="12 14 15" %}
 
+using Microsoft.Maui;
+using Microsoft.Maui.Controls;
 using Microsoft.Maui.Graphics;
 using Syncfusion.Maui.AIAssistView;
 
@@ -933,10 +895,6 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 ### Events and commands
-
-#### Events
-
-The control raises these events.
 
 ##### Conversation item selected event
 
@@ -975,9 +933,8 @@ The `SearchHistorySelected` event is raised when the user taps the search button
 The `ConversationItemArchiveChanged` event is raised after a conversation is archived or restored. The `ConversationArchiveChangedEventArgs` object provides `Item`, the conversation, and `IsArchived`, the new state. The view also raises it with `IsArchived` set to `false` when the user taps an archived conversation to open it. The event has no matching command and cannot be cancelled.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6 7 8 9 10 11 12" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3 4 5 6 7 8 9 10" %}
 
-<!-- In the code-behind, set BindingContext to a new ViewModel. -->
 <syncfusion:SfConversationView x:Name="conversationView"
                                ConversationItemSelected="OnConversationItemSelected"
                                ConversationHistoryItemSelected="OnConversationHistoryItemSelected"
@@ -990,13 +947,18 @@ The `ConversationItemArchiveChanged` event is raised after a conversation is arc
                                ConversationItemArchiveChanged="OnConversationItemArchiveChanged" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 14 19 24 29 30 35 36 51 52" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 16 21 26 31 37 43 48 53" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
 {
+    public MainPage()
+    {
+        InitializeComponent();
+    }
+
     private void OnConversationItemSelected(object sender, ConversationItemSelectedEventArgs e)
     {
         AssistConversationItem item = e.Item;
@@ -1086,26 +1048,39 @@ The `NewChatModeSelectedCommand` runs when the user taps the new chat option. It
 The `SearchHistorySelectedCommand` runs when the user taps the search button. Its parameter is a plain `EventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `SearchHistorySelected` event.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6 7 8 9 10" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="10 11 12 13 14 15 16 17" %}
 
-<!-- In the code-behind, set BindingContext to a new ViewModel. -->
-<syncfusion:SfConversationView x:Name="conversationView"
-                               ConversationItemSelectedCommand="{Binding ConversationItemSelectedCommand}"
-                               ConversationHistoryItemSelectedCommand="{Binding ConversationHistoryItemSelectedCommand}"
-                               AgentItemSelectedCommand="{Binding AgentItemSelectedCommand}"
-                               ConversationItemDeletedCommand="{Binding ConversationItemDeletedCommand}"
-                               ConversationItemPinnedCommand="{Binding ConversationItemPinnedCommand}"
-                               ConversationItemRenamedCommand="{Binding ConversationItemRenamedCommand}"
-                               NewChatModeSelectedCommand="{Binding NewChatModeSelectedCommand}"
-                               SearchHistorySelectedCommand="{Binding SearchHistorySelectedCommand}" />
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MyApp"
+             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.AIAssistView;assembly=Syncfusion.Maui.AIAssistView">
+    <ContentPage.BindingContext>
+        <local:ViewModel />
+    </ContentPage.BindingContext>
+
+    <syncfusion:SfConversationView x:Name="conversationView"
+                                   ConversationItemSelectedCommand="{Binding ConversationItemSelectedCommand}"
+                                   ConversationHistoryItemSelectedCommand="{Binding ConversationHistoryItemSelectedCommand}"
+                                   AgentItemSelectedCommand="{Binding AgentItemSelectedCommand}"
+                                   ConversationItemDeletedCommand="{Binding ConversationItemDeletedCommand}"
+                                   ConversationItemPinnedCommand="{Binding ConversationItemPinnedCommand}"
+                                   ConversationItemRenamedCommand="{Binding ConversationItemRenamedCommand}"
+                                   NewChatModeSelectedCommand="{Binding NewChatModeSelectedCommand}"
+                                   SearchHistorySelectedCommand="{Binding SearchHistorySelectedCommand}" />
+</ContentPage>
 
 {% endhighlight %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="11 12 13 14 15 16 17 18 32 37 42 47 52 57" %}
+{% endtabs %}
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="12 13 14 15 16 17 18 19" %}
 
 using System;
 using System.Windows.Input;
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
+
+namespace MyApp;
 
 public class ViewModel
 {
@@ -1194,7 +1169,7 @@ The same picker also appears in the editor of `SfAIAssistView`. The input view c
 The following example defines the models in a view model:
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="7" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6 8 9 10" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -1217,7 +1192,7 @@ public class ViewModel
 Bind the collection to the `Models` property in XAML:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
+{% highlight xaml hl_lines="5" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1226,7 +1201,7 @@ Bind the collection to the `Models` property in XAML:
 <syncfusion:SfModelPicker x:Name="picker" Models="{Binding Models}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12" %}
+{% highlight c# hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1246,14 +1221,14 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-modelselector.gif)
+![Syncfusion .NET MAUI AI AssistView Model Picker](Images/primitives/maui-assistview-primitives-modelselector.gif)
 
 #### Selected model
 
 [SelectedModel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModel) holds the model the user chose. The binding is two-way. The picker updates the property when the user selects a model, and your code can set it to change the selection. The value is `null` when no model is selected.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1263,7 +1238,7 @@ public partial class MainPage : ContentPage
                           SelectedModel="{Binding SelectedModel, Mode=TwoWay}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# hl_lines="12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1289,7 +1264,7 @@ public partial class MainPage : ContentPage
 [GroupByProvider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_GroupByProvider) groups the list by the `Provider` value. Each group appears in the order that its provider first occurs in `Models`. The default is `false`. With grouping on, the picker needs at least two models to show. Changing the value closes an open popup.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1299,7 +1274,7 @@ public partial class MainPage : ContentPage
                           GroupByProvider="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# hl_lines="12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1325,7 +1300,7 @@ public partial class MainPage : ContentPage
 [AnchorView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_AnchorView) sets the view that the popup positions itself against. By default, the popup appears next to the picker's own button. The picker still opens when its button is tapped. Set `AnchorView` to position the popup against another view, such as a label above the picker.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="9" %}
+{% highlight xaml hl_lines="7 8" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1338,7 +1313,7 @@ public partial class MainPage : ContentPage
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
+{% highlight c# hl_lines="13" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1370,7 +1345,7 @@ public partial class MainPage : ContentPage
 [SelectedModelTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModelTemplate) replaces the content that shows the selected model on the picker button. Its binding context is the selected `ModelInfo`, or `null` when no model is selected.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="9" %}
+{% highlight xaml hl_lines="6 7 8 9 10 11" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1386,7 +1361,7 @@ public partial class MainPage : ContentPage
 </syncfusion:SfModelPicker>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
+{% highlight c# hl_lines="12 13 14 15 16 17" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1417,7 +1392,7 @@ public partial class MainPage : ContentPage
 [ModelItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelItemTemplate) replaces each row in the model list. Its binding context is the `ModelInfo` of that row, so bindings reach `DisplayName`, `Consumption`, and the other `ModelInfo` properties.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="10 11" %}
+{% highlight xaml hl_lines="6 7 8 9 10 11 12 13" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1435,7 +1410,7 @@ public partial class MainPage : ContentPage
 </syncfusion:SfModelPicker>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="19 21 22" %}
+{% highlight c# hl_lines="12 13 14 15 16 17 18 19 20 21 22 23 24 25" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1469,18 +1444,14 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Events and commands
-
-#### Events
-
-The control raises these events.
+### Events
 
 ##### Model changing event
 
 [ModelChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanging) is raised before the selected model changes, and it is cancellable. The [ModelChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangingEventArgs.html) provide `PreviousModel` and `ProposedModel`. Set `Cancel` to `true` to keep the current model. The event is not raised when the user selects the model that is already selected. The following example blocks one model:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1490,7 +1461,7 @@ The control raises these events.
                           ModelChanging="OnModelChanging" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 21" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12 14" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1499,12 +1470,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfModelPicker picker = new SfModelPicker();
-        ViewModel viewModel = new ViewModel();
-        picker.BindingContext = viewModel;
-        picker.SetBinding(SfModelPicker.ModelsProperty, "Models");
-        picker.ModelChanging += OnModelChanging;
-        this.Content = picker;
     }
 
     private void OnModelChanging(object sender, ModelChangingEventArgs e)
@@ -1524,7 +1489,7 @@ public partial class MainPage : ContentPage
 [ModelChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanged) is raised after the new model is set on `SelectedModel`. The [ModelChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangedEventArgs.html) provide `PreviousModel` and `NewModel`. The event cannot be cancelled.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1534,7 +1499,7 @@ public partial class MainPage : ContentPage
                           ModelChanged="OnModelChanged" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1543,12 +1508,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfModelPicker picker = new SfModelPicker();
-        ViewModel viewModel = new ViewModel();
-        picker.BindingContext = viewModel;
-        picker.SetBinding(SfModelPicker.ModelsProperty, "Models");
-        picker.ModelChanged += OnModelChanged;
-        this.Content = picker;
     }
 
     private void OnModelChanged(object sender, ModelChangedEventArgs e)
@@ -1559,10 +1518,6 @@ public partial class MainPage : ContentPage
 
 {% endhighlight %}
 {% endtabs %}
-
-#### Commands
-
-The model picker has no commands.
 
 ## Context usage indicator
 
@@ -1592,7 +1547,7 @@ Create the snapshot with `AssistContextUsage`. Only `conversationId` is required
 The following example defines a snapshot and a flag for the details panel in a view model:
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="10" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="5 6 7 8 9 10 11 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1616,7 +1571,7 @@ public class ViewModel
 Bind the snapshot to `Usage` in XAML:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
+{% highlight xaml hl_lines="5" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1625,7 +1580,7 @@ Bind the snapshot to `Usage` in XAML:
 <syncfusion:SfContextUsageIndicator x:Name="usageIndicator" Usage="{Binding Usage}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12" %}
+{% highlight c# hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1650,7 +1605,7 @@ public partial class MainPage : ContentPage
 [WarningThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_WarningThreshold) is the occupancy percentage at which the indicator shows a warning. The default is `80`. The value must be finite, above zero, and below `CriticalThreshold`. Otherwise the control uses the default, and it writes the rejected value to the debug trace.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1660,7 +1615,7 @@ public partial class MainPage : ContentPage
                                     WarningThreshold="70" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# hl_lines="12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1686,7 +1641,7 @@ public partial class MainPage : ContentPage
 [CriticalThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_CriticalThreshold) is the occupancy percentage at which the indicator shows a critical state. The default is `95`. The value must be finite, above `WarningThreshold`, and at most `100`. Otherwise the control uses the default, and it writes the rejected value to the debug trace.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1696,7 +1651,7 @@ public partial class MainPage : ContentPage
                                     CriticalThreshold="90" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# hl_lines="12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1722,7 +1677,7 @@ public partial class MainPage : ContentPage
 [UsagePercentage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage) returns the occupied share of the context window as a percentage. The value can exceed `100`. It returns `null` when the occupied tokens or the window are unknown.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8" %}
+{% highlight xaml hl_lines="6 7" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1734,7 +1689,7 @@ public partial class MainPage : ContentPage
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
+{% highlight c# hl_lines="13" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1764,7 +1719,7 @@ public partial class MainPage : ContentPage
 [IsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IsOpen) reports whether the details panel is open. The default is `false`. The binding is two-way. Setting the value to `true` opens the panel, and setting it to `false` closes the panel. The following example binds it to the view model from the previous section:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1774,7 +1729,7 @@ public partial class MainPage : ContentPage
                                     IsOpen="{Binding IsDetailsOpen, Mode=TwoWay}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# hl_lines="12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1802,7 +1757,7 @@ public partial class MainPage : ContentPage
 N> `Open` does nothing until the indicator is attached, visible, enabled, and measured. Call it after the page appears, not in the constructor.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1815,30 +1770,16 @@ N> `Open` does nothing until the indicator is attached, visible, enabled, and me
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17 18" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 13 16 18" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
 {
-    private SfContextUsageIndicator usageIndicator = new SfContextUsageIndicator();
-
     public MainPage()
     {
         InitializeComponent();
-        Button showDetailsButton = new Button { Text = "Show details" };
-        Button hideDetailsButton = new Button { Text = "Hide details" };
-        ViewModel viewModel = new ViewModel();
-        usageIndicator.BindingContext = viewModel;
-        usageIndicator.SetBinding(SfContextUsageIndicator.UsageProperty, "Usage");
-        showDetailsButton.Clicked += OnShowDetailsClicked;
-        hideDetailsButton.Clicked += OnHideDetailsClicked;
-        VerticalStackLayout layout = new VerticalStackLayout { Spacing = 12 };
-        layout.Children.Add(usageIndicator);
-        layout.Children.Add(showDetailsButton);
-        layout.Children.Add(hideDetailsButton);
-        this.Content = layout;
     }
 
     private void OnShowDetailsClicked(object sender, EventArgs e)
@@ -1860,7 +1801,7 @@ public partial class MainPage : ContentPage
 `RestoreUsage` replaces the current snapshot with a saved one. It closes the details panel, and it does not announce a threshold crossing. The method still raises the `UsageUpdated` event. The control does not store snapshots, so keep the saved value in your own storage. The method is called from code-behind.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1888,7 +1829,7 @@ public partial class MainPage : ContentPage
 [IndicatorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IndicatorTemplate) replaces the compact content of the indicator. Its binding context is the indicator, so bindings start at `Usage` or another indicator property.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="9" %}
+{% highlight xaml hl_lines="6 7 8 9 10 11" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1904,7 +1845,7 @@ public partial class MainPage : ContentPage
 </syncfusion:SfContextUsageIndicator>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
+{% highlight c# hl_lines="12 13 14 15 16 17" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1935,7 +1876,7 @@ public partial class MainPage : ContentPage
 [PopupTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_PopupTemplate) replaces the content of the details panel. Its binding context is the indicator.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="10 11" %}
+{% highlight xaml hl_lines="6 7 8 9 10 11 12 13" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1953,7 +1894,7 @@ public partial class MainPage : ContentPage
 </syncfusion:SfContextUsageIndicator>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17 19" %}
+{% highlight c# hl_lines="12 13 14 15 16 17 18 19 20 21 22" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1986,16 +1927,12 @@ public partial class MainPage : ContentPage
 
 ### Events and commands
 
-#### Events
-
-The control raises these events.
-
 ##### Usage updated event
 
 [UsageUpdated](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdated) is raised after the `Usage` snapshot is replaced with a different one. It is not raised when the new snapshot equals the current one. It is also skipped when `UsageUpdatedCommand` is set and can execute. The [UsageUpdatedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UsageUpdatedEventArgs.html) provide `OldUsage` and `NewUsage`. The event cannot be cancelled.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -2005,7 +1942,7 @@ The control raises these events.
                                     UsageUpdated="OnUsageUpdated" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2014,12 +1951,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfContextUsageIndicator usageIndicator = new SfContextUsageIndicator();
-        ViewModel viewModel = new ViewModel();
-        usageIndicator.BindingContext = viewModel;
-        usageIndicator.SetBinding(SfContextUsageIndicator.UsageProperty, "Usage");
-        usageIndicator.UsageUpdated += OnUsageUpdated;
-        this.Content = usageIndicator;
     }
 
     private void OnUsageUpdated(object sender, UsageUpdatedEventArgs e)
@@ -2032,16 +1963,12 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Commands
-
-The context usage indicator has one command.
-
 ##### Usage updated command
 
 [UsageUpdatedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdatedCommand) runs when the `Usage` snapshot is replaced, in place of the `UsageUpdated` event. The command receives a `UsageUpdatedEventArgs` as its parameter. The control runs the command only when its `CanExecute` returns `true`. Otherwise the control raises the event.
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="10" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="9" %}
 
 using System.Windows.Input;
 using Microsoft.Maui.Controls;
@@ -2070,7 +1997,7 @@ public class ViewModel
 Bind the command in XAML:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -2080,27 +2007,34 @@ Bind the command in XAML:
                                     UsageUpdatedCommand="{Binding UsageUpdatedCommand}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% endtabs %}
 
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="9" %}
+
+using System.Windows.Input;
+using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
 
-public partial class MainPage : ContentPage
+public class ViewModel
 {
-    public MainPage()
+    public ViewModel()
     {
-        InitializeComponent();
-        SfContextUsageIndicator usageIndicator = new SfContextUsageIndicator();
-        ViewModel viewModel = new ViewModel();
-        usageIndicator.BindingContext = viewModel;
-        usageIndicator.SetBinding(SfContextUsageIndicator.UsageProperty, "Usage");
-        usageIndicator.SetBinding(SfContextUsageIndicator.UsageUpdatedCommandProperty, "UsageUpdatedCommand");
-        this.Content = usageIndicator;
+        UsageUpdatedCommand = new Command<UsageUpdatedEventArgs>(OnUsageUpdated);
+    }
+
+    public ICommand UsageUpdatedCommand { get; }
+
+    public AssistContextUsage? Usage { get; set; }
+
+    private void OnUsageUpdated(UsageUpdatedEventArgs args)
+    {
+        System.Diagnostics.Debug.WriteLine($"Context tokens: {args.NewUsage?.ContextTokens}");
     }
 }
 
 {% endhighlight %}
 {% endtabs %}
-
 ## Citation viewer
 
 The [SfCitationViewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html) shows the sources behind a response as a compact chip. The chip displays the icons of up to four sources and the total source count. It hides itself when it has no sources. Tapping the chip raises the `Clicked` event.
@@ -2112,7 +2046,7 @@ The [SfCitationViewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAss
 [Sources](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Sources) is a list of [SourceInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SourceInfo.html) objects. Each source has a `Url` and a `Title`. Use an `ObservableCollection<SourceInfo>` so that the chip updates when you add or remove sources. Setting `Sources` to `null` stores an empty collection.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
+{% highlight xaml hl_lines="5" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -2121,7 +2055,7 @@ The [SfCitationViewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAss
 <syncfusion:SfCitationViewer x:Name="citationViewer" Sources="{Binding Sources}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12" %}
+{% highlight c# hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2142,7 +2076,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="11 12" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 10 11 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Collections.ObjectModel;
@@ -2168,10 +2102,10 @@ public class ViewModel
 
 [SourcePreviewView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_SourcePreviewView) is the view that lists the sources. The chip creates the view and keeps it up to date as `Sources` changes. The chip does not place the view in its own layout, so add it to your page to show the list. Tapping a source in the list raises the `Clicked` event with that source.
 
-The XAML declares a `ContentView` to hold the list. The code-behind places the view in that host.
+The XAML and the code-behind each declare a `ContentView` below the chip. XAML cannot assign the view, so the code-behind sets the host content to `SourcePreviewView`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8" %}
+{% highlight xaml hl_lines="6 7" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -2179,11 +2113,11 @@ The XAML declares a `ContentView` to hold the list. The code-behind places the v
 
 <VerticalStackLayout Spacing="12">
     <syncfusion:SfCitationViewer x:Name="citationViewer" Sources="{Binding Sources}" />
-    <ContentView x:Name="previewHost" />
+    <ContentView />
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14" %}
+{% highlight c# hl_lines="12 13" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2209,7 +2143,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="11 12" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 10 11 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Collections.ObjectModel;
@@ -2233,18 +2167,14 @@ public class ViewModel
 
 ![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-citationviewer.gif)
 
-### Events and commands
-
-#### Events
-
-The control raises these events.
+### Events
 
 ##### Clicked event
 
 [Clicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Clicked) is raised when the user taps the chip or a source in the source list. The [SourceClickedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SourceClickedEventArgs.html) provide a `Source` property. It is `null` when the chip itself is tapped, and it is the tapped source when the user taps an item in the list.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -2254,7 +2184,7 @@ The control raises these events.
                              Clicked="OnCitationClicked" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2263,12 +2193,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfCitationViewer citationViewer = new SfCitationViewer();
-        ViewModel viewModel = new ViewModel();
-        citationViewer.BindingContext = viewModel;
-        citationViewer.SetBinding(SfCitationViewer.SourcesProperty, "Sources");
-        citationViewer.Clicked += OnCitationClicked;
-        this.Content = citationViewer;
     }
 
     private void OnCitationClicked(object sender, SourceClickedEventArgs e)
@@ -2282,7 +2206,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="11 12" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 10 11 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Collections.ObjectModel;
@@ -2309,7 +2233,7 @@ public class ViewModel
 [Closed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Closed) is raised when the user taps the close button in the source list. The example hides the host of the list in its handler. The XAML declares the host, and the code-behind places the view in it.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -2322,28 +2246,16 @@ public class ViewModel
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17 26" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="8 11 13" %}
 
 using System;
-using Syncfusion.Maui.AIAssistView;
 
 public partial class MainPage : ContentPage
 {
-    private ContentView previewHost = new ContentView();
-
     public MainPage()
     {
         InitializeComponent();
-        SfCitationViewer citationViewer = new SfCitationViewer();
-        ViewModel viewModel = new ViewModel();
-        citationViewer.BindingContext = viewModel;
-        citationViewer.SetBinding(SfCitationViewer.SourcesProperty, "Sources");
         previewHost.Content = citationViewer.SourcePreviewView;
-        citationViewer.Closed += OnCitationClosed;
-        VerticalStackLayout layout = new VerticalStackLayout { Spacing = 12 };
-        layout.Children.Add(citationViewer);
-        layout.Children.Add(previewHost);
-        this.Content = layout;
     }
 
     private void OnCitationClosed(object sender, EventArgs e)
@@ -2356,7 +2268,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="11 12" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 10 11 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Collections.ObjectModel;
@@ -2378,25 +2290,16 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-#### Commands
-
-The citation viewer has no commands.
-
 ## Agent activity
 
-The [AssistAgentActivityContainerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html) shows the activity of one agent message: its tool calls, approval requests, and text. Place it in any layout to show agent activity outside `SfAIAssistView`. Give the view an `x:Name` in XAML so that code-behind can call its methods.
+The [AssistAgentActivityContainerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html) shows the activity of one agent message: its tool calls, approval requests, and text. Place it in any layout to show agent activity outside `SfAIAssistView`. Create the view in code-behind and keep a reference to it, so that the code can call its methods.
 
 ### Render activity message
 
 [RenderActivityMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_RenderActivityMessage_Syncfusion_Maui_AIAssistView_IAssistItem_System_Action_Syncfusion_Maui_AIAssistView_AssistMessagePartItem_System_String_System_Object__) draws each part of an `IAssistItem` in order. Each part is routed to the view that suits its type. The optional handler receives the part, the name of the action, and a payload when the user interacts with a part.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
-
-<syncfusion:AssistAgentActivityContainerView x:Name="activityView" />
-
-{% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12 13" %}
+{% highlight c# hl_lines="12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2415,6 +2318,7 @@ public partial class MainPage : ContentPage
 
     private void OnPartInteraction(AssistMessagePartItem part, string action, object payload)
     {
+        System.Diagnostics.Debug.WriteLine($"Part action: {action}");
     }
 }
 
@@ -2426,7 +2330,7 @@ public partial class MainPage : ContentPage
 [ShowApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_ShowApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) adds an approval card for a tool call to the container. The `offeredScopes` argument sets the choices the user can pick. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback runs when the user decides.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12" %}
+{% highlight c# hl_lines="10 11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2444,6 +2348,7 @@ public partial class MainPage : ContentPage
 
     private void OnApprovalResolved(ApprovalResult result, ApprovalScope scope, string reason)
     {
+        System.Diagnostics.Debug.WriteLine($"Approval {result} with scope {scope}: {reason}");
     }
 }
 
@@ -2455,7 +2360,7 @@ public partial class MainPage : ContentPage
 [Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_Clear) removes all activity views from the container. Call it before the container shows a new run.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17" %}
+{% highlight c# hl_lines="21" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -2467,7 +2372,12 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        this.Content = activityView;
+        Button newRunButton = new Button { Text = "New run" };
+        newRunButton.Clicked += OnNewRunClicked;
+        VerticalStackLayout layout = new VerticalStackLayout { Spacing = 12 };
+        layout.Children.Add(newRunButton);
+        layout.Children.Add(activityView);
+        this.Content = layout;
     }
 
     private void OnNewRunClicked(object sender, EventArgs e)
@@ -2486,7 +2396,7 @@ public partial class MainPage : ContentPage
 The [SafeTemplatePresenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html) wraps a custom template or dynamic content. When the content fails to render, the view shows its `FallbackContent` in place of the content. `HasFailed` reports whether the last render failed, and `TryRecover()` renders the original content again. Set `SuppressErrors` to `true` to show the fallback without reporting the error.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 13" %}
+{% highlight c# hl_lines="10 11" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -2509,25 +2419,15 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Events and commands
-
-#### Events
-
-The agent activity view raises no events.
-
-#### Commands
-
-The agent activity view has no commands.
-
 ## Agent selector
-The [SfAgentSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html) lets the user choose an agent. It adds the built-in agents `Agent`, `Ask`, and `Plan` before the agents your app supplies. Set `Display` to `Dropdown` to show a button that opens a popup, or to `List` to show the agents as a list.
+The [SfAgentSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html) lets the user choose an agent. It adds the built-in agents `Agent`, `Ask`, and `Plan` before the agents your app supplies. Set `Display` to `Dropdown` to show a trigger that opens a popup, or to `List` to show the agents as a list.
 
 ### Agents
 
 [Agents](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Agents) is an `IList<AssistAgent>` that holds the agents your app supplies. Each [AssistAgent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgent.html) has a `Name`, a `Description`, a `Role`, and other fields that the selector displays.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="4" %}
+{% highlight xaml hl_lines="2 3" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector">
     <syncfusion:SfAgentSelector.Agents>
@@ -2536,7 +2436,7 @@ The [SfAgentSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssi
 </syncfusion:SfAgentSelector>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2556,10 +2456,10 @@ public partial class MainPage : ContentPage
 
 ### Selected agent
 
-[SelectedAgent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_SelectedAgent) is the agent the user has chosen. Set it in code to choose an agent when the page opens. Bind it with two-way mode to keep the view model and the selector in step.
+[SelectedAgent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_SelectedAgent) is the agent the user has chosen. Set it in code to choose an agent when the page opens. Bind it to a view model property. The binding is two-way by default, so the view model and the selector stay in step.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
+{% highlight c# hl_lines="12" %}
 
 using System.Linq;
 using Syncfusion.Maui.AIAssistView;
@@ -2585,13 +2485,13 @@ public partial class MainPage : ContentPage
 [Display](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Display) sets the presentation. `Dropdown` is the default. `List` shows the agents as a list.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             Display="List" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2614,13 +2514,13 @@ public partial class MainPage : ContentPage
 [UnavailableAgentBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_UnavailableAgentBehavior) sets how the selector shows an agent whose `Availability` is not `Available`. `Disable` shows the agent but does not let the user select it. `Hide` removes the agent from the list. The default is `Disable`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             UnavailableAgentBehavior="Hide" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2643,13 +2543,13 @@ public partial class MainPage : ContentPage
 [ShowRole](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowRole) shows the role of each agent. The default is `true`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             ShowRole="False" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2672,13 +2572,13 @@ public partial class MainPage : ContentPage
 [ShowAvailability](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowAvailability) shows the availability of each agent. The default is `false`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             ShowAvailability="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2701,13 +2601,13 @@ public partial class MainPage : ContentPage
 [ShowModel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowModel) shows the model that each agent uses. The default is `false`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             ShowModel="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2730,13 +2630,13 @@ public partial class MainPage : ContentPage
 [ShowCapabilities](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowCapabilities) shows the capabilities of each agent. The default is `false`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             ShowCapabilities="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2759,14 +2659,14 @@ public partial class MainPage : ContentPage
 [MaxCapabilities](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_MaxCapabilities) sets how many capabilities the selector shows for each agent when `ShowCapabilities` is `true`. The default is `3`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="4" %}
+{% highlight xaml hl_lines="3" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             ShowCapabilities="True"
                             MaxCapabilities="5" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
+{% highlight c# hl_lines="10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2790,13 +2690,13 @@ public partial class MainPage : ContentPage
 [Placeholder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Placeholder) sets the text the selector shows before the user chooses an agent.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             Placeholder="Choose an agent" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2819,7 +2719,7 @@ public partial class MainPage : ContentPage
 [AnchorView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AnchorView) sets the view that the popup opens beside. It changes only the position of the popup.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2847,7 +2747,7 @@ public partial class MainPage : ContentPage
 [IsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_IsOpen) returns `true` while the popup is open. Check it before you open or close the popup.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17 19" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16 18" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -2879,7 +2779,7 @@ public partial class MainPage : ContentPage
 [Open](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Open) shows the popup, and [Close](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Close) hides it.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17 22" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16 21" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -2910,24 +2810,20 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-agentselector.gif)
 
-### Events and commands
-
-#### Events
-
-The control raises these events.
+### Events
 
 ##### Agent changing event
 
 [AgentChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AgentChanging) is raised before the selected agent changes. The [AgentChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentChangingEventArgs.html) gives the previous agent, the proposed agent, and whether the user made the change. Set `Cancel` to `true` to keep the current agent.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             AgentChanging="OnAgentChanging" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2936,10 +2832,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentSelector agentSelector = new SfAgentSelector();
-
-        agentSelector.AgentChanging += OnAgentChanging;
-        this.Content = agentSelector;
     }
 
     private void OnAgentChanging(object sender, AgentChangingEventArgs e)
@@ -2956,13 +2848,13 @@ public partial class MainPage : ContentPage
 [AgentChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AgentChanged) is raised after the selected agent changes. The [AgentChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentChangedEventArgs.html) gives the previous agent and the new agent.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             AgentChanged="OnAgentChanged" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -2971,10 +2863,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentSelector agentSelector = new SfAgentSelector();
-
-        agentSelector.AgentChanged += OnAgentChanged;
-        this.Content = agentSelector;
     }
 
     private void OnAgentChanged(object sender, AgentChangedEventArgs e)
@@ -2991,13 +2879,13 @@ public partial class MainPage : ContentPage
 [UnavailableAgentSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_UnavailableAgentSelected) is raised when the user picks an agent that is not available. The [UnavailableAgentSelectedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UnavailableAgentSelectedEventArgs.html) gives the agent, its availability, and the reason.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             UnavailableAgentSelected="OnUnavailableAgentSelected" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3006,10 +2894,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentSelector agentSelector = new SfAgentSelector();
-
-        agentSelector.UnavailableAgentSelected += OnUnavailableAgentSelected;
-        this.Content = agentSelector;
     }
 
     private void OnUnavailableAgentSelected(object sender, UnavailableAgentSelectedEventArgs e)
@@ -3026,13 +2910,13 @@ public partial class MainPage : ContentPage
 [Opening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Opening) is raised before the popup opens. Set `Cancel` to `true` to keep it closed.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             Opening="OnOpening" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14 20" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 15" %}
 
 using System.ComponentModel;
 using Syncfusion.Maui.AIAssistView;
@@ -3044,10 +2928,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentSelector agentSelector = new SfAgentSelector();
-
-        agentSelector.Opening += OnOpening;
-        this.Content = agentSelector;
     }
 
     private void OnOpening(object sender, CancelEventArgs e)
@@ -3064,13 +2944,13 @@ public partial class MainPage : ContentPage
 [Opened](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Opened) is raised after the popup opens.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             Opened="OnOpened" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 16" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3080,10 +2960,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentSelector agentSelector = new SfAgentSelector();
-
-        agentSelector.Opened += OnOpened;
-        this.Content = agentSelector;
     }
 
     private void OnOpened(object sender, EventArgs e)
@@ -3099,13 +2975,13 @@ public partial class MainPage : ContentPage
 [Closed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Closed) is raised after the popup closes.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentSelector x:Name="agentSelector"
                             Closed="OnClosed" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 16" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3115,10 +2991,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentSelector agentSelector = new SfAgentSelector();
-
-        agentSelector.Closed += OnClosed;
-        this.Content = agentSelector;
     }
 
     private void OnClosed(object sender, EventArgs e)
@@ -3129,10 +3001,6 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Commands
-
-The agent selector has no commands.
-
 ## Agent trace
 
 The [SfAgentTrace](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html) shows the steps of one agent run as a list of spans. A span is one step, such as a model call, a tool call, or an approval. The user opens a span to see its details.
@@ -3142,7 +3010,7 @@ The [SfAgentTrace](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistV
 [Trace](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Trace) is the [AgentTrace](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTrace.html) that the view shows. The trace holds the run status, the token counts, and a list of [AgentTraceSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html) items.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="19 20" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 13 14 15 16 17 18 19 20 21" %}
 
 using System;
 using System.Collections.Generic;
@@ -3177,13 +3045,13 @@ public partial class MainPage : ContentPage
 [ShowContent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowContent) shows the input, output, and error previews of each span. Set it to `true` to show the previews. The default is `false`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          ShowContent="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3206,13 +3074,13 @@ public partial class MainPage : ContentPage
 [IsLoading](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_IsLoading) shows a loading state while the spans of a run arrive. When the trace is expanded and has no spans, it shows a skeleton. When it is expanded and has spans, it shows a progress strip at the bottom.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          IsLoading="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3235,13 +3103,13 @@ public partial class MainPage : ContentPage
 [FollowLive](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_FollowLive) scrolls a newly added span of a running trace into view. The default is `true`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          FollowLive="False" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3264,13 +3132,13 @@ public partial class MainPage : ContentPage
 [MotionEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_MotionEnabled) turns the trace animations on or off. Set it to `false` when the user asks for reduced motion. The default is `true`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          MotionEnabled="False" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3293,13 +3161,13 @@ public partial class MainPage : ContentPage
 [Title](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Title) sets the text in the header. When it is empty, the header shows the name of the first top-level span.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          Title="Run trace" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3322,13 +3190,13 @@ public partial class MainPage : ContentPage
 [Expanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Expanded) shows the spans. When it is `false`, the trace shows only the header totals and the toolbar. The default is `true`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          Expanded="False" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3351,13 +3219,13 @@ public partial class MainPage : ContentPage
 [ShowSlowestSpanMarker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowSlowestSpanMarker) marks the slowest finished model or tool span. The default is `false`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          ShowSlowestSpanMarker="True" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3380,7 +3248,7 @@ public partial class MainPage : ContentPage
 [IsDetailsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_IsDetailsOpen) returns `true` while the details panel shows a span.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3411,7 +3279,7 @@ public partial class MainPage : ContentPage
 [ShowSpanDetails](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowSpanDetails_System_String_) opens the details panel for the span with the given `Id`. It returns `true` when the span exists.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3440,7 +3308,7 @@ public partial class MainPage : ContentPage
 [HideSpanDetails](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_HideSpanDetails) closes the details panel.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3469,7 +3337,7 @@ public partial class MainPage : ContentPage
 [MergeSpans](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_MergeSpans_System_Collections_Generic_IEnumerable_Syncfusion_Maui_AIAssistView_AgentTraceSpan__) adds new spans to the trace and updates the spans that already exist. Use it to show a run as it progresses, without replacing the whole trace.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -3498,7 +3366,7 @@ public partial class MainPage : ContentPage
 [ScrollToSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ScrollToSpan_System_String_) scrolls the span with the given `Id` into view. It returns `true` when the span is found.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3527,7 +3395,7 @@ public partial class MainPage : ContentPage
 [SelectSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SelectSpan_System_String_) selects the span with the given `Id` and opens its details. It has the same effect as `ShowSpanDetails`.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3556,7 +3424,7 @@ public partial class MainPage : ContentPage
 [NextError](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_NextError) moves to the next span that has an error and returns `true` when it finds one. After the last error, it wraps around to the first.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3585,7 +3453,7 @@ public partial class MainPage : ContentPage
 [ExpandAll](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ExpandAll) opens every span that has child spans. [CollapseAll](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_CollapseAll) closes them.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="17 22" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16 21" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3623,7 +3491,7 @@ public partial class MainPage : ContentPage
 [RowTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_RowTemplate) replaces the content of each span row. Its binding context is the [AgentTraceSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html) of the row.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6 7" %}
+{% highlight xaml hl_lines="2 3 4 5 6" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace">
     <syncfusion:SfAgentTrace.RowTemplate>
@@ -3634,7 +3502,7 @@ public partial class MainPage : ContentPage
 </syncfusion:SfAgentTrace>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11 12 13 14 15" %}
+{% highlight c# hl_lines="9 10 11 12 13 14" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3662,7 +3530,7 @@ public partial class MainPage : ContentPage
 [DetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_DetailsTemplate) replaces the details panel that opens for a span. Its binding context is the [AgentTraceSpan](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html) that the user opened.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6 7" %}
+{% highlight xaml hl_lines="2 3 4 5 6" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace">
     <syncfusion:SfAgentTrace.DetailsTemplate>
@@ -3673,7 +3541,7 @@ public partial class MainPage : ContentPage
 </syncfusion:SfAgentTrace>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 11 12 13 14 15" %}
+{% highlight c# hl_lines="9 10 11 12 13 14" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3701,7 +3569,7 @@ public partial class MainPage : ContentPage
 [EmptyTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_EmptyTemplate) replaces the view that the trace shows when it has no spans. Its binding context is an [AgentTraceTemplateContext](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceTemplateContext.html), which gives the trace data and its state.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4 5 6 7" %}
+{% highlight xaml hl_lines="2 3 4 5 6" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace">
     <syncfusion:SfAgentTrace.EmptyTemplate>
@@ -3712,7 +3580,7 @@ public partial class MainPage : ContentPage
 </syncfusion:SfAgentTrace>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3730,24 +3598,20 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Events and commands
-
-#### Events
-
-The control raises these events.
+### Events
 
 ##### Span details opening event
 
 [SpanDetailsOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanDetailsOpening) is raised before the details panel opens for a span. Set `Cancel` to `true` to keep the panel closed. The [SfAgentTraceSpanCancelEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanCancelEventArgs.html) gives the span `Id`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          SpanDetailsOpening="OnSpanDetailsOpening" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3756,10 +3620,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentTrace agentTrace = new SfAgentTrace();
-
-        agentTrace.SpanDetailsOpening += OnSpanDetailsOpening;
-        this.Content = agentTrace;
     }
 
     private void OnSpanDetailsOpening(object sender, SfAgentTraceSpanCancelEventArgs e)
@@ -3776,13 +3636,13 @@ public partial class MainPage : ContentPage
 [SpanDetailsOpened](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanDetailsOpened) is raised after the details panel opens for a span. The [SfAgentTraceSpanEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanEventArgs.html) gives the span `Id`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          SpanDetailsOpened="OnSpanDetailsOpened" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3791,10 +3651,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentTrace agentTrace = new SfAgentTrace();
-
-        agentTrace.SpanDetailsOpened += OnSpanDetailsOpened;
-        this.Content = agentTrace;
     }
 
     private void OnSpanDetailsOpened(object sender, SfAgentTraceSpanEventArgs e)
@@ -3811,13 +3667,13 @@ public partial class MainPage : ContentPage
 [SpanToggling](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanToggling) is raised before a span expands or collapses. Set `Cancel` to `true` to keep the span as it is.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          SpanToggling="OnSpanToggling" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3826,10 +3682,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentTrace agentTrace = new SfAgentTrace();
-
-        agentTrace.SpanToggling += OnSpanToggling;
-        this.Content = agentTrace;
     }
 
     private void OnSpanToggling(object sender, SfAgentTraceSpanCancelEventArgs e)
@@ -3846,13 +3698,13 @@ public partial class MainPage : ContentPage
 [SpanToggled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanToggled) is raised after a span expands or collapses. The [SfAgentTraceSpanEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanEventArgs.html) gives the span `Id` and whether it is expanded.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          SpanToggled="OnSpanToggled" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3861,10 +3713,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentTrace agentTrace = new SfAgentTrace();
-
-        agentTrace.SpanToggled += OnSpanToggled;
-        this.Content = agentTrace;
     }
 
     private void OnSpanToggled(object sender, SfAgentTraceSpanEventArgs e)
@@ -3881,13 +3729,13 @@ public partial class MainPage : ContentPage
 [DetailsClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_DetailsClosed) is raised after the details panel closes.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          DetailsClosed="OnDetailsClosed" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="12 16" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -3897,10 +3745,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentTrace agentTrace = new SfAgentTrace();
-
-        agentTrace.DetailsClosed += OnDetailsClosed;
-        this.Content = agentTrace;
     }
 
     private void OnDetailsClosed(object sender, EventArgs e)
@@ -3916,13 +3760,13 @@ public partial class MainPage : ContentPage
 [FilterChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_FilterChanging) is raised before the span filter changes. The [AgentTraceFilterChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceFilterChangingEventArgs.html) gives the span kinds, the failed-only flag, and the open-only flag. Set `Cancel` to `true` to keep the current filter.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
 <syncfusion:SfAgentTrace x:Name="agentTrace"
                          FilterChanging="OnFilterChanging" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3931,10 +3775,6 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfAgentTrace agentTrace = new SfAgentTrace();
-
-        agentTrace.FilterChanging += OnFilterChanging;
-        this.Content = agentTrace;
     }
 
     private void OnFilterChanging(object sender, AgentTraceFilterChangingEventArgs e)
@@ -3946,10 +3786,6 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Commands
-
-The agent trace has no commands.
-
 ## Approval card
 
 The [ToolApprovalCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html) asks the user to approve or deny a tool call. It shows the tool name, the risk, and the fields that the tool will change. The user picks one of the scopes the app offers: `Once`, `ThisConversation`, or `Always`.
@@ -3959,12 +3795,12 @@ The [ToolApprovalCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.A
 [BindToApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html#Syncfusion_Maui_AIAssistView_ToolApprovalCardView_BindToApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) connects the card to a tool call. The `offeredScopes` argument sets the choices. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback receives the result, the scope, and the reason when the user decides.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+{% highlight xaml hl_lines="1" %}
 
 <syncfusion:ToolApprovalCardView x:Name="approvalCard" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12" %}
+{% highlight c# hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -3995,13 +3831,13 @@ public partial class MainPage : ContentPage
 The [ToolApprovalGroupView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalGroupView.html) shows several pending tool calls in one card. Its `ItemsSource` takes the tool calls to show, and its `Clear()` method removes them from the card. The card also offers one action to allow all the requests and one action to deny all of them.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:ToolApprovalGroupView x:Name="approvalGroup"
                                   ItemsSource="{Binding PendingToolCalls}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12 13 14 15" %}
+{% highlight c# hl_lines="10 11 12 13 14" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Collections.ObjectModel;
@@ -4022,7 +3858,7 @@ public partial class MainPage : ContentPage
 }
 
 {% endhighlight %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="9 10 11 12" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 9 10 11 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Collections.ObjectModel;
@@ -4043,16 +3879,6 @@ public class ViewModel
 
 {% endhighlight %}
 {% endtabs %}
-
-### Events and commands
-
-#### Events
-
-The approval card raises no events.
-
-#### Commands
-
-The approval card has no commands.
 
 ## Tool call
 The [ToolCallCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html) shows one tool call: the tool name, its arguments, its state, and its result. The data comes from an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html), which describes the call.
@@ -4087,12 +3913,12 @@ public partial class MainPage : ContentPage
 [BindToToolCallPart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html#Syncfusion_Maui_AIAssistView_ToolCallCardView_BindToToolCallPart_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_) shows the tool call in the card.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+{% highlight xaml hl_lines="1" %}
 
 <syncfusion:ToolCallCardView x:Name="toolCard" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 12" %}
+{% highlight c# hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -4113,13 +3939,3 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 ![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-toolcall.gif)
-
-### Events and commands
-
-#### Events
-
-The tool call card raises no events.
-
-#### Commands
-
-The tool call card has no commands.

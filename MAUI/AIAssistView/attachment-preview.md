@@ -297,3 +297,86 @@ To paste, place the caret in the message input and press `Ctrl+V`. On `MacCataly
 ### Drag-and-drop files
 
 Drag-and-drop lets users drag files from the file manager onto the assist view. While a drag is over the banner or the chat, the assist view shows a drop overlay with the file limits. Releasing the files adds the accepted files to the attachment area. The feature works on `Windows` and `MacCatalyst`. `Android` and iOS does not accept dropped files.
+
+## Event and Command
+
+The `SfAIAssistView` control provides built-in support for handling attachment interactions through the [AttachmentTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AttachmentTapped) event and the [AttachmentTappedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AttachmentTappedCommand). These are triggered whenever a user taps on an attachment in the preview.
+The tapped attachment item is accessible through the [AttachmentTappedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AttachmentTappedEventArgs.html), which includes the following member:
+ * [Attachment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AttachmentTappedEventArgs.html#Syncfusion_Maui_AIAssistView_AttachmentTappedEventArgs_Attachment) : Refers to the tapped attachment item.
+
+### Attachment tapped event
+
+The [AttachmentTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AttachmentTapped) event is triggered when a preview attachment item is tapped.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"
+                           AttachmentTapped="sfAIAssistView_AttachmentTapped" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+    }
+
+    private void SfAIAssistView_AttachmentTapped(object sender, AttachmentTappedEventArgs e)
+    {
+        DisplayAlert("Attachment", "Tapped on attachment: " + e.Attachment.FileName, "Ok");
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Attachment tapped command
+
+The [AttachmentTappedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_AttachmentTappedCommand) is triggered when a preview attachment item is tapped.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+
+<syncfusion:SfAIAssistView x:Name="sfAIAssistView"  
+                           AttachmentTappedCommand="{Binding TappedCommand}" />
+
+{% endhighlight %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="20" %}
+
+using System.Windows.Input;
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel : INotifyPropertyChanged
+{
+    private ICommand attachmentTappedCommand;
+
+    public ViewModel()
+    {
+        attachmentTappedCommand = new Command<object>(OnAttachmentTapped);
+    }
+
+    public ICommand AttachmentTappedCommand
+    {
+        get { return attachmentTappedCommand; }
+        set { attachmentTappedCommand = value; }
+    }
+
+    private void OnAttachmentTapped(object obj)
+    {
+        var attachmentTappedArgs = obj as AttachmentTappedEventArgs;
+        if (attachmentTappedArgs != null)
+        {
+            Application.Current.MainPage.DisplayAlert("Attachment", "Tapped on attachment item: " + attachmentTappedArgs.Attachment.FileName, "Ok");
+        }
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
