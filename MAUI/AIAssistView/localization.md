@@ -33,19 +33,11 @@ documentation: ug
 <td> Attach Files </td>
 </tr>
 <tr>
-<td> Chat </td>
-<td> Chat </td>
-</tr>
-<tr>
 <td> NewChat </td>
 <td> New chat </td>
 </tr>
 <tr>
 <td> TemporaryChat </td>
-<td> Temporary chat </td>
-</tr>
-<tr>
-<td> TemporaryChatBannerText </td>
 <td> Temporary chat </td>
 </tr>
 <tr>
@@ -83,10 +75,6 @@ documentation: ug
 <tr>
 <td> VoiceRecognitionTimeout </td>
 <td> Recognition timeout. Please try again. </td>
-</tr>
-<tr>
-<td> MyChatsTitle </td>
-<td> My Chats </td>
 </tr>
 <tr>
 <td> ConversationHistoryNewChat </td>
@@ -129,28 +117,12 @@ documentation: ug
 <td> Older </td>
 </tr>
 <tr>
-<td> Filter </td>
-<td> Filter </td>
-</tr>
-<tr>
-<td> FilterAll </td>
-<td> All </td>
-</tr>
-<tr>
 <td> FilterToday </td>
 <td> Today </td>
 </tr>
 <tr>
 <td> FilterYesterday </td>
 <td> Yesterday </td>
-</tr>
-<tr>
-<td> FilterLast7Days </td>
-<td> Last 7 Days </td>
-</tr>
-<tr>
-<td> FilterLast30Days </td>
-<td> Last 30 Days </td>
 </tr>
 <tr>
 <td> RenameConversation </td>
@@ -219,10 +191,6 @@ documentation: ug
 <tr>
 <td> SourcesTitle </td>
 <td> Sources </td>
-</tr>
-<tr>
-<td> CitationsTitle </td>
-<td> Citations </td>
 </tr>
 <tr>
 <td> ConversationArchiveSuccess </td>
@@ -385,14 +353,6 @@ documentation: ug
 <td> More settings </td>
 </tr>
 <tr>
-<td> ToolbarNewChatTooltip </td>
-<td> New chat </td>
-</tr>
-<tr>
-<td> ToolbarTemporaryChatTooltip </td>
-<td> Temporary chat </td>
-</tr>
-<tr>
 <td> ConversationPanelIconTooltip </td>
 <td> Open conversation panel </td>
 </tr>
@@ -459,10 +419,6 @@ documentation: ug
 <tr>
 <td> FooterSuggestionNextTooltip </td>
 <td> Next suggestions </td>
-</tr>
-<tr>
-<td> SourcesPanelCloseButtonTooltip </td>
-<td> Close </td>
 </tr>
 <tr>
 <td> PromptLibCloseButtonTooltip </td>
@@ -605,14 +561,6 @@ documentation: ug
 <td> Filtered </td>
 </tr>
 <tr>
-<td> ResponseLogClose </td>
-<td> Close </td>
-</tr>
-<tr>
-<td> ResponseLogSeconds </td>
-<td> s </td>
-</tr>
-<tr>
 <td> ResponseLogTokensPerSecond </td>
 <td> tok/s </td>
 </tr>
@@ -635,14 +583,6 @@ documentation: ug
 <tr>
 <td> ExportThisChat </td>
 <td> Export this chat </td>
-</tr>
-<tr>
-<td> ExportCopy </td>
-<td> Copy </td>
-</tr>
-<tr>
-<td> ExportDownload </td>
-<td> Download </td>
 </tr>
 <tr>
 <td> CopyAsMarkdown </td>
@@ -933,10 +873,6 @@ documentation: ug
 <td> Continue generating </td>
 </tr>
 <tr>
-<td> ErrorSignIn </td>
-<td> Sign in </td>
-</tr>
-<tr>
 <td> ErrorEditPrompt </td>
 <td> Edit prompt </td>
 </tr>
@@ -973,20 +909,12 @@ documentation: ug
 <td> Offline prompts are queued and sent in order when the service is reachable. </td>
 </tr>
 <tr>
-<td> OfflineBannerQueued </td>
-<td> Offline prompts are queued and sent in order when the service is reachable. </td>
-</tr>
-<tr>
 <td> BackOnline </td>
 <td> Back online </td>
 </tr>
 <tr>
 <td> Reconnecting </td>
 <td> Reconnecting </td>
-</tr>
-<tr>
-<td> RetryingAttempt </td>
-<td> Retrying (attempt {0} of {1}) </td>
 </tr>
 <tr>
 <td> QueueFull </td>
@@ -1011,10 +939,6 @@ documentation: ug
 <tr>
 <td> Retrying </td>
 <td> Retrying </td>
-</tr>
-<tr>
-<td> ErrorNotice </td>
-<td> Response notice </td>
 </tr>
 <tr>
 <td> AgentTrace_Action </td>
