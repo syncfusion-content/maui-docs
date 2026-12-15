@@ -1405,8 +1405,8 @@ The following animation shows the workflow in the sample.
 
 * [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites)
 * [AI solution samples overview](/maui/SmartAISolutions/Overview)
-* [SfChat getting started](/maui/chat/getting-started)
-* [Chat messages](/maui/chat/messages)
-* [Chat suggestions](/maui/chat/suggestions)
-* [Chat events](/maui/chat/events)
-* [Chat properties](/maui/chat/properties)
+* [SfChat getting started](/maui/Chat/getting-started)
+* [Chat messages](/maui/Chat/messages)
+* [Chat suggestions](/maui/Chat/suggestions)
+* [Chat events](/maui/Chat/events)
+* [Chat properties](/maui/Chat/properties)
