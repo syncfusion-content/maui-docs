@@ -563,24 +563,19 @@ The `StopRespondingCommand` runs when the user taps the stop button, and its par
 The `ItemSelectedCommand` of the `PromptAutoSuggestionOverlay` runs when the user selects a suggestion, and its parameter is the selected `IPromptSuggestion`. The view runs it only when its `CanExecute` method returns `true`, and it runs before any prompt is sent. It does not run for slash command suggestions, which select the command instead. The view sends the suggestion as a prompt only when `CancelRequest` is `false`. When `CancelRequest` is `true`, which is the default, the view places the suggestion text in the editor instead.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5 6 10 11 13" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6 7 9" %}
 
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:local="clr-namespace:MyApp"
-             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.AIAssistView;assembly=Syncfusion.Maui.AIAssistView">
-    <ContentPage.BindingContext>
-        <local:ViewModel />
-    </ContentPage.BindingContext>
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
 
-    <syncfusion:SfPromptInputView x:Name="promptInputView"
-                                  SendPromptCommand="{Binding SendPromptCommand}"
-                                  StopRespondingCommand="{Binding StopRespondingCommand}">
-        <syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
-            <syncfusion:PromptAutoSuggestionOverlay ItemSelectedCommand="{Binding Source={x:Reference promptInputView}, Path=BindingContext.ItemSelectedCommand}" />
-        </syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
-    </syncfusion:SfPromptInputView>
-</ContentPage>
+<syncfusion:SfPromptInputView x:Name="promptInputView"
+                              SendPromptCommand="{Binding SendPromptCommand}"
+                              StopRespondingCommand="{Binding StopRespondingCommand}">
+    <syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
+        <syncfusion:PromptAutoSuggestionOverlay ItemSelectedCommand="{Binding Source={x:Reference promptInputView}, Path=BindingContext.ItemSelectedCommand}" />
+    </syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
+</syncfusion:SfPromptInputView>
 
 {% endhighlight %}
 {% endtabs %}
@@ -1054,26 +1049,21 @@ The `NewChatModeSelectedCommand` runs when the user taps the new chat option. It
 The `SearchHistorySelectedCommand` runs when the user taps the search button. Its parameter is a plain `EventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `SearchHistorySelected` event.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="10 11 12 13 14 15 16 17" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6 7 8 9 10 11 12 13" %}
 
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:local="clr-namespace:MyApp"
-             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.AIAssistView;assembly=Syncfusion.Maui.AIAssistView">
-    <ContentPage.BindingContext>
-        <local:ViewModel />
-    </ContentPage.BindingContext>
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
 
-    <syncfusion:SfConversationView x:Name="conversationView"
-                                   ConversationItemSelectedCommand="{Binding ConversationItemSelectedCommand}"
-                                   ConversationHistoryItemSelectedCommand="{Binding ConversationHistoryItemSelectedCommand}"
-                                   AgentItemSelectedCommand="{Binding AgentItemSelectedCommand}"
-                                   ConversationItemDeletedCommand="{Binding ConversationItemDeletedCommand}"
-                                   ConversationItemPinnedCommand="{Binding ConversationItemPinnedCommand}"
-                                   ConversationItemRenamedCommand="{Binding ConversationItemRenamedCommand}"
-                                   NewChatModeSelectedCommand="{Binding NewChatModeSelectedCommand}"
-                                   SearchHistorySelectedCommand="{Binding SearchHistorySelectedCommand}" />
-</ContentPage>
+<syncfusion:SfConversationView x:Name="conversationView"
+                               ConversationItemSelectedCommand="{Binding ConversationItemSelectedCommand}"
+                               ConversationHistoryItemSelectedCommand="{Binding ConversationHistoryItemSelectedCommand}"
+                               AgentItemSelectedCommand="{Binding AgentItemSelectedCommand}"
+                               ConversationItemDeletedCommand="{Binding ConversationItemDeletedCommand}"
+                               ConversationItemPinnedCommand="{Binding ConversationItemPinnedCommand}"
+                               ConversationItemRenamedCommand="{Binding ConversationItemRenamedCommand}"
+                               NewChatModeSelectedCommand="{Binding NewChatModeSelectedCommand}"
+                               SearchHistorySelectedCommand="{Binding SearchHistorySelectedCommand}" />
 
 {% endhighlight %}
 {% endtabs %}
