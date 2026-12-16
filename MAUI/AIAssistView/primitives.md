@@ -1582,8 +1582,6 @@ public class ViewModel
         inputTokens: 1,
         outputTokens: 2528,
         cachedInputTokens: 0);
-
-    public bool IsDetailsOpen { get; set; }
 }
 
 {% endhighlight %}
@@ -1838,7 +1836,7 @@ public partial class MainPage : ContentPage
 
 ### Events and commands
 
-##### Usage updated event
+#### Usage updated event
 
 The following example reads the new snapshot in the handler:
 
@@ -1877,7 +1875,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-##### Usage updated command
+#### Usage updated command
 
 The following example defines the command that receives the usage changes, and a second command that increases the token count:
 
