@@ -420,7 +420,7 @@ The `ErrorMessage` property on `AssistItem` and `IAssistItem` is obsolete. Exist
 | A string with no category | A category, plus `RetryAfter`, `HttpStatus`, `RunId`, and `Exception` where they apply |
 | A custom message for the user | `AssistError.Message`, with text that is safe to show |
 
-When both properties are set, the view uses `Error` and ignores `ErrorMessage`. An `ErrorMessage` string with no `Error` maps to the `Unknown` category, which is retryable.
+When both properties are set, the view uses `Error` and ignores `ErrorMessage`. An `ErrorMessage` string with no `Error` maps to the `Unknown` category, which allows retries.
 
 ## Accessibility
 
@@ -508,7 +508,7 @@ N> A custom template replaces the whole error part. The view does not show its d
 
 ## Events and commands
 
-#### Error occurred event
+### Error occurred event
 
 The [ErrorOccurred](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html) event is raised when the view reports an error. The [ErrorOccurredEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ErrorOccurredEventArgs.html) provide the `Error`, the `Item` that failed, and the `Stage` where the failure occurred. The `Stage` is one of `Submit`, `Generation`, `Render`, `Handler`, `Template`, `Storage`, `Speech`, or `Clipboard`. If a handler throws an exception, the view reports a `Client` error to the other handlers.
 
@@ -615,7 +615,7 @@ The view runs two commands for recovery actions. Bind each command to a command 
 
 The [ItemRetryCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ItemRetryCommand) runs when the user selects **Retry** or when an automatic retry starts. It receives a `RetryContext` when alternative responses are enabled and the response is eligible for grouping. See the Retry a response section for the XAML and C# setup and the `RetryContext` values.
 
-Keep request cancellation, idempotency, and retry safety in your own code. The control cannot tell whether a provider already ran a side effect.
+Keep request cancellation, duplicate request prevention, and retry safety in your own code. The control cannot tell whether a provider already ran a side effect.
 
 #### Item continue command
 

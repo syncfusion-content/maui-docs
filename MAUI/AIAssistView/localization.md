@@ -197,10 +197,6 @@ documentation: ug
 <td> Chat archived successfully </td>
 </tr>
 <tr>
-<td> ConversationUnarchiveSuccess </td>
-<td> Chat unarchived successfully </td>
-</tr>
-<tr>
 <td> MaximumFileSizeExceeded </td>
 <td> Each file must be {0} MB or smaller. </td>
 </tr>
@@ -247,14 +243,6 @@ documentation: ug
 <tr>
 <td> SelectedPrefix </td>
 <td> Selected: </td>
-</tr>
-<tr>
-<td> ArchiveConversation </td>
-<td> Archive </td>
-</tr>
-<tr>
-<td> UnarchiveConversation </td>
-<td> Unarchive </td>
 </tr>
 <tr>
 <td> ArchivedConversations </td>
@@ -559,10 +547,6 @@ documentation: ug
 <tr>
 <td> ResponseLogFiltered </td>
 <td> Filtered </td>
-</tr>
-<tr>
-<td> ResponseLogTokensPerSecond </td>
-<td> tok/s </td>
 </tr>
 <tr>
 <td> ResponseLogHint </td>

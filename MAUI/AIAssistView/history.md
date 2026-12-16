@@ -215,14 +215,14 @@ Each conversation item shows a More option that opens a small menu with four act
 
 - **Pin**: Pins the selected conversation so it appears at the top of the conversation list.
 - **Rename**: Opens a rename popup containing an editor where you can change the conversation title. The popup has two actions: **Rename** (save) and **Cancel** (exit without saving). When **Rename** is clicked, the conversation item's title is updated with the entered text.
-- **Archive**: Moves the conversation to the **Archived** group without deleting it. For an archived conversation, this option changes to **Unarchive**.
+- **Archive**: Moves the conversation to the **Archived** group without deleting it. For an archived conversation, this option changes to **Unarchived**.
 - **Delete**: Opens a delete confirmation popup with two actions: **Delete** and **Cancel**. When **Delete** is clicked the selected conversation item is removed from the conversation history.
 
 #### Archive a conversation
 
 Archiving moves a conversation out of the active list without deleting it. Select **Archive** from the More option to move the conversation to the **Archived** group at the end of the list. The control shows a toast to confirm the change. The group header shows the number of archived conversations, for example **Archived · 2**. Tap the header to expand or collapse the group.
 
-Select **Unarchive** from the More option to restore a conversation. Tapping an archived conversation also restores it and loads its messages. Archived conversations are excluded from search and date-filter results.
+Select **Unarchived** from the More option to restore a conversation. Tapping an archived conversation also restores it and loads its messages. Archived conversations are excluded from search and date-filter results.
 
 To archive or restore a conversation in code, set the `IsArchived` property of an `AssistConversationItem`. Set it to `true` to move the conversation to the **Archived** group, and to `false` to restore it. The list updates when the value changes.
 
