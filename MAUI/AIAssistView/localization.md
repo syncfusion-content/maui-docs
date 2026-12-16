@@ -117,14 +117,6 @@ documentation: ug
 <td> Older </td>
 </tr>
 <tr>
-<td> FilterToday </td>
-<td> Today </td>
-</tr>
-<tr>
-<td> FilterYesterday </td>
-<td> Yesterday </td>
-</tr>
-<tr>
 <td> RenameConversation </td>
 <td> Rename </td>
 </tr>
