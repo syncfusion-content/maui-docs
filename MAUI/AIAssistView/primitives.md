@@ -2279,135 +2279,6 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Agent activity
-
-The [AssistAgentActivityContainerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html) shows the activity of one agent message: its tool calls, approval requests, and text. Place it in any layout to show agent activity outside `SfAIAssistView`. Create the view in code-behind and keep a reference to it, so that the code can call its methods.
-
-### Render activity message
-
-[RenderActivityMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_RenderActivityMessage_Syncfusion_Maui_AIAssistView_IAssistItem_System_Action_Syncfusion_Maui_AIAssistView_AssistMessagePartItem_System_String_System_Object__) draws each part of an `IAssistItem` in order. Each part is routed to the view that suits its type. The optional handler receives the part, the name of the action, and a payload when the user interacts with a part.
-
-{% tabs %}
-{% highlight c# hl_lines="12" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        AssistAgentActivityContainerView activityView = new AssistAgentActivityContainerView();
-
-        var message = new AssistItem();
-        message.Parts.Add(new AssistTextPartItem(text: "Reviewing the project files."));
-        activityView.RenderActivityMessage(message, OnPartInteraction);
-        this.Content = activityView;
-    }
-
-    private void OnPartInteraction(AssistMessagePartItem part, string action, object payload)
-    {
-        System.Diagnostics.Debug.WriteLine($"Part action: {action}");
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-### Show approval request
-
-[ShowApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_ShowApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) adds an approval card for a tool call to the container. The `offeredScopes` argument sets the choices the user can pick. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback runs when the user decides.
-
-{% tabs %}
-{% highlight c# hl_lines="10 11" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        AssistAgentActivityContainerView activityView = new AssistAgentActivityContainerView();
-
-        var toolCall = new AssistToolCallPartItem(toolCallId: "call-1", toolName: "delete_file", displayName: "Delete file");
-        activityView.ShowApprovalRequest(toolCall, new[] { ApprovalScope.Once, ApprovalScope.Always }, onApprovalResolved: OnApprovalResolved);
-        this.Content = activityView;
-    }
-
-    private void OnApprovalResolved(ApprovalResult result, ApprovalScope scope, string reason)
-    {
-        System.Diagnostics.Debug.WriteLine($"Approval {result} with scope {scope}: {reason}");
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-### Clear
-
-[Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_Clear) removes all activity views from the container. Call it before the container shows a new run.
-
-{% tabs %}
-{% highlight c# hl_lines="21" %}
-
-using System;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    private AssistAgentActivityContainerView activityView = new AssistAgentActivityContainerView();
-
-    public MainPage()
-    {
-        InitializeComponent();
-        Button newRunButton = new Button { Text = "New run" };
-        newRunButton.Clicked += OnNewRunClicked;
-        VerticalStackLayout layout = new VerticalStackLayout { Spacing = 12 };
-        layout.Children.Add(newRunButton);
-        layout.Children.Add(activityView);
-        this.Content = layout;
-    }
-
-    private void OnNewRunClicked(object sender, EventArgs e)
-    {
-        activityView.Clear();
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-agentactivity.gif)
-
-### Safe template presenter
-
-The [SafeTemplatePresenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html) wraps a custom template or dynamic content. When the content fails to render, the view shows its `FallbackContent` in place of the content. `HasFailed` reports whether the last render failed, and `TryRecover()` renders the original content again. Set `SuppressErrors` to `true` to show the fallback without reporting the error.
-
-{% tabs %}
-{% highlight c# hl_lines="10 11" %}
-
-using Microsoft.Maui.Controls;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SafeTemplatePresenterView presenter = new SafeTemplatePresenterView
-        {
-            SuppressErrors = true,
-            FallbackContent = new Label { Text = "Activity is unavailable" },
-        };
-        presenter.Content = new Label { Text = "Agent activity" };
-        this.Content = presenter;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
 ## Agent selector
 The [SfAgentSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html) lets the user choose an agent. It adds the built-in agents `Agent`, `Ask`, and `Plan` before the agents your app supplies. Set `Display` to `Dropdown` to show a trigger that opens a popup, or to `List` to show the agents as a list.
 
@@ -3775,6 +3646,193 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
+## Agent activity
+
+The [AssistAgentActivityContainerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html) shows the activity of one agent message: its tool calls, approval requests, and text. Place it in any layout to show agent activity outside `SfAIAssistView`. Create the view in code-behind and keep a reference to it, so that the code can call its methods.
+
+### Render activity message
+
+[RenderActivityMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_RenderActivityMessage_Syncfusion_Maui_AIAssistView_IAssistItem_System_Action_Syncfusion_Maui_AIAssistView_AssistMessagePartItem_System_String_System_Object__) draws each part of an `IAssistItem` in order. Each part is routed to the view that suits its type. The optional handler receives the part, the name of the action, and a payload when the user interacts with a part.
+
+{% tabs %}
+{% highlight c# hl_lines="12" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        AssistAgentActivityContainerView activityView = new AssistAgentActivityContainerView();
+
+        var message = new AssistItem();
+        message.Parts.Add(new AssistTextPartItem(text: "Reviewing the project files."));
+        activityView.RenderActivityMessage(message, OnPartInteraction);
+        this.Content = activityView;
+    }
+
+    private void OnPartInteraction(AssistMessagePartItem part, string action, object payload)
+    {
+        System.Diagnostics.Debug.WriteLine($"Part action: {action}");
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Show approval request
+
+[ShowApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_ShowApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) adds an approval card for a tool call to the container. The `offeredScopes` argument sets the choices the user can pick. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback runs when the user decides.
+
+{% tabs %}
+{% highlight c# hl_lines="10 11" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        AssistAgentActivityContainerView activityView = new AssistAgentActivityContainerView();
+
+        var toolCall = new AssistToolCallPartItem(toolCallId: "call-1", toolName: "delete_file", displayName: "Delete file");
+        activityView.ShowApprovalRequest(toolCall, new[] { ApprovalScope.Once, ApprovalScope.Always }, onApprovalResolved: OnApprovalResolved);
+        this.Content = activityView;
+    }
+
+    private void OnApprovalResolved(ApprovalResult result, ApprovalScope scope, string reason)
+    {
+        System.Diagnostics.Debug.WriteLine($"Approval {result} with scope {scope}: {reason}");
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Clear
+
+[Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_Clear) removes all activity views from the container. Call it before the container shows a new run.
+
+{% tabs %}
+{% highlight c# hl_lines="21" %}
+
+using System;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    private AssistAgentActivityContainerView activityView = new AssistAgentActivityContainerView();
+
+    public MainPage()
+    {
+        InitializeComponent();
+        Button newRunButton = new Button { Text = "New run" };
+        newRunButton.Clicked += OnNewRunClicked;
+        VerticalStackLayout layout = new VerticalStackLayout { Spacing = 12 };
+        layout.Children.Add(newRunButton);
+        layout.Children.Add(activityView);
+        this.Content = layout;
+    }
+
+    private void OnNewRunClicked(object sender, EventArgs e)
+    {
+        activityView.Clear();
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-agentactivity.gif)
+
+### Safe template presenter
+
+The [SafeTemplatePresenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html) wraps a custom template or dynamic content. When the content fails to render, the view shows its `FallbackContent` in place of the content. `HasFailed` reports whether the last render failed, and `TryRecover()` renders the original content again. Set `SuppressErrors` to `true` to show the fallback without reporting the error.
+
+{% tabs %}
+{% highlight c# hl_lines="10 11" %}
+
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SafeTemplatePresenterView presenter = new SafeTemplatePresenterView
+        {
+            SuppressErrors = true,
+            FallbackContent = new Label { Text = "Activity is unavailable" },
+        };
+        presenter.Content = new Label { Text = "Agent activity" };
+        this.Content = presenter;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Tool call
+The [ToolCallCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html) shows one tool call: the tool name, its arguments, its state, and its result. The data comes from an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html), which describes the call.
+
+### Assist tool call part item
+
+Create an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html) with the tool call ID, the tool name, and the display name. Pass it to a card, or add it to the `Parts` of an assist item.
+
+{% tabs %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        ToolCallCardView toolCard = new ToolCallCardView();
+
+        var toolCall = new AssistToolCallPartItem(toolCallId: "call-1", toolName: "search_files", displayName: "Search files");
+        toolCard.BindToToolCallPart(toolCall);
+        this.Content = toolCard;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Bind to tool call part
+
+[BindToToolCallPart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html#Syncfusion_Maui_AIAssistView_ToolCallCardView_BindToToolCallPart_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_) shows the tool call in the card.
+
+{% tabs %}
+{% highlight xaml hl_lines="1" %}
+
+<syncfusion:ToolCallCardView x:Name="toolCard" />
+
+{% endhighlight %}
+{% highlight c# hl_lines="11" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        ToolCallCardView toolCard = new ToolCallCardView();
+
+        var toolCall = new AssistToolCallPartItem(toolCallId: "call-1", toolName: "search_files", displayName: "Search files");
+        toolCard.BindToToolCallPart(toolCall);
+        this.Content = toolCard;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
 ## Approval card
 
 The [ToolApprovalCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html) asks the user to approve or deny a tool call. It shows the tool name, the risk, and the fields that the tool will change. The user picks one of the scopes the app offers: `Once`, `ThisConversation`, or `Always`.
@@ -3862,64 +3920,6 @@ public class ViewModel
     }
 
     public ObservableCollection<AssistToolCallPartItem> PendingToolCalls { get; }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-## Tool call
-The [ToolCallCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html) shows one tool call: the tool name, its arguments, its state, and its result. The data comes from an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html), which describes the call.
-
-### Assist tool call part item
-
-Create an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html) with the tool call ID, the tool name, and the display name. Pass it to a card, or add it to the `Parts` of an assist item.
-
-{% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        ToolCallCardView toolCard = new ToolCallCardView();
-
-        var toolCall = new AssistToolCallPartItem(toolCallId: "call-1", toolName: "search_files", displayName: "Search files");
-        toolCard.BindToToolCallPart(toolCall);
-        this.Content = toolCard;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-### Bind to tool call part
-
-[BindToToolCallPart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html#Syncfusion_Maui_AIAssistView_ToolCallCardView_BindToToolCallPart_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_) shows the tool call in the card.
-
-{% tabs %}
-{% highlight xaml hl_lines="1" %}
-
-<syncfusion:ToolCallCardView x:Name="toolCard" />
-
-{% endhighlight %}
-{% highlight c# hl_lines="11" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        ToolCallCardView toolCard = new ToolCallCardView();
-
-        var toolCall = new AssistToolCallPartItem(toolCallId: "call-1", toolName: "search_files", displayName: "Search files");
-        toolCard.BindToToolCallPart(toolCall);
-        this.Content = toolCard;
-    }
 }
 
 {% endhighlight %}
