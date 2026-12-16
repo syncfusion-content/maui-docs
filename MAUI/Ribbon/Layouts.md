@@ -41,21 +41,18 @@ The following code example loads the Ribbon in the Simplified layout only.
 {% tabs %}
 {% highlight XAML %}
 
-<ContentPage ...
-             xmlns:ribbon="clr-namespace:Syncfusion.Maui.Ribbon;assembly=Syncfusion.Maui.Ribbon">
-    <ribbon:SfRibbon LayoutModeOptions="Simplified"
-                     ActiveLayoutMode="Simplified">
-        <ribbon:SfRibbon.Tabs>
-            <ribbon:SfRibbonTab Header="Home">
-                <ribbon:SfRibbonGroup Header="Clipboard">
-                    <ribbon:SfRibbonButton Text="Paste" />
-                    <ribbon:SfRibbonButton Text="Cut" />
-                    <ribbon:SfRibbonButton Text="Copy" />
-                </ribbon:SfRibbonGroup>
-            </ribbon:SfRibbonTab>
-        </ribbon:SfRibbon.Tabs>
-    </ribbon:SfRibbon>
-</ContentPage>
+<ribbon:SfRibbon LayoutModeOptions="Simplified"       
+                 ActiveLayoutMode="Simplified">       
+    <ribbon:SfRibbon.Tabs>                            
+        <ribbon:SfRibbonTab Header="Home">            
+            <ribbon:SfRibbonGroup Header="Clipboard"> 
+                <ribbon:SfRibbonButton Text="Paste" />
+                <ribbon:SfRibbonButton Text="Cut" />  
+                <ribbon:SfRibbonButton Text="Copy" /> 
+            </ribbon:SfRibbonGroup>                   
+        </ribbon:SfRibbonTab>                         
+    </ribbon:SfRibbon.Tabs>                           
+</ribbon:SfRibbon>                                    
 
 {% endhighlight %}
 {% highlight C# %}
