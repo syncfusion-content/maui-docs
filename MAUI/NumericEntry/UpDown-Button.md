@@ -53,6 +53,32 @@ SfNumericEntry sfNumericEntry = new SfNumericEntry
 
 ![.NET MAUI Numeric Entry value changed by key presses](GettingStarted_images/valuechange-bykeys.gif)
 
+## Customize long-press delay
+
+The [Numeric Entry](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html) control allows you to customize the delay before continuous increment or decrement begins when pressing and holding the up or down button using the [UpDownLongPressDelay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_UpDownLongPressDelay) property. The `UpDownLongPressDelay` property is of type `double`, and its default value is `250` milliseconds.
+
+{% tabs %}
+{% highlight XAML %}
+
+<editors:SfNumericEntry WidthRequest="200"
+                        Value="10"
+                        UpDownPlacementMode="Inline"
+                        UpDownLongPressDelay="500" />
+
+{% endhighlight %}
+{% highlight C# %}
+
+SfNumericEntry sfNumericEntry = new SfNumericEntry
+{
+    WidthRequest = 200,
+    Value = 10,
+    UpDownPlacementMode = NumericEntryUpDownPlacementMode.Inline,
+    UpDownLongPressDelay = 500,
+};
+
+{% endhighlight %}
+{% endtabs %}
+
 ## UpDown button placement
 
 You can increase or decrease the value of the `Numeric Entry` control using the on-screen up-down buttons. By default, the value of the [UpDownPlacementMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Inputs.SfNumericEntry.html#Syncfusion_Maui_Inputs_SfNumericEntry_UpDownPlacementMode) property is `Hidden` (the buttons are not displayed). Set `UpDownPlacementMode` to `Inline` for a horizontal layout, or to `InlineVertical` for a vertical layout.

@@ -9,7 +9,7 @@ documentation: UG
 
 # Customization in .NET MAUI Bottom Sheet
 
-A [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) consists of several elements that can be customized to enhance its appearance and functionality.
+A [.NET MAUI Bottom Sheet](https://www.syncfusion.com/maui-controls/maui-bottomsheet) consists of several elements that can be customized to enhance its appearance and functionality.
 
 ## Popup mode
 
@@ -195,7 +195,7 @@ SfBottomSheet bottomSheet = new SfBottomSheet
 
 ### Full expanded height
 
-The [FullExpandedRatio](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_FullExpandedRatio) property adjusts the height of the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) when it is in the [FullExpanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_FullExpandedRatio) state. The default value is `1`. You can set a value between 0.1 and 1 to adjust the height.
+The [FullExpandedRatio](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_FullExpandedRatio) property adjusts the height of the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) when it is in the [FullExpanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.BottomSheetState.html#Syncfusion_Maui_BottomSheet_BottomSheetState_FullExpanded) state. The default value is `1`. You can set a value between 0.1 and 1 to adjust the height.
 
 {% tabs %}	
 {% highlight xaml %}
@@ -218,7 +218,7 @@ bottomSheet.State = BottomSheetState.FullExpanded;
 
 ### Half expanded height
 
-The [HalfExpandedRatio](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_HalfExpandedRatio) property adjusts the height of the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) when it is in the [HalfExpanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_HalfExpandedRatio) state. The default value is `0.5`. You can set a value between 0.1 and 0.9 to adjust the height.
+The [HalfExpandedRatio](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_HalfExpandedRatio) property adjusts the height of the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) when it is in the [HalfExpanded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.BottomSheetState.html#Syncfusion_Maui_BottomSheet_BottomSheetState_HalfExpanded) state. The default value is `0.5`. You can set a value between 0.1 and 0.9 to adjust the height.
 
 {% tabs %}	
 {% highlight xaml %}
@@ -241,7 +241,7 @@ bottomSheet.State = BottomSheetState.HalfExpanded;
 
 ### Collapsed height
 
-The [CollapsedHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_CollapsedHeight) property allows you to specify the height of the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) when it is in the [Collapsed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_CollapsedHeight) state. The default value is `100`.
+The [CollapsedHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_BottomSheet_SfBottomSheet_CollapsedHeight) property allows you to specify the height of the [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) when it is in the [Collapsed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.BottomSheetState.html#Syncfusion_Maui_BottomSheet_BottomSheetState_Collapsed) state. The default value is `100`.
 
 {% tabs %}	
 {% highlight xaml %}
