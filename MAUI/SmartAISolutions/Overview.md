@@ -194,6 +194,10 @@ line-height: 1;
 <a target="_self" href="/maui/DataGrid/AI-driven-duplicate-detection" aria-label="DataGrid Duplicate Record Detection"><span class="sf-home-icon sf-icon-duplicate-detection"></span>Duplicate Detection</a>
 </div>
 
+<div class="controlanchorlink">
+<a target="_self" href="/maui/DataGrid/ConflictDetector" aria-label="DataGrid Requirement Conflict Detection"><span class="sf-home-icon sf-icon-smart-datagrid"></span>Requirement Conflict Detection</a>
+</div>
+
 <div><p class="category-topics">Kanban</p></div>
 
 <div class="controlanchorlink">
