@@ -192,7 +192,7 @@ The following table lists the properties of `SfPromptInputView`. Each property i
 <td> SendPromptCommand </td>
 <td> <code>ICommand</code> </td>
 <td> <code>null</code> </td>
-<td> The command that runs when the user sends a prompt. See <a href="#events-and-commands" aria-label="Events and commands">Events and commands</a>. </td>
+<td> The command that runs when the user sends a prompt.</td>
 </tr>
 <tr>
 <td> StopRespondingCommand </td>
@@ -676,7 +676,7 @@ The following table lists the properties of `SfConversationView`.
 <td> Agents </td>
 <td> <code>IList&lt;AssistAgent&gt;</code> </td>
 <td> <code>null</code> </td>
-<td> The agents that the drawer lists. See <a href="#agents" aria-label="Agents">Agents</a>. </td>
+<td> The agents that the drawer lists.</td>
 </tr>
 <tr>
 <td> EnableLiquidGlassEffect </td>
@@ -769,6 +769,61 @@ The following table lists the properties of `SfConversationView`.
 <td> Runs when the user taps the search button. </td>
 </tr>
 </table>
+
+The following example lists two conversations in the drawer. Set `Title` and `DateTime` on each item. The view uses `DateTime` to group and sort the conversations by time.
+
+{% tabs %}
+{% highlight xaml hl_lines="5" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfConversationView ConversationItemsSource="{Binding ConversationItems}" />
+
+{% endhighlight %}
+{% highlight c# hl_lines="10" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfConversationView conversationView = new SfConversationView();
+        ViewModel viewModel = new ViewModel();
+        conversationView.ConversationItemsSource = viewModel.ConversationItems;
+        this.Content = conversationView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
+{% highlight c# hl_lines="9" %}
+
+using System;
+using System.Collections.ObjectModel;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    public ViewModel()
+    {
+        ConversationItems = new ObservableCollection<AssistConversationItem>
+        {
+            new AssistConversationItem { Title = "Trip planning", DateTime = DateTime.Now.AddDays(-1) },
+            new AssistConversationItem { Title = "Release notes", DateTime = DateTime.Now },
+        };
+    }
+
+    public ObservableCollection<AssistConversationItem> ConversationItems { get; }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 The view also has these methods.
 
@@ -1157,52 +1212,52 @@ The following table lists the public members of `SfModelPicker`.
 <th> Description </th>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_Models" aria-label="Models">Models</a> </td>
+<td> Models </td>
 <td> <code>IList&lt;ModelInfo&gt;</code> </td>
 <td> <code>null</code> </td>
-<td> The models the user can choose from. See <a href="#model-info" aria-label="Model info">Model info</a>. </td>
+<td> The models the user can choose from. See Model info. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModel" aria-label="SelectedModel">SelectedModel</a> </td>
+<td> SelectedModel </td>
 <td> <code>ModelInfo</code> </td>
 <td> <code>null</code> </td>
 <td> The model the user chose. The binding is two-way. Your code can set it to change the selection. The value is <code>null</code> when no model is selected. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_GroupByProvider" aria-label="GroupByProvider">GroupByProvider</a> </td>
+<td> GroupByProvider </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Groups the list by the <code>Provider</code> value. Each group appears in the order that its provider first occurs in <code>Models</code>. With grouping on, the picker needs at least two models to show. Changing the value closes an open popup. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_AnchorView" aria-label="AnchorView">AnchorView</a> </td>
+<td> AnchorView </td>
 <td> <code>View</code> </td>
 <td> <code>null</code> </td>
 <td> The view that the popup positions itself against. By default, the popup appears next to the picker's own button. The picker still opens when its button is tapped. Set it to position the popup against another view, such as a label above the picker. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModelTemplate" aria-label="SelectedModelTemplate">SelectedModelTemplate</a> </td>
+<td> SelectedModelTemplate </td>
 <td> <code>DataTemplate</code> </td>
 <td> <code>null</code> </td>
 <td> Replaces the content that shows the selected model on the picker button. Its binding context is the selected <code>ModelInfo</code>, or <code>null</code> when no model is selected. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelItemTemplate" aria-label="ModelItemTemplate">ModelItemTemplate</a> </td>
+<td> ModelItemTemplate </td>
 <td> <code>DataTemplate</code> </td>
 <td> <code>null</code> </td>
 <td> Replaces each row in the model list. Its binding context is the <code>ModelInfo</code> of that row, so bindings reach <code>DisplayName</code>, <code>Consumption</code>, and the other <code>ModelInfo</code> properties. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanging" aria-label="ModelChanging">ModelChanging</a> </td>
+<td> ModelChanging </td>
 <td> <code>EventHandler&lt;ModelChangingEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised before the selected model changes, and it is cancelable. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangingEventArgs.html" aria-label="ModelChangingEventArgs">ModelChangingEventArgs</a> provide <code>PreviousModel</code> and <code>ProposedModel</code>. Set <code>Cancel</code> to <code>true</code> to keep the current model. The event is not raised when the user selects the model that is already selected. </td>
+<td> Raised before the selected model changes, and it is cancelable. The ModelChangingEventArgs provide <code>PreviousModel</code> and <code>ProposedModel</code>. Set <code>Cancel</code> to <code>true</code> to keep the current model. The event is not raised when the user selects the model that is already selected. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanged" aria-label="ModelChanged">ModelChanged</a> </td>
+<td> ModelChanged </td>
 <td> <code>EventHandler&lt;ModelChangedEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised after the new model is set on <code>SelectedModel</code>. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangedEventArgs.html" aria-label="ModelChangedEventArgs">ModelChangedEventArgs</a> provide <code>PreviousModel</code> and <code>NewModel</code>. The event cannot be cancelled. </td>
+<td> Raised after the new model is set on <code>SelectedModel</code>. The ModelChangedEventArgs provide <code>PreviousModel</code> and <code>NewModel</code>. The event cannot be cancelled. </td>
 </tr>
 </table>
 
@@ -1233,73 +1288,73 @@ The following table lists the public members of `SfContextUsageIndicator`.
 <th> Description </th>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_Usage" aria-label="Usage">Usage</a> </td>
+<td> Usage </td>
 <td> <code>AssistContextUsage</code> </td>
 <td> <code>null</code> </td>
-<td> The usage snapshot. Assign a new snapshot when the usage changes. A snapshot with a <code>ContextWindow</code> above zero shows the indicator. A <code>null</code> value, or a snapshot without a window, hides it and closes the details panel. See <a href="#usage-snapshot" aria-label="Usage snapshot">Usage snapshot</a>. </td>
+<td> The usage snapshot. Assign a new snapshot when the usage changes. A snapshot with a <code>ContextWindow</code> above zero shows the indicator. A <code>null</code> value, or a snapshot without a window, hides it and closes the details panel. See Usage snapshot. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_WarningThreshold" aria-label="WarningThreshold">WarningThreshold</a> </td>
+<td> WarningThreshold </td>
 <td> <code>double</code> </td>
 <td> <code>80</code> </td>
 <td> The occupancy percentage at which the indicator shows a warning. The value must be finite, above zero, and below <code>CriticalThreshold</code>. Otherwise the control uses the default, and it writes the rejected value to the debug trace. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_CriticalThreshold" aria-label="CriticalThreshold">CriticalThreshold</a> </td>
+<td> CriticalThreshold </td>
 <td> <code>double</code> </td>
 <td> <code>95</code> </td>
 <td> The occupancy percentage at which the indicator shows a critical state. The value must be finite, above <code>WarningThreshold</code>, and at most <code>100</code>. Otherwise the control uses the default, and it writes the rejected value to the debug trace. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage" aria-label="UsagePercentage">UsagePercentage</a> </td>
+<td> UsagePercentage </td>
 <td> <code>double?</code> </td>
 <td> Computed </td>
 <td> The occupied share of the context window as a percentage. The value can exceed <code>100</code>. It is <code>null</code> when the occupied tokens or the window are unknown. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IsOpen" aria-label="IsOpen">IsOpen</a> </td>
+<td> IsOpen </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Reports whether the details panel is open. The binding is two-way. Setting the value to <code>true</code> opens the panel, and setting it to <code>false</code> closes the panel. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IndicatorTemplate" aria-label="IndicatorTemplate">IndicatorTemplate</a> </td>
+<td> IndicatorTemplate </td>
 <td> <code>DataTemplate</code> </td>
 <td> <code>null</code> </td>
 <td> Replaces the compact content of the indicator. Its binding context is the indicator, so bindings start at <code>Usage</code> or another indicator property. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_PopupTemplate" aria-label="PopupTemplate">PopupTemplate</a> </td>
+<td> PopupTemplate </td>
 <td> <code>DataTemplate</code> </td>
 <td> <code>null</code> </td>
 <td> Replaces the content of the details panel. Its binding context is the indicator. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdated" aria-label="UsageUpdated">UsageUpdated</a> </td>
+<td> UsageUpdated </td>
 <td> <code>EventHandler&lt;UsageUpdatedEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised after the <code>Usage</code> snapshot is replaced with a different one. It is not raised when the new snapshot equals the current one. It is also skipped when <code>UsageUpdatedCommand</code> is set and can execute. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UsageUpdatedEventArgs.html" aria-label="UsageUpdatedEventArgs">UsageUpdatedEventArgs</a> provide <code>OldUsage</code> and <code>NewUsage</code>. The event cannot be cancelled. </td>
+<td> Raised after the <code>Usage</code> snapshot is replaced with a different one. It is not raised when the new snapshot equals the current one. It is also skipped when <code>UsageUpdatedCommand</code> is set and can execute. The UsageUpdatedEventArgs provide <code>OldUsage</code> and <code>NewUsage</code>. The event cannot be cancelled. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdatedCommand" aria-label="UsageUpdatedCommand">UsageUpdatedCommand</a> </td>
+<td> UsageUpdatedCommand </td>
 <td> <code>ICommand</code> </td>
 <td> <code>null</code> </td>
 <td> Runs when the <code>Usage</code> snapshot is replaced, in place of the <code>UsageUpdated</code> event. The command receives a <code>UsageUpdatedEventArgs</code> as its parameter. The control runs the command only when its <code>CanExecute</code> returns <code>true</code>. Otherwise the control raises the event. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_Open" aria-label="Open">Open()</a> </td>
+<td> Open() </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Shows the details panel. Call it from code-behind. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_Close" aria-label="Close">Close()</a> </td>
+<td> Close() </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Hides the details panel. It does not change the usage or any other state, and you can call it more than once. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_RestoreUsage_Syncfusion_Maui_AIAssistView_AssistContextUsage_" aria-label="RestoreUsage">RestoreUsage(AssistContextUsage?)</a> </td>
+<td> RestoreUsage(AssistContextUsage?) </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Replaces the current snapshot with a saved one. It closes the details panel, and it does not announce a threshold crossing. The method still raises the <code>UsageUpdated</code> event. The control does not store snapshots, so keep the saved value in your own storage. </td>
@@ -1366,121 +1421,121 @@ The following table lists the public members of `SfAgentSelector`.
 <th> Description </th>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Agents" aria-label="Agents">Agents</a> </td>
+<td> Agents </td>
 <td> <code>IList&lt;AssistAgent&gt;</code> </td>
 <td> Empty collection </td>
-<td> The agents that your app supplies. Each <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgent.html" aria-label="AssistAgent">AssistAgent</a> has a <code>Name</code>, a <code>Description</code>, a <code>Role</code>, and other fields that the selector displays. </td>
+<td> The agents that your app supplies. Each AssistAgent has a <code>Name</code>, a <code>Description</code>, a <code>Role</code>, and other fields that the selector displays. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_SelectedAgent" aria-label="SelectedAgent">SelectedAgent</a> </td>
+<td> SelectedAgent </td>
 <td> <code>AssistAgent</code> </td>
 <td> <code>null</code> </td>
 <td> The agent the user has chosen. Set it in code to choose an agent when the page opens. The binding is two-way by default, so the view model and the selector stay in step. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Display" aria-label="Display">Display</a> </td>
+<td> Display </td>
 <td> <code>AgentSelectorDisplay</code> </td>
 <td> <code>Dropdown</code> </td>
 <td> The presentation. <code>Dropdown</code> shows a trigger that opens a popup. <code>List</code> shows the agents as a list. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_UnavailableAgentBehavior" aria-label="UnavailableAgentBehavior">UnavailableAgentBehavior</a> </td>
+<td> UnavailableAgentBehavior </td>
 <td> <code>UnavailableAgentBehavior</code> </td>
 <td> <code>Disable</code> </td>
 <td> How the selector shows an agent whose <code>Availability</code> is not <code>Available</code>. <code>Disable</code> shows the agent but does not let the user select it. <code>Hide</code> removes the agent from the list. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowRole" aria-label="ShowRole">ShowRole</a> </td>
+<td> ShowRole </td>
 <td> <code>bool</code> </td>
 <td> <code>true</code> </td>
 <td> Shows the role of each agent. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowAvailability" aria-label="ShowAvailability">ShowAvailability</a> </td>
+<td> ShowAvailability </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows the availability of each agent. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowModel" aria-label="ShowModel">ShowModel</a> </td>
+<td> ShowModel </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows the model that each agent uses. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_ShowCapabilities" aria-label="ShowCapabilities">ShowCapabilities</a> </td>
+<td> ShowCapabilities </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows the capabilities of each agent. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_MaxCapabilities" aria-label="MaxCapabilities">MaxCapabilities</a> </td>
+<td> MaxCapabilities </td>
 <td> <code>int</code> </td>
 <td> <code>3</code> </td>
 <td> The number of capabilities shown for each agent when <code>ShowCapabilities</code> is <code>true</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Placeholder" aria-label="Placeholder">Placeholder</a> </td>
+<td> Placeholder </td>
 <td> <code>string</code> </td>
 <td> Empty string </td>
 <td> The text the selector shows before the user chooses an agent. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AnchorView" aria-label="AnchorView">AnchorView</a> </td>
+<td> AnchorView </td>
 <td> <code>View</code> </td>
 <td> <code>null</code> </td>
 <td> The view that the popup opens beside. It changes only the position of the popup. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_IsOpen" aria-label="IsOpen">IsOpen</a> </td>
+<td> IsOpen </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> <code>true</code> while the popup is open. Check it before you open or close the popup. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Open" aria-label="Open">Open()</a> </td>
+<td> Open() </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Shows the popup. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Close" aria-label="Close">Close()</a> </td>
+<td> Close() </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Hides the popup. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AgentChanging" aria-label="AgentChanging">AgentChanging</a> </td>
+<td> AgentChanging </td>
 <td> <code>EventHandler&lt;AgentChangingEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised before the selected agent changes. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentChangingEventArgs.html" aria-label="AgentChangingEventArgs">AgentChangingEventArgs</a> gives the previous agent, the proposed agent, and whether the user made the change. Set <code>Cancel</code> to <code>true</code> to keep the current agent. </td>
+<td> Raised before the selected agent changes. The AgentChangingEventArgs gives the previous agent, the proposed agent, and whether the user made the change. Set <code>Cancel</code> to <code>true</code> to keep the current agent. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AgentChanged" aria-label="AgentChanged">AgentChanged</a> </td>
+<td> AgentChanged </td>
 <td> <code>EventHandler&lt;AgentChangedEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised after the selected agent changes. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentChangedEventArgs.html" aria-label="AgentChangedEventArgs">AgentChangedEventArgs</a> gives the previous agent and the new agent. </td>
+<td> Raised after the selected agent changes. The AgentChangedEventArgs gives the previous agent and the new agent. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_UnavailableAgentSelected" aria-label="UnavailableAgentSelected">UnavailableAgentSelected</a> </td>
+<td> UnavailableAgentSelected </td>
 <td> <code>EventHandler&lt;UnavailableAgentSelectedEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised when the user picks an agent that is not available. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UnavailableAgentSelectedEventArgs.html" aria-label="UnavailableAgentSelectedEventArgs">UnavailableAgentSelectedEventArgs</a> gives the agent, its availability, and the reason. </td>
+<td> Raised when the user picks an agent that is not available. The UnavailableAgentSelectedEventArgs gives the agent, its availability, and the reason. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Opening" aria-label="Opening">Opening</a> </td>
+<td> Opening </td>
 <td> <code>EventHandler&lt;CancelEventArgs&gt;</code> </td>
 <td> Event </td>
 <td> Raised before the popup opens. Set <code>Cancel</code> to <code>true</code> to keep it closed. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Opened" aria-label="Opened">Opened</a> </td>
+<td> Opened </td>
 <td> <code>EventHandler</code> </td>
 <td> Event </td>
 <td> Raised after the popup opens. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Closed" aria-label="Closed">Closed</a> </td>
+<td> Closed </td>
 <td> <code>EventHandler</code> </td>
 <td> Event </td>
 <td> Raised after the popup closes. </td>
@@ -1503,160 +1558,160 @@ The following table lists the public members of `SfAgentTrace`.
 <th> Description </th>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Trace" aria-label="Trace">Trace</a> </td>
+<td> Trace </td>
 <td> <code>AgentTrace</code> </td>
 <td> <code>null</code> </td>
-<td> The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTrace.html" aria-label="AgentTrace">AgentTrace</a> that the view shows. The trace holds the run status, the token counts, and a list of <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html" aria-label="AgentTraceSpan">AgentTraceSpan</a> items. </td>
+<td> The AgentTrace that the view shows. The trace holds the run status, the token counts, and a list of AgentTraceSpan items. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowContent" aria-label="ShowContent">ShowContent</a> </td>
+<td> ShowContent </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows the input, output, and error previews of each span. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_IsLoading" aria-label="IsLoading">IsLoading</a> </td>
+<td> IsLoading </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows a loading state while the spans of a run arrive. When the trace is expanded and has no spans, it shows a skeleton. When it is expanded and has spans, it shows a progress strip at the bottom. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_FollowLive" aria-label="FollowLive">FollowLive</a> </td>
+<td> FollowLive </td>
 <td> <code>bool</code> </td>
 <td> <code>true</code> </td>
 <td> Scrolls a newly added span of a running trace into view. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_MotionEnabled" aria-label="MotionEnabled">MotionEnabled</a> </td>
+<td> MotionEnabled </td>
 <td> <code>bool</code> </td>
 <td> <code>true</code> </td>
 <td> Turns the trace animations on or off. Set it to <code>false</code> when the user asks for reduced motion. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Title" aria-label="Title">Title</a> </td>
+<td> Title </td>
 <td> <code>string</code> </td>
 <td> Empty string </td>
 <td> The text in the header. When it is empty, the header shows the name of the first top-level span. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_Expanded" aria-label="Expanded">Expanded</a> </td>
+<td> Expanded </td>
 <td> <code>bool</code> </td>
 <td> <code>true</code> </td>
 <td> Shows the spans. When it is <code>false</code>, the trace shows only the header totals and the toolbar. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowSlowestSpanMarker" aria-label="ShowSlowestSpanMarker">ShowSlowestSpanMarker</a> </td>
+<td> ShowSlowestSpanMarker </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Marks the slowest finished model or tool span. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_IsDetailsOpen" aria-label="IsDetailsOpen">IsDetailsOpen</a> </td>
+<td> IsDetailsOpen </td>
 <td> <code>bool</code> </td>
 <td> Computed </td>
 <td> <code>true</code> while the details panel shows a span. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_RowTemplate" aria-label="RowTemplate">RowTemplate</a> </td>
+<td> RowTemplate </td>
 <td> <code>DataTemplate</code> </td>
 <td> <code>null</code> </td>
-<td> Replaces the content of each span row. Its binding context is the <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html" aria-label="AgentTraceSpan">AgentTraceSpan</a> of the row. </td>
+<td> Replaces the content of each span row. Its binding context is the AgentTraceSpan of the row. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_DetailsTemplate" aria-label="DetailsTemplate">DetailsTemplate</a> </td>
+<td> DetailsTemplate </td>
 <td> <code>DataTemplate</code> </td>
 <td> <code>null</code> </td>
-<td> Replaces the details panel that opens for a span. Its binding context is the <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceSpan.html" aria-label="AgentTraceSpan">AgentTraceSpan</a> that the user opened. </td>
+<td> Replaces the details panel that opens for a span. Its binding context is the AgentTraceSpan that the user opened. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_EmptyTemplate" aria-label="EmptyTemplate">EmptyTemplate</a> </td>
+<td> EmptyTemplate </td>
 <td> <code>DataTemplate</code> </td>
 <td> <code>null</code> </td>
-<td> Replaces the view that the trace shows when it has no spans. Its binding context is an <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceTemplateContext.html" aria-label="AgentTraceTemplateContext">AgentTraceTemplateContext</a>, which gives the trace data and its state. </td>
+<td> Replaces the view that the trace shows when it has no spans. Its binding context is an AgentTraceTemplateContext, which gives the trace data and its state. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ShowSpanDetails_System_String_" aria-label="ShowSpanDetails">ShowSpanDetails(string)</a> </td>
+<td> ShowSpanDetails(string) </td>
 <td> <code>bool</code> </td>
 <td> Method </td>
 <td> Opens the details panel for the span with the given <code>Id</code>. It returns <code>true</code> when the span exists. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_HideSpanDetails" aria-label="HideSpanDetails">HideSpanDetails()</a> </td>
+<td> HideSpanDetails() </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Closes the details panel. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_MergeSpans_System_Collections_Generic_IEnumerable_Syncfusion_Maui_AIAssistView_AgentTraceSpan__" aria-label="MergeSpans">MergeSpans(IEnumerable&lt;AgentTraceSpan&gt;)</a> </td>
+<td> MergeSpans(IEnumerable&lt;AgentTraceSpan&gt;) </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Adds new spans to the trace and updates the spans that already exist. Use it to show a run as it progresses, without replacing the whole trace. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ScrollToSpan_System_String_" aria-label="ScrollToSpan">ScrollToSpan(string)</a> </td>
+<td> ScrollToSpan(string) </td>
 <td> <code>bool</code> </td>
 <td> Method </td>
 <td> Scrolls the span with the given <code>Id</code> into view. It returns <code>true</code> when the span is found. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SelectSpan_System_String_" aria-label="SelectSpan">SelectSpan(string)</a> </td>
+<td> SelectSpan(string) </td>
 <td> <code>bool</code> </td>
 <td> Method </td>
 <td> Selects the span with the given <code>Id</code> and opens its details. It has the same effect as <code>ShowSpanDetails</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_NextError" aria-label="NextError">NextError()</a> </td>
+<td> NextError() </td>
 <td> <code>bool</code> </td>
 <td> Method </td>
 <td> Moves to the next span that has an error and returns <code>true</code> when it finds one. After the last error, it wraps around to the first. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_ExpandAll" aria-label="ExpandAll">ExpandAll()</a> </td>
+<td> ExpandAll() </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Opens every span that has child spans. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_CollapseAll" aria-label="CollapseAll">CollapseAll()</a> </td>
+<td> CollapseAll() </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Closes every span that has child spans. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanDetailsOpening" aria-label="SpanDetailsOpening">SpanDetailsOpening</a> </td>
+<td> SpanDetailsOpening </td>
 <td> <code>EventHandler&lt;SfAgentTraceSpanCancelEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised before the details panel opens for a span. Set <code>Cancel</code> to <code>true</code> to keep the panel closed. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanCancelEventArgs.html" aria-label="SfAgentTraceSpanCancelEventArgs">SfAgentTraceSpanCancelEventArgs</a> gives the span <code>Id</code>. </td>
+<td> Raised before the details panel opens for a span. Set <code>Cancel</code> to <code>true</code> to keep the panel closed. The SfAgentTraceSpanCancelEventArgs gives the span <code>Id</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanDetailsOpened" aria-label="SpanDetailsOpened">SpanDetailsOpened</a> </td>
+<td> SpanDetailsOpened </td>
 <td> <code>EventHandler&lt;SfAgentTraceSpanEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised after the details panel opens for a span. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanEventArgs.html" aria-label="SfAgentTraceSpanEventArgs">SfAgentTraceSpanEventArgs</a> gives the span <code>Id</code>. </td>
+<td> Raised after the details panel opens for a span. The SfAgentTraceSpanEventArgs gives the span <code>Id</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanToggling" aria-label="SpanToggling">SpanToggling</a> </td>
+<td> SpanToggling </td>
 <td> <code>EventHandler&lt;SfAgentTraceSpanCancelEventArgs&gt;</code> </td>
 <td> Event </td>
 <td> Raised before a span expands or collapses. Set <code>Cancel</code> to <code>true</code> to keep the span as it is. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanToggled" aria-label="SpanToggled">SpanToggled</a> </td>
+<td> SpanToggled </td>
 <td> <code>EventHandler&lt;SfAgentTraceSpanEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised after a span expands or collapses. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanEventArgs.html" aria-label="SfAgentTraceSpanEventArgs">SfAgentTraceSpanEventArgs</a> gives the span <code>Id</code> and whether it is expanded. </td>
+<td> Raised after a span expands or collapses. The SfAgentTraceSpanEventArgs gives the span <code>Id</code> and whether it is expanded. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_DetailsClosed" aria-label="DetailsClosed">DetailsClosed</a> </td>
+<td> DetailsClosed </td>
 <td> <code>EventHandler</code> </td>
 <td> Event </td>
 <td> Raised after the details panel closes. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_FilterChanging" aria-label="FilterChanging">FilterChanging</a> </td>
+<td> FilterChanging </td>
 <td> <code>EventHandler&lt;AgentTraceFilterChangingEventArgs&gt;</code> </td>
 <td> Event </td>
-<td> Raised before the span filter changes. The <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceFilterChangingEventArgs.html" aria-label="AgentTraceFilterChangingEventArgs">AgentTraceFilterChangingEventArgs</a> gives the span kinds, the failed-only flag, and the open-only flag. Set <code>Cancel</code> to <code>true</code> to keep the current filter. </td>
+<td> Raised before the span filter changes. The AgentTraceFilterChangingEventArgs gives the span kinds, the failed-only flag, and the open-only flag. Set <code>Cancel</code> to <code>true</code> to keep the current filter. </td>
 </tr>
 </table>
 
@@ -1690,43 +1745,43 @@ The [SafeTemplatePresenterView](https://help.syncfusion.com/cr/maui/Syncfusion.M
 <th> Description </th>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html#Syncfusion_Maui_AIAssistView_SafeTemplatePresenterView_FallbackContent" aria-label="FallbackContent">FallbackContent</a> </td>
+<td> FallbackContent </td>
 <td> <code>View</code> </td>
 <td> <code>null</code> </td>
 <td> The content that the view shows when the main content fails to render. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html#Syncfusion_Maui_AIAssistView_SafeTemplatePresenterView_SuppressErrors" aria-label="SuppressErrors">SuppressErrors</a> </td>
+<td> SuppressErrors </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> When <code>true</code>, the view shows the fallback without reporting the error. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html#Syncfusion_Maui_AIAssistView_SafeTemplatePresenterView_TemplateException" aria-label="TemplateException">TemplateException</a> </td>
+<td> TemplateException </td>
 <td> <code>Exception</code> </td>
 <td> <code>null</code> </td>
 <td> The error from the last failed render. It is <code>null</code> when the render succeeded. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html#Syncfusion_Maui_AIAssistView_SafeTemplatePresenterView_Content" aria-label="Content">Content</a> </td>
+<td> Content </td>
 <td> <code>View</code> </td>
 <td> <code>null</code> </td>
 <td> The content to render. Setting it renders the content, and a failure shows <code>FallbackContent</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html#Syncfusion_Maui_AIAssistView_SafeTemplatePresenterView_HasFailed" aria-label="HasFailed">HasFailed</a> </td>
+<td> HasFailed </td>
 <td> <code>bool</code> </td>
 <td> Computed </td>
 <td> <code>true</code> when the last render failed. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html#Syncfusion_Maui_AIAssistView_SafeTemplatePresenterView_LastException" aria-label="LastException">LastException</a> </td>
+<td> LastException </td>
 <td> <code>Exception</code> </td>
 <td> Computed </td>
 <td> The error from the last failed render, or <code>null</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html#Syncfusion_Maui_AIAssistView_SafeTemplatePresenterView_TryRecover" aria-label="TryRecover">TryRecover()</a> </td>
+<td> TryRecover() </td>
 <td> <code>void</code> </td>
 <td> Method </td>
 <td> Renders the original content again. </td>
@@ -1753,187 +1808,187 @@ The following table lists the public properties of `AssistToolCallPartItem`.
 <th> Description </th>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ToolCallId" aria-label="ToolCallId">ToolCallId</a> </td>
+<td> ToolCallId </td>
 <td> <code>string</code> </td>
 <td> Generated </td>
 <td> The unique identifier of the tool call. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ToolName" aria-label="ToolName">ToolName</a> </td>
+<td> ToolName </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The tool function name. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_DisplayName" aria-label="DisplayName">DisplayName</a> </td>
+<td> DisplayName </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The name shown on the card. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_Origin" aria-label="Origin">Origin</a> </td>
+<td> Origin </td>
 <td> <code>string</code> </td>
 <td> <code>"service"</code> </td>
 <td> Where the tool runs, such as <code>client</code>, <code>service</code>, or an MCP server name. A value other than <code>service</code> or <code>client</code> shows a badge on the card. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_State" aria-label="State">State</a> </td>
+<td> State </td>
 <td> <code>ToolCallCardState</code> </td>
 <td> <code>Pending</code> </td>
 <td> The current state of the call, such as <code>Running</code>, <code>Succeeded</code>, <code>Failed</code>, or <code>Denied</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_SideEffect" aria-label="SideEffect">SideEffect</a> </td>
+<td> SideEffect </td>
 <td> <code>ToolSideEffect</code> </td>
 <td> <code>ReadOnly</code> </td>
 <td> Declares whether the tool changes state: <code>ReadOnly</code>, <code>Write</code>, or <code>Destructive</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_IsOpenWorld" aria-label="IsOpenWorld">IsOpenWorld</a> </td>
+<td> IsOpenWorld </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Declares that the tool works with external entities. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_IsIdempotent" aria-label="IsIdempotent">IsIdempotent</a> </td>
+<td> IsIdempotent </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Declares that repeated calls with the same arguments have the same effect. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_RequiresApproval" aria-label="RequiresApproval">RequiresApproval</a> </td>
+<td> RequiresApproval </td>
 <td> <code>bool</code> </td>
 <td> <code>true</code> </td>
 <td> Requires an approval decision before the call shows as running. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_Arguments" aria-label="Arguments">Arguments</a> </td>
+<td> Arguments </td>
 <td> <code>JsonElement?</code> </td>
 <td> <code>null</code> </td>
 <td> The arguments of the call. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_FormattedArguments" aria-label="FormattedArguments">FormattedArguments</a> </td>
+<td> FormattedArguments </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The arguments as display text. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_MaskedFormattedArguments" aria-label="MaskedFormattedArguments">MaskedFormattedArguments</a> </td>
+<td> MaskedFormattedArguments </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The arguments as display text with secret values hidden. The app supplies this text. When it is empty, the control hides values of known secret names, such as <code>password</code> or <code>api_key</code>. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_IsArgumentsExpanded" aria-label="IsArgumentsExpanded">IsArgumentsExpanded</a> </td>
+<td> IsArgumentsExpanded </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows the arguments section of the card. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_IsArgumentsTruncated" aria-label="IsArgumentsTruncated">IsArgumentsTruncated</a> </td>
+<td> IsArgumentsTruncated </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> <code>true</code> when the arguments are longer than the display limit, so the card cuts them short. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_IsArgumentsShowAll" aria-label="IsArgumentsShowAll">IsArgumentsShowAll</a> </td>
+<td> IsArgumentsShowAll </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows the full arguments instead of the cut text. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ResultText" aria-label="ResultText">ResultText</a> </td>
+<td> ResultText </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The result of the call. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_MaskedResultText" aria-label="MaskedResultText">MaskedResultText</a> </td>
+<td> MaskedResultText </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The result as display text with secret values hidden. The app supplies this text. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_IsResultExpanded" aria-label="IsResultExpanded">IsResultExpanded</a> </td>
+<td> IsResultExpanded </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows the result section of the card. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_IsResultTruncated" aria-label="IsResultTruncated">IsResultTruncated</a> </td>
+<td> IsResultTruncated </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> <code>true</code> when the result is longer than the display limit, so the card cuts it short. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_IsResultShowAll" aria-label="IsResultShowAll">IsResultShowAll</a> </td>
+<td> IsResultShowAll </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows the full result instead of the cut text. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_DurationText" aria-label="DurationText">DurationText</a> </td>
+<td> DurationText </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The duration label shown on the card. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ErrorMessage" aria-label="ErrorMessage">ErrorMessage</a> </td>
+<td> ErrorMessage </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The error message that the tool returned. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_UserFriendlyErrorMessage" aria-label="UserFriendlyErrorMessage">UserFriendlyErrorMessage</a> </td>
+<td> UserFriendlyErrorMessage </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The error text that the card shows to the user. When it is empty, the card shows a default failure message. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_DeveloperErrorDetails" aria-label="DeveloperErrorDetails">DeveloperErrorDetails</a> </td>
+<td> DeveloperErrorDetails </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> Technical details of the error, for developers. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_AllowRetry" aria-label="AllowRetry">AllowRetry</a> </td>
+<td> AllowRetry </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows a Retry action after the call failed or was cancelled. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_AllowCancel" aria-label="AllowCancel">AllowCancel</a> </td>
+<td> AllowCancel </td>
 <td> <code>bool</code> </td>
 <td> <code>false</code> </td>
 <td> Shows a Cancel action while the call is pending or running. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ApprovalRisk" aria-label="ApprovalRisk">ApprovalRisk</a> </td>
+<td> ApprovalRisk </td>
 <td> <code>ApprovalRisk?</code> </td>
 <td> <code>null</code> </td>
 <td> The risk level shown as a pill on the approval card. <code>null</code> shows no risk pill. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ApprovalReason" aria-label="ApprovalReason">ApprovalReason</a> </td>
+<td> ApprovalReason </td>
 <td> <code>string</code> </td>
 <td> <code>""</code> </td>
 <td> The reason shown as "Why" on the approval card. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ApprovalAffectedItems" aria-label="ApprovalAffectedItems">ApprovalAffectedItems</a> </td>
+<td> ApprovalAffectedItems </td>
 <td> <code>IList&lt;ApprovalAffectedItem&gt;</code> </td>
 <td> <code>null</code> </td>
 <td> The items shown in the "Affects" section of the approval card. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ApprovalPreview" aria-label="ApprovalPreview">ApprovalPreview</a> </td>
+<td> ApprovalPreview </td>
 <td> <code>ApprovalPreview</code> </td>
 <td> <code>null</code> </td>
 <td> The preview shown on the approval card. <code>null</code> keeps the JSON arguments preview. </td>
 </tr>
 <tr>
-<td> <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html#Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_ApprovalFields" aria-label="ApprovalFields">ApprovalFields</a> </td>
+<td> ApprovalFields </td>
 <td> <code>IList&lt;ApprovalField&gt;</code> </td>
 <td> <code>null</code> </td>
 <td> The typed fields that the user can edit before approving. <code>null</code> keeps the JSON editor. </td>
