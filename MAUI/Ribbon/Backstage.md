@@ -112,6 +112,8 @@ ribbon.Backstage = backstage;
 {% endhighlight %}
 {% endtabs %}
 
+![Backstage in .NET MAUI Ribbon control](images/backstage/ribbon-backstage-desktop.png)
+
 ## Backstage items
 
 ### Tab item
