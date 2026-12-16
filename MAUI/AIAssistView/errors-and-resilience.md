@@ -246,11 +246,11 @@ The view waits a random time between zero and the maximum delay. It waits at lea
 
 To stop automatic retries, cancel the `ItemRetrying` event for the `Automatic` trigger. See the Using the ItemRetrying event section.
 
-## Reauthenticate
+## Sign in again
 
 Set the [ReAuthenticationHandler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ReAuthenticationHandler) property to a function that refreshes the user's sign-in. The function receives the `AssistError` and a `CancellationToken`, and returns a `Task<bool>`. Return `true` to retry the request once. Return `false`, or let the call exceed `ReAuthenticationTimeout` (default `30` seconds), to keep the error on screen.
 
-The handler is a delegate, so set it in code-behind. The following example sets the handler in the page constructor. The view model calls the app's own `IAuthService`, which returns `true` when the user signs in again.
+The handler is a delegate, so set it in code-behind. The following example sets the handler in the page constructor.
 
 ## Offline queue
 
