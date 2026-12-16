@@ -15,6 +15,65 @@ The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssis
 
 Set the `Error` property of an `AssistItem` to an `AssistError` that describes the failure. The control shows the error below the partial response, if any, and raises the `ErrorOccurred` event.
 
+{% tabs %}
+{% highlight xaml hl_lines="5" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel/>
+</ContentPage.BindingContext>
+
+<syncfusion:SfAIAssistView AssistItems="{Binding AssistItems}" />
+
+{% endhighlight %}
+{% highlight c# %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        var viewModel = new ViewModel();
+        this.BindingContext = viewModel;
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.AssistItems = viewModel.AssistItems;
+        Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="14" %}
+
+using System;
+using System.Collections.ObjectModel;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    public ViewModel()
+    {
+        var request = new AssistItem { Text = "Explain this result", IsRequested = true };
+        var response = new AssistItem
+        {
+            RequestItem = request,
+            Text = "Partial response",
+            Error = new AssistError(AssistErrorCategory.Timeout)
+            {
+                RunId = "run-1001",
+                Exception = new TimeoutException("The response stopped after 30 seconds."),
+            },
+        };
+
+        AssistItems = new ObservableCollection<IAssistItem> { request, response };
+    }
+
+    public ObservableCollection<IAssistItem> AssistItems { get; }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
 The default error view shows only the localized text for the category. Set `AssistError.Message` only when you supply localized text that is safe for end users.
 
 N> To clear an error, set `Error` to `null`.
@@ -39,31 +98,128 @@ Each `AssistError` has one category. The `AssistErrorCategory` enum has flags, b
 
 The **AllowRetry default** column shows the value that each category sets in the constructor.
 
-| Category | Meaning | AllowRetry default |
-| --- | --- | --- |
-| `Network` | The connection to the service failed. | Yes |
-| `Offline` | A request could not be sent while the view was offline. | Yes |
-| `HostConnection` | The connection to the host runtime was interrupted. | Yes |
-| `Timeout` | The response showed no activity within the allowed time. | Yes |
-| `RateLimited` | The service limited the request rate. | Yes |
-| `QuotaExceeded` | A usage quota or billing limit was reached. | No |
-| `Unauthenticated` | Sign-in is required or has expired. | Yes |
-| `Forbidden` | The current identity cannot perform the operation. | No |
-| `BadRequest` | The service rejected the request parameters. | No |
-| `ContextLengthExceeded` | The input exceeds the model context window. | No |
-| `ContentFiltered` | A safety policy prevented the response. | No |
-| `Server` | The service failed while it handled the request. | Yes |
-| `ServiceUnavailable` | The service is temporarily unavailable. | Yes |
-| `MalformedStream` | The response stream is invalid or incomplete. | Yes |
-| `Client` | A host handler or hook failed. | No |
-| `Render` | A message part could not be rendered. | No |
-| `Template` | A host-supplied template failed. | No |
-| `Resource` | A resource could not be loaded. | Yes |
-| `Clipboard` | A clipboard operation failed. | Yes |
-| `Suggestions` | A suggestion source failed. | Yes |
-| `Speech` | Speech recognition or synthesis failed. | No |
-| `Storage` | A persistence operation failed. | Yes |
-| `Unknown` | The failure has no more specific category. | No |
+<table>
+<tr>
+<th> Category </th>
+<th> Meaning </th>
+<th> AllowRetry default </th>
+</tr>
+<tr>
+<td> <code>Network</code> </td>
+<td> The connection to the service failed. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>Offline</code> </td>
+<td> A request could not be sent while the view was offline. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>HostConnection</code> </td>
+<td> The connection to the host runtime was interrupted. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>Timeout</code> </td>
+<td> The response showed no activity within the allowed time. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>RateLimited</code> </td>
+<td> The service limited the request rate. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>QuotaExceeded</code> </td>
+<td> A usage quota or billing limit was reached. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>Unauthenticated</code> </td>
+<td> Sign-in is required or has expired. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>Forbidden</code> </td>
+<td> The current identity cannot perform the operation. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>BadRequest</code> </td>
+<td> The service rejected the request parameters. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>ContextLengthExceeded</code> </td>
+<td> The input exceeds the model context window. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>ContentFiltered</code> </td>
+<td> A safety policy prevented the response. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>Server</code> </td>
+<td> The service failed while it handled the request. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>ServiceUnavailable</code> </td>
+<td> The service is temporarily unavailable. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>MalformedStream</code> </td>
+<td> The response stream is invalid or incomplete. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>Client</code> </td>
+<td> A host handler or hook failed. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>Render</code> </td>
+<td> A message part could not be rendered. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>Template</code> </td>
+<td> A host-supplied template failed. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>Resource</code> </td>
+<td> A resource could not be loaded. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>Clipboard</code> </td>
+<td> A clipboard operation failed. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>Suggestions</code> </td>
+<td> A suggestion source failed. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>Speech</code> </td>
+<td> Speech recognition or synthesis failed. </td>
+<td> No </td>
+</tr>
+<tr>
+<td> <code>Storage</code> </td>
+<td> A persistence operation failed. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> <code>Unknown</code> </td>
+<td> The failure has no more specific category. </td>
+<td> No </td>
+</tr>
+</table>
 
 ## Retry a response
 
@@ -141,11 +297,24 @@ For a resumable stream, set `IsReconnecting` to `true` while you reattach. While
 
 The `ErrorMessage` property on `AssistItem` and `IAssistItem` is obsolete. Existing code still compiles and still hides the response content, but set `Error` in new code. Replace each string with a category:
 
-| Existing usage | Replacement |
-| --- | --- |
-| `item.ErrorMessage = "Request failed"` | `item.Error = new AssistError(AssistErrorCategory.Server)` |
-| A string with no category | A category, plus `RetryAfter`, `HttpStatus`, `RunId`, and `Exception` where they apply |
-| A custom message for the user | `AssistError.Message`, with text that is safe to show |
+<table>
+<tr>
+<th> Existing usage </th>
+<th> Replacement </th>
+</tr>
+<tr>
+<td> <code>item.ErrorMessage = "Request failed"</code> </td>
+<td> <code>item.Error = new AssistError(AssistErrorCategory.Server)</code> </td>
+</tr>
+<tr>
+<td> A string with no category </td>
+<td> A category, plus <code>RetryAfter</code>, <code>HttpStatus</code>, <code>RunId</code>, and <code>Exception</code> where they apply </td>
+</tr>
+<tr>
+<td> A custom message for the user </td>
+<td> <code>AssistError.Message</code>, with text that is safe to show </td>
+</tr>
+</table>
 
 When both properties are set, the view uses `Error` and ignores `ErrorMessage`. An `ErrorMessage` string with no `Error` maps to the `Unknown` category, which allows retries.
 
