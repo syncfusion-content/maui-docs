@@ -17,12 +17,12 @@ The Ribbon supports the `SelectedTabChanged`, `LauncherButtonClick`, `Click`, `C
 The examples in this document use the following namespace declaration.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" %}
+{% highlight XAML %}
 
 xmlns:ribbon="clr-namespace:Syncfusion.Maui.Ribbon;assembly=Syncfusion.Maui.Ribbon"
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
+{% highlight C# %}
 
 using Syncfusion.Maui.Ribbon;
 
@@ -41,7 +41,7 @@ The following details can be obtained from the `SfRibbonSelectedTabChangedEventA
 * **NewTab**: Gets the tab that is selected after the change, or `null` if no tab is selected.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+{% highlight XAML hl_lines="2" %}
 
 <ribbon:SfRibbon x:Name="ribbon"
                  SelectedTabChanged="OnSelectedTabChanged">
@@ -50,7 +50,7 @@ The following details can be obtained from the `SfRibbonSelectedTabChangedEventA
 </ribbon:SfRibbon>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
+{% highlight C# hl_lines="1" %}
 
 this.ribbon.SelectedTabChanged += this.OnSelectedTabChanged;
 private void OnSelectedTabChanged(object? sender, SfRibbonSelectedTabChangedEventArgs e)
@@ -72,7 +72,7 @@ The following details can be obtained from the `SfRibbonLauncherClickedEventArgs
 * **Handled**: Gets or sets a value that indicates whether the event is handled. Set it to `true` to skip the `LauncherButtonCommand`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="4" %}
+{% highlight XAML hl_lines="4" %}
 
 <ribbon:SfRibbonGroup x:Name="fontGroup"
                       Header="Font"
@@ -80,7 +80,7 @@ The following details can be obtained from the `SfRibbonLauncherClickedEventArgs
                       LauncherButtonClick="OnFontLauncherButtonClick" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
+{% highlight C# hl_lines="1" %}
 
 this.fontGroup.LauncherButtonClick += this.OnFontLauncherButtonClick;
 private void OnFontLauncherButtonClick(object? sender, SfRibbonLauncherClickedEventArgs e)
@@ -103,14 +103,14 @@ The `Click` event occurs when a button of the Ribbon is clicked. It is available
 The event handler receives an `EventArgs` argument. For the `SfRibbonButton` and `SfRibbonSplitButton`, the event occurs before the command is executed. For the `SfRibbonBackstageButtonItem`, the event occurs after the command is executed. The event does not occur when the element is disabled.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight XAML hl_lines="3" %}
 
 <ribbon:SfRibbonButton x:Name="pasteButton"
                        Text="Paste"
                        Click="OnPasteButtonClick" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
+{% highlight C# hl_lines="1" %}
 
 this.pasteButton.Click += this.OnPasteButtonClick;
 private void OnPasteButtonClick(object? sender, EventArgs e)
@@ -124,7 +124,7 @@ private void OnPasteButtonClick(object? sender, EventArgs e)
 The following code samples show the `Click` event of the `SfRibbonSplitButton`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight XAML hl_lines="3" %}
 
 <ribbon:SfRibbonSplitButton x:Name="pasteSplitButton"
                             Text="Paste"
@@ -134,7 +134,7 @@ The following code samples show the `Click` event of the `SfRibbonSplitButton`.
 </ribbon:SfRibbonSplitButton>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
+{% highlight C# hl_lines="1" %}
 
 this.pasteSplitButton.Click += this.OnPasteSplitButtonClick;
 private void OnPasteSplitButtonClick(object? sender, EventArgs e)
@@ -150,7 +150,7 @@ private void OnPasteSplitButtonClick(object? sender, EventArgs e)
 The `Checked` and `Unchecked` events of the `SfRibbonToggleButton` occur when the `IsChecked` property changes to `true` and `false` respectively. The events occur whether the user clicks the button or the property is set in code. The event handler receives an `EventArgs` argument.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4" %}
+{% highlight XAML hl_lines="3 4" %}
 
 <ribbon:SfRibbonToggleButton x:Name="boldButton"
                              Text="Bold"
@@ -158,7 +158,7 @@ The `Checked` and `Unchecked` events of the `SfRibbonToggleButton` occur when th
                              Unchecked="OnBoldButtonUnchecked" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1 2" %}
+{% highlight C# hl_lines="1 2" %}
 
 this.boldButton.Checked += this.OnBoldButtonChecked;
 this.boldButton.Unchecked += this.OnBoldButtonUnchecked;
@@ -187,13 +187,13 @@ The following details can be obtained from the `SfRibbonGallerySelectionChangedE
 The following code samples show the `SelectionChanged` event of the `SfRibbonGallery`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+{% highlight XAML hl_lines="2" %}
 
 <ribbon:SfRibbonGallery x:Name="gallery"
                         SelectionChanged="OnGallerySelectionChanged" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
+{% highlight C# hl_lines="1" %}
 
 this.gallery.SelectionChanged += this.OnGallerySelectionChanged;
 private void OnGallerySelectionChanged(object? sender, SfRibbonGallerySelectionChangedEventArgs e)
@@ -208,13 +208,13 @@ private void OnGallerySelectionChanged(object? sender, SfRibbonGallerySelectionC
 The following code samples show the `SelectionChanged` event of the `SfRibbonBackstage`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+{% highlight XAML hl_lines="2" %}
 
 <ribbon:SfRibbonBackstage x:Name="backstage"
                           SelectionChanged="OnBackstageSelectionChanged" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
+{% highlight C# hl_lines="1" %}
 
 this.backstage.SelectionChanged += this.OnBackstageSelectionChanged;
 private void OnBackstageSelectionChanged(object? sender, SfRibbonBackstageSelectionChangedEventArgs e)
@@ -237,14 +237,14 @@ The following detail can be obtained from the `SfRibbonGalleryItemPointerEventAr
 * **Item**: Gets the item that the pointer entered or exited.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 3" %}
+{% highlight XAML hl_lines="2 3" %}
 
 <ribbon:SfRibbonGallery x:Name="gallery"
                         ItemPointerEnter="OnItemPointerEnter"
                         ItemPointerExit="OnItemPointerExit" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1 2" %}
+{% highlight C# hl_lines="1 2" %}
 
 this.gallery.ItemPointerEnter += this.OnItemPointerEnter;
 this.gallery.ItemPointerExit += this.OnItemPointerExit;
@@ -270,7 +270,7 @@ N> The `ItemPointerEnter` and `ItemPointerExit` events are supported only on des
 The `MoreCommandsRequested` event of the `SfRibbonQuickAccessToolbar` occurs when the user selects the **More Commands** entry in the customize menu of the quick access toolbar. Handle this event to open a custom customization dialog. When the event is not handled, the Ribbon opens its own customize dialog. The event handler receives an `EventArgs` argument.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
+{% highlight XAML hl_lines="3" %}
 
 <ribbon:SfRibbon x:Name="ribbon">
     <ribbon:SfRibbon.QuickAccessToolbar>
@@ -279,7 +279,7 @@ The `MoreCommandsRequested` event of the `SfRibbonQuickAccessToolbar` occurs whe
 </ribbon:SfRibbon>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
+{% highlight C# hl_lines="1" %}
 
 this.ribbon.QuickAccessToolbar.MoreCommandsRequested += this.OnMoreCommandsRequested;
 private void OnMoreCommandsRequested(object? sender, EventArgs e)
@@ -302,13 +302,13 @@ The following details can be obtained from the `SfRibbonBackstageBackButtonEvent
 * **Handled**: Gets or sets a value that indicates whether the event is handled. Set it to `true` to keep the backstage open.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+{% highlight XAML hl_lines="2" %}
 
 <ribbon:SfRibbonBackstage x:Name="backstage"
                           BackButtonClick="OnBackButtonClick" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
+{% highlight C# hl_lines="1" %}
 
 this.backstage.BackButtonClick += this.OnBackButtonClick;
 private void OnBackButtonClick(object? sender, SfRibbonBackstageBackButtonEventArgs e)
@@ -331,7 +331,7 @@ The `ExportState` method of the `SfRibbon` returns a `RibbonState` that contains
 Ribbon elements are identified only by their `StateKey`, and elements without a state key are not included in the pinned items.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
+{% highlight C# %}
 
 RibbonState state = this.ribbon.ExportState();
 
@@ -351,7 +351,7 @@ The `ImportState` method of the `SfRibbon` applies a saved `RibbonState` to the 
 The following code sample exports the state of the Ribbon and applies it again.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="4" %}
+{% highlight C# hl_lines="4" %}
 
 RibbonState state = this.ribbon.ExportState();
 
@@ -368,7 +368,7 @@ N> The layout mode, minimized state, and quick access toolbar settings of the st
 The `SelectItem` method of the `SfRibbonBackstage` selects the specified tab item in the navigation pane and returns `true` if the selection changed; otherwise, `false`. Only an enabled `SfRibbonBackstageTabItem` from the `Items` collection can be selected. Unlike setting the `SelectedItem` property, this method does not throw an exception for an item that cannot be selected.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" %}
+{% highlight XAML %}
 
 <ribbon:SfRibbonBackstage x:Name="backstage">
     <ribbon:SfRibbonBackstageTabItem x:Name="infoItem" Text="Info" />
@@ -376,7 +376,7 @@ The `SelectItem` method of the `SfRibbonBackstage` selects the specified tab ite
 </ribbon:SfRibbonBackstage>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
+{% highlight C# %}
 
 bool isChanged = this.backstage.SelectItem(this.printItem);
 
@@ -394,7 +394,7 @@ The `Pin`, `Unpin`, and `IsPinned` methods of the `SfRibbonQuickAccessToolbar` m
 * **IsPinned**: Returns `true` if the specified item has a pinned copy; otherwise, `false`.
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
+{% highlight C# %}
 
 // pasteButton is an SfRibbonButton in a group of the Ribbon.
 bool isPinned = this.ribbon.QuickAccessToolbar.Pin(this.pasteButton);
