@@ -80,7 +80,7 @@ Use the `QueryColumnDragging` event to restrict or modify column drag-and-drop o
 | Prevent dragging a specific column | `DragStarted` action and the column index | `if (e.From == 1 && e.DraggingAction == TreeGridDragAction.DragStarted) e.Cancel = true;` |
 | Prevent dropping in a specific range | `Dragging` or `DragEnded` action and the target index | `if (e.To > 3 && e.To < 6 && e.DraggingAction != TreeGridDragAction.DragStarted) e.Cancel = true;` |
 | Prevent dropping of a specific column | `DragEnded` action and the source index | `if (e.From == 1 && e.DraggingAction == TreeGridDragAction.DragEnded) e.Cancel = true;` |
-| Prevent dropping at specific positions | `DragEnded` action and the target index | `if ((e.To == 3 \|\| e.To == 5) && e.DraggingAction == TreeGridDragAction.DragEnded) e.Cancel = true;` |
+| Prevent dropping at specific positions | `DragEnded` action and the target index | `if ((e.To == 3 || e.To == 5) && e.DraggingAction == TreeGridDragAction.DragEnded) e.Cancel = true;` |
 
 The following code example demonstrates how to implement drag-and-drop restrictions:
 
@@ -127,8 +127,6 @@ private void TreeGrid_QueryColumnDragging(object? sender, TreeGridQueryColumnDra
 }
 {% endhighlight %}
 {% endtabs %}
-
-N> Set the same condition for the `Dragging` and `DragEnded` actions so that the drop indicator and the drop result are consistent.
 
 ## Restrict drag and drop between frozen and non-frozen columns
 
