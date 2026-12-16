@@ -916,7 +916,7 @@ treeGrid.Columns.Add(new TreeGridComboBoxColumn()
     DisplayMemberPath = "DepartmentName",
     ValueMemberPath = "DepartmentID"
 });
-thir.Content = treeGrid;
+this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
@@ -1211,16 +1211,6 @@ this.Content = treeGrid;
 {% endtabs %}
 
 <img alt="Filter Suggestions in ComboBox Column for Tree Grid" src="Images\column-types\maui-treegrid-combobox-column-canfiltersuggestion.png" width="404"/>
-
-### Editing and suggestion properties
-
-| Property | Default | Description |
-|---|---|---|
-| [IsEditableMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_IsEditableMode) | `false` | Allows typing text in the combo box. |
-| [SuggestionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_SuggestionMode) | `StartsWith` | Sets how suggestions are matched, using the `ComboBoxTextSearchMode` enum. |
-| [CanFilterSuggestions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_CanFilterSuggestions) | `false` | Filters the drop-down list as the user types. |
-| [ShowClearButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_ShowClearButton) | `true` | Shows the clear button in the editor. |
-| [DropDownWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridComboBoxColumn.html#Syncfusion_Maui_TreeGrid_TreeGridComboBoxColumn_DropDownWidth) | `-1` | Sets the width of the drop-down. |
 
 ## TreeGridPickerColumn
 
