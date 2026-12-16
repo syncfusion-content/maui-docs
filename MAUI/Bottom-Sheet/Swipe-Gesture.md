@@ -8,7 +8,7 @@ documentation: UG
 ---
 # Swiping in .NET MAUI Bottom Sheet
 
-The [Bottom Sheet](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.BottomSheet.SfBottomSheet.html) supports swiping to expand the sheet.
+The [.NET MAUI Bottom Sheet](https://www.syncfusion.com/maui-controls/maui-bottomsheet) supports swiping to expand the sheet.
 
 ## Enable swiping
 

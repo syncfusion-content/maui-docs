@@ -11,9 +11,9 @@ keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegr
 
 # Stacked Headers in .NET MAUI Tree Grid
 
-The [.NET MAUI Tree Grid](https://www.syncfusion.com/maui-controls/maui-treegrid) supports displaying additional unbound, multiple or multilevel header rows known as [StackedHeaderRows]() that span across multiple TreeGrid columns. These headers can be used to group one or more related columns under a common category, providing better visual organization for complex hierarchical data.
+The [.NET MAUI Tree Grid](https://www.syncfusion.com/maui-controls/maui-treegrid) supports displaying additional unbound, multiple or multilevel header rows known as [StackedHeaderRows](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_StackedHeaderRows) that span across multiple TreeGrid columns. These headers can be used to group one or more related columns under a common category, providing better visual organization for complex hierarchical data.
 
-Each [TreeGridStackedHeaderRow]() contains a collection of stacked columns through its [Columns]() property. The [TreeGridStackedColumn.ColumnMappingNames]() property specifies the comma-separated column mapping names that are grouped under the stacked header. The [TreeGridStackedColumn.MappingName]() property uniquely identifies the stacked column, while the [TreeGridStackedColumn.Text]() property defines the text displayed in the stacked header cell.
+Each [TreeGridStackedHeaderRow](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedHeaderRow.html) contains a collection of stacked columns through its [Columns](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedHeaderRow.html#Syncfusion_Maui_TreeGrid_TreeGridStackedHeaderRow_Columns) property. The [TreeGridStackedColumn.ColumnMappingNames](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedColumn.html#Syncfusion_Maui_TreeGrid_TreeGridStackedColumn_ColumnMappingNames) property specifies the comma-separated column mapping names that are grouped under the stacked header. The [TreeGridStackedColumn.MappingName](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedColumn.html#Syncfusion_Maui_TreeGrid_TreeGridStackedColumn_MappingName) property uniquely identifies the stacked column, while the [TreeGridStackedColumn.Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedColumn.html#Syncfusion_Maui_TreeGrid_TreeGridStackedColumn_Text) property defines the text displayed in the stacked header cell.
 
 ## Adding stacked headers
 
@@ -23,7 +23,7 @@ Stacked headers can be added using the following steps:
 2. Create `TreeGridStackedColumn` instances and specify the grouped child columns using the `ColumnMappingNames` property.
 3. Set the header label using the `Text` property.
 4. Add the `TreeGridStackedColumn` instances to the `Columns` collection of the `TreeGridStackedHeaderRow`.
-5. Finally, add the `TreeGridStackedHeaderRow` to the [StackedHeaderRows]() collection of the `SfTreeGrid`.
+5. Finally, add the `TreeGridStackedHeaderRow` to the [StackedHeaderRows](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_StackedHeaderRows) collection of the `SfTreeGrid`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -105,7 +105,7 @@ this.Content = treeGrid;
 
 ## Adding child columns dynamically
 
-You can add child columns to an existing stacked header row at runtime by updating the `ColumnMappingNames` property of the corresponding `TreeGridStackedColumn`.
+You can add child columns to an existing stacked header row at runtime by updating the `ColumnMappingNames` property of the corresponding [TreeGridStackedColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedColumn.html).
 
 {% tabs %}
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
@@ -166,7 +166,7 @@ this.Content = treeGrid;
 
 ## Changing stacked header row height
 
-You can change the height of all header rows, including stacked header rows, by setting the [SfTreeGrid.HeaderRowHeight]() property.
+You can change the height of all header rows, including stacked header rows, by setting the [SfTreeGrid.HeaderRowHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_HeaderRowHeight) property.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -237,7 +237,7 @@ this.Content = treeGrid;
 
 <img alt="TreeGrid with HeaderRowHeight" src="Images/stacked-headers/stackedheader-with-headerrowheight.png" width="424"/>
 
-You can also customize the height of specific stacked header rows individually using the [SfTreeGrid.QueryRowHeight]() event.
+You can also customize the height of specific stacked header rows individually using the [SfTreeGrid.QueryRowHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_QueryRowHeight) event.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -276,7 +276,7 @@ The appearance of stacked headers can be customized using default styling proper
 
 ### Customizing appearance via DefaultStyle
 
-You can customize the background color and text color of stacked header rows using the [TreeGridStyle.StackedHeaderRowBackground]() and [TreeGridStyle.StackedHeaderRowTextColor]() properties in [SfTreeGrid.DefaultStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_DefaultStyle).
+You can customize the background color and text color of stacked header rows using the [TreeGridStyle.StackedHeaderRowBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_StackedHeaderRowBackground) and [TreeGridStyle.StackedHeaderRowTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_StackedHeaderRowTextColor) properties in [SfTreeGrid.DefaultStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_DefaultStyle).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -357,7 +357,7 @@ this.Content = treeGrid;
 
 ### Font customization
 
-Customize the font size, font family, and font attributes of stacked header text using the [TreeGridStyle.StackedHeaderRowFontSize](), [TreeGridStyle.StackedHeaderRowFontFamily](), and [TreeGridStyle.StackedHeaderRowFontAttributes]() properties, respectively.
+Customize the font size, font family, and font attributes of stacked header text using the [TreeGridStyle.StackedHeaderRowFontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_StackedHeaderRowFontSize), [TreeGridStyle.StackedHeaderRowFontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_StackedHeaderRowFontFamily), and [TreeGridStyle.StackedHeaderRowFontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_StackedHeaderRowFontAttributes) properties, respectively.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -438,7 +438,7 @@ this.Content = treeGrid;
 
 ### Customizing appearance using implicit styles
  
-You can customize the appearance of stacked header cells by defining an implicit [Style](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.style) that targets the [TreeGridStackedHeaderCell]().
+You can customize the appearance of stacked header cells by defining an implicit [Style](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.style) that targets the [TreeGridStackedHeaderCell](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedHeaderCell.html).
  
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -577,7 +577,7 @@ public class CellStyleConverter : IValueConverter
 
 ## Customizing stacked header with templates
 
-You can customize the content and layout of stacked header cells by using the [TreeGridStackedColumn.Template]() property. A `DataTemplateSelector` can also be assigned to this property. When the `Template` property is set, the `Text` value and the stacked header font and text color settings defined in `DefaultStyle` are not applied to the cell content.
+You can customize the content and layout of stacked header cells by using the [TreeGridStackedColumn.Template](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedColumn.html#Syncfusion_Maui_TreeGrid_TreeGridStackedColumn_Template) property. A [DataTemplateSelector](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplateselector) can also be assigned to this property. When the `Template` property is set, the [Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStackedColumn.html#Syncfusion_Maui_TreeGrid_TreeGridStackedColumn_Text) value and the stacked header font and text color settings defined in `DefaultStyle` are not applied to the cell content.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -711,4 +711,3 @@ this.Content = treeGrid;
 {% endtabs %}
 
 <img alt="TreeGrid StackedHeader with Template" src="Images/stacked-headers/stackedheader-with-template.png" width="424"/>
-

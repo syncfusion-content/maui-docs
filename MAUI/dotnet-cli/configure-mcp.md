@@ -142,4 +142,5 @@ No. Setup writes the client configuration and installs the required tool, but do
 ## See also
 
 * [AI skills installation](/maui/dotnet-cli/install-skills)
+* [License activation](/maui/dotnet-cli/licensing)
 * [Syncfusion<sup>®</sup> .NET MAUI AI coding assistant](https://help.syncfusion.com/maui/ai-coding-assistant/overview)

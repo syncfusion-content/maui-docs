@@ -10,140 +10,170 @@ keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegr
 
 # Column Resizing in .NET MAUI Tree Grid
 
-The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) allows you to resize the columns by tapping and dragging the right border of the column headers. Resizing can be enabled or disabled by setting the [AllowResizingColumns](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowResizingColumns) property. The default value is `false`. A resizing indicator is displayed while resizing a column.
-
-N> The `syncfusion` prefix used in the XAML samples refers to `xmlns:syncfusion="clr-namespace:Syncfusion.Maui.TreeGrid;assembly=Syncfusion.Maui.TreeGrid"`.
+The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) allows you to resize columns by tapping and dragging the right border of the column headers. Column resizing can be enabled or disabled using the [AllowResizingColumns](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowResizingColumns) property. The default value is `false`. A resizing indicator is displayed while a column is being resized.
 
 {% tabs %}
 {% highlight xaml %}
-<ContentPage.BindingContext>
-    <local:EmployeeViewModel />
-</ContentPage.BindingContext>
-
 <syncfusion:SfTreeGrid x:Name="treeGrid"
+                       ItemsSource="{Binding PersonDetails}"
+                       ChildPropertyName="Children"
                        AllowResizingColumns="True"
-                       ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople" />
+                       GridLinesVisibility="Both"
+                       HeaderGridLinesVisibility="Both">
+</syncfusion:SfTreeGrid>
 {% endhighlight %}
 {% highlight c# %}
 SfTreeGrid treeGrid = new SfTreeGrid();
-EmployeeViewModel viewModel = new EmployeeViewModel();
-treeGrid.ItemsSource = viewModel.Employees;
-treeGrid.ChildPropertyName = "ReportingPeople";
-treeGrid.AllowResizingColumns = true;
+EmployeeViewModel employeeViewModel = new EmployeeViewModel();
+treeGrid.ItemsSource = employeeViewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowResizingColumns = true; // Enable column resizing
+treeGrid.GridLinesVisibility = TreeGridLinesVisibility.Both; // Show grid lines for better visibility
+treeGrid.HeaderGridLinesVisibility = TreeGridLinesVisibility.Both; // Show grid lines in the header for better visibility
 this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
+<img alt="MAUI TreeGrid with ColumnResizing" src="Images\column-resizing\maui-treegrid-column-resizing.gif" width="404" Height = "396"/>
+
 ## Width Constraints
 
-Resizing respects the [TreeGridColumn.MinimumWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_MinimumWidth) and [TreeGridColumn.MaximumWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_MaximumWidth) properties. The column will not resize beyond these constraints. By default, both properties are `double.NaN`, which means that the columns have no minimum or maximum width limits.
+Resizing respects the [TreeGridColumn.MinimumWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_MinimumWidth) and [TreeGridColumn.MaximumWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_MaximumWidth) properties. A column cannot be resized beyond these constraints. By default, columns have no minimum or maximum width limits.
 
-N> Resizing considers `TreeGridColumn.MinimumWidth` and `TreeGridColumn.MaximumWidth` of the column, and will not exceed the minimum and maximum width constraints. The width of a column cannot be resized below zero.
+> **Note:** Resizing considers the `TreeGridColumn.MinimumWidth` and `TreeGridColumn.MaximumWidth` properties of a column and does not exceed the specified width constraints. A column's width cannot be resized below zero.
 
 {% tabs %}
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
+                       ItemsSource="{Binding PersonDetails}"
+                       ChildPropertyName="Children"
                        AllowResizingColumns="True"
-                       AutoGenerateColumnsMode="None"
-                       ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople">
+                       ColumnResizeMode="OnMoved"
+                       GridLinesVisibility="Both"
+                       HeaderGridLinesVisibility="Both"
+                       AutoGenerateColumnsMode="None">
     <syncfusion:SfTreeGrid.Columns>
-        <syncfusion:TreeGridTextColumn MappingName="Name"
-                                       MinimumWidth="80"
-                                       MaximumWidth="300" />
-        <syncfusion:TreeGridTextColumn MappingName="Title"
-                                       MinimumWidth="60" />
+        <syncfusion:TreeGridTextColumn HeaderText="First Name"
+                                       MappingName="FirstName"
+                                       MinimumWidth="80"/>
+        <syncfusion:TreeGridTextColumn HeaderText="Last Name"
+                                       MappingName="LastName"
+                                       MaximumWidth="150"/>
+        <syncfusion:TreeGridTextColumn HeaderText="Employee ID"
+                                       MappingName="EmployeeID"/>
+        <syncfusion:TreeGridTextColumn HeaderText="Salary"
+                                       MappingName="Salary"/>
     </syncfusion:SfTreeGrid.Columns>
 </syncfusion:SfTreeGrid>
 {% endhighlight %}
 {% highlight c# %}
-treeGrid.AllowResizingColumns = true;
-treeGrid.Columns[0].MinimumWidth = 80;
-treeGrid.Columns[0].MaximumWidth = 300;
-treeGrid.Columns[1].MinimumWidth = 60;
-{% endhighlight %}
-{% endtabs %}
-
-## Resizing the expander column
-
-The expander column is resized in the same way as the other columns. While resizing interactively, the width of the expander column is restricted to the minimum width that is required for the expander icon and the indentation area of the nodes, so the expander icon is never hidden by a drag. Assigning the `Width` of the column programmatically is not restricted by this minimum.
-
-## Resizing Modes
-
-The `SfTreeGrid` allows two modes of resizing by setting the [ColumnResizeMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ColumnResizeMode) property. The default value is `OnTouchUp`. The resizing modes of the [TreeGridColumnResizeMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumnResizeMode.html) enum are as follows:
-
-* **OnMoved**: The resizing indicator is moved based on the touch point. The width of the column is updated as the resizing indicator moves. Use this mode for real-time visual feedback during resizing.
-* **OnTouchUp**: The resizing indicator is moved based on the touch point. However, the width of the column is updated only on a touch up operation. Use this mode for better performance when resizing large datasets.
-
-{% tabs %}
-{% highlight xaml %}
-<syncfusion:SfTreeGrid x:Name="treeGrid"
-                       AllowResizingColumns="True"
-                       ColumnResizeMode="OnMoved"
-                       ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople" />
-{% endhighlight %}
-{% highlight c# %}
 SfTreeGrid treeGrid = new SfTreeGrid();
-EmployeeViewModel viewModel = new EmployeeViewModel();
-treeGrid.ItemsSource = viewModel.Employees;
-treeGrid.ChildPropertyName = "ReportingPeople";
+EmployeeViewModel employeeViewModel = new EmployeeViewModel();
+treeGrid.ItemsSource = employeeViewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
 treeGrid.AllowResizingColumns = true;
 treeGrid.ColumnResizeMode = TreeGridColumnResizeMode.OnMoved;
+treeGrid.GridLinesVisibility = TreeGridLinesVisibility.Both;
+treeGrid.HeaderGridLinesVisibility = TreeGridLinesVisibility.Both;
+treeGrid.AutoGenerateColumnsMode = AutoGenerateColumnsMode.None;
+treeGrid.Columns.Add(new TreeGridTextColumn { MappingName = "FirstName", HeaderText = "First Name", MinimumWidth = 80 });
+treeGrid.Columns.Add(new TreeGridTextColumn { MappingName = "LastName", HeaderText = "Last Name", MaximumWidth = 150 });
+treeGrid.Columns.Add(new TreeGridTextColumn { MappingName = "EmployeeID", HeaderText = "Employee ID" });
+treeGrid.Columns.Add(new TreeGridTextColumn { MappingName = "Salary", HeaderText = "Salary" });
 this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
-N> The bindable property identifier of `ColumnResizeMode` is `ColumnResizingModeProperty`.
+<img alt="MAUI TreeGrid ColumnResizing with Width Constraints" src="Images\column-resizing\columnresizing-with-widthconstraints.gif" width="404" Height = "396"/>
+
+## Resizing the expander column
+
+The expander column is resized in the same way as other columns. While resizing interactively, the width of the expander column is restricted to the minimum width required for the expander icon and the indentation area of the nodes, so the expander icon is never hidden during dragging. Assigning the column [Width](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumn.html#Syncfusion_Maui_TreeGrid_TreeGridColumn_Width) programmatically is not restricted by this minimum.
+
+## Resizing Modes
+
+The `SfTreeGrid` supports two column resizing modes through the [ColumnResizeMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ColumnResizeMode) property. The default value is `OnTouchUp`. The available resizing modes in the [TreeGridColumnResizeMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumnResizeMode.html) enum are as follows:
+
+* **OnMoved**: The resizing indicator moves based on the touch point, and the column width is updated as the indicator moves. Use this mode to provide real-time visual feedback during resizing.
+
+* **OnTouchUp**: The resizing indicator moves based on the touch point. However, the column width is updated only when the touch is released. Use this mode for better performance when resizing large datasets.
+
+{% tabs %}
+{% highlight xaml %}
+<syncfusion:SfTreeGrid x:Name="treeGrid"
+                       ItemsSource="{Binding PersonDetails}"
+                       ChildPropertyName="Children"
+                       AllowResizingColumns="True"
+                       ColumnResizeMode="OnMoved"
+                       GridLinesVisibility="Both"
+                       HeaderGridLinesVisibility="Both">
+</syncfusion:SfTreeGrid>
+{% endhighlight %}
+{% highlight c# %}
+SfTreeGrid treeGrid = new SfTreeGrid();
+EmployeeViewModel employeeViewModel = new EmployeeViewModel();
+treeGrid.ItemsSource = employeeViewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
+treeGrid.AllowResizingColumns = true;
+treeGrid.ColumnResizeMode = TreeGridColumnResizeMode.OnMoved; // ColumnResizeMode is set to OnMoved
+treeGrid.GridLinesVisibility = TreeGridLinesVisibility.Both;
+treeGrid.HeaderGridLinesVisibility = TreeGridLinesVisibility.Both;
+this.Content = treeGrid;
+{% endhighlight %}
+{% endtabs %}
 
 ## Resizing events
 
-Based on the requirements, resizing operations can be handled using the [ColumnResizing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ColumnResizing) event. The `ColumnResizing` event is an `EventHandler<TreeGridColumnResizingEventArgs>`. It is raised when the resizing starts, continues to be raised while the column is resized, and is raised once more when the resizing completes. By handling this event, it is possible to cancel the resizing of a particular column.
+Based on the requirements, resizing operations can be handled using the [SfTreeGrid.ColumnResizing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ColumnResizing) event. This event is raised when resizing starts, continues to be raised while the column is being resized, and is raised again when the resizing operation is completed. By handling this event, you can cancel the resizing of a particular column.
 
 The `ColumnResizing` event provides the following properties through [TreeGridColumnResizingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumnResizingEventArgs.html), which derives from `System.ComponentModel.CancelEventArgs`:
 
 | Property | Type | Access | Description |
 |---|---|---|---|
-| `Index` | `int` | Get | The index of the column that is being resized, in the `SfTreeGrid.Columns` collection. |
-| `NewValue` | `double` | Get | The width of the column that is being resized. |
-| `ResizingState` | [TreeGridProgressState](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridProgressState.html) | Get | The current state of the resizing operation. |
+| `Index` | `int` | Get | Gets the index of the column being resized in the `SfTreeGrid.Columns` collection. |
+| `NewValue` | `double` | Get | Gets the width of the column being resized. |
+| `ResizingState` | [TreeGridProgressState](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridProgressState.html) | Get | Gets the current state of the resizing operation. |
 | `Cancel` | `bool` | Get/Set | Set to `true` to cancel the resizing operation. |
 
-The `TreeGridProgressState` enum has the following values:
+The `TreeGridProgressState` enum contains the following values:
 
 | Value | Description | Effect of setting `Cancel` to `true` |
 |---|---|---|
-| `Starting` | The resizing operation is about to start. | The resizing does not start, and the resizing indicator is not displayed. |
-| `Progressing` | The column is being resized. | The width change of the current movement is not applied, and the column keeps its previous width. |
-| `Completed` | The resizing is completed. | The `Cancel` value is not used. |
+| `Starting` | The resizing operation is about to start. | The resizing operation is canceled, and the resizing indicator is not displayed. |
+| `Progressing` | The column is being resized. | The width change for the current resize operation is not applied, and the column retains its previous width. |
+| `Completed` | The resizing operation has completed. | The `Cancel` property is ignored. |
 
 ## Cancel resizing for a column
 
-To prevent resizing a specific column, use the `ColumnResizing` event and set the `Cancel` property to `true` in the `Starting` state:
+To prevent a specific column from being resized, handle the `SfTreeGrid.ColumnResizing` event and set the [Cancel](https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.canceleventargs.cancel?view=net-11.0) property to `true` based on your requirements:
 
 {% tabs %}
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
+                       ItemsSource="{Binding PersonDetails}"
+                       ChildPropertyName="Children"
                        AllowResizingColumns="True"
-                       ColumnResizing="TreeGrid_ColumnResizing"
-                       ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople" />
+                       ColumnResizing="treeGrid_ColumnResizing"
+                       GridLinesVisibility="Both"
+                       HeaderGridLinesVisibility="Both">
+</syncfusion:SfTreeGrid>
 {% endhighlight %}
 {% highlight c# %}
 SfTreeGrid treeGrid = new SfTreeGrid();
-EmployeeViewModel viewModel = new EmployeeViewModel();
-treeGrid.ItemsSource = viewModel.Employees;
-treeGrid.ChildPropertyName = "ReportingPeople";
+EmployeeViewModel employeeViewModel = new EmployeeViewModel();
+treeGrid.ItemsSource = employeeViewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
 treeGrid.AllowResizingColumns = true;
-treeGrid.ColumnResizing += TreeGrid_ColumnResizing;
+treeGrid.ColumnResizing += treeGrid_ColumnResizing;
+treeGrid.GridLinesVisibility = TreeGridLinesVisibility.Both;
+treeGrid.HeaderGridLinesVisibility = TreeGridLinesVisibility.Both;
 this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
 {% tabs %}
 {% highlight c# %}
-private void TreeGrid_ColumnResizing(object? sender, TreeGridColumnResizingEventArgs e)
+private void treeGrid_ColumnResizing(object sender, TreeGridColumnResizingEventArgs e)
 {
     // Cancel resizing of the column at index 2.
     if (e.ResizingState == TreeGridProgressState.Starting && e.Index == 2)
@@ -154,13 +184,15 @@ private void TreeGrid_ColumnResizing(object? sender, TreeGridColumnResizingEvent
 {% endhighlight %}
 {% endtabs %}
 
-## Restrict the width while resizing
+<img alt="Disable Resizing for a Specific Column" src="Images\column-resizing\disable-columnresizing-for-a-column.gif" width="404" Height = "396"/>
 
-The `Progressing` state can be used to limit the width of a column based on your own logic. When `Cancel` is set in this state, the resize movement is not applied.
+## Restrict column width during resizing
+
+You can use the `Progressing` state to restrict the width of a column based on custom logic. When the `Cancel` property is set to `true` in this state, the current resize action is not applied.
 
 {% tabs %}
 {% highlight c# %}
-private void TreeGrid_ColumnResizing(object? sender, TreeGridColumnResizingEventArgs e)
+private void treeGrid_ColumnResizing(object sender, TreeGridColumnResizingEventArgs e)
 {
     // Do not allow the column at index 1 to grow wider than 250.
     if (e.ResizingState == TreeGridProgressState.Progressing
@@ -173,186 +205,55 @@ private void TreeGrid_ColumnResizing(object? sender, TreeGridColumnResizingEvent
 {% endhighlight %}
 {% endtabs %}
 
-N> For fixed limits, use the `MinimumWidth` and `MaximumWidth` properties of the column. They are applied to the resizing without writing event handler code.
+> **Note:** For fixed width limits, use the `MinimumWidth` and `MaximumWidth` properties of the column. These constraints are applied automatically during resizing and do not require event-handling code.
 
-## Read the final width of a column
+## Read the final width of a resized column
 
-The `Completed` state is raised when the resizing ends. Use it to read the new width, for example to persist the layout of the columns.
+The `Completed` state is raised when a resizing operation finishes. You can use this state to retrieve the final width of the resized column, for example, to persist the column layout.
 
 {% tabs %}
 {% highlight c# %}
-private void TreeGrid_ColumnResizing(object? sender, TreeGridColumnResizingEventArgs e)
+private void treeGrid_ColumnResizing(object sender, TreeGridColumnResizingEventArgs e)
 {
     if (e.ResizingState == TreeGridProgressState.Completed)
     {
         var column = treeGrid.Columns[e.Index];
-        Debug.WriteLine($"{column.MappingName} was resized to {e.NewValue}.");
+        System.Diagnostics.Debug.WriteLine($"{column.MappingName} was resized to {e.NewValue}.");
     }
 }
 {% endhighlight %}
 {% endtabs %}
 
-N> With `OnTouchUp`, the width is applied to the column after the `Completed` state is raised. Read `e.NewValue` instead of `column.Width` in the `Completed` state.
+> **Note:** When `ColumnResizeMode` is set to `OnTouchUp`, the new width is applied to the column after the `Completed` state is raised. Therefore, use [e.NewValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridColumnResizingEventArgs.html#Syncfusion_Maui_TreeGrid_TreeGridColumnResizingEventArgs_NewValue) instead of `column.Width` within the Completed state to obtain the final width.
 
 ## Customize the appearance
 
-The SfTreeGrid allows you to change the resizing indicator color using the [TreeGridStyle.ColumnResizingIndicatorColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_ColumnResizingIndicatorColor) property of the `SfTreeGrid.DefaultStyle`. The default value is `#6454A2`.
+The `SfTreeGrid` allows you to customize the color of the resizing indicator using the [TreeGridStyle.ColumnResizingIndicatorColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridStyle.html#Syncfusion_Maui_TreeGrid_TreeGridStyle_ColumnResizingIndicatorColor) property of [SfTreeGrid.DefaultStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_DefaultStyle). The default value is `#6454A2`.
 
 {% tabs %}
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
+                       ItemsSource="{Binding PersonDetails}"
+                       ChildPropertyName="Children"
                        AllowResizingColumns="True"
-                       ItemsSource="{Binding Employees}"
-                       ChildPropertyName="ReportingPeople">
+                       GridLinesVisibility="Both"
+                       HeaderGridLinesVisibility="Both">
     <syncfusion:SfTreeGrid.DefaultStyle>
-        <syncfusion:TreeGridStyle ColumnResizingIndicatorColor="Blue" />
+        <syncfusion:TreeGridStyle ColumnResizingIndicatorColor="Blue"/>
     </syncfusion:SfTreeGrid.DefaultStyle>
 </syncfusion:SfTreeGrid>
 {% endhighlight %}
 {% highlight c# %}
 SfTreeGrid treeGrid = new SfTreeGrid();
-EmployeeViewModel viewModel = new EmployeeViewModel();
-treeGrid.ItemsSource = viewModel.Employees;
-treeGrid.ChildPropertyName = "ReportingPeople";
+EmployeeViewModel employeeViewModel = new EmployeeViewModel();
+treeGrid.ItemsSource = employeeViewModel.PersonDetails;
+treeGrid.ChildPropertyName = "Children";
 treeGrid.AllowResizingColumns = true;
-treeGrid.DefaultStyle.ColumnResizingIndicatorColor = Colors.Blue;
+treeGrid.DefaultStyle.ColumnResizingIndicatorColor = Colors.Blue; // Set the color of the column resizing indicator to blue
+treeGrid.GridLinesVisibility = TreeGridLinesVisibility.Both;
+treeGrid.HeaderGridLinesVisibility = TreeGridLinesVisibility.Both;
 this.Content = treeGrid;
 {% endhighlight %}
 {% endtabs %}
 
-## API reference
-
-| Member | Type | Default | Description |
-|---|---|---|---|
-| [SfTreeGrid.AllowResizingColumns](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowResizingColumns) | `bool` | `false` | Enables the resizing of columns by dragging the column header edge. |
-| [SfTreeGrid.ColumnResizeMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ColumnResizeMode) | `TreeGridColumnResizeMode` | `OnTouchUp` | When the column width is updated. |
-| [SfTreeGrid.ColumnResizing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ColumnResizing) | `EventHandler<TreeGridColumnResizingEventArgs>` | - | Raised while a column is resized. |
-| `TreeGridColumn.MinimumWidth` | `double` | `NaN` | The minimum width of a column. |
-| `TreeGridColumn.MaximumWidth` | `double` | `NaN` | The maximum width of a column. |
-| `TreeGridStyle.ColumnResizingIndicatorColor` | `Color` | `#6454A2` | The color of the resizing indicator. |
-| `TreeGridColumnResizingEventArgs` | class | - | Event arguments with `Index`, `NewValue`, `ResizingState`, and `Cancel`. |
-| `TreeGridColumnResizeMode` | enum | - | `OnTouchUp` and `OnMoved`. |
-| `TreeGridProgressState` | enum | - | `Starting`, `Progressing`, and `Completed`. |
-
-`AllowResizingColumnsProperty` and `ColumnResizingModeProperty` are the bindable property identifiers for `AllowResizingColumns` and `ColumnResizeMode`.
-
-## Complete example
-
-The following example enables resizing with the `OnMoved` mode, applies width limits to the columns, locks the first column, and customizes the indicator color.
-
-{% tabs %}
-{% highlight xaml %}
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:local="clr-namespace:TreeGridResizing"
-             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.TreeGrid;assembly=Syncfusion.Maui.TreeGrid"
-             x:Class="TreeGridResizing.MainPage">
-
-    <ContentPage.BindingContext>
-        <local:EmployeeViewModel />
-    </ContentPage.BindingContext>
-
-    <syncfusion:SfTreeGrid x:Name="treeGrid"
-                           ItemsSource="{Binding Employees}"
-                           ChildPropertyName="ReportingPeople"
-                           AutoGenerateColumnsMode="None"
-                           ExpanderColumn="Name"
-                           AllowResizingColumns="True"
-                           ColumnResizeMode="OnMoved"
-                           ColumnResizing="TreeGrid_ColumnResizing">
-        <syncfusion:SfTreeGrid.DefaultStyle>
-            <syncfusion:TreeGridStyle ColumnResizingIndicatorColor="Blue" />
-        </syncfusion:SfTreeGrid.DefaultStyle>
-        <syncfusion:SfTreeGrid.Columns>
-            <syncfusion:TreeGridTextColumn MappingName="Name" HeaderText="Name"
-                                           MinimumWidth="120" MaximumWidth="320" />
-            <syncfusion:TreeGridTextColumn MappingName="Title" HeaderText="Title"
-                                           MinimumWidth="80" />
-        </syncfusion:SfTreeGrid.Columns>
-    </syncfusion:SfTreeGrid>
-</ContentPage>
-{% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
-using Syncfusion.Maui.TreeGrid;
-
-namespace TreeGridResizing;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-    }
-
-    private void TreeGrid_ColumnResizing(object? sender, TreeGridColumnResizingEventArgs e)
-    {
-        // The Title column cannot be resized.
-        if (e.ResizingState == TreeGridProgressState.Starting
-            && treeGrid.Columns[e.Index].MappingName == "Title")
-        {
-            e.Cancel = true;
-        }
-    }
-}
-{% endhighlight %}
-{% highlight c# tabtitle="EmployeeInfo.cs" %}
-using System.Collections.ObjectModel;
-
-namespace TreeGridResizing;
-
-public class EmployeeInfo
-{
-    public string Name { get; set; } = string.Empty;
-    public string Title { get; set; } = string.Empty;
-    public ObservableCollection<EmployeeInfo> ReportingPeople { get; set; } = new();
-}
-
-public class EmployeeViewModel
-{
-    public ObservableCollection<EmployeeInfo> Employees { get; set; }
-
-    public EmployeeViewModel()
-    {
-        Employees = new ObservableCollection<EmployeeInfo>
-        {
-            new EmployeeInfo
-            {
-                Name = "Anna", Title = "CEO",
-                ReportingPeople =
-                {
-                    new EmployeeInfo { Name = "Ravi", Title = "Manager" }
-                }
-            }
-        };
-    }
-}
-{% endhighlight %}
-{% endtabs %}
-
-## Supported combinations
-
-### Works with
-
-* **Expander column**: The expander column can be resized, with a minimum width for the interactive resizing.
-* **Column width settings**: `MinimumWidth` and `MaximumWidth`.
-* **Right-to-left flow direction**: The resizing position and the indicator position are mirrored.
-* **Horizontal scrolling**: The horizontal scroll bar is refreshed after the resizing on Android.
-* **Column drag and drop**: A column drag does not start while a column is being resized. Refer to [Column drag and drop](column-drag-and-drop.md).
-
-### Known limitations
-
-* The resizing starts from the header row only.
-* Verification Required – Combination support not verified: column resizing with frozen columns (`FrozenColumnCount`, `FooterFrozenColumnCount`) and stacked headers. The TreeGrid resizing controller states that resizing is allowed everywhere in the header row, but the interaction with stacked headers is not verified.
-
-## Platform-specific considerations
-
-| Platform | Behavior |
-|---|---|
-| Android and iOS | The resizing starts by pressing near the right border of the header cell and dragging. The touch area is 25 units wide. |
-| Windows and macOS | The resizing starts by pressing near the right border of the header cell and dragging. The touch area is 10 units wide. On Windows, the pointer changes to a horizontal resize cursor over the resizable border. |
-
-## See also
-
-* [Column sizing in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/column-sizing)
-* [Columns in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/columns)
-* [Freeze panes in .NET MAUI Tree Grid](https://help.syncfusion.com/maui/treegrid/freeze-panes)
+<img alt="Customize Column Resizing Indicator Appearance" src="Images\column-resizing\columnresizing-indicator-customization.gif" width="404" Height = "396"/>

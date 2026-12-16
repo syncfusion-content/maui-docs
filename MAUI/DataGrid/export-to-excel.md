@@ -1179,3 +1179,5 @@ option.CanExportMultiRowView = true;
 var excelEngine = excelExport.ExportToExcel(this.dataGrid, option);
 {% endhighlight %}
 {% endtabs %}
+
+<img alt="Export DataGrid to Excel format with Multi row view" src="Images\export-to-excel\maui-datagrid-excel-multi-row-view.png" width="689"/>

@@ -438,3 +438,28 @@ private void OnGenerateDataFormItem(object sender, GenerateDataFormItemEventArgs
 {% endtabs %}
 
 N> The `EditorHeight` customization is applicable for both [Default](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.DataFormLayoutType.html#Syncfusion_Maui_DataForm_DataFormLayoutType_Default) and [TextInputLayout](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataForm.DataFormLayoutType.html#Syncfusion_Maui_DataForm_DataFormLayoutType_TextInputLayout) layout types.
+
+## Automatically adjust DataForm height based on content
+
+The .NET MAUI DataForm supports automatically adjusting its height based on the size of its editors by using the `EnableAutoHeight` property. This property is of type `bool` and the default value is `false`.
+
+When `EnableAutoHeight` is set to `true`, the DataForm measures the size of its editors and automatically updates its height to ensure that all fields are fully visible. This is useful when editors contain dynamic content, multi-line text, validation messages, or custom editor templates whose size may change at runtime.
+
+{% tabs %}
+
+{% highlight xaml %}
+
+<dataForm:SfDataForm x:Name="dataForm" EnableAutoHeight="True" />
+
+{% endhighlight %}
+{% highlight C# %}
+
+SfDataForm dataForm = new SfDataForm(); 
+dataForm.EnableAutoHeight = true; 
+this.Content = dataForm;
+
+{% endhighlight %}
+
+{% endtabs %}
+
+> **Note** When `EnableAutoHeight` is set to false, the DataForm uses its configured height and may require scrolling or manual height adjustments when editor content exceeds the available space.

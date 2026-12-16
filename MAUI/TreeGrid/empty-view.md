@@ -12,14 +12,14 @@ keywords : maui tree grid, maui treegrid, maui grid, grid maui, .net maui treegr
 
 The [SfTreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) provides options to display and customize an empty view when no data is available. The empty view is displayed below the header row when the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ItemsSource) is `null` or when no rows are available for display, such as when the collection is empty or a filter excludes all records. The empty view is automatically hidden as soon as at least one row becomes available.
 
-* [EmptyView](): An object that can be set to a string or a view when the `SfTreeGrid` has no items to display. The default value is `null`. The empty view is displayed only when this property is not `null`. 
-* [EmptyViewTemplate](): A [DataTemplate](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplate) used to customize the appearance and layout of the empty view. The default value is `null`. A [DataTemplateSelector](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplateselector) can also be assigned.
+* [EmptyView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_EmptyView): An object that can be set to a string or a view when the `SfTreeGrid` has no items to display. The default value is `null`. The empty view is displayed only when this property is not `null`. 
+* [EmptyViewTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_EmptyViewTemplate): A [DataTemplate](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplate) used to customize the appearance and layout of the empty view. The default value is `null`. A [DataTemplateSelector](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplateselector) can also be assigned.
 
-N> The TreeGrid does not expose any events or methods related to the empty view.
+> **Note:** The TreeGrid does not expose any events or methods related to the empty view.
 
 ## Display a string when TreeGrid has no items
 
-The `EmptyView` property can be set to a string that is displayed when the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ItemsSource) property is null, or when the collection specified by the `ItemsSource` property is either empty or null.
+The [EmptyView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_EmptyView) property can be set to a string that is displayed when the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_ItemsSource) property is null, or when the collection specified by the `ItemsSource` property is either empty or null.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -113,7 +113,7 @@ this.Content = treeGrid;
 
 ### Using EmptyViewTemplate
 
-Users can set the `EmptyViewTemplate` property to a [DataTemplate](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplate) to define the appearance and layout of the empty view. When an EmptyViewTemplate is provided, its content is displayed instead of the value specified in the `EmptyView` property.
+Users can set the [EmptyViewTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_EmptyViewTemplate) property to a [DataTemplate](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplate) to define the appearance and layout of the empty view. When an EmptyViewTemplate is provided, its content is displayed instead of the value specified in the `EmptyView` property.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -155,11 +155,11 @@ this.Content = treeGrid;
 
 <img src="Images/emptyview/emptyview-with-emptyviewtemplate.png" width="404" alt="TreeGrid with emptyViewTemplate">
 
-N> Set the `EmptyView` property to a non-null value when using `EmptyViewTemplate`. The TreeGrid displays the empty view only when `EmptyView` is not `null`, even if an `EmptyViewTemplate` is assigned.
+> **Note:** Set the `EmptyView` property to a non-null value when using `EmptyViewTemplate`. The TreeGrid displays the empty view only when `EmptyView` is not `null`, even if an `EmptyViewTemplate` is assigned.
 
 ### Using DataTemplateSelector
 
-The `EmptyViewTemplate` property also supports a `DataTemplateSelector`, allowing the template to be selected dynamically at runtime. The TreeGrid passes its `ItemsSource` as the item and the TreeGrid instance as the container to the `OnSelectTemplate` method.
+The `EmptyViewTemplate` property also supports a [DataTemplateSelector](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplateselector), allowing the template to be selected dynamically at runtime. The TreeGrid passes its `ItemsSource` as the item and the TreeGrid instance as the container to the [OnSelectTemplate](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.datatemplateselector.onselecttemplate?view=net-maui-10.0#microsoft-maui-controls-datatemplateselector-onselecttemplate(system-object-microsoft-maui-controls-bindableobject)) method.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -226,7 +226,7 @@ public class EmptyViewTemplateSelector : DataTemplateSelector
 
 <img src="Images/emptyview/emptyview-with-emptyviewtemplateselector.png" width="404" alt="TreeGrid with EmptyViewTemplateSelector">
 
-N> The `DataTemplateSelector` is evaluated when the `EmptyViewTemplate` property is assigned, not each time the empty view is displayed.
+> **Note:** The `DataTemplateSelector` is evaluated when the `EmptyViewTemplate` property is assigned, not each time the empty view is displayed.
 
 ### Using EmptyViewTemplate with Custom Binding
 
@@ -349,6 +349,6 @@ public class FilterItem : BindableObject
 
 In this scenario, a `FilterItem` object is assigned to the `EmptyView` property, and its `Filter` property is bound to the `SearchBar.Text` property. When the `SearchBar.TextChanged` event is raised, the current search text is stored in the `Filter` property. If filtering results in no visible tree nodes, the `EmptyViewTemplate` is displayed and uses the bound Filter value to show a dynamic message based on the search term.
 
- **How FilterProperty works:** `BindableProperty.Create` enables property binding in .NET MAUI. The `FilterProperty` BindableProperty allows the `Filter` property to respond to changes from external bindings, such as `SearchBar.Text`, ensuring that the empty view content is updated automatically whenever the search text changes.
-
- <img src="Images/emptyview/emptyviewtemplate-with-custombinding.png" width="404" alt="TreeGrid EmptyViewTemplate with Custom Binding">
+ **How FilterProperty works:** [BindableProperty.Create](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.bindableproperty.create?view=net-maui-10.0) enables property binding in .NET MAUI. The `FilterProperty` BindableProperty allows the `Filter` property to respond to changes from external bindings, such as `SearchBar.Text`, ensuring that the empty view content is updated automatically whenever the search text changes.
+ 
+<img src="Images/emptyview/emptyviewtemplate-with-custombinding.png" width="404" alt="TreeGrid EmptyViewTemplate with Custom Binding">
