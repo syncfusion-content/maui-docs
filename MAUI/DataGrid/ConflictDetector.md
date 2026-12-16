@@ -1,7 +1,7 @@
 ---
 layout: post
 title: AI-Powered Requirement Conflict Detection in .NET MAUI DataGrid | Syncfusion®
-description: Learn how to find contradictory requirements with Azure OpenAI and show only the conflicting pairs in the Syncfusion® .NET MAUI DataGrid.
+description: Learn how to find contradictory requirements with Azure OpenAI and review the conflicting pairs in the Syncfusion® .NET MAUI DataGrid.
 platform: MAUI
 control: SfDataGrid
 documentation: ug
@@ -10,33 +10,28 @@ appliesto: UI Component Suite, Grid SDK
 
 # AI-Powered Requirement Conflict Detection in .NET MAUI DataGrid
 
-This article demonstrates how to combine Azure OpenAI with the Syncfusion® [.NET MAUI DataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html) to find contradictory requirements in a requirement set. The app imports requirements from an Excel or CSV file, shows them in a DataGrid, and runs one AI analysis across the whole set. The grid then lists only the conflicting pairs, each with an explanation and a suggested resolution.
+This article demonstrates how to combine Azure OpenAI with the Syncfusion® [.NET MAUI DataGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.DataGrid.SfDataGrid.html) to find contradictory requirements in a requirement set. The app loads requirements from an Excel or CSV file, or from built-in sample data. It sends the set to a chat model in one analysis. The app then shows only the conflicting pairs in a DataGrid, each with an AI explanation and a suggested resolution.
 
-For example, these two requirements cannot both be enforced:
+For example, the app flags this pair, because both requirements cannot be enforced at the same time:
 
 - R001: Guest users can access reports.
 - R015: Authentication is required for all reports.
 
-The model compares requirements across the set and returns each conflict as structured JSON. The app parses that JSON and displays the pairs in the DataGrid. A response that is not valid JSON is treated as a failed analysis.
+The model returns each conflict as structured JSON. The app checks that every requirement ID exists in the imported set, and then displays the pairs. A response that is not valid JSON is reported as a failed analysis.
 
-The sample uses the Azure OpenAI .NET SDK, CommunityToolkit.Mvvm for commands and state, and a ViewModel that owns the import, analysis, and export flows. The page hosts the requirement grid, the conflict grid, and the details panel, and delegates each action to the ViewModel.
+The sample uses the Azure OpenAI .NET SDK, CommunityToolkit.Mvvm for commands and state, and the Syncfusion® .NET MAUI DataGrid, Popup, and Buttons controls.
 
 ## Integrating Azure OpenAI with the .NET MAUI App
 
 Before you implement the analysis flow, complete the shared [AI solution prerequisites](/maui/SmartAISolutions/Prerequisites) to configure Azure OpenAI and your .NET MAUI application. Also complete the [DataGrid getting started](https://help.syncfusion.com/maui/datagrid/getting-started) steps.
 
-Register your Syncfusion license key before you run the app. For the registration steps, see [how to register a license in an application](/maui/Licensing/how-to-register-in-an-application).
-
-```csharp
-var builder = MauiApp.CreateBuilder();
-Syncfusion.Licensing.SyncfusionLicenseProvider.RegisterLicense("<your-license-key>");
-```
+Register a Syncfusion license key in your app before you run it. For the registration steps, see [how to register a license in an application](/maui/Licensing/how-to-register-in-an-application).
 
 ## Implementing AI-Powered Conflict Detection
 
 **Step 1: Install the required packages**
 
-The sample uses `Syncfusion.Maui.DataGrid` for the grids, `Azure.AI.OpenAI` for Azure OpenAI integration, and `CsvHelper` for CSV import. It also uses `Syncfusion.XlsIO.Net.Core` and `Syncfusion.Pdf.Net.Core` to export Excel and PDF reports, and `CommunityToolkit.Mvvm` for the ViewModel commands. Install the Azure OpenAI SDK version used by the sample:
+The sample uses `Syncfusion.Maui.DataGrid` for the requirement and conflict grids, `Syncfusion.Maui.Popup` for the details and export dialogs, and `Syncfusion.Maui.Buttons` for the action buttons. It uses `Azure.AI.OpenAI` for Azure OpenAI integration, `CsvHelper` for CSV import, `Syncfusion.XlsIO.Net.Core` and `Syncfusion.Pdf.Net.Core` for Excel and PDF export, and `CommunityToolkit.Mvvm` for the ViewModel commands. Install the Azure OpenAI SDK version used by the sample:
 
 {% tabs %}
 {% highlight powershell %}
@@ -51,35 +46,24 @@ dotnet add package CommunityToolkit.Mvvm --version 8.4.2
 {% endhighlight %}
 {% endtabs %}
 
-**Step 2: Configure the Azure OpenAI settings**
+**Step 2: Set the Azure OpenAI environment variables**
 
-The app reads the endpoint, API key, and deployment name from environment variables. If a variable is not set, the app uses the value in `AzureOpenAISettings.Direct`. Environment variables take precedence.
+The app reads three environment variables each time you run an analysis. It does not read values from a source file.
 
-| Environment variable      | Value                                                                    |
-|---------------------------|--------------------------------------------------------------------------|
-| `AZURE_OPENAI_ENDPOINT`   | The base URL of your Azure OpenAI resource, such as `https://<resource>.openai.azure.com/`. |
-| `AZURE_OPENAI_API_KEY`    | An API key from the same Azure OpenAI resource as the endpoint.          |
-| `AZURE_OPENAI_DEPLOYMENT` | The name of a chat model deployment in that resource.                    |
+| Environment variable | Value |
+|----------------------|-------|
+| `AZURE_OPENAI_ENDPOINT` | The base URL of your Azure OpenAI resource, such as `https://<resource>.openai.azure.com/`. |
+| `AZURE_OPENAI_API_KEY` | An API key from the same Azure OpenAI resource as the endpoint. |
+| `AZURE_OPENAI_DEPLOYMENT_NAME` | The name of a chat model deployment in that resource. |
 
-To set the values in code instead, assign them in `Services/AzureOpenAISettings.cs`:
-
-{% tabs %}
-{% highlight c# %}
-
-public static AzureOpenAISettings Direct { get; } =
-    new("https://<resource>.openai.azure.com/", "<your-api-key>", "<your-deployment-name>");
-
-{% endhighlight %}
-{% endtabs %}
-
-The app treats placeholder values as not configured and shows a message when you start an analysis. Do not commit a real API key to a public repository. Because this sample calls Azure OpenAI from the client app, a key stored in the app can be extracted. In a production app, call the model through a secured back-end service and keep the key on the server.
+If a variable is missing, the app shows a message when you select **Detect conflicts**. Do not commit real values to source control. Because this sample calls Azure OpenAI from the client app, a key stored in the app can be extracted. For production apps, call the model through a secured back-end service and keep the key on the server.
 
 **Step 3: Define the prompt and the expected response**
 
-The system prompt tells the model to report only contradictions, opposing business rules, and mutually exclusive requirements. It also requires the model to return a JSON object with a `conflicts` array:
+The system prompt asks the model to report only contradictions, opposing business rules, and mutually exclusive requirements. It tells the model to use only IDs from the input set, to report each pair once, and to return JSON with a `conflicts` array:
 
 {% tabs %}
-{% highlight c# %}
+{% highlight json %}
 
 {
   "conflicts": [
@@ -96,17 +80,17 @@ The system prompt tells the model to report only contradictions, opposing busine
 {% endhighlight %}
 {% endtabs %}
 
-The prompt also tells the model to use only requirement IDs from the input set and to report each pair once. The prompt guides the model, but it cannot guarantee complete or correct results. Review every reported conflict before you act on it.
+The prompt guides the model, but it cannot guarantee complete or correct results. Review every reported conflict before you act on it.
 
 **Step 4: Call the chat completions endpoint**
 
-`AzureOpenAIConflictAnalyzer` sends the requirements to the chat client. It sets `Temperature` to `0` for repeatable results and requests a JSON object response:
+`AzureOpenAIConflictAnalyzer` reads the environment variables and sends the requirements to the chat client. It sets `Temperature` to `0` for repeatable results and requests a JSON object response:
 
 {% tabs %}
 {% highlight c# %}
 
-var client = new AzureOpenAIClient(new Uri(_settings.Endpoint), new AzureKeyCredential(_settings.ApiKey));
-var chat = client.GetChatClient(_settings.Deployment);
+var client = new AzureOpenAIClient(new Uri(Endpoint), new AzureKeyCredential(ApiKey));
+var chat = client.GetChatClient(DeploymentName);
 
 var messages = new List<ChatMessage>
 {
@@ -126,7 +110,7 @@ var json = string.Concat(completion.Content.Select(p => p.Text ?? ""));
 {% endhighlight %}
 {% endtabs %}
 
-The method maps a `401` response to an error about the API key and a `404` response to an error about the deployment name. The message tells the user which setting to check.
+The analyzer reports a `401` response as an API key problem and a `404` response as a deployment name problem. The error message names the setting to check. An empty response is also reported as an error.
 
 **Step 5: Parse and validate the response**
 
@@ -134,7 +118,7 @@ The method maps a `401` response to an error about the API key and a `404` respo
 
 **Step 6: Use the two-pass flow for large sets**
 
-When a set has more than 40 requirements, the analyzer runs two passes. The first pass asks the model for candidate pairs. The second pass sends only the requirements that appear in those candidate pairs and asks the model to validate them. This keeps the prompt small and removes pairs that do not truly conflict.
+When a set has more than 40 requirements, the analyzer runs two passes. The first pass asks the model for candidate pairs. The second pass sends only the requirements in those candidate pairs and asks the model to validate them. This keeps each request small and removes pairs that do not truly conflict.
 
 {% tabs %}
 {% highlight c# %}
@@ -160,24 +144,21 @@ return ConflictResultNormalizer.Parse(validated, ids);
 
 **Step 7: Show the conflict pairs in the DataGrid**
 
-The page shows two DataGrids. The first grid lists the imported requirements. After the analysis, the second grid replaces it and shows only the conflict pairs. Each pair has one row, and selecting a row shows the full requirements and the suggested resolution in the details panel.
+The page has two DataGrids. Before detection, the requirements grid lists the imported requirements. After detection, the conflict grid replaces it and lists only the conflicting pairs. The conflict grid shows four columns: **Requirement A**, **Requirement B**, **Status**, and **Explanation**. The explanation wraps inside the row, and the row height adjusts to fit the text.
 
 {% tabs %}
 {% highlight xaml %}
 
-<syncfusion:SfDataGrid ItemsSource="{Binding VisiblePairs}"
+<syncfusion:SfDataGrid x:Name="ConflictGrid"
+                       ItemsSource="{Binding VisiblePairs}"
                        IsVisible="{Binding ShowConflicts}"
                        AutoGenerateColumnsMode="None"
                        SelectionMode="Single"
-                       ColumnWidthMode="Fill"
-                       CellTapped="OnConflictCellTapped">
-    <syncfusion:SfDataGrid.DefaultStyle>
-        <syncfusion:DataGridStyle RowBackground="#FEE2E2" />
-    </syncfusion:SfDataGrid.DefaultStyle>
+                       ColumnWidthMode="Fill">
     <syncfusion:SfDataGrid.Columns>
-        <syncfusion:DataGridTextColumn MappingName="ReqA" HeaderText="Req A" Width="110" />
-        <syncfusion:DataGridTextColumn MappingName="ReqB" HeaderText="Req B" Width="110" />
-        <syncfusion:DataGridTextColumn MappingName="Status" HeaderText="Status" Width="120" />
+        <syncfusion:DataGridTextColumn MappingName="ReqA" HeaderText="Requirement A" Width="130" />
+        <syncfusion:DataGridTextColumn MappingName="ReqB" HeaderText="Requirement B" Width="130" />
+        <syncfusion:DataGridTextColumn MappingName="Status" HeaderText="Status" Width="110" />
         <syncfusion:DataGridTextColumn MappingName="Explanation" HeaderText="Explanation" />
     </syncfusion:SfDataGrid.Columns>
 </syncfusion:SfDataGrid>
@@ -185,34 +166,38 @@ The page shows two DataGrids. The first grid lists the imported requirements. Af
 {% endhighlight %}
 {% endtabs %}
 
+Selecting a row opens the conflict details in a popup. The code-behind forwards the selected row to the ViewModel, which shows the requirement texts, the AI explanation, and the suggested resolution.
+
 **Step 8: Export the report**
 
-**Export Report** asks the user to choose PDF or Excel. The app writes the conflict pairs to the chosen format in the Downloads folder, and then asks whether to open the saved file.
+**Export report** opens a popup where the user chooses **Export PDF** or **Export Excel**. The app writes the conflict pairs to a file named `conflict-report-<date-time>` in the Downloads folder. When the export finishes, the app asks whether to open the file now.
 
 ## How It Works
 
-1. The user loads the sample requirements or imports an `.xlsx` or `.csv` file. The app keeps the requirements in memory for the current session.
-2. **Detect Conflicts** becomes available when the set has at least two requirements.
-3. The ViewModel shows a busy overlay and calls the analyzer.
-4. The analyzer sends the requirements to Azure OpenAI and requests a JSON object. For sets over 40 requirements, it runs the two-pass flow.
-5. The normalizer parses the JSON and keeps only pairs whose IDs exist in the imported set.
-6. The ViewModel shows the pairs in the conflict grid and updates the summary counts.
-7. The user selects a row to read the explanation and suggested resolution, and can export the report.
+1. The user selects **Try sample data**, or selects **Import** to load an `.xlsx` or `.csv` file. The app keeps the requirements in memory for the current session.
+2. The summary cards show the total number of requirements, the number of conflicts, and the number of requirements reviewed. The requirements grid lists the loaded requirements.
+3. **Detect conflicts** is enabled when the set has at least two requirements. The app shows a busy overlay while the analysis runs.
+4. The analyzer sends the requirements to Azure OpenAI and requests JSON. For sets over 40 requirements, it runs the two-pass flow.
+5. The app parses the response and keeps only pairs whose IDs exist in the set. The conflict grid shows the valid pairs, and the status bar reports the number of conflict pairs or that no conflicts were found.
+6. The user searches the conflicts, selects a row to read its details, and closes the details with **✕**.
+7. **Export report** is enabled after a successful analysis. The user picks PDF or Excel, and the app saves the file to Downloads.
+
+If the analysis fails, the status bar shows the error message. Requirements stay loaded, so the user can correct the settings and select **Detect conflicts** again.
 
 ## Import File Format
 
 Import files must include these two column headers. The header names are not case-sensitive.
 
-| Column             | Description                          |
-|--------------------|--------------------------------------|
-| `Requirement ID`   | A unique identifier, such as `R001`. |
-| `Requirement Text` | The requirement statement.           |
+| Column | Description |
+|--------|-------------|
+| `Requirement ID` | A unique identifier, such as `R001`. |
+| `Requirement Text` | The requirement statement. |
 
-Other columns are ignored. The app skips rows with an empty ID or text, and rows that repeat an earlier ID. The import status reports how many rows were skipped.
+Other columns are ignored. The app skips rows with an empty ID or text, and rows that repeat an earlier ID. The status bar reports how many rows were loaded and how many were skipped.
 
 ## Output
 
-The conflict pairs are displayed in the Syncfusion® .NET MAUI DataGrid, with a summary of the findings and a details panel for the selected pair.
+The loaded requirements and the detected conflict pairs are displayed in the Syncfusion® .NET MAUI DataGrid. The summary cards show the counts, and the details popup shows the full explanation for the selected pair.
 
 ![.NET MAUI DataGrid with AI-powered requirement conflict detection](Images/smart-ai-solutions/conflict-detector-datagrid.gif)
 
@@ -220,7 +205,7 @@ You can find the complete sample in the [MAUI AI use-case demos repository](http
 
 ## Troubleshooting
 
-**The app reports that Azure OpenAI is not configured.** Check that the three settings are set and that none of them is still a placeholder. Restart the app after you change an environment variable.
+**The status bar reports that Azure OpenAI is not configured.** Check that all three environment variables are set. Restart the app after you change them.
 
 **Azure OpenAI returns 401.** The API key must belong to the same Azure OpenAI resource as the endpoint. Copy the key again from the resource in the Azure portal.
 
