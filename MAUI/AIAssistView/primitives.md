@@ -238,8 +238,6 @@ The following table lists the properties of `SfPromptInputView`. Each property i
 </tr>
 </table>
 
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-promptinputview.gif)
-
 ### Input suggestions
 
 Input suggestions help the user while they type. The view offers three kinds: auto suggestions, slash commands, and topic mentions.
@@ -801,8 +799,6 @@ The view also has these methods.
 </tr>
 </table>
 
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-conversationhistory.gif)
-
 ### Agents
 
 An agent is an `AssistAgent`. The `Agents` property lists the agents that the user can choose from in the drawer. Each agent has these properties:
@@ -1216,8 +1212,6 @@ public partial class MainPage : ContentPage
 
 {% endhighlight %}
 {% endtabs %}
-
-![Syncfusion .NET MAUI AI AssistView Model Picker](Images/primitives/maui-assistview-primitives-modelselector.gif)
 
 #### Selected model
 
@@ -2161,8 +2155,6 @@ public class ViewModel
 
 {% endhighlight %}
 {% endtabs %}
-
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-citationviewer.gif)
 
 ### Events
 
@@ -3821,8 +3813,6 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-approvalcard.gif)
-
 ### Group view
 
 The [ToolApprovalGroupView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalGroupView.html) shows several pending tool calls in one card. Its `ItemsSource` takes the tool calls to show, and its `Clear()` method removes them from the card. The card also offers one action to allow all the requests and one action to deny all of them.
@@ -3934,5 +3924,3 @@ public partial class MainPage : ContentPage
 
 {% endhighlight %}
 {% endtabs %}
-
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-toolcall.gif)

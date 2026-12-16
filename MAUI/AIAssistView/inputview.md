@@ -809,8 +809,6 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion .NET MAUI SfAIAssistView editor view template customization](Images/inputview/maui-aiassistview-topic-mentions.gif)
-
 ### Thinking mode
 
 The thinking mode picker lets the user choose how much reasoning the model should apply, such as a quick answer or a detailed one. Your view model supplies the options. The control shows them in a list, and it passes the chosen option to your request handler with each request.
