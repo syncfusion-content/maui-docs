@@ -1272,6 +1272,227 @@ Each [ModelInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistVie
 - [Consumption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelInfo.html#Syncfusion_Maui_AIAssistView_ModelInfo_Consumption): The usage label of the model, for example `1x`. The default row shows it.
 - [Icon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelInfo.html#Syncfusion_Maui_AIAssistView_ModelInfo_Icon): An image for the model. Your templates can bind to it.
 
+The following example defines the models in a view model:
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6 8 9 10 11" %}
+
+using System.Collections.Generic;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    public IList<ModelInfo> Models { get; } = new List<ModelInfo>
+    {
+        new ModelInfo { Id = "gpt-4o", DisplayName = "GPT-4o", Description = "Balanced speed and quality", Provider = "OpenAI", Consumption = "1x" },
+        new ModelInfo { Id = "gpt-4o-mini", DisplayName = "GPT-4o mini", Description = "Fast answers for simple requests", Provider = "OpenAI", Consumption = "0.5x" },
+        new ModelInfo { Id = "claude-sonnet", DisplayName = "Claude Sonnet", Description = "Long documents and careful reasoning", Provider = "Anthropic", Consumption = "2x" },
+        new ModelInfo { Id = "gemini-2.0-flash", DisplayName = "Gemini 2.0 Flash", Provider = "Google", Consumption = "2x" },
+    };
+
+    public ModelInfo? SelectedModel { get; set; }
+
+    public ViewModel()
+    {
+        this.SelectedModel = this.Models[0];
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+Bind the collection to the `Models` property in XAML:
+
+{% tabs %}
+{% highlight xaml hl_lines="5 6" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfModelPicker x:Name="picker" Models="{Binding Models}"
+                          SelectedModel="{Binding SelectedModel}" />
+
+{% endhighlight %}
+{% highlight c# hl_lines="11 12" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfModelPicker picker = new SfModelPicker();
+        ViewModel viewModel = new ViewModel();
+        picker.BindingContext = viewModel;
+        picker.Models = viewModel.Models;
+        picker.SelectedModel = viewModel.SelectedModel;
+        this.Content = picker;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+#### Anchor view
+
+[AnchorView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_AnchorView) sets the view that the popup positions itself against. By default, the popup appears next to the picker's own button. The picker still opens when its button is tapped. Set `AnchorView` to position the popup against another view, such as a label above the picker.
+
+{% tabs %}
+{% highlight xaml hl_lines="8 9" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+    
+<VerticalStackLayout Spacing="12">
+    <syncfusion:SfModelPicker x:Name="picker"
+                              Models="{Binding Models}"
+                              AnchorView="{x:Reference modelLabel}" />
+    <Label x:Name="modelLabel" Text="Model" />
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% highlight c# hl_lines="13" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        Label modelLabel = new Label { Text = "Model" };
+        SfModelPicker picker = new SfModelPicker();
+        ViewModel viewModel = new ViewModel();
+        picker.BindingContext = viewModel;
+        picker.Models = viewModel.Models;
+        picker.AnchorView = modelLabel;
+        VerticalStackLayout layout = new VerticalStackLayout { Spacing = 12 };
+        layout.Children.Add(picker);
+        layout.Children.Add(modelLabel);
+        this.Content = layout;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Model picker customization
+
+{% tabs %}
+{% highlight xaml hl_lines="7 14" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfModelPicker x:Name="picker" Models="{Binding Models}"
+                          SelectedModel="{Binding SelectedModel}">
+    <syncfusion:SfModelPicker.SelectedModelTemplate>
+        <DataTemplate>
+            <Label Text="{Binding DisplayName}"
+                   VerticalOptions="Center" TextColor="Black" />
+        </DataTemplate>
+    </syncfusion:SfModelPicker.SelectedModelTemplate>
+
+    <syncfusion:SfModelPicker.ModelItemTemplate>
+        <DataTemplate>
+            <Grid Padding="16,8" ColumnDefinitions="*,Auto">
+                <Label Text="{Binding DisplayName}" VerticalOptions="Center" />
+                <Label Grid.Column="1" Text="{Binding Consumption}" VerticalOptions="Center" />
+            </Grid>
+        </DataTemplate>
+    </syncfusion:SfModelPicker.ModelItemTemplate>
+</syncfusion:SfModelPicker>
+
+{% endhighlight %}
+{% highlight c# hl_lines="13 21" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfModelPicker picker = new SfModelPicker();
+        ViewModel viewModel = new ViewModel();
+        picker.BindingContext = viewModel;
+        picker.Models = viewModel.Models;
+        picker.SelectedModel = viewModel.SelectedModel;
+        picker.SelectedModelTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { VerticalOptions = LayoutOptions.Center, TextColor = Colors.Black };
+            label.SetBinding(Label.TextProperty, "DisplayName");
+            return label;
+        });
+
+        picker.ModelItemTemplate = new DataTemplate(() =>
+        {
+            var grid = new Grid { Padding = new Thickness(16, 8) };
+            grid.ColumnDefinitions.Add(new ColumnDefinition(GridLength.Star));
+            grid.ColumnDefinitions.Add(new ColumnDefinition(GridLength.Auto));
+            var nameLabel = new Label { VerticalOptions = LayoutOptions.Center };
+            nameLabel.SetBinding(Label.TextProperty, "DisplayName");
+            var consumptionLabel = new Label { VerticalOptions = LayoutOptions.Center };
+            consumptionLabel.SetBinding(Label.TextProperty, "Consumption");
+            Grid.SetColumn(consumptionLabel, 1);
+            grid.Children.Add(nameLabel);
+            grid.Children.Add(consumptionLabel);
+            return grid;
+        });
+        this.Content = picker;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Events
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfModelPicker x:Name="picker"
+                          Models="{Binding Models}"
+                          ModelChanging="OnModelChanging"
+                          ModelChanged="OnModelChanged"/>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 18" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+    }
+
+    private void OnModelChanging(object sender, ModelChangingEventArgs e)
+    {
+        if (e.ProposedModel.Id == "claude-sonnet")
+        {
+            e.Cancel = true;
+        }
+    }
+
+    private void OnModelChanged(object sender, ModelChangedEventArgs e)
+    {
+        System.Diagnostics.Debug.WriteLine($"Model: {e.NewModel?.DisplayName}");
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
 ## Context usage indicator
 
 The [SfContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html) shows how much of the model's context window the conversation uses. It displays a compact meter and count. Tapping the indicator opens a details panel. When the user has a pointer, such as a mouse, hovering over the indicator also opens the panel. The indicator stays hidden until its `Usage` snapshot carries a context window.
@@ -1381,6 +1602,386 @@ Create the snapshot with [AssistContextUsage](https://help.syncfusion.com/cr/mau
 - `reasoningTokens`: The tokens the model used for reasoning. The provider reports them separately from the other counts.
 - `isEstimated`: Set to `true` when your app estimates the counts instead of the provider reporting them.
 
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="5 6 7 8 9 10 11 12" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    public AssistContextUsage Usage { get; } = new AssistContextUsage(
+        "conversation-1",
+        modelDisplayName: "GPT-4o",
+        contextTokens: 2500,
+        contextWindow: 128000,
+        inputTokens: 1,
+        outputTokens: 2528,
+        cachedInputTokens: 0);
+
+    public bool IsDetailsOpen { get; set; }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+Bind the snapshot to `Usage` in XAML:
+
+{% tabs %}
+{% highlight xaml hl_lines="5 7" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<VerticalStackLayout HorizontalOptions="Start"  Padding="250">
+    <syncfusion:SfContextUsageIndicator x:Name="usageIndicator"
+                                        Usage="{Binding Usage}" />
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% highlight c# hl_lines="11 12" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfContextUsageIndicator usageIndicator = new SfContextUsageIndicator();
+        ViewModel viewModel = new ViewModel();
+        usageIndicator.BindingContext = viewModel;
+        usageIndicator.Usage = viewModel.Usage;
+
+        VerticalStackLayout stackLayout = new VerticalStackLayout
+        {
+            HorizontalOptions = LayoutOptions.Start,
+            Padding = new Thickness(250)
+        };
+        stackLayout.Children.Add(usageIndicator);
+        this.Content = stackLayout;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Open and close
+
+`Open` shows the details panel, and `Close` hides it. Both methods are public, and you call them from code-behind. `Close` does not change the usage or any other state, and you can call it more than once.
+
+N> `Open` does nothing until the indicator is attached, visible, enabled, and measured. Call it after the page appears, not in the constructor.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<VerticalStackLayout Spacing="12" HorizontalOptions="Start" Padding="250">
+    <syncfusion:SfContextUsageIndicator x:Name="usageIndicator" Usage="{Binding Usage}" />
+    <Button x:Name="showDetailsButton" Text="Show details" Clicked="OnShowDetailsClicked" />
+    <Button x:Name="hideDetailsButton" Text="Hide details" Clicked="OnHideDetailsClicked" />
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 13 16 18" %}
+
+using System;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+    }
+
+    private void OnShowDetailsClicked(object sender, EventArgs e)
+    {
+        usageIndicator.Open();
+    }
+
+    private void OnHideDetailsClicked(object sender, EventArgs e)
+    {
+        usageIndicator.Close();
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Restore usage
+
+`RestoreUsage` replaces the current snapshot with a saved one. It closes the details panel, and it does not announce a threshold crossing. The method still raises the `UsageUpdated` event. The control does not store snapshots, so keep the saved value in your own storage. The method is called from code-behind.
+
+{% tabs %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfContextUsageIndicator usageIndicator = new SfContextUsageIndicator();
+        ViewModel viewModel = new ViewModel();
+        usageIndicator.BindingContext = viewModel;
+
+        AssistContextUsage? savedUsage = new AssistContextUsage("conversation-1", contextTokens: 2500, contextWindow: 128000);
+        usageIndicator.RestoreUsage(savedUsage);
+
+        VerticalStackLayout stackLayout = new VerticalStackLayout
+        {
+            HorizontalOptions = LayoutOptions.Start,
+            Padding = new Thickness(250)
+        };
+        stackLayout.Children.Add(usageIndicator);
+        this.Content = stackLayout;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Usage percentage
+
+[UsagePercentage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage) returns the occupied share of the context window as a percentage. The value can exceed `100`. It returns `null` when the occupied tokens or the window are unknown.
+
+{% tabs %}
+{% highlight xaml hl_lines="6 7" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<VerticalStackLayout Spacing="8" HorizontalOptions="Start"  Padding="250">
+    <syncfusion:SfContextUsageIndicator x:Name="usageIndicator" Usage="{Binding Usage}" />
+    <Label x:Name="percentageLabel" Text="{Binding Source={x:Reference usageIndicator}, Path=UsagePercentage}" />
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% highlight c# hl_lines="13" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfContextUsageIndicator usageIndicator = new SfContextUsageIndicator();
+        Label percentageLabel = new Label();
+        ViewModel viewModel = new ViewModel();
+        usageIndicator.BindingContext = viewModel;
+        usageIndicator.SetBinding(SfContextUsageIndicator.UsageProperty, "Usage");
+        percentageLabel.SetBinding(Label.TextProperty, new Binding("UsagePercentage", source: usageIndicator));
+        VerticalStackLayout layout = new VerticalStackLayout { Spacing = 8,HorizontalOptions = LayoutOptions.Start, Padding = new Thickness(250) };
+        layout.Children.Add(usageIndicator);
+        layout.Children.Add(percentageLabel);
+        this.Content = layout;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Context usage indicator customization
+
+{% tabs %}
+{% highlight xaml hl_lines="6 7 8 9 10 11" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<VerticalStackLayout HorizontalOptions="Start" Padding="250">
+    <syncfusion:SfContextUsageIndicator x:Name="usageIndicator"
+                                        Usage="{Binding Usage}">
+        <syncfusion:SfContextUsageIndicator.IndicatorTemplate>
+            <DataTemplate>
+                <Label Text="{Binding Usage.ContextTokens}"
+                   FontSize="13" />
+            </DataTemplate>
+        </syncfusion:SfContextUsageIndicator.IndicatorTemplate>
+
+        <syncfusion:SfContextUsageIndicator.PopupTemplate>
+            <DataTemplate>
+                <VerticalStackLayout Padding="16" Spacing="6">
+                    <Label Text="{Binding Usage.ModelDisplayName}" FontAttributes="Bold" />
+                    <Label Text="{Binding Usage.ContextWindow}" />
+                </VerticalStackLayout>
+            </DataTemplate>
+        </syncfusion:SfContextUsageIndicator.PopupTemplate>
+    </syncfusion:SfContextUsageIndicator>
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% highlight c# hl_lines="12 13 14 15 16 17" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfContextUsageIndicator usageIndicator = new SfContextUsageIndicator();
+        ViewModel viewModel = new ViewModel();
+        usageIndicator.BindingContext = viewModel;
+        usageIndicator.Usage = viewModel.Usage;
+        usageIndicator.IndicatorTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { FontSize = 13 };
+            label.SetBinding(Label.TextProperty, "Usage.ContextTokens");
+            return label;
+        });
+        usageIndicator.PopupTemplate = new DataTemplate(() =>
+        {
+            var layout = new VerticalStackLayout { Padding = new Thickness(16), Spacing = 6 };
+            var modelName = new Label { FontAttributes = FontAttributes.Bold };
+            modelName.SetBinding(Label.TextProperty, "Usage.ModelDisplayName");
+            var contextWindow = new Label();
+            contextWindow.SetBinding(Label.TextProperty, "Usage.ContextWindow");
+            layout.Children.Add(modelName);
+            layout.Children.Add(contextWindow);
+            return layout;
+        });
+
+        VerticalStackLayout stackLayout = new VerticalStackLayout
+        {
+            HorizontalOptions = LayoutOptions.Start,
+            Padding = new Thickness(250)
+        };
+        stackLayout.Children.Add(usageIndicator);
+        this.Content = stackLayout;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Events and commands
+
+##### Usage updated event
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<VerticalStackLayout HorizontalOptions="Start" Padding="250">
+    <syncfusion:SfContextUsageIndicator x:Name="usageIndicator"
+                                    Usage="{Binding Usage}"
+                                    UsageUpdated="OnUsageUpdated" />
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+    }
+
+    private void OnUsageUpdated(object sender, UsageUpdatedEventArgs e)
+    {
+        long? occupied = e.NewUsage?.ContextTokens;
+        System.Diagnostics.Debug.WriteLine($"Context tokens: {occupied}");
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+##### Usage updated command
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="9" %}
+
+using System.Windows.Input;
+using Microsoft.Maui.Controls;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel : INotifyPropertyChanged
+{
+    private AssistContextUsage? usage;
+
+    private int tokens = 0;
+
+    public AssistContextUsage? Usage
+    {
+        get => usage;
+        set { usage = value; OnPropertyChanged("Usage"); }
+    }
+
+    public ViewModel()
+    {
+        usage = new AssistContextUsage(
+        "conversation-1",
+        modelDisplayName: "GPT-4o",
+        contextTokens: 64000,
+        contextWindow: 128000,
+        inputTokens: 1,
+        outputTokens: 2528,
+        cachedInputTokens: 0);
+        UsageUpdatedCommand = new Command<UsageUpdatedEventArgs>(OnUsageUpdated);
+        GrowUsageCommand = new Command(GrowUsage);
+    }
+
+    public ICommand UsageUpdatedCommand { get; }
+    public ICommand GrowUsageCommand { get; }
+
+    private void OnUsageUpdated(UsageUpdatedEventArgs args)
+    {
+        System.Diagnostics.Debug.WriteLine($"old tokens: {args.OldUsage?.ContextTokens} \nnew tokens: {args.NewUsage?.ContextTokens}");
+    }
+
+    private void GrowUsage()
+    {
+        tokens += 10000;
+        Usage = new AssistContextUsage("conversation-1",
+        modelDisplayName: "GPT-4o",
+        contextTokens: 64000 + tokens,
+        contextWindow: 128000,
+        inputTokens: 1,
+        outputTokens: 2528,
+         cachedInputTokens: 0);
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+Bind the command in XAML:
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<VerticalStackLayout x:Name="layout" HorizontalOptions="Start" Padding="250">
+    <syncfusion:SfContextUsageIndicator x:Name="usageIndicator"
+                                        Usage="{Binding Usage}"
+                                        UsageUpdatedCommand="{Binding UsageUpdatedCommand}" />
+    <Button Text="Increase Context Tokens"
+            Command="{Binding GrowUsageCommand}" />
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% endtabs %}
+
+
 ## Citation viewer
 
 The [SfCitationViewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html) shows the sources behind a response as a compact chip. The chip displays the icons of up to four sources and the total source count. It hides itself when it has no sources. Tapping the chip raises the `Clicked` event.
@@ -1406,6 +2007,86 @@ The XAML and the code-behind each declare a `ContentView` below the chip. XAML c
 #### Closed event
 
 [Closed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Closed) is raised when the user taps the close button in the source list. The example hides the host of the list in its handler. The XAML declares the host, and the code-behind places the view in it.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6 7 8 9" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+    
+<VerticalStackLayout>
+    <syncfusion:SfCitationViewer x:Name="citationChip"
+                     Sources="{Binding Sources}"
+                     Clicked="CitationChip_Clicked"
+                     Closed="CitationChip_Closed"/>
+
+    <popup:SfPopup x:Name="popup"
+                   ShowHeader="False"
+                   ShowFooter="False"
+                   WidthRequest="420"
+                   HeightRequest="520">
+        <popup:SfPopup.ContentTemplate>
+            <DataTemplate>
+                <ContentView Content="{Binding SourcePreviewView, Source={x:Reference citationChip}}" />
+            </DataTemplate>
+        </popup:SfPopup.ContentTemplate>
+    </popup:SfPopup>
+</VerticalStackLayout>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14 19" %}
+
+using Syncfusion.Maui.AIAssistView;
+using Syncfusion.Maui.Popup;
+
+public partial class MainPage : ContentPage
+{
+    SfPopup? citationPopup;
+
+    public MainPage()
+	{
+        InitializeComponent();
+        this.citationPopup = popup;
+    }
+
+    private void CitationChip_Clicked(object sender, SourceClickedEventArgs e)
+    {
+        citationPopup.IsOpen = true;
+    }
+
+    private void CitationChip_Closed(object sender, EventArgs e)
+    {
+        citationPopup.IsOpen = false;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 10 12 16" %}
+
+using Syncfusion.Maui.AIAssistView;
+using System.Collections.ObjectModel;
+
+public class ViewModel
+{
+    public ViewModel()
+    {
+        Sources = new ObservableCollection<Syncfusion.Maui.AIAssistView.SourceInfo>
+        {
+            new Syncfusion.Maui.AIAssistView.SourceInfo { Title = "Quarterly report", Url = "https://learn.microsoft.com/dotnet/maui/" },
+            new Syncfusion.Maui.AIAssistView.SourceInfo { Title = "Release notes", Url = "https://example.com/release-notes" },
+            new Syncfusion.Maui.AIAssistView.SourceInfo { Title = "API documentation", Url = "https://learn.microsoft.com/dotnet/api/" },
+        };
+    }
+
+    public ObservableCollection<Syncfusion.Maui.AIAssistView.SourceInfo> Sources { get; }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Agent selector
 

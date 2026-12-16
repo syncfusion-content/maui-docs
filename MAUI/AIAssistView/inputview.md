@@ -809,7 +809,7 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-### Thinking mode
+## Thinking mode
 
 The thinking mode picker lets the user choose how much reasoning the model should apply, such as a quick answer or a detailed one. Your view model supplies the options. The control shows them in a list, and it passes the chosen option to your request handler with each request.
 
@@ -944,6 +944,8 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
+### Thinking mode customization
+
 #### Thinking mode picker template
 
 The [ThinkingModePickerTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ThinkingModePickerTemplate) replaces the content of the button that opens the option list. Its binding context is the `SfAIAssistView`, so a binding reaches `SelectedThinkingMode`. The default content is the selected option label followed by a chevron.
@@ -1034,7 +1036,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Model picker
+## Model picker
 
 The model picker shows the models your app supports and lets the user choose one. The [SfModelPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html) control is also used on its own, and `SfAIAssistView` hosts an instance in the default editor. Read that instance through the [ModelPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ModelPicker) property and fill its data.
 
@@ -1052,24 +1054,7 @@ Set [Models](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.Sf
 [SelectedModel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModel) holds the chosen model. The picker appears only when at least one model is configured; with [GroupByProvider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_GroupByProvider) set to `true`, the list is grouped by provider and the picker needs at least two models.
 
 {% tabs %}
-{% highlight c# hl_lines="6" %}
-
-using System.Collections.Generic;
-using Syncfusion.Maui.AIAssistView;
-
-public class ViewModel
-{
-    public IList<ModelInfo> Models { get; } = new List<ModelInfo>
-    {
-        new ModelInfo { Id = "gpt-4o", DisplayName = "GPT-4o", Provider = "OpenAI", Consumption = "1x" },
-        new ModelInfo { Id = "gpt-4o-mini", DisplayName = "GPT-4o Mini", Provider = "OpenAI", Consumption = "2x" },
-        new ModelInfo { Id = "claude-3.5-sonnet", DisplayName = "Claude 3.5 Sonnet", Provider = "Anthropic", Consumption = "3x" },
-        new ModelInfo { Id = "gemini-2.0-flash", DisplayName = "Gemini 2.0 Flash", Provider = "Google", Consumption = "2x" },
-    };
-}
-
-{% endhighlight %}
-{% highlight c# hl_lines="14 15" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14 15" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -1093,7 +1078,26 @@ public partial class MainPage : ContentPage
 }
 
 {% endhighlight %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6" %}
+
+using System.Collections.Generic;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    public IList<ModelInfo> Models { get; } = new List<ModelInfo>
+    {
+        new ModelInfo { Id = "gpt-4o", DisplayName = "GPT-4o", Provider = "OpenAI", Consumption = "1x" },
+        new ModelInfo { Id = "gpt-4o-mini", DisplayName = "GPT-4o Mini", Provider = "OpenAI", Consumption = "2x" },
+        new ModelInfo { Id = "claude-3.5-sonnet", DisplayName = "Claude 3.5 Sonnet", Provider = "Anthropic", Consumption = "3x" },
+        new ModelInfo { Id = "gemini-2.0-flash", DisplayName = "Gemini 2.0 Flash", Provider = "Google", Consumption = "2x" },
+    };
+}
+
+{% endhighlight %}
 {% endtabs %}
+
+### Model picker customization
 
 #### Selected model template
 
@@ -1210,7 +1214,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Context usage indicator
+## Context usage indicator
 
 The context usage indicator shows how much of the model's context window the conversation uses. `SfAIAssistView` places it in the footer of the input area. It shows a compact meter and a count. Tap the indicator to open a details panel with the input, cached, output, and reasoning token counts. Tap it again to close the panel. On desktop, hovering over the indicator also opens the panel.
 
@@ -1283,7 +1287,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI SfAIAssistView editor view template customization](Images/inputview/maui-aiassistview-context-usage-indicator.gif)
 
-#### Estimating usage from requests
+### Estimating usage from requests
 
 This example estimates tokens from the text, because the control does not count them. Each request adds its estimated tokens to the input count, and the simulated reply adds its tokens to the output count. The context count sums the estimated tokens of every item in the conversation, capped at the context window. The example uses the default indicator and popup templates.
 
@@ -1395,7 +1399,7 @@ public partial class MainPage : ContentPage
 [WarningThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_WarningThreshold) sets the occupancy percentage at which the indicator shows a warning. The default value is 80. The value must be above zero and below `CriticalThreshold`. A value outside that range is replaced by the default, and the control writes the rejected value to the debug trace.
 
 {% tabs %}
-{% highlight c# hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1418,7 +1422,7 @@ public partial class MainPage : ContentPage
 [CriticalThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_CriticalThreshold) sets the occupancy percentage at which the indicator shows a critical state. The default is 95. The value must be above `WarningThreshold` and at most 100. A value outside that range is replaced by the default, and the control writes the rejected value to the debug trace.
 
 {% tabs %}
-{% highlight c# hl_lines="9" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1441,7 +1445,7 @@ public partial class MainPage : ContentPage
 [UsagePercentage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage) returns the occupied share of the context window as a percentage. For example, 2500 tokens in a 128000-token window give about 1.95. The value can exceed 100 when the conversation is larger than the window. It is `null` when the occupied tokens or the window are unknown.
 
 {% tabs %}
-{% highlight c# hl_lines="9 10" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1466,7 +1470,7 @@ public partial class MainPage : ContentPage
 [RestoreUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_RestoreUsage) sets a saved value as the current usage. It closes the details panel. The change is reported as usual, through the `UsageUpdated` event or the `UsageUpdatedCommand`. The control does not save the value, so keep it in your own storage and pass it back when the page loads.
 
 {% tabs %}
-{% highlight c# hl_lines="11" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1486,6 +1490,8 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
+### Context usage indicator customization
+
 #### Indicator template
 
 The [IndicatorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IndicatorTemplate) replaces the compact content in the footer. Its binding context is the indicator, so bindings start at `Usage` or `UsagePercentage`. The default content is a compact meter with the occupancy count.
@@ -1493,7 +1499,7 @@ The [IndicatorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
 The following example defines the template as a resource in XAML, then assigns it in code-behind. The [ContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ContextUsageIndicator) property cannot be set in XAML, so the assignment is made in code-behind:
 
 {% tabs %}
-{% highlight xaml hl_lines="3 4" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4" %}
 
 <ContentPage.Resources>
     <ResourceDictionary>
@@ -1506,7 +1512,7 @@ The following example defines the template as a resource in XAML, then assigns i
 </ContentPage.Resources>
 
 {% endhighlight %}
-{% highlight c# hl_lines="10" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -1532,7 +1538,7 @@ The [PopupTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssist
 The following example defines a panel that shows the model name and the token counts. Like `IndicatorTemplate`, it is assigned in code-behind:
 
 {% tabs %}
-{% highlight xaml hl_lines="3 6 8 9" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 6 8 9" %}
 
 <ContentPage.Resources>
     <ResourceDictionary>
@@ -1549,7 +1555,7 @@ The following example defines a panel that shows the model name and the token co
 </ContentPage.Resources>
 
 {% endhighlight %}
-{% highlight c# hl_lines="10" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
