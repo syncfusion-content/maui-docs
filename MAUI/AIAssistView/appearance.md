@@ -925,8 +925,83 @@ public partial class MainPage : ContentPage
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
         sfAIAssistView.ShowResponseLoader = false;
+        this.Content = sfAIAssistView;
     }
 }
+{% endhighlight %}
+{% endtabs %}
+
+### Loading indicator types
+
+The [LoadingIndicatorType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_LoadingIndicatorType) property selects the indicator that is shown while the control waits for an AI response. The default is `TextWithIndicator`, which shows the localized "Processing" text with animated trailing dots. The other types are:
+
+* `Dot`: three dots that fade and scale in sequence.
+* `Spinner`: a rotating circular spinner.
+* `Text`: rotating text messages from the `LoadingMessages` collection.
+* `Shimmer`: a skeleton placeholder with a shimmer effect that mimics the layout of an AI response.
+
+{% tabs %}
+{% highlight xaml hl_lines="1" %}
+
+<syncfusion:SfAIAssistView LoadingIndicatorType="Shimmer" />
+
+{% endhighlight %}
+{% highlight c# hl_lines="9" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.LoadingIndicatorType = LoadingIndicatorType.Shimmer;
+        this.Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Loading messages
+
+The [LoadingMessages](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_LoadingMessages) property sets the messages that the `Text` indicator rotates through. The control changes the message at a fixed interval. By default, it uses the localized messages "Understanding request", "Drafting response", and "Almost ready". If the collection is null or empty, the control shows a single built-in message.
+
+{% tabs %}
+{% highlight xaml hl_lines="1 2 3 4 5" %}
+
+<syncfusion:SfAIAssistView LoadingIndicatorType="Text">
+    <syncfusion:SfAIAssistView.LoadingMessages>
+        <x:Array Type="{x:Type x:String}">
+            <x:String>Searching your sources</x:String>
+            <x:String>Writing the answer</x:String>
+        </x:Array>
+    </syncfusion:SfAIAssistView.LoadingMessages>
+</syncfusion:SfAIAssistView>
+
+{% endhighlight %}
+{% highlight c# hl_lines="10 11 13 14" %}
+
+using System.Collections.Generic;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.LoadingIndicatorType = LoadingIndicatorType.Text;
+        sfAIAssistView.LoadingMessages = new List<string>
+        {
+            "Searching your sources",
+            "Writing the answer",
+        };
+        this.Content = sfAIAssistView;
+    }
+}
+
 {% endhighlight %}
 {% endtabs %}
 
@@ -1308,3 +1383,74 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 N> The `ImageTapped` and `AttachmentTapped` callbacks remain functional when `AllowImagePreview` is set to `false`.
+
+## Show tooltips
+
+The AI AssistView control displays tooltips for certain buttons and icons to help users understand their functions. You can use the `ShowTooltip` property to enable or disable these tooltips. By default, this property is set to `true`.
+
+{% tabs %}
+{% highlight xaml hl_lines="2" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           ShowTooltip="False" />
+
+{% endhighlight %}
+{% highlight c# hl_lines="9" %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.ShowTooltip = false;
+        this.Content = assistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+### Tooltip customization
+
+The AI AssistView control allows you to customize the appearance and content of tooltips using the `TooltipTemplate` property. The tooltip text is the binding context of the template, so `{Binding}` in XAML and `"."` in C# both show the text. 
+
+{% tabs %}
+{% highlight xaml hl_lines="2" %}
+
+<syncfusion:SfAIAssistView x:Name="assistView">
+    <syncfusion:SfAIAssistView.TooltipTemplate>
+        <DataTemplate>
+            <Label Text="{Binding}" Padding="8,4" BackgroundColor="Black" TextColor="White" />
+        </DataTemplate>
+    </syncfusion:SfAIAssistView.TooltipTemplate>
+</syncfusion:SfAIAssistView>
+
+{% endhighlight %}
+{% highlight c# hl_lines="12 14 15" %}
+
+using Microsoft.Maui;
+using Microsoft.Maui.Controls;
+using Microsoft.Maui.Graphics;
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfAIAssistView assistView = new SfAIAssistView();
+        assistView.TooltipTemplate = new DataTemplate(() =>
+        {
+            var label = new Label { Padding = new Thickness(8, 4), BackgroundColor = Colors.Black, TextColor = Colors.White };
+            label.SetBinding(Label.TextProperty, ".");
+            return label;
+        });
+        this.Content = assistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}

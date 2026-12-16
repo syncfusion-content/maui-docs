@@ -105,6 +105,8 @@ SfRibbon ribbon = new SfRibbon
 {% endhighlight %}
 {% endtabs %}
 
+![Quick Access Toolbar in .NET MAUI Ribbon control](images/quick-access-toolbar/ribbon-qat.png)
+
 ### Pin and unpin items through code
 
 Use the following methods of the `SfRibbonQuickAccessToolbar` to manage the items that already exist in the ribbon tabs:

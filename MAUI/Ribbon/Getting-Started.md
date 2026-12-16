@@ -226,4 +226,6 @@ private void OnCopyClick(object? sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
+![Getting started in .NET MAUI Ribbon](images/getting-started/ribbon-getting-started-desktop.png)
+
 When the application runs, the ribbon selects the first enabled tab and shows its groups. On Android and iOS, the ribbon shows a compact bar with the selected tab's name and opens a sheet with that tab's commands.

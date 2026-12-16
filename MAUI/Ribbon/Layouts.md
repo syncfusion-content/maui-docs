@@ -41,24 +41,18 @@ The following code example loads the Ribbon in the Simplified layout only.
 {% tabs %}
 {% highlight XAML %}
 
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:ribbon="clr-namespace:Syncfusion.Maui.Ribbon;assembly=Syncfusion.Maui.Ribbon"
-             x:Class="RibbonSample.MainPage">
-
-    <ribbon:SfRibbon LayoutModeOptions="Simplified"
-                     ActiveLayoutMode="Simplified">
-        <ribbon:SfRibbon.Tabs>
-            <ribbon:SfRibbonTab Header="Home">
-                <ribbon:SfRibbonGroup Header="Clipboard">
-                    <ribbon:SfRibbonButton Text="Paste" />
-                    <ribbon:SfRibbonButton Text="Cut" />
-                    <ribbon:SfRibbonButton Text="Copy" />
-                </ribbon:SfRibbonGroup>
-            </ribbon:SfRibbonTab>
-        </ribbon:SfRibbon.Tabs>
-    </ribbon:SfRibbon>
-</ContentPage>
+<ribbon:SfRibbon LayoutModeOptions="Simplified"       
+                 ActiveLayoutMode="Simplified">       
+    <ribbon:SfRibbon.Tabs>                            
+        <ribbon:SfRibbonTab Header="Home">            
+            <ribbon:SfRibbonGroup Header="Clipboard"> 
+                <ribbon:SfRibbonButton Text="Paste" />
+                <ribbon:SfRibbonButton Text="Cut" />  
+                <ribbon:SfRibbonButton Text="Copy" /> 
+            </ribbon:SfRibbonGroup>                   
+        </ribbon:SfRibbonTab>                         
+    </ribbon:SfRibbon.Tabs>                           
+</ribbon:SfRibbon>                                    
 
 {% endhighlight %}
 {% highlight C# %}
@@ -92,6 +86,8 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
+![Simplified Layout in .NET MAUI Ribbon control](images/layouts/ribbon-simplified-layout.png)
+
 ## Switch between the layouts
 
 When `LayoutModeOptions` is `Normal, Simplified`, the Ribbon shows a toggle button at the end of the tab strip. Users select it to switch between the layouts at run time. The arrow on the button points up in the Normal layout and down in the Simplified layout.
@@ -122,6 +118,8 @@ ribbon.ActiveLayoutMode = RibbonLayoutMode.Simplified;
 
 {% endhighlight %}
 {% endtabs %}
+
+![Layout Toggle in .NET MAUI Ribbon control](images/layouts/ribbon-simplified-layout-toggle.png)
 
 N> The toggle button is hidden when `LayoutModeOptions` allows only one layout, unless the `AllowMinimize` property is `true`. In that case, the button minimizes and restores the Ribbon.
 
