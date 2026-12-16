@@ -103,6 +103,8 @@ public partial class MainPage : ContentPage
 
 ## Header customization
 
+The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.html) control allows you to fully customize the header's appearance by using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_HeaderTemplate) property. This property lets you define a custom layout and style for the header. The template binds to `HeaderInfoCollection`, so the example sets the page `BindingContext` to a ViewModel that provides that collection.
+
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="62" %}
 
