@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Primitives in .NET MAUI AI AssistView | Syncfusion®
-description: Learn how to use the Model Picker, Prompt Input View, Conversation View, Context Usage Indicator, Citation Viewer, Agent Activity, Agent Selector, Agent Trace, Approval Card, and Tool Call as standalone controls in the Syncfusion® .NET MAUI AI AssistView, with their APIs.
+description: Learn how to use standalone controls in Syncfusion® .NET MAUI AI AssistView, including Model Picker, Conversation View, Agent Selector, and their APIs.
 platform: MAUI
 control: SfAIAssistView
 documentation: ug
@@ -13,7 +13,7 @@ Primitive controls provide standalone functionality without requiring SfAIAssist
 
 ## Prompt input view
 
-The [SfPromptInputView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptInputView.html) is the editor where the user writes a prompt. It also provides the send button, the stop button, the action buttons, the attachment chips, and the context usage indicator. You can add input suggestions to it: auto suggestions, slash commands, and topic mentions. Each one is described in [Input suggestions](#input-suggestions).
+The [SfPromptInputView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfPromptInputView.html) is the editor where the user writes a prompt. It also provides the send button, the stop button, the action buttons and the attachment chips. You can add input suggestions to it: auto suggestions, slash commands, and topic mentions. Each one is described in [Input suggestions](#input-suggestions).
 
 The following example configures a standalone `SfPromptInputView` to set a placeholder, limit the editor to four lines, make the editor expandable, and limit attachments to three; for the prompt that the user sends, see [Send prompt event](#send-prompt-event).
 
@@ -192,7 +192,7 @@ The following table lists the properties of `SfPromptInputView`. Each property i
 <td> SendPromptCommand </td>
 <td> <code>ICommand</code> </td>
 <td> <code>null</code> </td>
-<td> The command that runs when the user sends a prompt. See <a href="#events-and-commands">Events and commands</a>. </td>
+<td> The command that runs when the user sends a prompt. See <a href="#events-and-commands" aria-label="Events and commands">Events and commands</a>. </td>
 </tr>
 <tr>
 <td> StopRespondingCommand </td>
@@ -237,8 +237,6 @@ The following table lists the properties of `SfPromptInputView`. Each property i
 <td> The template for the tooltip content. </td>
 </tr>
 </table>
-
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-promptinputview.gif)
 
 ### Input suggestions
 
@@ -487,19 +485,19 @@ public partial class MainPage : ContentPage
 
 ### Events and commands
 
-##### Send prompt event
+#### Send prompt event
 
 The `SendPrompt` event is raised when the user sends a prompt. The `SendPromptEventArgs` object provides `Text`, the submitted text, and `Attachments`, the list of `IPromptAttachment` objects, which can be `null`. The event is raised only when `SendPromptCommand` is not set or its `CanExecute` method returns `false`. The event cannot be cancelled.
 
-##### Stop responding event
+#### Stop responding event
 
 The `StopResponding` event is raised when the user taps the stop button. The view runs `StopRespondingCommand` first, only when its `CanExecute` method returns `true`, and then raises the event whether or not the command ran. The handler receives a plain `EventArgs` object, and the event cannot be cancelled.
 
-##### Topic selected event
+#### Topic selected event
 
 The `TopicSelected` event is raised when the user selects a topic from the `#` topic mention list. The `PromptTopicSelectedEventArgs` object provides `Topic`, the selected `PromptTopicItem`. The event has no matching command and cannot be cancelled.
 
-##### Prompt input command selected event
+#### Prompt input command selected event
 
 The `PromptInputCommandSelected` event is raised when the selected slash command changes. The `PromptInputCommandSelectedEventArgs` object provides `Command`, the selected `PromptInputCommand`. `Command` is `null` when the selection is cleared. The event has no matching command and cannot be cancelled.
 
@@ -550,15 +548,15 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-##### Send prompt command
+#### Send prompt command
 
 The `SendPromptCommand` runs when the user sends a prompt, and its parameter is a `SendPromptEventArgs` object. The view runs the command only when its `CanExecute` method returns `true` for that object. The command runs in place of the `SendPrompt` event, so the event is raised only when the command does not run.
 
-##### Stop responding command
+#### Stop responding command
 
 The `StopRespondingCommand` runs when the user taps the stop button, and its parameter is `null`. The view runs the command only when its `CanExecute` method returns `true`. It runs before the `StopResponding` event.
 
-##### Prompt autosuggestion overlay item selected command
+#### Prompt auto suggestion overlay item selected command
 
 The `ItemSelectedCommand` of the `PromptAutoSuggestionOverlay` runs when the user selects a suggestion, and its parameter is the selected `IPromptSuggestion`. The view runs it only when its `CanExecute` method returns `true`, and it runs before any prompt is sent. It does not run for slash command suggestions, which select the command instead. The view sends the suggestion as a prompt only when `CancelRequest` is `false`. When `CancelRequest` is `true`, which is the default, the view places the suggestion text in the editor instead.
 
@@ -678,7 +676,7 @@ The following table lists the properties of `SfConversationView`.
 <td> Agents </td>
 <td> <code>IList&lt;AssistAgent&gt;</code> </td>
 <td> <code>null</code> </td>
-<td> The agents that the drawer lists. See <a href="#agents">Agents</a>. </td>
+<td> The agents that the drawer lists. See <a href="#agents" aria-label="Agents">Agents</a>. </td>
 </tr>
 <tr>
 <td> EnableLiquidGlassEffect </td>
@@ -801,8 +799,6 @@ The view also has these methods.
 </tr>
 </table>
 
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-conversationhistory.gif)
-
 ### Agents
 
 An agent is an `AssistAgent`. The `Agents` property lists the agents that the user can choose from in the drawer. Each agent has these properties:
@@ -897,39 +893,39 @@ public partial class MainPage : ContentPage
 
 ### Events and commands
 
-##### Conversation item selected event
+#### Conversation item selected event
 
 The `ConversationItemSelected` event is raised when the user taps a conversation in the drawer. The `ConversationItemSelectedEventArgs` object provides `Item`, the tapped `AssistConversationItem`. The event cannot be cancelled.
 
-##### Conversation history item selected event
+#### Conversation history item selected event
 
 The `ConversationHistoryItemSelected` event is raised when the user taps a result in the search popup. It uses the same `ConversationItemSelectedEventArgs` object, so `Item` is the tapped conversation. The event cannot be cancelled.
 
-##### Agent item selected event
+#### Agent item selected event
 
 The `AgentItemSelected` event is raised when the user taps an agent in the agent list. The `AgentItemSelectedEventArgs` object provides `Agent`, the tapped `AssistAgent`. The event cannot be cancelled.
 
-##### Conversation item deleted event
+#### Conversation item deleted event
 
 The `ConversationItemDeleted` event is raised when the user deletes a conversation. The delete action is in the context menu of a conversation item, which opens from the more button on the item or from a long press on the item. The `ConversationItemDeletedEventArgs` object provides `Item`, the deleted conversation. The event cannot be cancelled.
 
-##### Conversation item pinned event
+#### Conversation item pinned event
 
 The `ConversationItemPinned` event is raised when the user pins or unpins a conversation from its context menu. The `ConversationItemPinChangedEventArgs` object provides `Item`, the conversation, and `IsPinned`, the new pin state. The event cannot be cancelled.
 
-##### Conversation item renamed event
+#### Conversation item renamed event
 
 The `ConversationItemRenamed` event is raised when the user renames a conversation from its context menu. The `ConversationItemRenamedEventArgs` object provides `Item`, `OldTitle`, and `NewTitle`. The event cannot be cancelled.
 
-##### New chat mode selected event
+#### New chat mode selected event
 
 The `NewChatModeSelected` event is raised when the user taps the new chat option. The view switches to the new chat mode before the event is raised. The handler receives a plain `EventArgs` object, and the event cannot be cancelled.
 
-##### Search history selected event
+#### Search history selected event
 
 The `SearchHistorySelected` event is raised when the user taps the search button, and the view then opens the search popup. The handler receives a plain `EventArgs` object, and the event cannot be cancelled.
 
-##### Conversation item archive changed event
+#### Conversation item archive changed event
 
 The `ConversationItemArchiveChanged` event is raised after a conversation is archived or restored. The `ConversationArchiveChangedEventArgs` object provides `Item`, the conversation, and `IsArchived`, the new state. The view also raises it with `IsArchived` set to `false` when the user taps an archived conversation to open it. The event has no matching command and cannot be cancelled.
 
@@ -1012,39 +1008,39 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Commands
+### Commands
 
 The command parameter is the EventArgs object or value named in each entry. The archive changed event has no command.
 
-##### Conversation item selected command
+#### Conversation item selected command
 
 The `ConversationItemSelectedCommand` runs when the user taps a conversation in the drawer. Its parameter is a `ConversationItemSelectedEventArgs` object, and the view runs the command only when its `CanExecute` method returns `true` for that object. It runs before the `ConversationItemSelected` event.
 
-##### Conversation history item selected command
+#### Conversation history item selected command
 
 The `ConversationHistoryItemSelectedCommand` runs when the user taps a result in the search popup. Its parameter is a `ConversationItemSelectedEventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `ConversationHistoryItemSelected` event.
 
-##### Agent item selected command
+#### Agent item selected command
 
 The `AgentItemSelectedCommand` runs when the user taps an agent. Its parameter is an `AgentItemSelectedEventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `AgentItemSelected` event.
 
-##### Conversation item deleted command
+#### Conversation item deleted command
 
 The `ConversationItemDeletedCommand` runs when the user deletes a conversation. Its parameter is a `ConversationItemDeletedEventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `ConversationItemDeleted` event.
 
-##### Conversation item pinned command
+#### Conversation item pinned command
 
 The `ConversationItemPinnedCommand` runs when the user pins or unpins a conversation. Its parameter is a `ConversationItemPinChangedEventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `ConversationItemPinned` event.
 
-##### Conversation item renamed command
+#### Conversation item renamed command
 
 The `ConversationItemRenamedCommand` runs when the user renames a conversation. Its parameter is a `ConversationItemRenamedEventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `ConversationItemRenamed` event.
 
-##### New chat mode selected command
+#### New chat mode selected command
 
 The `NewChatModeSelectedCommand` runs when the user taps the new chat option. Its parameter is a plain `EventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `NewChatModeSelected` event.
 
-##### Search history selected command
+#### Search history selected command
 
 The `SearchHistorySelectedCommand` runs when the user taps the search button. Its parameter is a plain `EventArgs` object, and the view runs it only when its `CanExecute` method returns `true`. It runs before the `SearchHistorySelected` event.
 
@@ -1162,8 +1158,6 @@ The same picker also appears in the editor of `SfAIAssistView`. The input view c
 - [Consumption](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelInfo.html#Syncfusion_Maui_AIAssistView_ModelInfo_Consumption): The usage label of the model, for example `1x`. The default row shows it.
 - [Icon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelInfo.html#Syncfusion_Maui_AIAssistView_ModelInfo_Icon): An image for the model. Your templates can bind to it.
 
-![Syncfusion .NET MAUI AI AssistView Model Picker](Images/primitives/maui-assistview-primitives-modelselector.gif)
-
 #### Selected model
 
 [SelectedModel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModel) holds the model the user chose. The binding is two-way. The picker updates the property when the user selects a model, and your code can set it to change the selection. The value is `null` when no model is selected.
@@ -1171,6 +1165,7 @@ The same picker also appears in the editor of `SfAIAssistView`. The input view c
 #### Group by provider
 
 [GroupByProvider](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_GroupByProvider) groups the list by the `Provider` value. Each group appears in the order that its provider first occurs in `Models`. The default is `false`. With grouping on, the picker needs at least two models to show. Changing the value closes an open popup.
+
 #### Anchor view
 
 [AnchorView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_AnchorView) sets the view that the popup positions itself against. By default, the popup appears next to the picker's own button. The picker still opens when its button is tapped. Set `AnchorView` to position the popup against another view, such as a label above the picker.
@@ -1187,11 +1182,11 @@ The same picker also appears in the editor of `SfAIAssistView`. The input view c
 
 ### Events
 
-##### Model changing event
+#### Model changing event
 
-[ModelChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanging) is raised before the selected model changes, and it is cancellable. The [ModelChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangingEventArgs.html) provide `PreviousModel` and `ProposedModel`. Set `Cancel` to `true` to keep the current model. The event is not raised when the user selects the model that is already selected.
+[ModelChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanging) is raised before the selected model changes, and it is cancelable. The [ModelChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangingEventArgs.html) provide `PreviousModel` and `ProposedModel`. Set `Cancel` to `true` to keep the current model. The event is not raised when the user selects the model that is already selected.
 
-##### Model changed event
+#### Model changed event
 
 [ModelChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelChanged) is raised after the new model is set on `SelectedModel`. The [ModelChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelChangedEventArgs.html) provide `PreviousModel` and `NewModel`. The event cannot be cancelled.
 
@@ -1235,7 +1230,7 @@ Create the snapshot with `AssistContextUsage`. Only `conversationId` is required
 
 ### Is open
 
-[IsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IsOpen) reports whether the details panel is open. The default is `false`. The binding is two-way. Setting the value to `true` opens the panel, and setting it to `false` closes the panel. 
+[IsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_IsOpen) reports whether the details panel is open. The default is `false`. The binding is two-way. Setting the value to `true` opens the panel, and setting it to `false` closes the panel.
 
 ### Open and close
 
@@ -1259,11 +1254,11 @@ N> `Open` does nothing until the indicator is attached, visible, enabled, and me
 
 ### Events and commands
 
-##### Usage updated event
+#### Usage updated event
 
 [UsageUpdated](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdated) is raised after the `Usage` snapshot is replaced with a different one. It is not raised when the new snapshot equals the current one. It is also skipped when `UsageUpdatedCommand` is set and can execute. The [UsageUpdatedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UsageUpdatedEventArgs.html) provide `OldUsage` and `NewUsage`. The event cannot be cancelled.
 
-##### Usage updated command
+#### Usage updated command
 
 [UsageUpdatedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsageUpdatedCommand) runs when the `Usage` snapshot is replaced, in place of the `UsageUpdated` event. The command receives a `UsageUpdatedEventArgs` as its parameter. The control runs the command only when its `CanExecute` returns `true`. Otherwise the control raises the event.
 
@@ -1283,39 +1278,15 @@ The [SfCitationViewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAss
 
 The XAML and the code-behind each declare a `ContentView` below the chip. XAML cannot assign the view, so the code-behind sets the host content to `SourcePreviewView`.
 
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-citationviewer.gif)
-
 ### Events
 
-##### Clicked event
+#### Clicked event
 
 [Clicked](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Clicked) is raised when the user taps the chip or a source in the source list. The [SourceClickedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SourceClickedEventArgs.html) provide a `Source` property. It is `null` when the chip itself is tapped, and it is the tapped source when the user taps an item in the list.
 
-##### Closed event
+#### Closed event
 
 [Closed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Closed) is raised when the user taps the close button in the source list. The example hides the host of the list in its handler. The XAML declares the host, and the code-behind places the view in it.
-
-## Agent activity
-
-The [AssistAgentActivityContainerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html) shows the activity of one agent message: its tool calls, approval requests, and text. Place it in any layout to show agent activity outside `SfAIAssistView`. Create the view in code-behind and keep a reference to it, so that the code can call its methods.
-
-### Render activity message
-
-[RenderActivityMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_RenderActivityMessage_Syncfusion_Maui_AIAssistView_IAssistItem_System_Action_Syncfusion_Maui_AIAssistView_AssistMessagePartItem_System_String_System_Object__) draws each part of an `IAssistItem` in order. Each part is routed to the view that suits its type. The optional handler receives the part, the name of the action, and a payload when the user interacts with a part.
-
-### Show approval request
-
-[ShowApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_ShowApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) adds an approval card for a tool call to the container. The `offeredScopes` argument sets the choices the user can pick. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback runs when the user decides.
-
-### Clear
-
-[Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_Clear) removes all activity views from the container. Call it before the container shows a new run.
-
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-agentactivity.gif)
-
-### Safe template presenter
-
-The [SafeTemplatePresenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html) wraps a custom template or dynamic content. When the content fails to render, the view shows its `FallbackContent` in place of the content. `HasFailed` reports whether the last render failed, and `TryRecover()` renders the original content again. Set `SuppressErrors` to `true` to show the fallback without reporting the error.
 
 ## Agent selector
 The [SfAgentSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html) lets the user choose an agent. It adds the built-in agents `Agent`, `Ask`, and `Plan` before the agents your app supplies. Set `Display` to `Dropdown` to show a trigger that opens a popup, or to `List` to show the agents as a list.
@@ -1368,34 +1339,6 @@ The [SfAgentSelector](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssi
 
 [IsOpen](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_IsOpen) returns `true` while the popup is open. Check it before you open or close the popup.
 
-{% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16 18" %}
-
-using System;
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    private SfAgentSelector agentSelector = new SfAgentSelector();
-
-    public MainPage()
-    {
-        InitializeComponent();
-        this.Content = agentSelector;
-    }
-
-    private void OnToggleClicked(object sender, EventArgs e)
-    {
-        if (agentSelector.IsOpen)
-        {
-            agentSelector.Close();
-        }
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
 ### Open and close
 
 [Open](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Open) shows the popup, and [Close](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Close) hides it.
@@ -1404,27 +1347,27 @@ public partial class MainPage : ContentPage
 
 ### Events
 
-##### Agent changing event
+#### Agent changing event
 
 [AgentChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AgentChanging) is raised before the selected agent changes. The [AgentChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentChangingEventArgs.html) gives the previous agent, the proposed agent, and whether the user made the change. Set `Cancel` to `true` to keep the current agent.
 
-##### Agent changed event
+#### Agent changed event
 
 [AgentChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_AgentChanged) is raised after the selected agent changes. The [AgentChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentChangedEventArgs.html) gives the previous agent and the new agent.
 
-##### Unavailable agent selected event
+#### Unavailable agent selected event
 
 [UnavailableAgentSelected](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_UnavailableAgentSelected) is raised when the user picks an agent that is not available. The [UnavailableAgentSelectedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.UnavailableAgentSelectedEventArgs.html) gives the agent, its availability, and the reason.
 
-##### Opening event
+#### Opening event
 
 [Opening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Opening) is raised before the popup opens. Set `Cancel` to `true` to keep it closed.
 
-##### Opened event
+#### Opened event
 
 [Opened](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Opened) is raised after the popup opens.
 
-##### Closed event
+#### Closed event
 
 [Closed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentSelector.html#Syncfusion_Maui_AIAssistView_SfAgentSelector_Closed) is raised after the popup closes.
 
@@ -1511,45 +1454,54 @@ The [SfAgentTrace](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistV
 #### Empty template
 
 [EmptyTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_EmptyTemplate) replaces the view that the trace shows when it has no spans. Its binding context is an [AgentTraceTemplateContext](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceTemplateContext.html), which gives the trace data and its state.
+
 ### Events
 
-##### Span details opening event
+#### Span details opening event
 
 [SpanDetailsOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanDetailsOpening) is raised before the details panel opens for a span. Set `Cancel` to `true` to keep the panel closed. The [SfAgentTraceSpanCancelEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanCancelEventArgs.html) gives the span `Id`.
 
-##### Span details opened event
+#### Span details opened event
 
 [SpanDetailsOpened](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanDetailsOpened) is raised after the details panel opens for a span. The [SfAgentTraceSpanEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanEventArgs.html) gives the span `Id`.
 
-##### Span toggling event
+#### Span toggling event
 
 [SpanToggling](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanToggling) is raised before a span expands or collapses. Set `Cancel` to `true` to keep the span as it is.
 
-##### Span toggled event
+#### Span toggled event
 
 [SpanToggled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_SpanToggled) is raised after a span expands or collapses. The [SfAgentTraceSpanEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTraceSpanEventArgs.html) gives the span `Id` and whether it is expanded.
 
-##### Details closed event
+#### Details closed event
 
 [DetailsClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_DetailsClosed) is raised after the details panel closes.
 
-##### Filter changing event
+#### Filter changing event
 
 [FilterChanging](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAgentTrace.html#Syncfusion_Maui_AIAssistView_SfAgentTrace_FilterChanging) is raised before the span filter changes. The [AgentTraceFilterChangingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AgentTraceFilterChangingEventArgs.html) gives the span kinds, the failed-only flag, and the open-only flag. Set `Cancel` to `true` to keep the current filter.
 
-## Approval card
+## Agent activity
 
-The [ToolApprovalCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html) asks the user to approve or deny a tool call. It shows the tool name, the risk, and the fields that the tool will change. The user picks one of the scopes the app offers: `Once`, `ThisConversation`, or `Always`.
+The [AssistAgentActivityContainerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html) shows the activity of one agent message: its tool calls, approval requests, and text. Place it in any layout to show agent activity outside `SfAIAssistView`. Create the view in code-behind and keep a reference to it, so that the code can call its methods.
 
-### Bind to approval request
+### Render activity message
 
-[BindToApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html#Syncfusion_Maui_AIAssistView_ToolApprovalCardView_BindToApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) connects the card to a tool call. The `offeredScopes` argument sets the choices. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback receives the result, the scope, and the reason when the user decides.
+[RenderActivityMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_RenderActivityMessage_Syncfusion_Maui_AIAssistView_IAssistItem_System_Action_Syncfusion_Maui_AIAssistView_AssistMessagePartItem_System_String_System_Object__) draws each part of an `IAssistItem` in order. Each part is routed to the view that suits its type. The optional handler receives the part, the name of the action, and a payload when the user interacts with a part.
 
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-approvalcard.gif)
+### Show approval request
 
-### Group view
+[ShowApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_ShowApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) adds an approval card for a tool call to the container. The `offeredScopes` argument sets the choices the user can pick. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback runs when the user decides.
 
-The [ToolApprovalGroupView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalGroupView.html) shows several pending tool calls in one card. Its `ItemsSource` takes the tool calls to show, and its `Clear()` method removes them from the card. The card also offers one action to allow all the requests and one action to deny all of them.
+### Clear
+
+[Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_Clear) removes all activity views from the container. Call it before the container shows a new run.
+
+![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-agentactivity.gif)
+
+### Safe template presenter
+
+The [SafeTemplatePresenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html) wraps a custom template or dynamic content. When the content fails to render, the view shows its `FallbackContent` in place of the content. `HasFailed` reports whether the last render failed, and `TryRecover()` renders the original content again. Set `SuppressErrors` to `true` to show the fallback without reporting the error.
 
 ## Tool call
 The [ToolCallCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html) shows one tool call: the tool name, its arguments, its state, and its result. The data comes from an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistToolCallPartItem.html), which describes the call.
@@ -1562,4 +1514,14 @@ Create an [AssistToolCallPartItem](https://help.syncfusion.com/cr/maui/Syncfusio
 
 [BindToToolCallPart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolCallCardView.html#Syncfusion_Maui_AIAssistView_ToolCallCardView_BindToToolCallPart_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_) shows the tool call in the card.
 
-![Syncfusion .NET MAUI AI AssistView Agents](Images/primitives/maui-assistview-primitives-toolcall.gif)
+## Approval card
+
+The [ToolApprovalCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html) asks the user to approve or deny a tool call. It shows the tool name, the risk, and the fields that the tool will change. The user picks one of the scopes the app offers: `Once`, `ThisConversation`, or `Always`.
+
+### Bind to approval request
+
+[BindToApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html#Syncfusion_Maui_AIAssistView_ToolApprovalCardView_BindToApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) connects the card to a tool call. The `offeredScopes` argument sets the choices. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback receives the result, the scope, and the reason when the user decides.
+
+### Group view
+
+The [ToolApprovalGroupView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalGroupView.html) shows several pending tool calls in one card. Its `ItemsSource` takes the tool calls to show, and its `Clear()` method removes them from the card. The card also offers one action to allow all the requests and one action to deny all of them.
