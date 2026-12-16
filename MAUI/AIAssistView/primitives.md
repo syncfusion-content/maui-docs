@@ -246,45 +246,34 @@ Input suggestions help the user while they type. The view offers three kinds: au
 
 Auto suggestions are a list of `PromptSuggestion` items that the overlay shows while the user types. Set the list on the `AutoSuggestions` property of the `PromptAutoSuggestionOverlay`. The overlay appears when the user has typed at least the number of characters set by `MinimumPrefixCharacters`, and the request waits for `SuggestionOpenDelay` milliseconds. Selecting a suggestion runs `ItemSelectedCommand`. When `CancelRequest` is `true`, which is the default, the view places the suggestion text in the editor. When it is `false`, the view sends the suggestion as the prompt.
 
-The XAML and C# examples configure the same prompt input view.
+The example keeps the suggestions in a view model and binds them to the overlay.
 
 {% tabs %}
-{% highlight xaml hl_lines="3 4 5 6 7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6 7" %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
 
 <syncfusion:SfPromptInputView>
     <syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
-        <syncfusion:PromptAutoSuggestionOverlay MinimumPrefixCharacters="2">
-            <syncfusion:PromptAutoSuggestionOverlay.AutoSuggestions>
-                <x:Array Type="{x:Type syncfusion:IPromptSuggestion}">
-                    <syncfusion:PromptSuggestion Text="Summarize this page" Category="Writing" />
-                    <syncfusion:PromptSuggestion Text="Translate to French" Category="Language" />
-                </x:Array>
-            </syncfusion:PromptAutoSuggestionOverlay.AutoSuggestions>
-        </syncfusion:PromptAutoSuggestionOverlay>
+        <syncfusion:PromptAutoSuggestionOverlay AutoSuggestions="{Binding AutoSuggestions}" />
     </syncfusion:SfPromptInputView.PromptAutoSuggestionOverlay>
 </syncfusion:SfPromptInputView>
 
 {% endhighlight %}
-{% highlight c# hl_lines="11 12 14 15" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
 
-public partial class MainPage : ContentPage
+public class ViewModel
 {
-    public MainPage()
+    public ObservableCollection<IPromptSuggestion> AutoSuggestions { get; } = new ObservableCollection<IPromptSuggestion>
     {
-        InitializeComponent();
-
-        SfPromptInputView promptInputView = new SfPromptInputView();
-        promptInputView.PromptAutoSuggestionOverlay.MinimumPrefixCharacters = 2;
-        promptInputView.PromptAutoSuggestionOverlay.AutoSuggestions = new List<IPromptSuggestion>
-        {
-            new PromptSuggestion { Text = "Summarize this page", Category = "Writing" },
-            new PromptSuggestion { Text = "Translate to French", Category = "Language" },
-        };
-        this.Content = promptInputView;
-    }
+        new PromptSuggestion { Text = "Summarize this page", Category = "Writing" },
+        new PromptSuggestion { Text = "Translate to French", Category = "Language" },
+    };
 }
 
 {% endhighlight %}
@@ -295,37 +284,27 @@ public partial class MainPage : ContentPage
 A slash command is a `PromptInputCommand`. The command list opens when the user types `/` at the start of the text or after a space or a new line. Set the list on the `PromptInputCommandItemsSource` property. When the user selects a command, the view replaces the typed command text with `/` followed by the `Name` of the command, and it sets `SelectedPromptInputCommand`.
 
 {% tabs %}
-{% highlight xaml hl_lines="2 3 4 5" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}
 
-<syncfusion:SfPromptInputView>
-    <syncfusion:SfPromptInputView.PromptInputCommandItemsSource>
-        <x:Array Type="{x:Type syncfusion:PromptInputCommand}">
-            <syncfusion:PromptInputCommand Name="summarize" Description="Summarize the conversation" />
-            <syncfusion:PromptInputCommand Name="translate" Description="Translate the last reply" />
-        </x:Array>
-    </syncfusion:SfPromptInputView.PromptInputCommandItemsSource>
-</syncfusion:SfPromptInputView>
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfPromptInputView PromptInputCommandItemsSource="{Binding Commands}" />
 
 {% endhighlight %}
-{% highlight c# hl_lines="11 13 14" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
 
-public partial class MainPage : ContentPage
+public class ViewModel
 {
-    public MainPage()
+    public ObservableCollection<PromptInputCommand> Commands { get; } = new ObservableCollection<PromptInputCommand>
     {
-        InitializeComponent();
-
-        SfPromptInputView promptInputView = new SfPromptInputView();
-        promptInputView.PromptInputCommandItemsSource = new List<PromptInputCommand>
-        {
-            new PromptInputCommand { Name = "summarize", Description = "Summarize the conversation" },
-            new PromptInputCommand { Name = "translate", Description = "Translate the last reply" },
-        };
-        this.Content = promptInputView;
-    }
+        new PromptInputCommand { Name = "summarize", Description = "Summarize the conversation" },
+        new PromptInputCommand { Name = "translate", Description = "Translate the last reply" },
+    };
 }
 
 {% endhighlight %}
@@ -336,37 +315,27 @@ public partial class MainPage : ContentPage
 A topic mention is a `PromptTopicItem`. The topic list opens when the user types `#`. Set the list on the `PromptTopicItemsSource` property. When the user selects a topic, the view inserts the topic into the prompt in place of the `#` mention, and it raises the `TopicSelected` event.
 
 {% tabs %}
-{% highlight xaml hl_lines="2 3 4 5" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}
 
-<syncfusion:SfPromptInputView>
-    <syncfusion:SfPromptInputView.PromptTopicItemsSource>
-        <x:Array Type="{x:Type syncfusion:PromptTopicItem}">
-            <syncfusion:PromptTopicItem Id="sales" Text="Sales report" Description="Q3 sales figures" />
-            <syncfusion:PromptTopicItem Id="users" Text="User survey" Description="Results of the July survey" />
-        </x:Array>
-    </syncfusion:SfPromptInputView.PromptTopicItemsSource>
-</syncfusion:SfPromptInputView>
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfPromptInputView PromptTopicItemsSource="{Binding Topics}" />
 
 {% endhighlight %}
-{% highlight c# hl_lines="11 13 14" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
 
-public partial class MainPage : ContentPage
+public class ViewModel
 {
-    public MainPage()
+    public ObservableCollection<PromptTopicItem> Topics { get; } = new ObservableCollection<PromptTopicItem>
     {
-        InitializeComponent();
-
-        SfPromptInputView promptInputView = new SfPromptInputView();
-        promptInputView.PromptTopicItemsSource = new List<PromptTopicItem>
-        {
-            new PromptTopicItem { Id = "sales", Text = "Sales report", Description = "Q3 sales figures" },
-            new PromptTopicItem { Id = "users", Text = "User survey", Description = "Results of the July survey" },
-        };
-        this.Content = promptInputView;
-    }
+        new PromptTopicItem { Id = "sales", Text = "Sales report", Description = "Q3 sales figures" },
+        new PromptTopicItem { Id = "users", Text = "User survey", Description = "Results of the July survey" },
+    };
 }
 
 {% endhighlight %}
@@ -864,39 +833,27 @@ An agent is an `AssistAgent`. The `Agents` property lists the agents that the us
 - `Icon`: An `ImageSource` for the agent. The default is `null`.
 
 {% tabs %}
-{% highlight xaml hl_lines="2 3 4 5" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}
 
-<syncfusion:SfConversationView x:Name="conversationView">
-    <syncfusion:SfConversationView.Agents>
-        <x:Array Type="{x:Type syncfusion:AssistAgent}">
-            <syncfusion:AssistAgent Name="Writer" Description="Drafts and edits text" Instructions="Write short, clear sentences." />
-            <syncfusion:AssistAgent Name="Analyst" Description="Explains data and trends" Instructions="Show the key numbers first." />
-        </x:Array>
-    </syncfusion:SfConversationView.Agents>
-</syncfusion:SfConversationView>
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfConversationView Agents="{Binding Agents}" />
 
 {% endhighlight %}
-{% highlight c# hl_lines="12" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
 
-public partial class MainPage : ContentPage
+public class ViewModel
 {
-    public MainPage()
+    public ObservableCollection<AssistAgent> Agents { get; } = new ObservableCollection<AssistAgent>
     {
-        InitializeComponent();
-
-        SfConversationView conversationView = new SfConversationView
-        {
-            Agents = new List<AssistAgent>
-            {
-                new AssistAgent { Name = "Writer", Description = "Drafts and edits text", Instructions = "Write short, clear sentences." },
-                new AssistAgent { Name = "Analyst", Description = "Explains data and trends", Instructions = "Show the key numbers first." },
-            },
-        };
-        this.Content = conversationView;
-    }
+        new AssistAgent { Name = "Writer", Description = "Drafts and edits text", Instructions = "Write short, clear sentences." },
+        new AssistAgent { Name = "Analyst", Description = "Explains data and trends", Instructions = "Show the key numbers first." },
+    };
 }
 
 {% endhighlight %}
@@ -1339,6 +1296,8 @@ public partial class MainPage : ContentPage
 
 [AnchorView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_AnchorView) sets the view that the popup positions itself against. By default, the popup appears next to the picker's own button. The picker still opens when its button is tapped. Set `AnchorView` to position the popup against another view, such as a label above the picker.
 
+The following example anchors the popup to a label below the picker:
+
 {% tabs %}
 {% highlight xaml hl_lines="8 9" %}
 
@@ -1381,6 +1340,8 @@ public partial class MainPage : ContentPage
 
 ### Model picker customization
 
+The following example replaces the selected model and the row templates. The button shows only the model name, and each row shows the name and the consumption label.
+
 {% tabs %}
 {% highlight xaml hl_lines="7 14" %}
 
@@ -1408,7 +1369,7 @@ public partial class MainPage : ContentPage
 </syncfusion:SfModelPicker>
 
 {% endhighlight %}
-{% highlight c# hl_lines="13 21" %}
+{% highlight c# hl_lines="13 20" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1451,6 +1412,8 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 ### Events
+
+The following example blocks a switch to Claude Sonnet and logs each change that the picker applies:
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
@@ -1602,6 +1565,8 @@ Create the snapshot with [AssistContextUsage](https://help.syncfusion.com/cr/mau
 - `reasoningTokens`: The tokens the model used for reasoning. The provider reports them separately from the other counts.
 - `isEstimated`: Set to `true` when your app estimates the counts instead of the provider reporting them.
 
+The following example creates a snapshot in a view model:
+
 {% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="5 6 7 8 9 10 11 12" %}
 
@@ -1627,7 +1592,7 @@ public class ViewModel
 Bind the snapshot to `Usage` in XAML:
 
 {% tabs %}
-{% highlight xaml hl_lines="5 7" %}
+{% highlight xaml hl_lines="6 7" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1639,7 +1604,7 @@ Bind the snapshot to `Usage` in XAML:
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# hl_lines="11 12" %}
+{% highlight c# hl_lines="11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1672,6 +1637,8 @@ public partial class MainPage : ContentPage
 
 N> `Open` does nothing until the indicator is attached, visible, enabled, and measured. Call it after the page appears, not in the constructor.
 
+The following example opens and closes the panel with two buttons:
+
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8" %}
 
@@ -1686,7 +1653,7 @@ N> `Open` does nothing until the indicator is attached, visible, enabled, and me
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11 13 16 18" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13 18" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -1716,8 +1683,10 @@ public partial class MainPage : ContentPage
 
 `RestoreUsage` replaces the current snapshot with a saved one. It closes the details panel, and it does not announce a threshold crossing. The method still raises the `UsageUpdated` event. The control does not store snapshots, so keep the saved value in your own storage. The method is called from code-behind.
 
+The following example restores a saved snapshot when the page is created:
+
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="13" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1750,8 +1719,10 @@ public partial class MainPage : ContentPage
 
 [UsagePercentage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage) returns the occupied share of the context window as a percentage. The value can exceed `100`. It returns `null` when the occupied tokens or the window are unknown.
 
+The following example shows the percentage in a label below the indicator:
+
 {% tabs %}
-{% highlight xaml hl_lines="6 7" %}
+{% highlight xaml hl_lines="7" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1790,8 +1761,10 @@ public partial class MainPage : ContentPage
 
 ### Context usage indicator customization
 
+The following example replaces the compact content with the token count, and the details panel with the model name and context window:
+
 {% tabs %}
-{% highlight xaml hl_lines="6 7 8 9 10 11" %}
+{% highlight xaml hl_lines="8 15" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1819,7 +1792,7 @@ public partial class MainPage : ContentPage
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# hl_lines="12 13 14 15 16 17" %}
+{% highlight c# hl_lines="12 18" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1867,8 +1840,10 @@ public partial class MainPage : ContentPage
 
 ##### Usage updated event
 
+The following example reads the new snapshot in the handler:
+
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -1904,9 +1879,12 @@ public partial class MainPage : ContentPage
 
 ##### Usage updated command
 
-{% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="9" %}
+The following example defines the command that receives the usage changes, and a second command that increases the token count:
 
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="30 34" %}
+
+using System.ComponentModel;
 using System.Windows.Input;
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -1916,6 +1894,8 @@ public class ViewModel : INotifyPropertyChanged
     private AssistContextUsage? usage;
 
     private int tokens = 0;
+
+    public event PropertyChangedEventHandler? PropertyChanged;
 
     public AssistContextUsage? Usage
     {
@@ -1945,6 +1925,8 @@ public class ViewModel : INotifyPropertyChanged
         System.Diagnostics.Debug.WriteLine($"old tokens: {args.OldUsage?.ContextTokens} \nnew tokens: {args.NewUsage?.ContextTokens}");
     }
 
+    private void OnPropertyChanged(string propertyName) => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+
     private void GrowUsage()
     {
         tokens += 10000;
@@ -1964,7 +1946,7 @@ public class ViewModel : INotifyPropertyChanged
 Bind the command in XAML:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -2008,13 +1990,15 @@ The XAML and the code-behind each declare a `ContentView` below the chip. XAML c
 
 [Closed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Closed) is raised when the user taps the close button in the source list. The example hides the host of the list in its handler. The XAML declares the host, and the code-behind places the view in it.
 
+The following example opens the source list in a popup when the chip is clicked, and hides the popup when the list raises `Closed`:
+
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6 7 8 9" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8 9" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
 </ContentPage.BindingContext>
-    
+
 <VerticalStackLayout>
     <syncfusion:SfCitationViewer x:Name="citationChip"
                      Sources="{Binding Sources}"
@@ -2064,8 +2048,10 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
+The following example provides the sources that the chip displays:
+
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 10 12 16" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 16" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Collections.ObjectModel;
