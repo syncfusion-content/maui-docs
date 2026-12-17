@@ -16,18 +16,9 @@ The sample searches restaurants, petrol stations, and hotels in Chennai, India. 
 
 N> **Prerequisite:** Ensure that the required NuGet packages are installed, the necessary namespaces are imported, and the **.NET MAUI Maps** control is properly configured in your application. For setup details, refer to the **[.NET MAUI Maps Getting Started](https://help.syncfusion.com/maui/maps/getting-started)** guide.
 
-## How it works
-
-1. The user enters a query or taps a suggestion chip.
-2. Azure OpenAI returns a JSON search intent. The model never returns places; it only describes *what to search and how to show it*.
-3. The application validates the JSON strictly and rejects anything unexpected.
-4. The intent is applied to the local `locations.json` data: filter, sort, and compute the distance from the city center.
-5. Each result is classified into a color and code according to the requested visualization.
-6. The result list, markers, legend, and map viewport are all built from one match list, so they always agree.
-
 ## Integrating AI-powered contextual map visualization in .NET MAUI Maps
 
-Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites]() and complete the required setup steps.
+Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites) and complete the required setup steps.
 
 ### Step 1: Define the location model
 
@@ -266,13 +257,6 @@ public static double HaversineKm(double lat1, double lon1, double lat2, double l
 
 `MarkerVisualizationService` turns the `visualization` value into a marker color and a short code. This is what makes the map *contextual*: the same restaurant can be green on a rating map and red on a distance map.
 
-| Visualization | Classification |
-|---|---|
-| `FoodType` | Green for vegetarian, orange for non-vegetarian. |
-| `Distance` | Green for near, yellow for moderate, red for far. |
-| `Rating` | Green for excellent, yellow for good, red for average. |
-| `Price` | Green for affordable, yellow for moderate, red for expensive. |
-
 The boundaries come from a `MapThresholds` object, so you can tune them without changing the classification code. Places without the visualized attribute use a neutral gray style. The same service builds the legend that matches the active visualization.
 
 {% tabs %}
@@ -432,7 +416,7 @@ partial void OnSelectedResultChanged(LocationResultModel? value)
 
 ### Step 7: Design the map UI
 
-The page contains a search box with suggestion chips, the map, and a results list. An `AdaptiveTrigger` stacks the sections on phones and arranges them in two columns when the window is at least 900 device-independent units wide.
+The page contains a search box with suggestion chips, the map, and a results list.
 
 The map uses a [MapTileLayer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html) with OpenStreetMap tiles. The tile server is used for the background only; the search text is never sent to it. The layer is bound to the view model as follows:
 
@@ -507,19 +491,6 @@ The results list is a `CollectionView` whose `SelectedItem` is two-way bound to 
 {% endhighlight %}
 {% endtabs %}
 
-### Step 8: Run the sample
-
-Run the application and try the following queries.
-
-| Query | Result |
-|---|---|
-| Find the best restaurants nearby | Restaurants sorted by rating, then distance, with markers colored by rating. |
-| Find the nearest petrol bunk | Petrol stations sorted by distance, with markers colored by distance. |
-| Show top-rated hotels | Hotels sorted by rating, with markers colored by rating. |
-| Affordable vegetarian restaurants within 5 km | Filtered restaurants within 5 km, with markers colored by food type. |
-
-Tap a marker to select its card in the list, or select a card to highlight its marker. A request that is not about restaurants, petrol stations, or hotels shows an informational message and leaves the map unchanged.
-
-N> The sample sends only the user's query text to Azure OpenAI. The location data stays on the device, and OpenStreetMap tiles are requested for the map background only.
+![AI-Powered Contextual Map Visualization](images/smart-ai-solutions/ai-powered-contextual-map-visualization.gif)
 
 You can find the complete sample from this [link](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/Maps).
