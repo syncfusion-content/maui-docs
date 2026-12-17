@@ -356,25 +356,37 @@ public class EmployeeViewModel
 
 ### Auto-generated columns
 
-When `AutoGenerateColumnsMode` is not `None`, the TreeGrid creates a column for each member of the first dynamic item, based on the member's value type: `TreeGridCheckBoxColumn` for `bool`, `TreeGridDateColumn` for `DateTime`, `TreeGridNumericColumn` for numeric types, and `TreeGridTextColumn` for others. Members that hold a collection, such as the `Children` member, are not generated as columns.
+When `AutoGenerateColumnsMode` is not `None`, the TreeGrid automatically generates columns based on the properties of the dynamic data object.
+
+You can customize the generated columns using the `AutoGeneratingColumn` event. When binding dynamic objects, update the column's `MappingName` by enclosing it in square brackets (`[]`).
 
 {% tabs %}
 {% highlight xaml %}
 <syncfusion:SfTreeGrid x:Name="treeGrid"
-                       ItemsSource="{Binding Employees}"
-                       ChildPropertyName="Children" />
+    ItemsSource="{Binding Employees}"
+    ChildPropertyName="Children"
+    AutoGeneratingColumn="treeGrid_AutoGeneratingColumn" />
 {% endhighlight %}
 
 {% highlight c# %}
+EmployeeViewModel viewModel = new EmployeeViewModel();
+
 SfTreeGrid treeGrid = new SfTreeGrid();
 treeGrid.ItemsSource = viewModel.Employees;
 treeGrid.ChildPropertyName = "Children";
+treeGrid.AutoGeneratingColumn += treeGrid_AutoGeneratingColumn;
+
+private void treeGrid_AutoGeneratingColumn(
+    object sender, TreeGridAutoGeneratingColumnEventArgs e)
+{
+    e.Column.MappingName = "[" + e.Column.MappingName + "]";
+}
 {% endhighlight %}
 {% endtabs %}
 
 ### Manually defined columns
 
-For manually defined columns, set the `MappingName` to the member name enclosed in square brackets, such as `[EmployeeName]`.
+For manually defined columns, set the `MappingName` to the dynamic member name enclosed in square brackets, such as `[EmployeeName]`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -394,9 +406,24 @@ For manually defined columns, set the `MappingName` to the member name enclosed 
 {% highlight c# %}
 treeGrid.AutoGenerateColumnsMode = AutoGenerateColumnsMode.None;
 treeGrid.ExpanderColumn = "[EmployeeName]";
-treeGrid.Columns.Add(new TreeGridNumericColumn() { MappingName = "[EmployeeID]", HeaderText = "Employee ID" });
-treeGrid.Columns.Add(new TreeGridTextColumn() { MappingName = "[EmployeeName]", HeaderText = "Employee Name" });
-treeGrid.Columns.Add(new TreeGridNumericColumn() { MappingName = "[Salary]", HeaderText = "Salary" });
+
+treeGrid.Columns.Add(new TreeGridNumericColumn()
+{
+    MappingName = "[EmployeeID]",
+    HeaderText = "Employee ID"
+});
+
+treeGrid.Columns.Add(new TreeGridTextColumn()
+{
+    MappingName = "[EmployeeName]",
+    HeaderText = "Employee Name"
+});
+
+treeGrid.Columns.Add(new TreeGridNumericColumn()
+{
+    MappingName = "[Salary]",
+    HeaderText = "Salary"
+});
 {% endhighlight %}
 {% endtabs %}
 

@@ -10,7 +10,7 @@ keywords: maui treegrid, .net maui treegrid, treegrid editing, maui tree grid ed
 
 # Editing in .NET MAUI TreeGrid (SfTreeGrid)
 
-The Syncfusion® [.NET MAUI TreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) (SfTreeGrid) supports editing cell values. Set the [SfTreeGrid.AllowEditing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowEditing) property to `true` to enable editing. The default value is `false`. Editing works at the cell level, so [SfTreeGrid.NavigationMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_NavigationMode) must be `Cell` (the default value) and the [SfTreeGrid.SelectionMode]() to any value other than `None`.
+The [.NET MAUI TreeGrid](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) (SfTreeGrid) supports editing cell values. Set the [SfTreeGrid.AllowEditing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowEditing) property to `true` to enable editing. The default value is `false`. Editing works at the cell level, so [SfTreeGrid.NavigationMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_NavigationMode) must be `Cell` (the default value) and the [SfTreeGrid.SelectionMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_SelectionMode) to any value other than `None`.
 
 {% tabs %}
 {% highlight xaml %}
@@ -29,7 +29,6 @@ The Syncfusion® [.NET MAUI TreeGrid](https://help.syncfusion.com/cr/maui/Syncfu
 {% highlight c# %}
 EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
 SfTreeGrid treeGrid = new SfTreeGrid();
-EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
 treeGrid.ItemsSource = viewModel.PersonDetails;
 treeGrid.ChildPropertyName = "Children";
 treeGrid.AllowEditing = true;
@@ -220,7 +219,7 @@ N> The `LostFocusBehavior` property is applied by `TreeGridTextColumn` and `Tree
 | `Escape` | Cancels the edit and restores the old value. |
 | `Tab` / `Shift+Tab` | Moves to the next or previous cell. |
 
-N> Keyboard actions require [SfTreeGrid.AllowKeyboardNavigation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html) to be enabled and `SelectionMode` to be set to a value other than `None`. While a `TreeGridComboBoxColumn` cell is being edited, `Enter` ends the edit and moves to the next column.
+N> Keyboard actions require [SfTreeGrid.AllowKeyboardNavigation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.SfTreeGrid.html#Syncfusion_Maui_TreeGrid_SfTreeGrid_AllowKeyboardNavigation) to be enabled and `SelectionMode` to be set to a value other than `None`. While a `TreeGridComboBoxColumn` cell is being edited, `Enter` ends the edit and moves to the next column.
 
 ## Support for IEditableObject
 
@@ -282,7 +281,7 @@ The [SfTreeGrid.CurrentCellBeginEdit](https://help.syncfusion.com/cr/maui/Syncfu
                        NavigationMode = "Cell"
                        CurrentCellBeginEdit = "treeGrid_CurrentCellBeginEdit" />
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" %}
+{% highlight c# %}
 EmployeeInfoViewModel viewModel = new EmployeeInfoViewModel();
 SfTreeGrid treeGrid = new SfTreeGrid();
 treeGrid.ItemsSource = viewModel.PersonDetails;
@@ -315,7 +314,7 @@ The [SfTreeGrid.CurrentCellEndEdit](https://help.syncfusion.com/cr/maui/Syncfusi
 * `NewValue` – Gets the edited value.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" %}
+{% highlight xaml %}
 <ContentPage.BindingContext>
     <local:EmployeeInfoViewModel x:Name = "viewModel" />
 </ContentPage.BindingContext>
@@ -359,11 +358,8 @@ Call the [SfTreeGrid.BeginEdit](https://help.syncfusion.com/cr/maui/Syncfusion.M
 
 {% tabs %}
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
-treeGrid.TreeGridLoaded += (s, e) =>
-{
-    // Edit the cell at the 2nd row and 2nd column.
-    treeGrid.BeginEdit(2, 2);
-};
+// Edit the cell at the 2nd row and 2nd column.
+treeGrid.BeginEdit(2, 2);
 {% endhighlight %}
 {% endtabs %}
 
