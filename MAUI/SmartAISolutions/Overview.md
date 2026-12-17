@@ -137,6 +137,12 @@ line-height: 1;
 <a target="_self" href="/maui/Chips/AI-Powered-Smart-Tags" aria-label="Chips Automatic Tag Generation"><span class="sf-home-icon sf-icon-smart-chips"></span>Tag Generation</a>
 </div>
 
+<div><p class="category-topics">Chat</p></div>
+
+<div class="controlanchorlink">
+<a target="_self" href="/maui/Chat/reply-drafting" aria-label="Chat Reply Draft"><span class="sf-home-icon sf-icon-ai-chat"></span>Reply Draft</a>
+</div>
+
 <div><p class="category-topics">ComboBox</p></div>
 
 <div class="controlanchorlink">
