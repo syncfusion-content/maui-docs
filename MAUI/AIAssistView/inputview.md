@@ -1186,8 +1186,6 @@ The [ContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.
 
 [Usage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_Usage) holds the current value. Assign a new value each time the conversation's usage changes. A value with a context window above zero shows the indicator. Assign `null`, or a value without a context window, to hide it.
 
-N> If the indicator is missing, check the `contextWindow` value. The indicator stays hidden while that value is `null` or zero.
-
 ### Assist context usage
 
 [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) is the value that you pass to `Usage`. Its constructor takes the parameters below. Only `conversationId` is required. Pass `null` for a count that your app does not know, and the indicator omits that value.
@@ -1455,19 +1453,6 @@ The [IndicatorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
 The following example defines the template as a resource in XAML, then assigns it in code-behind. The [ContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ContextUsageIndicator) property cannot be set in XAML, so the assignment is made in code-behind:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 4" %}
-
-<ContentPage.Resources>
-    <ResourceDictionary>
-        <DataTemplate x:Key="indicatorTemplate">
-            <Label Text="{Binding Usage.ContextTokens}"
-                   FontSize="13"
-                   VerticalOptions="Center" />
-        </DataTemplate>
-    </ResourceDictionary>
-</ContentPage.Resources>
-
-{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Microsoft.Maui.Controls;
@@ -1479,7 +1464,18 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        sfAIAssistView.ContextUsageIndicator.IndicatorTemplate = (DataTemplate)Resources["indicatorTemplate"];
+        sfAIAssistView.ContextUsageIndicator.IndicatorTemplate = new DataTemplate(() =>
+        {
+            Label label = new Label
+            {
+                FontSize = 13,
+                VerticalOptions = LayoutOptions.Center
+            };
+
+            label.SetBinding(Label.TextProperty, "Usage.ContextTokens");
+
+            return label;
+        });
         this.Content = sfAIAssistView;
     }
 }
@@ -1494,23 +1490,6 @@ The [PopupTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssist
 The following example defines a panel that shows the model name and the token counts. Like `IndicatorTemplate`, it is assigned in code-behind:
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3 6 8 9" %}
-
-<ContentPage.Resources>
-    <ResourceDictionary>
-        <DataTemplate x:Key="popupTemplate">
-            <VerticalStackLayout Padding="16"
-                                 Spacing="4">
-                <Label Text="{Binding Usage.ModelDisplayName}"
-                       FontAttributes="Bold" />
-                <Label Text="{Binding Usage.ContextTokens, StringFormat='{0} tokens in use'}" />
-                <Label Text="{Binding Usage.ContextWindow, StringFormat='Window: {0} tokens'}" />
-            </VerticalStackLayout>
-        </DataTemplate>
-    </ResourceDictionary>
-</ContentPage.Resources>
-
-{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Microsoft.Maui.Controls;
@@ -1522,7 +1501,34 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        sfAIAssistView.ContextUsageIndicator.PopupTemplate = (DataTemplate)Resources["popupTemplate"];
+        sfAIAssistView.ContextUsageIndicator.PopupTemplate = new DataTemplate(() =>
+        {
+            VerticalStackLayout stackLayout = new VerticalStackLayout
+            {
+                Padding = new Thickness(16),
+                Spacing = 4
+            };
+
+            Label modelLabel = new Label
+            {
+                FontAttributes = FontAttributes.Bold
+            };
+            modelLabel.SetBinding(Label.TextProperty, "Usage.ModelDisplayName");
+
+            Label contextTokensLabel = new Label();
+            contextTokensLabel.SetBinding(Label.TextProperty,
+                new Binding("Usage.ContextTokens", stringFormat: "{0} tokens in use"));
+
+            Label contextWindowLabel = new Label();
+            contextWindowLabel.SetBinding(Label.TextProperty,
+                new Binding("Usage.ContextWindow", stringFormat: "Window: {0} tokens"));
+
+            stackLayout.Children.Add(modelLabel);
+            stackLayout.Children.Add(contextTokensLabel);
+            stackLayout.Children.Add(contextWindowLabel);
+
+            return stackLayout;
+        });
         this.Content = sfAIAssistView;
     }
 }

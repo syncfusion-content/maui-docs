@@ -566,31 +566,6 @@ public class ViewModel
 
 By default, a retried response appears as a separate item. Set the [EnableAlternativeResponses](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EnableAlternativeResponses) property to `True` to keep every retried response to one request in a single group. The group shows one response at a time, and the user moves between them with a navigator. The default is `False`.
 
-{% tabs %}
-{% highlight xaml hl_lines="2" %}
-
-<syncfusion:SfAIAssistView x:Name="assistView"
-                           EnableAlternativeResponses="True" />
-
-{% endhighlight %}
-{% highlight c# hl_lines="9" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView assistView = new SfAIAssistView();
-        assistView.EnableAlternativeResponses = true;
-        this.Content = assistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
 A response joins a group when its `RequestItem` points to a request in the conversation. A response without a `RequestItem` keeps the default retry behavior.
 
 The [ItemRetryCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ItemRetryCommand) receives a [RetryContext](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.RetryContext.html) for a grouped response. It provides these members:
@@ -603,7 +578,7 @@ The [ItemRetryCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAss
 The following example binds the command in XAML and handles it in the view model. The view model needs the view to call `AddAlternativeResponse`, so the XAML passes the view to it with `x:Reference`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 6 7" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel AssistView="{x:Reference sfAIAssistView}" />
@@ -614,7 +589,7 @@ The following example binds the command in XAML and handles it in the view model
                            ItemRetryCommand="{Binding ItemRetryCommand}" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="9 12 14 25" %}
+{% highlight c# tabtitle="ViewModel.cs" %}
 
 using System.Threading.Tasks;
 using Microsoft.Maui.Controls;
