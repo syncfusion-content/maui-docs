@@ -11,9 +11,9 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Title in .NET MAUI Surface Chart
 
-An axis title describes the values represented along that axis. Assign a [SurfaceAxisTitle]() object to the axis's [Title]() property to display a title; axes do not display one by default.
+An axis title describes the values represented along that axis. Assign a [SurfaceAxisTitle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxisTitle.html) object to the axis's [Title](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_Title) property to display a title; axes do not display one by default.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 {% tabs %}
 
@@ -51,11 +51,11 @@ this.Content = surfaceChart;
 
 Use the following properties of `SurfaceAxisTitle` to customize the title.
 
-* [TextColor](): Gets or sets the color of the title text.
-* [FontSize](): Gets or sets the size of the title text.
-* [FontFamily](): Gets or sets the font family of the title text.
-* [FontAttributes](): Gets or sets the font attributes, such as bold or italic.
-* [Margin](): Gets or sets the space around the title.
+* [TextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxisTitle.html#Syncfusion_Maui_SurfaceChart_SurfaceAxisTitle_TextColor): Gets or sets the color of the title text.
+* [FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxisTitle.html#Syncfusion_Maui_SurfaceChart_SurfaceAxisTitle_FontSize): Gets or sets the size of the title text.
+* [FontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxisTitle.html#Syncfusion_Maui_SurfaceChart_SurfaceAxisTitle_FontFamily): Gets or sets the font family of the title text.
+* [FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxisTitle.html#Syncfusion_Maui_SurfaceChart_SurfaceAxisTitle_FontAttributes): Gets or sets the font attributes, such as bold or italic.
+* [Margin]https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxisTitle.html#Syncfusion_Maui_SurfaceChart_SurfaceAxisTitle_Margin): Gets or sets the space around the title.
 
 {% tabs %}
 
