@@ -678,33 +678,30 @@ public class ViewModel : INotifyPropertyChanged
 
 The [SelectedPromptCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_SelectedPromptCommand) property returns the active command, or `null` when no command is active. The control sets it when the user selects a command, and it stays set until the user edits or deletes that text.
 
-The following example shows the selected command name in a `Label`. The control sets `SelectedPromptCommand`, so the binding reads the value from the control into the label. The label updates each time the user selects or clears a command.
+The following example binds the selected command in XAML:
 
 {% tabs %}
-{% highlight xaml hl_lines="3" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="10" %}
 
-<VerticalStackLayout>
-    <syncfusion:SfAIAssistView x:Name="assistView" />
-    <Label Text="{Binding SelectedPromptCommand.Name, Source={x:Reference assistView}, TargetNullValue='No command selected'}" />
-</VerticalStackLayout>
+<ContentPage.BindingContext>
+    <local:ViewModel />
+</ContentPage.BindingContext>
+
+<syncfusion:SfAIAssistView x:Name="assistView"
+                           AssistItems="{Binding AssistItems}"
+                           RequestCommand="{Binding RequestCommand}"
+                           PromptCommandItemsSource="{Binding PromptCommands}"
+                           SelectedPromptCommand="{Binding SelectedCommand}" />
 
 {% endhighlight %}
-{% highlight c# hl_lines="10" %}
+{% highlight c# tabtitle="ViewModel.cs" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
 
-public partial class MainPage : ContentPage
+public class ViewModel
 {
-    public MainPage()
-    {
-        InitializeComponent();
-
-        this.assistView.PromptCommandItemsSource = new List<PromptCommand>
-        {
-            new PromptCommand { Name = "summarize", Description = "Summarize the conversation in three bullet points", Context = "Summarize the conversation in three short bullet points." },
-        };
-    }
+    public PromptCommand? SelectedCommand => this.PromptCommands.FirstOrDefault();
 }
 
 {% endhighlight %}
@@ -729,7 +726,7 @@ Set the [TopicItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.A
 The following example binds the topic collection in XAML:
 
 {% tabs %}
-{% highlight xaml hl_lines="6" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
@@ -839,7 +836,7 @@ The following example binds the options in XAML and defines them in the view mod
                            ThinkingModePlacement="Toolbar" />
 
 {% endhighlight %}
-{% highlight c# hl_lines="13" %}
+{% highlight c# hl_lines="12 13" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -862,7 +859,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 {% tabs %}
-{% highlight c# hl_lines="6" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -920,7 +917,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 {% tabs %}
-{% highlight c# hl_lines="8 17" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 17" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -1104,26 +1101,7 @@ public class ViewModel
 The [SelectedModelTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_SelectedModelTemplate) replaces the content that shows the current model. Its binding context is the selected `ModelInfo`, and it is `null` while no model is selected. The default content is the display name followed by a chevron.
 
 {% tabs %}
-{% highlight xaml hl_lines="3 15" %}
-
-<ContentPage.Resources>
-    <ResourceDictionary>
-        <DataTemplate x:Key="selectedModelTemplate">
-            <HorizontalStackLayout Spacing="6">
-                <Image Source="{Binding Icon}"
-                       HeightRequest="16" />
-                <Label Text="{Binding DisplayName}"
-                       VerticalOptions="Center" />
-            </HorizontalStackLayout>
-        </DataTemplate>
-    </ResourceDictionary>
-</ContentPage.Resources>
-
-<syncfusion:SfModelPicker x:Name="picker"
-                          SelectedModelTemplate="{StaticResource selectedModelTemplate}" />
-
-{% endhighlight %}
-{% highlight c# hl_lines="10 13" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -1159,27 +1137,7 @@ public partial class MainPage : ContentPage
 The [ModelItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_ModelItemTemplate) replaces the content of each row in the model list. Its binding context is that row's `ModelInfo`, so a binding reaches `DisplayName`, `Description`, `Icon`, and `Consumption`.
 
 {% tabs %}
-{% highlight xaml hl_lines="3 16" %}
-
-<ContentPage.Resources>
-    <ResourceDictionary>
-        <DataTemplate x:Key="modelItemTemplate">
-            <Grid Padding="16,8"
-                  ColumnDefinitions="*,Auto">
-                <Label Text="{Binding DisplayName}"
-                       VerticalOptions="Center" />
-                <Label Grid.Column="1"
-                       Text="{Binding Consumption}" />
-            </Grid>
-        </DataTemplate>
-    </ResourceDictionary>
-</ContentPage.Resources>
-
-<syncfusion:SfModelPicker x:Name="picker"
-                          ModelItemTemplate="{StaticResource modelItemTemplate}" />
-
-{% endhighlight %}
-{% highlight c# hl_lines="11 18" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="11" %}
 
 using Microsoft.Maui;
 using Microsoft.Maui.Controls;
@@ -1253,7 +1211,7 @@ The parameters of [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncf
 The following example passes every parameter by name:
 
 {% tabs %}
-{% highlight c# hl_lines="16 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16 17" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1294,12 +1252,10 @@ This example estimates tokens from the text, because the control does not count 
 The XAML binding reads the page's `RequestCommand`, so the `ContentPage` needs `x:Name="PageRoot"`:
 
 {% tabs %}
-{% highlight xaml hl_lines="1 7" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2 5" %}
 
-<ContentPage x:Name="PageRoot"
-             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.AIAssistView;assembly=Syncfusion.Maui.AIAssistView">
+<ContentPage xmlns:syncfusion="clr-namespace:Syncfusion.Maui.AIAssistView;assembly=Syncfusion.Maui.AIAssistView"
+             x:Name="PageRoot">
 
     <syncfusion:SfAIAssistView x:Name="AssistView"
                                RequestCommand="{Binding RequestCommand, Source={x:Reference PageRoot}}" />
@@ -1307,7 +1263,7 @@ The XAML binding reads the page's `RequestCommand`, so the `ContentPage` needs `
 </ContentPage>
 
 {% endhighlight %}
-{% highlight c# hl_lines="71 72 73 74 75 76 77 78 79" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="71 72 73 74 75 76 77 78 79" %}
 
 using System;
 using System.Threading.Tasks;

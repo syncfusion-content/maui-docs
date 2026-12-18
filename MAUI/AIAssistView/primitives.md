@@ -18,7 +18,7 @@ The [SfPromptInputView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
 The following example configures a standalone `SfPromptInputView` to set a placeholder, limit the editor to four lines, make the editor expandable, and limit attachments to three; for the prompt that the user sends, see [Send prompt event](#send-prompt-event).
 
 {% tabs %}
-{% highlight xaml hl_lines="2 3 4 5 6" %}
+{% highlight xaml hl_lines="1 2 3 4 5 6" %}
 
 <syncfusion:SfPromptInputView x:Name="promptInputView"
                               Placeholder="Ask a question"
@@ -28,7 +28,7 @@ The following example configures a standalone `SfPromptInputView` to set a place
                               MaxAttachmentCount="3" />
 
 {% endhighlight %}
-{% highlight c# hl_lines="11 12 13 14 15" %}
+{% highlight c# hl_lines="9 11 12 13 14 15" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -184,7 +184,7 @@ The following table lists the properties of `SfPromptInputView`. Each property i
 </tr>
 <tr>
 <td> Attachments </td>
-<td> <code>IList&lt;IPromptAttachment&gt;</code> </td>
+<td> <code>ObservableCollection&lt;IPromptAttachment&gt;</code> </td>
 <td> <code>null</code> </td>
 <td> The attachments that the user added. The binding is two-way. </td>
 </tr>
@@ -208,13 +208,13 @@ The following table lists the properties of `SfPromptInputView`. Each property i
 </tr>
 <tr>
 <td> PromptTopicItemsSource </td>
-<td> <code>IEnumerable&lt;PromptTopicItem&gt;</code> </td>
+<td> <code>ObservableCollection&lt;PromptTopicItem&gt;</code> </td>
 <td> <code>null</code> </td>
 <td> The topics that appear when the user types <code>#</code>. </td>
 </tr>
 <tr>
 <td> PromptInputCommandItemsSource </td>
-<td> <code>IEnumerable&lt;PromptInputCommand&gt;</code> </td>
+<td> <code>ObservableCollection&lt;PromptInputCommand&gt;</code> </td>
 <td> <code>null</code> </td>
 <td> The slash commands that appear when the user types <code>/</code>. </td>
 </tr>
@@ -362,7 +362,7 @@ Set `AutoSuggestionTemplate` on the `PromptAutoSuggestionOverlay` to replace the
 The following example sets every template on the prompt input view. Each template keeps the binding context described above.
 
 {% tabs %}
-{% highlight xaml hl_lines="7 8 9 17 18 19" %}
+{% highlight xaml hl_lines="2 7 12 17 25 30" %}
 
 <syncfusion:SfPromptInputView x:Name="promptInputView">
     <syncfusion:SfPromptInputView.SendButtonTemplate>
@@ -403,7 +403,7 @@ The following example sets every template on the prompt input view. Each templat
 </syncfusion:SfPromptInputView>
 
 {% endhighlight %}
-{% highlight c# hl_lines="13 20 22 23" %}
+{% highlight c# hl_lines="12 13 14 20 28 34" %}
 
 using Microsoft.Maui;
 using Microsoft.Maui.Controls;
@@ -545,10 +545,7 @@ The `ItemSelectedCommand` of the `PromptAutoSuggestionOverlay` runs when the use
 </syncfusion:SfPromptInputView>
 
 {% endhighlight %}
-{% endtabs %}
-
-{% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="11 12 13" %}
+{% highlight c# tabtitle="ViewModel.cs" %}
 
 using System.Windows.Input;
 using Microsoft.Maui.Controls;
@@ -595,7 +592,7 @@ The [SfConversationView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIA
 The following example configures a standalone `SfConversationView` to set the drawer width, the default width request of the drawer view, and the text that the drawer shows when there are no conversations; to handle a conversation that the user taps, see [Conversation item selected event](#conversation-item-selected-event).
 
 {% tabs %}
-{% highlight xaml hl_lines="2 3 4" %}
+{% highlight xaml hl_lines="1 2 3 4" %}
 
 <syncfusion:SfConversationView x:Name="conversationView"
                                DrawerWidth="360"
@@ -603,7 +600,7 @@ The following example configures a standalone `SfConversationView` to set the dr
                                ConversationEmptyView="No conversations available" />
 
 {% endhighlight %}
-{% highlight c# hl_lines="11 12 13" %}
+{% highlight c# hl_lines="9 11 12 13" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -637,13 +634,13 @@ The following table lists the properties of `SfConversationView`.
 </tr>
 <tr>
 <td> ConversationItemsSource </td>
-<td> <code>IList&lt;AssistConversationItem&gt;</code> </td>
+<td> <code>ObservableCollection&lt;AssistConversationItem&gt;</code> </td>
 <td> <code>null</code> </td>
 <td> The conversations that the drawer lists. The binding is two-way. </td>
 </tr>
 <tr>
 <td> Agents </td>
-<td> <code>IList&lt;AssistAgent&gt;</code> </td>
+<td> <code>ObservableCollection&lt;AssistAgent&gt;</code> </td>
 <td> <code>null</code> </td>
 <td> The agents that the drawer lists.</td>
 </tr>
@@ -771,7 +768,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 {% tabs %}
-{% highlight c# hl_lines="9" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="9" %}
 
 using System;
 using System.Collections.ObjectModel;
@@ -866,7 +863,7 @@ public class ViewModel
 Set `TooltipTemplate` to replace the default tooltip content. When it is `null`, the view uses a label that shows the tooltip text. The tooltip appears on hover on the desktop. Set `ShowTooltip` to `false` to turn off the tooltips.
 
 {% tabs %}
-{% highlight xaml hl_lines="2 3 4" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfConversationView x:Name="conversationView">
     <syncfusion:SfConversationView.TooltipTemplate>
@@ -877,7 +874,7 @@ Set `TooltipTemplate` to replace the default tooltip content. When it is `null`,
 </syncfusion:SfConversationView>
 
 {% endhighlight %}
-{% highlight c# hl_lines="12 14 15" %}
+{% highlight c# hl_lines="12" %}
 
 using Microsoft.Maui;
 using Microsoft.Maui.Controls;
@@ -1020,10 +1017,6 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Commands
-
-The command parameter is the EventArgs object or value named in each entry. The archive changed event has no command.
-
 #### Conversation item selected command
 
 The `ConversationItemSelectedCommand` runs when the user taps a conversation in the drawer. Its parameter is a `ConversationItemSelectedEventArgs` object, and the view runs the command only when its `CanExecute` method returns `true` for that object. It runs before the `ConversationItemSelected` event.
@@ -1074,10 +1067,7 @@ The `SearchHistorySelectedCommand` runs when the user taps the search button. It
                                SearchHistorySelectedCommand="{Binding SearchHistorySelectedCommand}" />
 
 {% endhighlight %}
-{% endtabs %}
-
-{% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="12 13 14 15 16 17 18 19" %}
+{% highlight c# tabtitle="ViewModel.cs" %}
 
 using System;
 using System.Windows.Input;
@@ -1232,7 +1222,7 @@ Each [ModelInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistVie
 The following example defines the models in a view model:
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="6 8 9 10 11" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="6 14" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -1261,17 +1251,18 @@ public class ViewModel
 Bind the collection to the `Models` property in XAML:
 
 {% tabs %}
-{% highlight xaml hl_lines="5 6" %}
+{% highlight xaml hl_lines="5 6 7" %}
 
 <ContentPage.BindingContext>
     <local:ViewModel />
 </ContentPage.BindingContext>
 
-<syncfusion:SfModelPicker x:Name="picker" Models="{Binding Models}"
+<syncfusion:SfModelPicker x:Name="picker"
+                          Models="{Binding Models}"
                           SelectedModel="{Binding SelectedModel}" />
 
 {% endhighlight %}
-{% highlight c# hl_lines="11 12" %}
+{% highlight c# hl_lines="8 11 12" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1602,7 +1593,7 @@ Bind the snapshot to `Usage` in XAML:
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# hl_lines="11" %}
+{% highlight c# hl_lines="8 11" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1854,7 +1845,7 @@ The following example reads the new snapshot in the handler:
 </VerticalStackLayout>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1880,7 +1871,7 @@ public partial class MainPage : ContentPage
 The following example defines the command that receives the usage changes, and a second command that increases the token count:
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="30 34" %}
+{% highlight c# tabtitle="ViewModel.cs" %}
 
 using System.ComponentModel;
 using System.Windows.Input;
