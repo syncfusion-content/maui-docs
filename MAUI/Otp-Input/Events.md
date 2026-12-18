@@ -13,7 +13,7 @@ Events in the [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/mau
 
 ## ValueChanged event
 
-The OTP Input component triggers the `ValueChanged` event whenever the value of an input field changes. This is particularly useful for validating input in real-time or triggering further actions as the user completes their input. The OtpInputValueChangedEventArgs provides detailed information about the specific changes in value.
+The OTP Input component triggers the [ValueChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.OtpInput.SfOtpInput.html#Syncfusion_Maui_OtpInput_SfOtpInput_ValueChanged) event whenever the value of an input field changes. This is particularly useful for validating input in real-time or triggering further actions as the user completes their input. The OtpInputValueChangedEventArgs provides detailed information about the specific changes in value.
 
 {% tabs %}
 {% highlight xaml %}
