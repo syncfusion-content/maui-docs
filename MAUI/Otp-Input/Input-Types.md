@@ -15,7 +15,7 @@ This section explains the various types of the [.NET MAUI OTP Input](https://www
 
 ### Number type
 
-The Type property can be set to `Number` , prompting the input to handle numeric-only codes. This is ideal for scenarios demanding numeric OTP's. By default, the `Type` property is set to `Number`.
+The [Type](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.OtpInput.SfOtpInput.html#Syncfusion_Maui_OtpInput_SfOtpInput_Type) property can be set to `Number` , prompting the input to handle numeric-only codes. This is ideal for scenarios demanding numeric OTP's. By default, the [Type](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.OtpInput.SfOtpInput.html#Syncfusion_Maui_OtpInput_SfOtpInput_Type) property is set to `Number`.
 
 {% tabs %}	
 {% highlight xaml %}
