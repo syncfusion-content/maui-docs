@@ -499,7 +499,7 @@ public partial class MainPage : ContentPage
 Call the `StreamResponseAsync` method with a stream of `AIResponseChunk` values. A chunk with the `Reasoning` kind adds to the summary. A chunk with the `Text` kind adds to the answer, and the summary completes before the first answer chunk is shown. Call the method on the UI thread after you add the response item.
 
 {% tabs %}
-{% highlight c# hl_lines="15" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="15" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Collections.Generic;
@@ -543,7 +543,7 @@ The summary moves through these states:
 The `IsBusy` property is `true` only in `Thinking` and `Streaming`. The `IsSectionVisible` property is `false` only in `Idle`. A summary can move from `Thinking` to `Completed` when no text arrives. Calling `StartReasoning` again clears the earlier text and starts a new summary in `Thinking`.
 
 {% tabs %}
-{% highlight c# hl_lines="8 9 10 11" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 9 10 11" %}
 
 using Syncfusion.Maui.AIAssistView;
 using System.Threading.Tasks;
@@ -614,9 +614,6 @@ The following example binds the command in XAML and handles it in the view model
                            ItemRetryCommand="{Binding ItemRetryCommand}" />
 
 {% endhighlight %}
-{% endtabs %}
-
-{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="9 12 14 25" %}
 
 using System.Threading.Tasks;
@@ -696,7 +693,7 @@ public partial class MainPage : ContentPage
 Create an `AssistResponseLog` with the terminal outcome of the response attempt, set the values the host measured, and assign it to the [ResponseLog](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html#Syncfusion_Maui_AIAssistView_AssistItem_ResponseLog) property of the response item. Replace the snapshot on the UI dispatcher instead of changing its values. Each retry is a new attempt, so give it a new `RunId`.
 
 {% tabs %}
-{% highlight c# hl_lines="12 14" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="12 14" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -744,7 +741,7 @@ The [AssistResponseLog](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
 The following example sets the remaining values:
 
 {% tabs %}
-{% highlight c# %}
+{% highlight c# tabtitle="ViewModel.cs" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -775,7 +772,7 @@ If the response item is a custom bindable object instead of an `AssistItem`, att
 The following example attaches a log to a custom bindable item:
 
 {% tabs %}
-{% highlight c# %}
+{% highlight c# tabtitle="ViewModel.cs" %}
 
 using System;
 using Microsoft.Maui.Controls;
@@ -817,7 +814,7 @@ Set [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AI
 The [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogTemplate) replaces the pill content. The following example shows the model name in the pill:
 
 {% tabs %}
-{% highlight xaml hl_lines="3 5" %}
+{% highlight xaml hl_lines="3" %}
 
 <syncfusion:SfAIAssistView x:Name="assistView"
                            ShowResponseLog="True">
@@ -829,7 +826,7 @@ The [ResponseLogTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AI
 </syncfusion:SfAIAssistView>
 
 {% endhighlight %}
-{% highlight c# hl_lines="10 13" %}
+{% highlight c# hl_lines="10" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -858,7 +855,7 @@ public partial class MainPage : ContentPage
 The [ResponseLogDetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogDetailsTemplate) replaces the body of the details panel. The following example shows the provider and the model name in the panel:
 
 {% tabs %}
-{% highlight xaml hl_lines="3 6 7" %}
+{% highlight xaml hl_lines="3" %}
 
 <syncfusion:SfAIAssistView x:Name="assistView"
                            ShowResponseLog="True">
@@ -873,7 +870,7 @@ The [ResponseLogDetailsTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.
 </syncfusion:SfAIAssistView>
 
 {% endhighlight %}
-{% highlight c# hl_lines="10 13 16" %}
+{% highlight c# hl_lines="10" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -919,7 +916,7 @@ The [ResponseLogOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIA
                            ResponseLogOpening="OnResponseLogOpening" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12 14" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -953,7 +950,7 @@ The [ResponseLogOpened](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
                            ResponseLogOpened="OnResponseLogOpened" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -984,7 +981,7 @@ The [ResponseLogClosed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAs
                            ResponseLogClosed="OnResponseLogClosed" />
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10 12" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
 
 using Syncfusion.Maui.AIAssistView;
 
