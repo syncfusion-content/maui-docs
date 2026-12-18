@@ -43,6 +43,9 @@ public partial class MainPage : ContentPage
 }
 
 {% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="14" %}
 
 using System;
