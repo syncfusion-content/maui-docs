@@ -10,7 +10,7 @@ appliesto: UI Component Suite
 
 # About Syncfusion® .NET MAUI Ribbon Control
 
-The Syncfusion® .NET MAUI Ribbon (`SfRibbon`) control is a tabbed command bar that organizes application commands into tabs and labeled groups, in the style of familiar productivity applications. It offers rich command items, a Quick Access Toolbar (QAT), a backstage view, and contextual tabs. It shows the full ribbon on Windows and Mac Catalyst and a compact, touch-friendly bar on Android and iOS, so a single command layout works across desktop and mobile.
+The Syncfusion® .NET MAUI Ribbon ([`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html)) control is a tabbed command bar that organizes application commands into tabs and labeled groups, in the style of familiar productivity applications. It offers rich command items, a Quick Access Toolbar (QAT), a backstage view, and contextual tabs. It shows the full ribbon on Windows and Mac Catalyst and a compact, touch-friendly bar on Android and iOS, so a single command layout works across desktop and mobile.
 
 ![.NET MAUI Ribbon Control overview](images/overview/ribbon-overview-desktop.png)
 
