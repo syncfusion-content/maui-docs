@@ -13,13 +13,13 @@ appliesto: UI Component Suite, Chart SDK
 
 The color bar shows how the colors of the chart map to the Y values. It helps you read the height of a point from its color.
 
-To customize how colors represent values on the surface, see [Appearance]().
+To customize how colors represent values on the surface, see [Appearance](https://help.syncfusion.com/maui/surfacechart/appearance).
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 ## Enable Color bar
 
-The [ShowColorBar]() property controls whether the chart shows the color bar. The default value is `true`.
+The [ShowColorBar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_ShowColorBar) property controls whether the chart shows the color bar. The default value is `true`.
 
 {% tabs %}
 
@@ -42,7 +42,7 @@ this.Content = surfaceChart;
 
 ## Color bar settings
 
-Use the [ColorBarSettings]() property to customize the color bar. The property accepts a [SurfaceColorBarSettings]() object.
+Use the [ColorBarSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_ColorBarSettings) property to customize the color bar. The property accepts a [SurfaceColorBarSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceColorBarSettings.html) object.
 
 {% tabs %}
 
@@ -74,7 +74,7 @@ this.Content = surfaceChart;
 
 ### Placement
 
-The [Placement]() property sets the side of the chart where the color bar appears. The default value is `Auto`. The `SurfaceColorBarPlacement` enum has the following values.
+The [Placement](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceColorBarSettings.html#Syncfusion_Maui_SurfaceChart_SurfaceColorBarSettings_Placement) property sets the side of the chart where the color bar appears. The default value is `Auto`. The `SurfaceColorBarPlacement` enum has the following values.
 
 | Value | Description |
 |-------|-------------|
@@ -88,7 +88,7 @@ The [Placement]() property sets the side of the chart where the color bar appear
 
 ### Labels
 
-The [ShowLabels]() property shows or hides the labels of the color bar. The default value is `true`. The [TickCount]() property sets the number of ticks, and so the number of labels, on the color bar. The default value is 5, and the minimum value is 2.
+The [ShowLabels](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceColorBarSettings.html#Syncfusion_Maui_SurfaceChart_SurfaceColorBarSettings_ShowLabels) property shows or hides the labels of the color bar. The default value is `true`. The [TickCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceColorBarSettings.html#Syncfusion_Maui_SurfaceChart_SurfaceColorBarSettings_TickCount) property sets the number of ticks, and so the number of labels, on the color bar. The default value is 5, and the minimum value is 2.
 
 {% tabs %}
 
@@ -120,7 +120,7 @@ this.Content = surfaceChart;
 
 ### Thickness
 
-The [Thickness]() property sets the thickness of the color strip. The default value is 16.
+The [Thickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceColorBarSettings.html#Syncfusion_Maui_SurfaceChart_SurfaceColorBarSettings_Thickness) property sets the thickness of the color strip. The default value is 16.
 
 {% tabs %}
 
@@ -150,7 +150,7 @@ this.Content = surfaceChart;
 
 ### Label style
 
-The [LabelStyle]() property customizes the labels of the color bar. The `LabelFormat` property formats the label text.
+The [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceColorBarSettings.html#Syncfusion_Maui_SurfaceChart_SurfaceColorBarSettings_LabelStyle) property customizes the labels of the color bar. The `LabelFormat` property formats the label text.
 
 {% tabs %}
 
@@ -193,7 +193,7 @@ this.Content = surfaceChart;
 
 ### Tick style
 
-The [TickStyle]() property customizes the ticks of the color bar with a [SurfaceTickStyle]() object. The default `TickSize` is 4.
+The [TickStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceColorBarSettings.html#Syncfusion_Maui_SurfaceChart_SurfaceColorBarSettings_TickStyle) property customizes the ticks of the color bar with a [SurfaceTickStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceTickStyle.html) object. The default `TickSize` is 4.
 
 {% tabs %}
 

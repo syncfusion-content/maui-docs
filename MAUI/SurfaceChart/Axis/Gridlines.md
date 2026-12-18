@@ -13,11 +13,11 @@ appliesto: UI Component Suite, Chart SDK
 
 Grid lines extend across the chart from axis ticks, helping users compare data values. Major grid lines align with major tick positions, while minor grid lines can appear between them when minor ticks are enabled.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 ## Enable Gridlines
 
-By default, major grid lines are visible at major tick positions. Use the [ShowMajorGridLines]() property to control their visibility; its default value is `true`. Use the [ShowMinorGridLines]() property to control minor grid line visibility; its default value is `false`.
+By default, major grid lines are visible at major tick positions. Use the [ShowMajorGridLines](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_ShowMajorGridLines) property to control their visibility; its default value is `true`. Use the [ShowMinorGridLines](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_ShowMinorGridLines) property to control minor grid line visibility; its default value is `false`.
 
 N> Minor grid lines are visible only when minor ticks are enabled. Set the axis's `MinorTicksPerInterval` property to a value greater than `0` to enable minor ticks.
 
@@ -55,11 +55,11 @@ this.Content = surfaceChart;
 
 ## Major Grid Line Style
 
-Use the [MajorGridLineStyle]() property to customize the major grid lines. The property accepts a [SurfaceLineStyle]() object with the following properties.
+Use the [MajorGridLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_MajorGridLineStyle) property to customize the major grid lines. The property accepts a [SurfaceLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLineStyle.html) object with the following properties.
 
-* [Stroke](): Gets or sets the color of the line.
-* [StrokeWidth](): Gets or sets the width of the line. The default value is 1.
-* [StrokeDashArray](): Gets or sets the dash pattern of the line.
+* [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLineStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLineStyle_Stroke): Gets or sets the color of the line.
+* [StrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLineStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLineStyle_StrokeWidth): Gets or sets the width of the line. The default value is 1.
+* [StrokeDashArray](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLineStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLineStyle_StrokeDashArray): Gets or sets the dash pattern of the line.
 
 {% tabs %}
 
@@ -102,7 +102,7 @@ this.Content = surfaceChart;
 
 ## Minor Grid Line Style
 
-Use the [MinorGridLineStyle]() property to customize the minor grid lines. It accepts a `SurfaceLineStyle` object. The default `StrokeWidth` is `0.5`.
+Use the [MinorGridLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_MinorGridLineStyle) property to customize the minor grid lines. It accepts a `SurfaceLineStyle` object. The default `StrokeWidth` is `0.5`.
 
 {% tabs %}
 
