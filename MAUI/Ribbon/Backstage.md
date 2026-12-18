@@ -10,18 +10,18 @@ keywords: .net maui ribbon, maui ribbon backstage, sfribbonbackstage, ribbon fil
 
 # Backstage in .NET MAUI Ribbon
 
-The backstage is a full-size view that is displayed in place of the ribbon content. It hosts application-level tasks such as opening, saving, printing, and managing settings. In the .NET MAUI Ribbon, the backstage is defined by using the `SfRibbonBackstage` class and is assigned to the `Backstage` property of the `SfRibbon`.
+The backstage is a full-size view that is displayed in place of the ribbon content. It hosts application-level tasks such as opening, saving, printing, and managing settings. In the .NET MAUI Ribbon, the backstage is defined by using the [`SfRibbonBackstage`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html) class and is assigned to the [`Backstage`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_Backstage) property of the [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html).
 
-N> Refer to the [Getting Started](https://help.syncfusion.com/maui/ribbon/getting-started) documentation for information on installing the NuGet package, adding the namespace, and adding the `SfRibbon` control to your application.
+N> Refer to the [Getting Started](https://help.syncfusion.com/maui/ribbon/getting-started) documentation for information on installing the NuGet package, adding the namespace, and adding the [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html) control to your application.
 
 ## Add a backstage
 
-Set the `Backstage` property of the `SfRibbon` to an `SfRibbonBackstage` object. When the backstage is set, a menu button is displayed in the tab strip of the ribbon. Tapping or clicking this button opens the backstage. Use the `BackstageMenuButtonContent` property to set the text of the menu button.
+Set the `Backstage` property of the [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html) to an [`SfRibbonBackstage`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html) object. When the backstage is set, a menu button is displayed in the tab strip of the ribbon. Tapping or clicking this button opens the backstage. Use the [`BackstageMenuButtonContent`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_BackstageMenuButtonContent) property to set the text of the menu button.
 
-The `SfRibbonBackstage` has two item collections:
+The [`SfRibbonBackstage`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html) has two item collections:
 
-* **Items**: Displays items in the navigation pane. The collection accepts `SfRibbonBackstageTabItem`, `SfRibbonBackstageButtonItem`, and `SfRibbonBackstageSeparator`.
-* **FooterItems**: Displays items at the bottom of the navigation pane. The collection accepts `SfRibbonBackstageButtonItem` and `SfRibbonBackstageSeparator`. It does not accept tab items.
+* **Items**: Displays items in the navigation pane. The collection accepts [`SfRibbonBackstageTabItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageTabItem.html), [`SfRibbonBackstageButtonItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageButtonItem.html), and [`SfRibbonBackstageSeparator`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageSeparator.html).
+* **FooterItems**: Displays items at the bottom of the navigation pane. The collection accepts [`SfRibbonBackstageButtonItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageButtonItem.html) and [`SfRibbonBackstageSeparator`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageSeparator.html). It does not accept tab items.
 
 {% tabs %}
 {% highlight XAML %}
@@ -118,7 +118,7 @@ ribbon.Backstage = backstage;
 
 ### Tab item
 
-An `SfRibbonBackstageTabItem` is a selectable entry in the navigation pane. When the tab item is selected, its `Content` is displayed in the content area of the backstage. The tab item has the following properties:
+An [`SfRibbonBackstageTabItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageTabItem.html) is a selectable entry in the navigation pane. When the tab item is selected, its `Content` is displayed in the content area of the backstage. The tab item has the following properties:
 
 * **Text**: Specifies the text of the tab item.
 * **Icon**: Specifies the icon of the tab item.
@@ -150,7 +150,7 @@ SfRibbonBackstageTabItem infoTab = new SfRibbonBackstageTabItem
 
 ### Button item
 
-An `SfRibbonBackstageButtonItem` runs an action when it is clicked, instead of showing content. It can be added to both `Items` and `FooterItems`. The button item has the following properties:
+An [`SfRibbonBackstageButtonItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageButtonItem.html) runs an action when it is clicked, instead of showing content. It can be added to both `Items` and [`FooterItems`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html#Syncfusion_Maui_Ribbon_SfRibbonBackstage_FooterItems). The button item has the following properties:
 
 * **Text**: Specifies the text of the button item.
 * **Icon**: Specifies the icon of the button item.
@@ -188,13 +188,13 @@ private void OnSaveCopyClick(object? sender, EventArgs e)
 
 ### Separator
 
-An `SfRibbonBackstageSeparator` draws a divider between items. It can be added to both `Items` and `FooterItems`.
+An [`SfRibbonBackstageSeparator`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageSeparator.html) draws a divider between items. It can be added to both `Items` and [`FooterItems`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html#Syncfusion_Maui_Ribbon_SfRibbonBackstage_FooterItems).
 
 ## Open and close the backstage
 
-The backstage can be opened or closed programmatically using the `IsBackstageOpen` property of the `SfRibbon` control. Set this property to `True` to open the backstage and `False` to close it.
+The backstage can be opened or closed programmatically using the [`IsBackstageOpen`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_IsBackstageOpen) property of the [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html) control. Set this property to `True` to open the backstage and `False` to close it.
 
-The `IsBackstageOpen` property works only when the `Backstage` property is configured. When the backstage opens, the first enabled tab item is selected.
+The [`IsBackstageOpen`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_IsBackstageOpen) property works only when the `Backstage` property is configured. When the backstage opens, the first enabled tab item is selected.
 
 {% tabs %}
 {% highlight XAML %}
@@ -216,13 +216,13 @@ ribbon.IsBackstageOpen = true;
 
 The backstage closes in the following cases:
 
-* The back button of the backstage is clicked, unless the `BackButtonClick` event is handled.
-* A button item whose `CloseOnClick` property is `true` is clicked.
-* The `IsBackstageOpen` property is set to `false`.
+* The back button of the backstage is clicked, unless the [`BackButtonClick`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html#Syncfusion_Maui_Ribbon_SfRibbonBackstage_BackButtonClick) event is handled.
+* A button item whose [`CloseOnClick`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageButtonItem.html#Syncfusion_Maui_Ribbon_SfRibbonBackstageButtonItem_CloseOnClick) property is `true` is clicked.
+* The [`IsBackstageOpen`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_IsBackstageOpen) property is set to `false`.
 * The `Backstage` property is set to `null`.
 * The Escape key is pressed on a device with a keyboard.
 
-To hide the menu button of the backstage, set the `ShowBackstageMenuButton` property of the `SfRibbon` to `false`. You can then open the backstage by using the `IsBackstageOpen` property.
+To hide the menu button of the backstage, set the [`ShowBackstageMenuButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_ShowBackstageMenuButton) property of the [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html) to `false`. You can then open the backstage by using the [`IsBackstageOpen`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_IsBackstageOpen) property.
 
 {% tabs %}
 {% highlight XAML %}
@@ -242,9 +242,9 @@ SfRibbon ribbon = new SfRibbon
 
 ## Selection
 
-The `SelectedItem` property of the `SfRibbonBackstage` gets or sets the selected tab item. Only an enabled `SfRibbonBackstageTabItem` from the `Items` collection can be selected. Use the `SelectItem` method to select an item. It returns `true` if the selection changed, and `false` if the item cannot be selected.
+The `SelectedItem` property of the [`SfRibbonBackstage`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html) gets or sets the selected tab item. Only an enabled [`SfRibbonBackstageTabItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageTabItem.html) from the `Items` collection can be selected. Use the `SelectItem` method to select an item. It returns `true` if the selection changed, and `false` if the item cannot be selected.
 
-The `SelectionChanged` event is raised when the selected item changes. The `SfRibbonBackstageSelectionChangedEventArgs` provides the following properties:
+The `SelectionChanged` event is raised when the selected item changes. The [`SfRibbonBackstageSelectionChangedEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageSelectionChangedEventArgs.html) provides the following properties:
 
 * **OldItem**: Gets the item that was selected before the change.
 * **NewItem**: Gets the item that is selected after the change.
@@ -276,11 +276,11 @@ The back button is displayed above the navigation pane and closes the backstage 
 
 * **ShowBackButton**: Specifies whether the back button is displayed. The default value is `true`.
 * **BackButtonCommand**: Specifies the command that is executed when the back button is clicked. If the command cannot execute, the backstage stays open.
-* **BackButtonCommandParameter**: Specifies the parameter that is passed to the `BackButtonCommand`.
+* **BackButtonCommandParameter**: Specifies the parameter that is passed to the [`BackButtonCommand`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html#Syncfusion_Maui_Ribbon_SfRibbonBackstage_BackButtonCommand).
 
-The `BackButtonClick` event is raised when the back button is clicked, after the `BackButtonCommand` is executed. This event allows you to customize the back button behavior, such as preventing the backstage from closing when there are unsaved changes. Set the `Handled` property of the `SfRibbonBackstageBackButtonEventArgs` to `true` to keep the backstage open.
+The [`BackButtonClick`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html#Syncfusion_Maui_Ribbon_SfRibbonBackstage_BackButtonClick) event is raised when the back button is clicked, after the [`BackButtonCommand`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html#Syncfusion_Maui_Ribbon_SfRibbonBackstage_BackButtonCommand) is executed. This event allows you to customize the back button behavior, such as preventing the backstage from closing when there are unsaved changes. Set the `Handled` property of the [`SfRibbonBackstageBackButtonEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageBackButtonEventArgs.html) to `true` to keep the backstage open.
 
-By default, clicking the back button closes the backstage. To keep it open, set the `Handled` property of the `SfRibbonBackstageBackButtonEventArgs` to `true` in the event handler.
+By default, clicking the back button closes the backstage. To keep it open, set the `Handled` property of the [`SfRibbonBackstageBackButtonEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageBackButtonEventArgs.html) to `true` in the event handler.
 
 {% tabs %}
 {% highlight XAML %}
