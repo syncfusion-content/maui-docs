@@ -10,11 +10,11 @@ keywords: .net maui ribbon, maui ribbon gallery, sfribbongallery, sfribbongaller
 
 # Gallery in .NET MAUI Ribbon
 
-The `SfRibbonGallery` displays a list of selectable items in a grid inside a ribbon group. The gallery shows a limited number of rows, and you can use the scroll buttons to move through the items. The expand button opens a popup that shows all the items, grouped by category.
+The [`SfRibbonGallery`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html) displays a list of selectable items in a grid inside a ribbon group. The gallery shows a limited number of rows, and you can use the scroll buttons to move through the items. The expand button opens a popup that shows all the items, grouped by category.
 
 ## Add gallery items
 
-Add `SfRibbonGalleryItem` objects to the `Items` property of the `SfRibbonGallery`. Use the `Text` property to set the item text, and the `Icon` property to set the item image. The `Background` and `TextColor` properties customize the appearance of an item. The following example shows how to add gallery items to a ribbon group.
+Add [`SfRibbonGalleryItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGalleryItem.html) objects to the `Items` property of the [`SfRibbonGallery`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html). Use the `Text` property to set the item text, and the `Icon` property to set the item image. The `Background` and `TextColor` properties customize the appearance of an item. The following example shows how to add gallery items to a ribbon group.
 
 {% tabs %}
 {% highlight XAML %}
@@ -78,13 +78,13 @@ ribbon.Tabs.Add(homeTab);
 
 ![Gallery in .NET MAUI Ribbon control](images/gallery/ribbon-gallery.png)
 
-N> The `Text` and `Icon` properties of the `SfRibbonGallery` are used only when the ribbon is in the `Simplified` layout on desktop platforms (Windows and MacCatalyst). In this layout, the gallery is shown as a single button with the text, icon, and a drop-down arrow, and clicking it opens the popup with all items. In the `Normal` layout, and on Android and iOS, the gallery shows the inline grid of items, and these properties are not displayed. The gallery does not switch to the button when the ribbon is resized.
+N> The `Text` and `Icon` properties of the [`SfRibbonGallery`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html) are used only when the ribbon is in the `Simplified` layout on desktop platforms (Windows and MacCatalyst). In this layout, the gallery is shown as a single button with the text, icon, and a drop-down arrow, and clicking it opens the popup with all items. In the `Normal` layout, and on Android and iOS, the gallery shows the inline grid of items, and these properties are not displayed. The gallery does not switch to the button when the ribbon is resized.
 
 ## Item size and columns
 
-The `ItemWidth` and `ItemHeight` properties set the size of each item in device-independent units. The default values are 88 and 28. Both values must be greater than zero.
+The [`ItemWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemWidth) and [`ItemHeight`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemHeight) properties set the size of each item in device-independent units. The default values are 88 and 28. Both values must be greater than zero.
 
-The `MaxColumnCount` property sets the maximum number of columns in the inline grid. The default value is 5, and the value must be at least 1.
+The [`MaxColumnCount`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_MaxColumnCount) property sets the maximum number of columns in the inline grid. The default value is 5, and the value must be at least 1.
 
 {% tabs %}
 {% highlight XAML %}
@@ -110,7 +110,7 @@ SfRibbonGallery gallery = new SfRibbonGallery
 
 The gallery displays a limited number of rows. Use the up and down buttons at the side of the gallery to scroll by one row. The expand button opens a popup that shows all the items.
 
-The `IsExpanded` property indicates whether the popup is open. Set it to `true` to open the popup from code. The popup closes when you select an item or tap outside the popup.
+The [`IsExpanded`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_IsExpanded) property indicates whether the popup is open. Set it to `true` to open the popup from code. The popup closes when you select an item or tap outside the popup.
 
 {% tabs %}
 {% highlight XAML %}
@@ -132,7 +132,7 @@ SfRibbonGallery gallery = new SfRibbonGallery
 
 ## Group gallery items
 
-Set the `GroupName` property of the `SfRibbonGalleryItem` to organize the items into categories in the popup. Items that share the same group name are listed under one heading. Items without a group name are listed without a heading.
+Set the [`GroupName`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGalleryItem.html#Syncfusion_Maui_Ribbon_SfRibbonGalleryItem_GroupName) property of the [`SfRibbonGalleryItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGalleryItem.html) to organize the items into categories in the popup. Items that share the same group name are listed under one heading. Items without a group name are listed without a heading.
 
 {% tabs %}
 {% highlight XAML %}
@@ -168,8 +168,8 @@ N> The grouping applies to the popup and to items declared in the `Items` collec
 
 The gallery supports single selection. You can select an item by tapping it, or from code by using the following properties:
 
-* **SelectedItem**: Gets or sets the selected item. The value is an `SfRibbonGalleryItem`, or a data item from `ItemsSource`. A `null` value clears the selection.
-* **IsSelected**: Gets or sets whether a `SfRibbonGalleryItem` is selected. This property stays in sync with `SelectedItem` of its gallery.
+* **SelectedItem**: Gets or sets the selected item. The value is an [`SfRibbonGalleryItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGalleryItem.html), or a data item from `ItemsSource`. A `null` value clears the selection.
+* **IsSelected**: Gets or sets whether a [`SfRibbonGalleryItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGalleryItem.html) is selected. This property stays in sync with `SelectedItem` of its gallery.
 
 {% tabs %}
 {% highlight XAML %}
@@ -197,7 +197,7 @@ gallery.SelectedItem = heading;
 
 ### Selection changed event
 
-The `SelectionChanged` event occurs when the selected item changes. The `SfRibbonGallerySelectionChangedEventArgs` provides the previously selected item in `OldItem` and the new selected item in `NewItem`. The event does not occur when the same item is assigned again.
+The `SelectionChanged` event occurs when the selected item changes. The [`SfRibbonGallerySelectionChangedEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallerySelectionChangedEventArgs.html) provides the previously selected item in `OldItem` and the new selected item in `NewItem`. The event does not occur when the same item is assigned again.
 
 {% tabs %}
 {% highlight XAML %}
@@ -221,7 +221,7 @@ private void OnSelectionChanged(object? sender, SfRibbonGallerySelectionChangedE
 
 ### Invoke an item without selecting it
 
-By default, selecting an item makes it the `SelectedItem`. Set the `SelectsOnInvoked` property of an `SfRibbonGalleryItem` to `false` to invoke the item without selecting it. This is useful for command-like items such as **Clear Formatting**.
+By default, selecting an item makes it the `SelectedItem`. Set the [`SelectsOnInvoked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGalleryItem.html#Syncfusion_Maui_Ribbon_SfRibbonGalleryItem_SelectsOnInvoked) property of an [`SfRibbonGalleryItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGalleryItem.html) to `false` to invoke the item without selecting it. This is useful for command-like items such as **Clear Formatting**.
 
 {% tabs %}
 {% highlight XAML %}
@@ -243,7 +243,7 @@ SfRibbonGalleryItem item = new SfRibbonGalleryItem
 
 ### Selected item appearance
 
-Use the `SelectedItemBackground` and `SelectedItemTextColor` properties of the `SfRibbonGallery` to customize the selected item. When these properties are not set, the colors are taken from the theme.
+Use the [`SelectedItemBackground`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_SelectedItemBackground) and [`SelectedItemTextColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_SelectedItemTextColor) properties of the [`SfRibbonGallery`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html) to customize the selected item. When these properties are not set, the colors are taken from the theme.
 
 {% tabs %}
 {% highlight XAML %}
@@ -267,7 +267,7 @@ SfRibbonGallery gallery = new SfRibbonGallery
 
 ## Disable a gallery item
 
-Set the `IsEnabled` property of an `SfRibbonGalleryItem` to `false` to prevent users from selecting it.
+Set the `IsEnabled` property of an [`SfRibbonGalleryItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGalleryItem.html) to `false` to prevent users from selecting it.
 
 {% tabs %}
 {% highlight XAML %}
@@ -332,11 +332,11 @@ gallery.SetBinding(SfRibbonGallery.SelectedItemProperty, "SelectedStyle");
 
 ## Preview an item on pointer hover
 
-The `ItemPointerEnter` event occurs when the pointer enters an item, and the `ItemPointerExit` event occurs when the pointer leaves it. The `SfRibbonGalleryItemPointerEventArgs.Item` property provides the item. These events help you preview the effect of an item without changing the selection.
+The [`ItemPointerEnter`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemPointerEnter) event occurs when the pointer enters an item, and the [`ItemPointerExit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemPointerExit) event occurs when the pointer leaves it. The `SfRibbonGalleryItemPointerEventArgs.Item` property provides the item. These events help you preview the effect of an item without changing the selection.
 
-N> The `ItemPointerEnter` and `ItemPointerExit` events are supported only on desktop platforms (Windows and MacCatalyst). They are not applicable on Android and iOS.
+N> The [`ItemPointerEnter`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemPointerEnter) and [`ItemPointerExit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemPointerExit) events are supported only on desktop platforms (Windows and MacCatalyst). They are not applicable on Android and iOS.
 
-The events do not occur for a disabled item. The `ItemPointerExit` event also occurs when the preview ends without pointer movement, such as when the popup closes.
+The events do not occur for a disabled item. The [`ItemPointerExit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemPointerExit) event also occurs when the preview ends without pointer movement, such as when the popup closes.
 
 {% tabs %}
 {% highlight XAML %}
