@@ -10,7 +10,7 @@ keywords: .net maui ribbon, maui ribbon items, sfribbonbutton, sfribbontogglebut
 
 # Items in .NET MAUI Ribbon
 
-The .NET MAUI Ribbon (`SfRibbon`) is organized as a hierarchy. The ribbon holds **tabs**, each tab holds **groups**, and each group holds **items** such as buttons, combo boxes, and hosted controls. This topic explains each of these elements and shows how to use them.
+The .NET MAUI Ribbon ([`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html)) is organized as a hierarchy. The ribbon holds **tabs**, each tab holds **groups**, and each group holds **items** such as buttons, combo boxes, and hosted controls. This topic explains each of these elements and shows how to use them.
 
 The following table lists the elements and the platforms that support them.
 
@@ -76,11 +76,11 @@ N> The sample code in this topic uses the namespace `xmlns:ribbon="clr-namespace
 
 ## Ribbon tabs
 
-A tab is an `SfRibbonTab`. Add tabs to the `Tabs` collection of `SfRibbon`. Each tab shows its own set of groups when the user selects it.
+A tab is an [`SfRibbonTab`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonTab.html). Add tabs to the `Tabs` collection of [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html). Each tab shows its own set of groups when the user selects it.
 
 * **Header**: Specifies the text shown on the tab. The type is `object`, and the default value is `null`.
 * **IsEnabled**: Determines whether the user can select the tab. The default value is `true`.
-* **Items**: Contains the `SfRibbonGroup` objects of the tab. In XAML, you can add groups directly inside the `SfRibbonTab` tag.
+* **Items**: Contains the [`SfRibbonGroup`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html) objects of the tab. In XAML, you can add groups directly inside the [`SfRibbonTab`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonTab.html) tag.
 
 {% tabs %}
 {% highlight XAML %}
@@ -114,7 +114,7 @@ ribbon.Tabs.Add(reviewTab);
 {% endhighlight %}
 {% endtabs %}
 
-N> A disabled tab cannot be selected with the pointer or keyboard. You can still select it in code by setting `SelectedTab` or `SelectedIndex` of `SfRibbon`.
+N> A disabled tab cannot be selected with the pointer or keyboard. You can still select it in code by setting [`SelectedTab`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_SelectedTab) or `SelectedIndex` of [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html).
 
 N> A group cannot be added to a tab twice, and a group that already belongs to another tab cannot be added to a second tab. The same rule applies to tabs in the ribbon.
 
@@ -122,16 +122,16 @@ To group tabs under a colored header that appears only when needed, such as a pi
 
 ## Ribbon groups
 
-A group is an `SfRibbonGroup`. It collects related commands in a tab under a header, for example, **Clipboard** or **Font**.
+A group is an [`SfRibbonGroup`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html). It collects related commands in a tab under a header, for example, **Clipboard** or **Font**.
 
 * **Header**: Specifies the text shown below the items of the group. The type is `object`, and the default value is `null`.
-* **Items**: Contains the items of the group. Only classes derived from `SfRibbonItemBase` can be added. To place any other control in a group, wrap it in an `SfRibbonItemHost`.
+* **Items**: Contains the items of the group. Only classes derived from [`SfRibbonItemBase`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html) can be added. To place any other control in a group, wrap it in an [`SfRibbonItemHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html).
 * **ShowLauncherButton**: Determines whether the launcher button of the group is displayed. The default value is `true`.
 * **LauncherButtonCommand** and **LauncherButtonCommandParameter**: Specify the command to run, and its parameter, when the launcher button is clicked.
 * **Priority**: Specifies the order in which groups collapse when the ribbon runs out of space. The default value is `null`, which means no priority. Groups without a priority collapse first, from the end of the tab toward the start.
-* **OverflowItemDisplayMode**: Specifies whether overflow items of the group appear in the overflow flyout of the tab (`TabLevel`) or in a flyout of the group (`GroupLevel`). The default value is `TabLevel`.
+* **OverflowItemDisplayMode**: Specifies whether overflow items of the group appear in the overflow flyout of the tab ([`TabLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonOverflowMode.html#Syncfusion_Maui_Ribbon_RibbonOverflowMode_TabLevel)) or in a flyout of the group ([`GroupLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonOverflowMode.html#Syncfusion_Maui_Ribbon_RibbonOverflowMode_GroupLevel)). The default value is `TabLevel`.
 
-The group raises the `LauncherButtonClick` event when the launcher button is clicked.
+The group raises the [`LauncherButtonClick`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_LauncherButtonClick) event when the launcher button is clicked.
 
 {% tabs %}
 {% highlight XAML %}
@@ -163,22 +163,22 @@ private void OnFontLauncherClick(object? sender, SfRibbonLauncherClickedEventArg
 {% endhighlight %}
 {% endtabs %}
 
-N> `Priority` and `OverflowItemDisplayMode` apply to the resizing and Simplified layout behavior of the ribbon on Windows and MacCatalyst. For details, refer to `Layouts`.
+N> [`Priority`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_Priority) and [`OverflowItemDisplayMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_OverflowItemDisplayMode) apply to the resizing and Simplified layout behavior of the ribbon on Windows and MacCatalyst. For details, refer to `Layouts`.
 
 ## Common item properties
 
-All the ribbon items, from `SfRibbonButton` to `SfRibbonItemsHost`, derive from `SfRibbonItemBase`, so they share the following properties.
+All the ribbon items, from [`SfRibbonButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html) to [`SfRibbonItemsHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html), derive from [`SfRibbonItemBase`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html), so they share the following properties.
 
 * **Text**: Specifies the text of the item.
 * **Icon**: Specifies the `ImageSource` shown in the item.
 * **IsEnabled**: Determines whether the item can be used. A disabled item cannot be invoked by pointer, keyboard, or key tip. The default value is `true`.
 * **Command** and **CommandParameter**: Specify the command to run when the item is invoked, and its parameter. The command runs only when its `CanExecute` method returns `true`. The quick access toolbar copy of an item runs the same command.
 * **DisplayOptions**: Specifies where the item is shown in the Simplified layout. This property is supported on Windows and MacCatalyst only. Refer to `Layouts` for details.
-* **ScreenTip**: Specifies the tooltip popup of the item. This property is supported on Windows and MacCatalyst only. Refer to `ScreenTip` for details.
+* **ScreenTip**: Specifies the tooltip popup of the item. This property is supported on Windows and MacCatalyst only. Refer to [`ScreenTip`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_ScreenTip) for details.
 
 ### Item size modes
 
-The buttons, split buttons, drop-down buttons, and galleries also derive from `SfRibbonResizableItem`. The ribbon changes the size of these items to fit the available space.
+The buttons, split buttons, drop-down buttons, and galleries also derive from [`SfRibbonResizableItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonResizableItem.html). The ribbon changes the size of these items to fit the available space.
 
 * **AllowedSizeModes**: Specifies the size modes that the item can take. The default value is `Small | Medium | Large`. The value must contain at least one mode.
 * **ActiveSizeMode**: Gets the size mode in which the item is shown now. The ribbon sets it, and you cannot change it.
@@ -215,7 +215,7 @@ N> The Simplified layout does not use the `Large` size mode.
 
 ## SfRibbonButton
 
-`SfRibbonButton` is the basic command item. Use it for actions that run once when clicked, such as **Paste**, **Cut**, or **Save**.
+[`SfRibbonButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html) is the basic command item. Use it for actions that run once when clicked, such as **Paste**, **Cut**, or **Save**.
 
 The button raises the `Click` event, and then runs its `Command`. Neither happens when the button is disabled. Use `Click` for code-behind handlers, or `Command` for MVVM.
 
@@ -261,11 +261,11 @@ private void OnPasteClick(object? sender, EventArgs e)
 
 ## SfRibbonToggleButton
 
-`SfRibbonToggleButton` is a button that keeps a checked or unchecked state, for example, **Bold** or **Italic**. Each click flips `IsChecked` and then runs the `Command`.
+[`SfRibbonToggleButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html) is a button that keeps a checked or unchecked state, for example, **Bold** or **Italic**. Each click flips [`IsChecked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_IsChecked) and then runs the `Command`.
 
 * **IsChecked**: Gets or sets the checked state. It is a two-way binding, so you can bind it to a view model property. The default value is `false`.
-* **Checked**: Raised whenever `IsChecked` changes to `true`, whether by a click or by code.
-* **Unchecked**: Raised whenever `IsChecked` changes to `false`, whether by a click or by code.
+* **Checked**: Raised whenever [`IsChecked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_IsChecked) changes to `true`, whether by a click or by code.
+* **Unchecked**: Raised whenever [`IsChecked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_IsChecked) changes to `false`, whether by a click or by code.
 
 {% tabs %}
 {% highlight XAML %}
@@ -299,9 +299,9 @@ private void OnBoldChanged(object? sender, EventArgs e)
 
 ## SfRibbonSplitButton
 
-`SfRibbonSplitButton` has two parts. The primary part runs a default action, and the secondary part opens a flyout with more related options. For example, **Paste** pastes immediately, and its arrow lists **Paste Special**.
+[`SfRibbonSplitButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonSplitButton.html) has two parts. The primary part runs a default action, and the secondary part opens a flyout with more related options. For example, **Paste** pastes immediately, and its arrow lists **Paste Special**.
 
-The split button raises `Click` and runs its `Command` when the primary part is clicked. Add `SfRibbonMenuItem` objects to `MenuItems` to fill the flyout. For more information, refer to `SfRibbonMenuItem`.
+The split button raises `Click` and runs its `Command` when the primary part is clicked. Add [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) objects to `MenuItems` to fill the flyout. For more information, refer to `SfRibbonMenuItem`.
 
 {% tabs %}
 {% highlight XAML %}
@@ -348,14 +348,14 @@ On Android and iOS, a split button is shown as a full-width row in the ribbon sh
 
 ## SfRibbonDropDownButton
 
-`SfRibbonDropDownButton` opens a flyout when clicked. It has no primary action of its own, so use it when every option lives in the flyout, such as **Find** or **Table**.
+[`SfRibbonDropDownButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonDropDownButton.html) opens a flyout when clicked. It has no primary action of its own, so use it when every option lives in the flyout, such as **Find** or **Table**.
 
 The flyout can show either of the following:
 
-* **MenuItems**: A list of `SfRibbonMenuItem` objects.
+* **MenuItems**: A list of [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) objects.
 * **Content**: A custom `View`, such as a color palette. When `Content` is set, the flyout shows it instead of `MenuItems`. On Android and iOS, the content fills a drill-in page.
 
-You can open or close the flyout in code with `IsFlyoutOpen`. The default value is `false`.
+You can open or close the flyout in code with [`IsFlyoutOpen`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuButtonBase.html#Syncfusion_Maui_Ribbon_SfRibbonMenuButtonBase_IsFlyoutOpen). The default value is `false`.
 
 {% tabs %}
 {% highlight XAML %}
@@ -413,14 +413,14 @@ SfRibbonDropDownButton colorButton = new SfRibbonDropDownButton
 
 ## SfRibbonMenuItem
 
-`SfRibbonMenuItem` is an entry in the flyout of an `SfRibbonSplitButton` or `SfRibbonDropDownButton`. It is not a ribbon item, so it cannot be added directly to a group.
+[`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) is an entry in the flyout of an [`SfRibbonSplitButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonSplitButton.html) or [`SfRibbonDropDownButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonDropDownButton.html). It is not a ribbon item, so it cannot be added directly to a group.
 
 * **Text** and **Icon**: Specify the text and the image of the entry.
 * **IsEnabled**: Determines whether the entry can be clicked. The default value is `true`.
 * **Command** and **CommandParameter**: Specify the command to run when the entry is clicked, and its parameter. The command runs only when `CanExecute` returns `true`.
-* **Items**: Contains nested `SfRibbonMenuItem` objects, which creates a sub-menu.
+* **Items**: Contains nested [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) objects, which creates a sub-menu.
 
-N> `SfRibbonMenuItem` has no `Click` event. Use `Command` to react to a click.
+N> [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) has no `Click` event. Use `Command` to react to a click.
 
 {% tabs %}
 {% highlight XAML %}
@@ -477,7 +477,7 @@ N> A `null` menu item, a duplicate menu item, or a menu item that already belong
 
 ## SfRibbonComboBox
 
-`SfRibbonComboBox` lets users pick a value from a list, for example, a font name or a font size. When `IsEditable` is `true`, users can also type their own value.
+[`SfRibbonComboBox`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html) lets users pick a value from a list, for example, a font name or a font size. When [`IsEditable`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html#Syncfusion_Maui_Ribbon_SfRibbonComboBox_IsEditable) is `true`, users can also type their own value.
 
 * **ItemsSource**: Specifies the collection of values shown in the list.
 * **SelectedIndex**: Gets or sets the zero-based index of the selected value. The value `-1` means nothing is selected. This property supports two-way binding. The default value is `-1`.
@@ -512,11 +512,11 @@ SfRibbonComboBox fontComboBox = new SfRibbonComboBox
 
 To react to a change, bind `SelectedIndex` or `Text` to a view model property, or read them from code when needed.
 
-N> `SfRibbonComboBox` does not derive from `SfRibbonResizableItem`, so it has no `AllowedSizeModes`. Use `Width` to control its width.
+N> [`SfRibbonComboBox`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html) does not derive from [`SfRibbonResizableItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonResizableItem.html), so it has no [`AllowedSizeModes`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonResizableItem.html#Syncfusion_Maui_Ribbon_SfRibbonResizableItem_AllowedSizeModes). Use [`Width`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html#Syncfusion_Maui_Ribbon_SfRibbonComboBox_Width) to control its width.
 
 ## SfRibbonItemHost
 
-`SfRibbonItemHost` places any .NET MAUI control in a ribbon group. Group `Items` accepts only ribbon items, so use this host for controls such as a color picker, a slider, or an entry.
+[`SfRibbonItemHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html) places any .NET MAUI control in a ribbon group. Group `Items` accepts only ribbon items, so use this host for controls such as a color picker, a slider, or an entry.
 
 * **Content**: Specifies the hosted content. The value can be a view, or data that is shown with `ItemTemplate`.
 * **ItemTemplate**: Specifies the `DataTemplate` that displays `Content` when `Content` is data and not a view.
@@ -572,13 +572,13 @@ zoomHost.SetBinding(SfRibbonItemHost.ContentProperty, nameof(ViewModel.CurrentZo
 
 ## SfRibbonItemsHost
 
-`SfRibbonItemsHost` arranges several items in rows inside one group, so small items sit together in a compact block instead of each taking a full-height column. It is the way to build the stacked rows seen in the **Font** and **Paragraph** groups of many ribbons.
+[`SfRibbonItemsHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html) arranges several items in rows inside one group, so small items sit together in a compact block instead of each taking a full-height column. It is the way to build the stacked rows seen in the **Font** and **Paragraph** groups of many ribbons.
 
-* **Children**: Contains the controls to arrange. The collection accepts ribbon items, other `SfRibbonItemsHost` objects, and regular .NET MAUI views. In XAML, add the children directly inside the tag.
+* **Children**: Contains the controls to arrange. The collection accepts ribbon items, other [`SfRibbonItemsHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html) objects, and regular .NET MAUI views. In XAML, add the children directly inside the tag.
 * **MaxRowCount**: Specifies the maximum number of rows in the Normal layout. The value must be from 1 to 3. The default value is 3.
-* **ItemsArrangement**: Specifies how the columns use the available width. `Start` places the columns at the start. `Fill` divides the full width into equal cells. The default value is `Start`.
+* **ItemsArrangement**: Specifies how the columns use the available width. [`Start`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonItemsArrangement.html#Syncfusion_Maui_Ribbon_RibbonItemsArrangement_Start) places the columns at the start. [`Fill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonItemsArrangement.html#Syncfusion_Maui_Ribbon_RibbonItemsArrangement_Fill) divides the full width into equal cells. The default value is `Start`.
 
-To build more than one row, nest `SfRibbonItemsHost` objects. Each inner host is one row. The following example creates a two-row block. The first row has two combo boxes, and the second row has toggle buttons.
+To build more than one row, nest [`SfRibbonItemsHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html) objects. Each inner host is one row. The following example creates a two-row block. The first row has two combo boxes, and the second row has toggle buttons.
 
 {% tabs %}
 {% highlight XAML %}
@@ -623,7 +623,7 @@ fontGroup.Items.Add(fontBlock);
 {% endhighlight %}
 {% endtabs %}
 
-N> Items inside an `SfRibbonItemsHost` are drawn in the `Medium` size, with the icon beside the text. They do not use the `Large` size mode.
+N> Items inside an [`SfRibbonItemsHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html) are drawn in the `Medium` size, with the icon beside the text. They do not use the `Large` size mode.
 
 ## Desktop and mobile behavior
 
