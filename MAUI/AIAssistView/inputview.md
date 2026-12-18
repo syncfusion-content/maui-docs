@@ -1176,11 +1176,7 @@ public partial class MainPage : ContentPage
 
 The context usage indicator shows how much of the model's context window the conversation uses. `SfAIAssistView` places it in the footer of the input area. It shows a compact meter and a count. Tap the indicator to open a details panel with the input, cached, output, and reasoning token counts. Tap it again to close the panel. On desktop, hovering over the indicator also opens the panel.
 
-The control does not count tokens. Your app supplies the numbers as an [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) value, and the indicator shows it.
-
-### Context usage indicator
-
-The [ContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ContextUsageIndicator) property returns the indicator that `SfAIAssistView` hosts in its footer.
+The control does not count tokens. Your app supplies the numbers as an [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) value, and the indicator shows it. The [ContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ContextUsageIndicator) property returns the indicator that `SfAIAssistView` hosts in its footer.
 
 ### Usage
 
@@ -1209,7 +1205,7 @@ The parameters of [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncf
 The following example passes every parameter by name:
 
 {% tabs %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="16 17" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="9 16 17" %}
 
 using Syncfusion.Maui.AIAssistView;
 
@@ -1233,7 +1229,6 @@ public partial class MainPage : ContentPage
             cachedInputTokens: 0,
             reasoningTokens: 0,
             isEstimated: false);
-
         this.Content = sfAIAssistView;
     }
 }
