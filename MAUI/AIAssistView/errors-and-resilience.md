@@ -16,7 +16,7 @@ The [SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssis
 Set the `Error` property of an `AssistItem` to an `AssistError` that describes the failure. The control shows the error below the partial response, if any, and raises the `ErrorOccurred` event.
 
 {% tabs %}
-{% highlight xaml hl_lines="5" %}
+{% highlight xaml %}
 
 <ContentPage.BindingContext>
     <local:ViewModel/>
@@ -43,6 +43,9 @@ public partial class MainPage : ContentPage
 }
 
 {% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="14" %}
 
 using System;
@@ -91,6 +94,90 @@ An `AssistError` describes one failure. Create it with one defined `AssistErrorC
 - [Message](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistError.html): A `string?` that replaces the default category text. Use it only for localized text that is safe to show to end users. When this property is `null`, the view shows the localized category text.
 - [Exception](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistError.html): The original `Exception` for diagnostics. The view never shows it to end users. Log it in your own code.
 - [Actions](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistError.html): An `IList<AssistErrorAction>` of recovery actions. The view shows each action as a button below the error. Each `AssistErrorAction` has a `Text` for the button label, a `Command` to run, and an optional `CommandParameter`. The view disables the button when the command's `CanExecute` returns `false`. If the command throws, the view reports a `Client` error and does not show the exception text.
+
+The following example sets the properties for a rate-limited request:
+
+{% tabs %}
+{% highlight xaml %}
+
+<ContentPage.BindingContext>
+    <local:ViewModel/>
+</ContentPage.BindingContext>
+
+<syncfusion:SfAIAssistView AssistItems="{Binding AssistItems}" />
+
+{% endhighlight %}
+{% highlight c# %}
+
+using Syncfusion.Maui.AIAssistView;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        var viewModel = new ViewModel();
+        this.BindingContext = viewModel;
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.AssistItems = viewModel.AssistItems;
+        Content = sfAIAssistView;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+{% tabs %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="28" %}
+
+using System.Collections.ObjectModel;
+using Syncfusion.Maui.AIAssistView;
+
+public class ViewModel
+{
+    public ViewModel()
+    {
+        var request = new AssistItem
+        {
+            Text = "Explain this result",
+            IsRequested = true
+        };
+
+        var response = new AssistItem
+        {
+            RequestItem = request,
+            Text = "Partial response",
+        };
+
+        var error = new AssistError(AssistErrorCategory.RateLimited)
+        {
+            RetryAfter = AssistError.ParseRetryAfter("30"),
+            HttpStatus = 429,
+            RunId = "run-1002",
+            Exception = new Exception("The service returned HTTP 429."),
+        };
+
+        error.Actions.Add(new AssistErrorAction
+        {
+            Text = "Change plan",
+            Command = new Command(() =>
+                System.Diagnostics.Debug.WriteLine("Change plan selected.")),
+        });
+
+        response.Error = error;
+
+        AssistItems = new ObservableCollection<IAssistItem>
+        {
+            request,
+            response
+        };
+    }
+
+    public ObservableCollection<IAssistItem> AssistItems { get; }
+}
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Error categories
 
