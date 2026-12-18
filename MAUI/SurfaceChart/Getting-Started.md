@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Getting Started with .NET MAUI Surface Chart
 
-This section explains how to populate the [Surface Chart]() with data, a title, axis titles, and a color bar, as well as the essential aspects of getting started with the chart.
+This section explains how to populate the [SfSurfaceChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html) with data, a title, axis titles, and a color bar, as well as the essential aspects of getting started with the chart.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -32,7 +32,7 @@ Before proceeding, ensure the following are set up:
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Surface Chart package
 
 1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
-2. Search for [Syncfusion.Maui.SurfaceChart]() and install the latest version.
+2. Search for [Syncfusion.Maui.SurfaceChart](https://www.nuget.org/packages/Syncfusion.Maui.SurfaceChart/) and install the latest version.
 3. Ensure the necessary dependencies are installed correctly, and the project is restored.
 
 {% endtabcontent %}
@@ -80,7 +80,7 @@ Before proceeding, ensure the following are set up:
 ## Step 2: Install the Syncfusion<sup>®</sup> .NET MAUI Surface Chart package
 
 1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
-2. Search for [Syncfusion.Maui.SurfaceChart]() and install the latest version.
+2. Search for [Syncfusion.Maui.SurfaceChart](https://www.nuget.org/packages/Syncfusion.Maui.SurfaceChart/) and install the latest version.
 3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the Terminal in Rider and manually run: `dotnet restore`
 
 {% endtabcontent %}
@@ -205,9 +205,9 @@ using Syncfusion.Maui.SurfaceChart;
 
 ## Step 6: Add the Surface Chart component
 
-Initialize the [SfSurfaceChart]() control and bind `Data` to the chart's [ItemsSource]() property from its `BindingContext`. Then, set the [XBindingPath](), [YBindingPath](), and [ZBindingPath]() properties to the names of the model properties that hold the X, Y, and Z values.
+Initialize the [SfSurfaceChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html) control and bind `Data` to the chart's [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_ItemsSource) property from its `BindingContext`. Then, set the [XBindingPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_XBindingPath), [YBindingPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_YBindingPath), and [ZBindingPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_ZBindingPath) properties to the names of the model properties that hold the X, Y, and Z values.
 
-Set the chart's [Title]() property to add a descriptive title.
+Set the chart's [Title](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_Title) property to add a descriptive title.
 
 {% tabs %}
 

@@ -13,11 +13,11 @@ appliesto: UI Component Suite, Chart SDK
 
 By default, the chart calculates each axis's range and interval from the bound data. Set the properties below to specify them manually.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 ## Minimum, Maximum, and Interval
 
-The [Minimum]() and [Maximum]() properties set the lower and upper bounds of the axis range. The [Interval]() property sets the spacing between major ticks. These properties default to `null`, so the chart calculates their values automatically.
+The [Minimum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_Minimum) and [Maximum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_Maximum) properties set the lower and upper bounds of the axis range. The [Interval](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_Interval) property sets the spacing between major ticks. These properties default to `null`, so the chart calculates their values automatically.
 
 {% tabs %}
 
@@ -51,7 +51,7 @@ this.Content = surfaceChart;
 
 ## Range Padding
 
-The [RangePadding]() property controls the extra space at the ends of the axis range. Its default value is `Round`. If you set only `Minimum` or `Maximum`, padding applies only to the other end.
+The [RangePadding](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_RangePadding) property controls the extra space at the ends of the axis range. Its default value is `Round`. If you set only `Minimum` or `Maximum`, padding applies only to the other end.
 
 The `SurfaceNumericalPadding` enum has the following values.
 

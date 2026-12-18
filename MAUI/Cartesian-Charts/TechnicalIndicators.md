@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Technical Indicators in .NET MAUI Cartesian Chart (SfCartesianChart)
 
-Technical indicators are statistical tools that analyze financial data, such as open, high, low, and close prices or trading volume, to help identify market trends, momentum, volatility, and potential trading opportunities. In the Syncfusion® .NET MAUI Cartesian Chart, add a technical indicator to the [`TechnicalIndicators`]() collection.
+Technical indicators are statistical tools that analyze financial data, such as open, high, low, and close prices or trading volume, to help identify market trends, momentum, volatility, and potential trading opportunities. In the Syncfusion® .NET MAUI Cartesian Chart, add a technical indicator to the [`TechnicalIndicators`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html#Syncfusion_Maui_Charts_SfCartesianChart_TechnicalIndicators) collection.
 
 The following technical indicators are supported:
 
@@ -30,11 +30,11 @@ The following technical indicators are supported:
 
 ## Adding Technical Indicators to Chart
 
-To render a technical indicator, create an instance of the required indicator and add it to the [`SfCartesianChart.TechnicalIndicators`]() collection.
+To render a technical indicator, create an instance of the required indicator and add it to the [`SfCartesianChart.TechnicalIndicators`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCartesianChart.html#Syncfusion_Maui_Charts_SfCartesianChart_TechnicalIndicators) collection.
 
 An indicator can obtain its data in two ways:
-1. **Direct Data Binding:** Set [`ItemsSource`]() and specify property paths for [`XBindingPath`](), [`Open`](), [`High`](), [`Low`](), and [`Close`]().
-2. **Reusing Series Data:** Set the indicator's [`SeriesName`]() property to match the `Name` of an existing financial series (e.g., [`CandleSeries`]() or [`HiLoOpenCloseSeries`]()). When `SeriesName` matches an existing series, that series data takes precedence.
+1. **Direct Data Binding:** Set [`ItemsSource`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeriesBase.html#Syncfusion_Maui_Charts_ChartSeriesBase_ItemsSource) and specify property paths for [`XBindingPath`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeriesBase.html#Syncfusion_Maui_Charts_ChartSeriesBase_XBindingPath), [`Open`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.FinancialTechnicalIndicator.html#Syncfusion_Maui_Charts_FinancialTechnicalIndicator_Open), [`High`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.FinancialTechnicalIndicator.html#Syncfusion_Maui_Charts_FinancialTechnicalIndicator_High), [`Low`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.FinancialTechnicalIndicator.html#Syncfusion_Maui_Charts_FinancialTechnicalIndicator_Low), and [`Close`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.FinancialTechnicalIndicator.html#Syncfusion_Maui_Charts_FinancialTechnicalIndicator_Close).
+2. **Reusing Series Data:** Set the indicator's [`SeriesName`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.FinancialTechnicalIndicator.html#Syncfusion_Maui_Charts_FinancialTechnicalIndicator_SeriesName) property to match the `Name` of an existing financial series (e.g., [`CandleSeries`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.CandleSeries.html) or [`HiLoOpenCloseSeries`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.HiLoOpenCloseSeries.html)). When `SeriesName` matches an existing series, that series data takes precedence.
 
 ### Direct Data Binding
 
@@ -149,7 +149,7 @@ chart.TechnicalIndicators.Add(new SimpleAverageIndicator()
 
 ## Common Properties and Customization
 
-All technical indicators inherit from [`FinancialTechnicalIndicator`]() and share the following key properties:
+All technical indicators inherit from [`FinancialTechnicalIndicator`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.FinancialTechnicalIndicator.html) and share the following key properties:
 
 | Property | Description |
 |---|---|
@@ -176,7 +176,7 @@ All technical indicators inherit from [`FinancialTechnicalIndicator`]() and shar
 
 ## Associating with Multiple Axes
 
-Oscillators and momentum indicators (such as RSI, MACD, and Stochastic) calculate values on independent scales (e.g., 0 to 100) and should be plotted against a secondary Y-axis using [`YAxisName`]().
+Oscillators and momentum indicators (such as RSI, MACD, and Stochastic) calculate values on independent scales (e.g., 0 to 100) and should be plotted against a secondary Y-axis using [`YAxisName`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.FinancialTechnicalIndicator.html#Syncfusion_Maui_Charts_FinancialTechnicalIndicator_YAxisName).
 
 {% tabs %}
 

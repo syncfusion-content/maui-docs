@@ -13,11 +13,11 @@ appliesto: UI Component Suite, Chart SDK
 
 Control how the chart maps `Y values` to surface colors. Set a palette, define the value range for that palette, or assign colors to specific value ranges.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 ## Palette Brushes
 
-The [PaletteBrushes]() property sets the brushes that the chart spreads evenly over the color range, from the lowest to the highest value. The chart uses a default palette when you do not set the property.
+The [PaletteBrushes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_PaletteBrushes) property sets the brushes that the chart spreads evenly over the color range, from the lowest to the highest value. The chart uses a default palette when you do not set the property.
 
 {% tabs %}
 
@@ -53,7 +53,7 @@ this.Content = surfaceChart;
 
 ## Color Minimum and Maximum
 
-The [ColorMinimum]() and [ColorMaximum]() properties set the values where the palette starts and ends. When they are `null`, the palette uses the minimum and maximum of the Y axis.
+The [ColorMinimum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_ColorMinimum) and [ColorMaximum](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_ColorMaximum) properties set the values where the palette starts and ends. When they are `null`, the palette uses the minimum and maximum of the Y axis.
 
 The chart distributes the palette across the range between these bounds. Values below `ColorMinimum` use the first palette color, and values above `ColorMaximum` use the last.
 
@@ -87,7 +87,7 @@ this.Content = surfaceChart;
 
 ## Color Ranges
 
-The [ColorRanges]() collection maps bands of Y values to solid colors. Each [SurfaceColorRange]() has a `Start` value, an `End` value, and a `Color` brush. The chart ignores a range that has no color or a `NaN` bound.
+The [ColorRanges](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_ColorRanges) collection maps bands of Y values to solid colors. Each [SurfaceColorRange](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceColorRange.html) has a `Start` value, an `End` value, and a `Color` brush. The chart ignores a range that has no color or a `NaN` bound.
 
 {% tabs %}
 
@@ -121,7 +121,7 @@ this.Content = surfaceChart;
 
 ## Lighting
 
-The [EnableLighting]() property adds shading to the surface to make its shape easier to read. Its default value is `true`. Set it to `false` to display the surface with flat colors.
+The [EnableLighting](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_EnableLighting) property adds shading to the surface to make its shape easier to read. Its default value is `true`. Set it to `false` to display the surface with flat colors.
 
 {% tabs %}
 
