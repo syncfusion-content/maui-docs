@@ -242,7 +242,7 @@ SfRibbon ribbon = new SfRibbon
 
 ## Selection
 
-The `SelectedItem` property of the [`SfRibbonBackstage`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html) gets or sets the selected tab item. Only an enabled [`SfRibbonBackstageTabItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageTabItem.html) from the `Items` collection can be selected. Use the `SelectItem` method to select an item. It returns `true` if the selection changed, and `false` if the item cannot be selected.
+The [`SfRibbonBackstage`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html) allows you to manage the selected tab item using the `SelectedItem` property. Only an enabled [`SfRibbonBackstageTabItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageTabItem.html) from the `Items` collection can be selected. Use the `SelectItem` method to select an item. It returns `true` if the selection changed, and `false` if the item cannot be selected.
 
 The `SelectionChanged` event is raised when the selected item changes. The [`SfRibbonBackstageSelectionChangedEventArgs`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstageSelectionChangedEventArgs.html) provides the following properties:
 
