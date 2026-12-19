@@ -337,8 +337,6 @@ To stop automatic retries, cancel the `ItemRetrying` event for the `Automatic` t
 
 Set the [ReAuthenticationHandler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ReAuthenticationHandler) property to a function that refreshes the user's sign-in. The function receives the `AssistError` and a `CancellationToken`, and returns a `Task<bool>`. Return `true` to retry the request once. Return `false`, or let the call exceed `ReAuthenticationTimeout` (default `30` seconds), to keep the error on screen.
 
-The handler is a delegate, so set it in code-behind. The following example sets the handler in the page constructor.
-
 ## Offline queue
 
 The view tracks connectivity from the `IsOffline` property. It combines platform connectivity signals, the outcome of recent requests, and an optional `ConnectivityProbe`. The view calls `IsServiceReachableAsync` on the probe while it is offline. After a failed check, it waits 2 seconds, then doubles the wait each time, up to 30 seconds.

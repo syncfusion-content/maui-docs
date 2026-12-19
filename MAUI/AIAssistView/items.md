@@ -461,107 +461,6 @@ public class ViewModel
 
 ![Syncfusion .NET MAUI SfAIAssistView markdown viewer](Images/maui-aiassistview-markdown.gif)
 
-## Show the reasoning summary
-
-Some AI models share a summary of how they reason before they write the answer. Set the `ShowReasoning` property to `true` to show this summary in the response item. The summary header shows the reasoning state and the time spent. The summary collapses when the answer starts. The default is `false`.
-
-Set the `ReasoningEffort` property to ask the provider for more or less reasoning. The values are `Low`, `Medium`, and `High`. The default is `Medium`. The [Request](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_Request) event argument reports the effort used for each request.
-
-{% tabs %}
-{% highlight xaml hl_lines="2 3" %}
-
-<syncfusion:SfAIAssistView x:Name="assistView"
-                           ShowReasoning="True"
-                           ReasoningEffort="High" />
-
-{% endhighlight %}
-{% highlight c# hl_lines="9 10" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        SfAIAssistView assistView = new SfAIAssistView();
-        assistView.ShowReasoning = true;
-        assistView.ReasoningEffort = ReasoningEffort.High;
-        this.Content = assistView;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-### Stream the reasoning summary
-
-Call the `StreamResponseAsync` method with a stream of `AIResponseChunk` values. A chunk with the `Reasoning` kind adds to the summary. A chunk with the `Text` kind adds to the answer, and the summary completes before the first answer chunk is shown. Call the method on the UI thread after you add the response item.
-
-{% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="15" %}
-
-using Syncfusion.Maui.AIAssistView;
-using System.Collections.Generic;
-using System.Threading.Tasks;
-
-public class ViewModel
-{
-    public async Task ShowStreamedResponseAsync(SfAIAssistView assistView, IAsyncEnumerable<AIResponseChunk> chunks)
-    {
-        AssistItem responseItem = new AssistItem()
-        {
-            IsRequested = false,
-        };
-
-        assistView.AssistItems.Add(responseItem);
-        await assistView.StreamResponseAsync(responseItem, chunks);
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-### Control the reasoning summary manually
-
-Use the `StartReasoning`, `AppendReasoning`, and `CompleteReasoningAsync` methods to build the summary yourself. The `StartReasoning` and `AppendReasoning` methods do nothing unless `ShowReasoning` is `true`, and they skip request items. Call `StartReasoning` first, because `AppendReasoning` ignores text until the summary starts.
-
-The methods depend on these items:
-
-- `ShowReasoning`: Turns the summary on. Set it to `true` before you call the methods. The default is `false`.
-- `Reasoning.State`: Shows the current phase of the summary. The `Reasoning` property belongs to each `AssistItem`.
-
-`CompleteReasoningAsync` returns a task that completes after the queued text is shown. `CompleteReasoning` starts the same completion without waiting for it.
-
-The summary moves through these states:
-
-- `Idle`: No summary exists, and the summary section is hidden. This is the state before `StartReasoning` runs.
-- `Thinking`: The summary has started and no text is shown yet. The header reads "Thinking...", and the summary is expanded.
-- `Streaming`: `AppendReasoning` text is being revealed. The text appears in small pieces as the summary grows.
-- `Completed`: The summary has finished. The header reads "Thought for 5s", with the time rounded to whole seconds, and the summary collapses.
-
-The `IsBusy` property is `true` only in `Thinking` and `Streaming`. The `IsSectionVisible` property is `false` only in `Idle`. A summary can move from `Thinking` to `Completed` when no text arrives. Calling `StartReasoning` again clears the earlier text and starts a new summary in `Thinking`.
-
-{% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="8 9 10 11" %}
-
-using Syncfusion.Maui.AIAssistView;
-using System.Threading.Tasks;
-
-public class ViewModel
-{
-    public async Task ShowManualReasoningAsync(SfAIAssistView assistView, AssistItem responseItem)
-    {
-        assistView.StartReasoning(responseItem);
-        assistView.AppendReasoning(responseItem, "Compare the two options. ");
-        assistView.AppendReasoning(responseItem, "Choose the option with the lower cost.");
-        await assistView.CompleteReasoningAsync(responseItem);
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
 ## Alternative responses
 
 By default, a retried response appears as a separate item. Set the [EnableAlternativeResponses](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_EnableAlternativeResponses) property to `True` to keep every retried response to one request in a single group. The group shows one response at a time, and the user moves between them with a navigator. The default is `False`.
@@ -668,7 +567,7 @@ public partial class MainPage : ContentPage
 Create an `AssistResponseLog` with the terminal outcome of the response attempt, set the values the host measured, and assign it to the [ResponseLog](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistItem.html#Syncfusion_Maui_AIAssistView_AssistItem_ResponseLog) property of the response item. Replace the snapshot on the UI dispatcher instead of changing its values. Each retry is a new attempt, so give it a new `RunId`.
 
 {% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" hl_lines="12 14" %}
+{% highlight c# tabtitle="ViewModel.cs" hl_lines="12" %}
 
 using System;
 using Syncfusion.Maui.AIAssistView;
@@ -742,30 +641,7 @@ public class ViewModel
 
 A `null` value means the host did not supply the value. A value of zero is a measured value. The control stores a negative time or count as `null`.
 
-If the response item is a custom bindable object instead of an `AssistItem`, attach the snapshot with the [AssistResponseLogProperties](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistResponseLogProperties.html) class. Call its static `SetResponseLog` method and pass the item as the first argument.
-
-The following example attaches a log to a custom bindable item:
-
-{% tabs %}
-{% highlight c# tabtitle="ViewModel.cs" %}
-
-using System;
-using Microsoft.Maui.Controls;
-using Syncfusion.Maui.AIAssistView;
-
-public class ViewModel
-{
-    public void AttachLog(BindableObject customItem)
-    {
-        AssistResponseLogProperties.SetResponseLog(customItem, new AssistResponseLog(AssistResponseLogOutcome.Stopped)
-        {
-            Duration = TimeSpan.FromSeconds(5.1),
-        });
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
+If the response item is a custom bindable object instead of an `AssistItem`, attach the snapshot with the [AssistResponseLogProperties](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistResponseLogProperties.html) class. Use it when the item is not an `AssistItem`, because `AssistItem` already has a `ResponseLog` property. Call its static `SetResponseLog` method on the UI thread and pass the item as the first argument. The control reads the attached snapshot from the item, so the item must be in the `AssistItems` collection. The pill appears only when the item is a response (`IsRequested` is `false`), its `ShowAssistItemFooter` is `true`, and `ShowResponseLog` is `true`. The `Stopped` outcome shows the pill even when the other values are not set.
 
 ### Open and close the details
 
@@ -1079,3 +955,204 @@ public class ViewModel : INotifyPropertyChanged
 {% endtabs %}
 
 ![Syncfusion .NET MAUI AI AssistView Source chip](images/maui-aiassistview-source-chip.png)
+
+## Show the reasoning summary
+
+Some AI models share a summary of how they reason before they write the answer. Set the `ShowReasoning` property to `true` to show this summary in the response item. The summary header shows the reasoning state and the time spent. The summary collapses when the answer starts. The default is `false`.
+
+Set the `ReasoningEffort` property to ask the provider for more or less reasoning. The values are `Low`, `Medium`, and `High`. The default is `Medium`. The [Request](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_Request) event argument reports the effort used for each request.
+
+### Stream the reasoning summary
+
+Call the `StreamResponseAsync` method with a stream of `AIResponseChunk` values. A chunk with the `Reasoning` kind adds to the summary. A chunk with the `Text` kind adds to the answer, and the summary completes before the first answer chunk is shown. Call the method on the UI thread after you add the response item.
+
+### Control the reasoning summary manually
+
+Use the `StartReasoning`, `AppendReasoning`, and `CompleteReasoningAsync` methods to build the summary yourself. The `StartReasoning` and `AppendReasoning` methods do nothing unless `ShowReasoning` is `true`, and they skip request items. Call `StartReasoning` first, because `AppendReasoning` ignores text until the summary starts.
+
+The methods depend on these items:
+
+- `ShowReasoning`: Turns the summary on. Set it to `true` before you call the methods. The default is `false`.
+- `Reasoning.State`: Shows the current phase of the summary. The `Reasoning` property belongs to each `AssistItem`.
+
+`CompleteReasoningAsync` returns a task that completes after the queued text is shown. `CompleteReasoning` starts the same completion without waiting for it.
+
+The summary moves through these states:
+
+- `Idle`: No summary exists, and the summary section is hidden. This is the state before `StartReasoning` runs.
+- `Thinking`: The summary has started and no text is shown yet. The header reads "Thinking...", and the summary is expanded.
+- `Streaming`: `AppendReasoning` text is being revealed. The text appears in small pieces as the summary grows.
+- `Completed`: The summary has finished. The header reads "Thought for 5s", with the time rounded to whole seconds, and the summary collapses.
+
+The `IsBusy` property is `true` only in `Thinking` and `Streaming`. The `IsSectionVisible` property is `false` only in `Idle`. A summary can move from `Thinking` to `Completed` when no text arrives. Calling `StartReasoning` again clears the earlier text and starts a new summary in `Thinking`.
+
+The following table lists the public properties. `ShowReasoning` and `ReasoningEffort` belong to `SfAIAssistView`. `Reasoning` is a `ReasoningInfo` object that each `AssistItem` exposes, and its properties describe that item's summary. `Kind` and `Text` belong to `AIResponseChunk`.
+
+<table>
+<tr>
+<th> Property </th>
+<th> Type </th>
+<th> Default </th>
+<th> Description </th>
+</tr>
+<tr>
+<td> ShowReasoning </td>
+<td> <code>bool</code> </td>
+<td> <code>false</code> </td>
+<td> Shows the reasoning summary. Set it to <code>true</code> before you call the reasoning methods. </td>
+</tr>
+<tr>
+<td> ReasoningEffort </td>
+<td> <code>ReasoningEffort</code> </td>
+<td> <code>Medium</code> </td>
+<td> The reasoning effort hint for the provider. </td>
+</tr>
+<tr>
+<td> Reasoning </td>
+<td> <code>ReasoningInfo</code> </td>
+<td> — </td>
+<td> The reasoning summary of the <code>AssistItem</code>. </td>
+</tr>
+<tr>
+<td> State </td>
+<td> <code>ReasoningState</code> </td>
+<td> <code>Idle</code> </td>
+<td> The current phase of the summary. </td>
+</tr>
+<tr>
+<td> Content </td>
+<td> <code>string</code> </td>
+<td> <code>""</code> </td>
+<td> The summary text that is revealed so far. </td>
+</tr>
+<tr>
+<td> StartTime </td>
+<td> <code>DateTime?</code> </td>
+<td> <code>null</code> </td>
+<td> The UTC time when the summary started. </td>
+</tr>
+<tr>
+<td> EndTime </td>
+<td> <code>DateTime?</code> </td>
+<td> <code>null</code> </td>
+<td> The UTC time when the summary completed. </td>
+</tr>
+<tr>
+<td> Duration </td>
+<td> <code>int</code> </td>
+<td> <code>0</code> </td>
+<td> The time spent reasoning, in whole seconds. </td>
+</tr>
+<tr>
+<td> IsBusy </td>
+<td> <code>bool</code> </td>
+<td> <code>false</code> </td>
+<td> <code>true</code> in the <code>Thinking</code> and <code>Streaming</code> states. </td>
+</tr>
+<tr>
+<td> IsSectionVisible </td>
+<td> <code>bool</code> </td>
+<td> <code>false</code> </td>
+<td> <code>true</code> in every state except <code>Idle</code>. </td>
+</tr>
+<tr>
+<td> IsContentVisible </td>
+<td> <code>bool</code> </td>
+<td> <code>false</code> </td>
+<td> <code>true</code> when the summary is expanded and has text. </td>
+</tr>
+<tr>
+<td> HeaderText </td>
+<td> <code>string</code> </td>
+<td> <code>"Thinking..."</code> </td>
+<td> The header text. It reads <code>"Thought for {Duration}s"</code> in the <code>Completed</code> state. </td>
+</tr>
+<tr>
+<td> IsExpanded </td>
+<td> <code>bool</code> </td>
+<td> <code>false</code> </td>
+<td> Shows or hides the summary text. <code>StartReasoning</code> expands the summary. </td>
+</tr>
+<tr>
+<td> Kind </td>
+<td> <code>AIResponseChunkKind</code> </td>
+<td> — </td>
+<td> The kind of the chunk: <code>Reasoning</code> or <code>Text</code>. </td>
+</tr>
+<tr>
+<td> Text </td>
+<td> <code>string</code> </td>
+<td> — </td>
+<td> The text of the chunk. </td>
+</tr>
+<tr>
+<td> RequestEventArgs.ReasoningEffort </td>
+<td> <code>ReasoningEffort</code> </td>
+<td> <code>Medium</code> </td>
+<td> The reasoning effort used for the request. It is read only. </td>
+</tr>
+</table>
+
+The following table lists the public methods. The `AIResponseChunk` constructor creates the chunks that `StreamResponseAsync` reads.
+
+<table>
+<tr>
+<th> Name </th>
+<th> Return Type </th>
+<th> Description </th>
+</tr>
+<tr>
+<td> StartReasoning(AssistItem) </td>
+<td> <code>void</code> </td>
+<td> Starts or restarts the summary of a response item in the <code>Thinking</code> state. It does nothing when <code>ShowReasoning</code> is <code>false</code> or the item is a request. </td>
+</tr>
+<tr>
+<td> AppendReasoning(AssistItem, string) </td>
+<td> <code>void</code> </td>
+<td> Queues summary text for the progressive reveal. The text is ignored until <code>StartReasoning</code> runs. </td>
+</tr>
+<tr>
+<td> CompleteReasoning(AssistItem) </td>
+<td> <code>void</code> </td>
+<td> Starts completing the summary without waiting for the queued text. </td>
+</tr>
+<tr>
+<td> CompleteReasoningAsync(AssistItem, CancellationToken) </td>
+<td> <code>Task</code> </td>
+<td> Completes the summary after the queued text is shown. </td>
+</tr>
+<tr>
+<td> StreamResponseAsync(AssistItem, IAsyncEnumerable&lt;AIResponseChunk&gt;, CancellationToken) </td>
+<td> <code>Task</code> </td>
+<td> Reads reasoning and text chunks from a stream. The summary completes before the first text chunk is shown. </td>
+</tr>
+<tr>
+<td> AIResponseChunk(AIResponseChunkKind, string) </td>
+<td> <code>AIResponseChunk</code> </td>
+<td> Creates a reasoning or text chunk for <code>StreamResponseAsync</code>. </td>
+</tr>
+</table>
+
+#### Reasoning state values
+
+The `ReasoningState` enum lists the phases of the reasoning summary. The `State` property returns one of four `ReasoningState` values:
+
+- `Idle`: No summary exists, and the summary section is hidden.
+- `Thinking`: The summary has started, but no text is shown yet.
+- `Streaming`: The summary text is being revealed.
+- `Completed`: The summary has finished.
+
+#### Reasoning effort values
+
+The `ReasoningEffort` enum specifies how much reasoning the provider should apply. The value is one of three `ReasoningEffort` options:
+
+- `Low`: Minimal reasoning.
+- `Medium`: Balanced reasoning. This is the default.
+- `High`: Thorough reasoning.
+
+#### Response chunk kinds
+
+The `AIResponseChunkKind` enum specifies the kind of an `AIResponseChunk`. The value is one of two `AIResponseChunkKind` options:
+
+- `Reasoning`: A reasoning summary fragment.
+- `Text`: A final answer fragment.
