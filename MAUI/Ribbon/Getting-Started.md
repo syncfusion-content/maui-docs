@@ -10,7 +10,7 @@ keywords: .net maui ribbon, maui ribbon control, sfribbon, maui tabbed command b
 
 # Getting Started with .NET MAUI Ribbon
 
-This section provides a quick overview of how to get started with the .NET MAUI Ribbon (`SfRibbon`) and a walkthrough to build a basic ribbon with tabs, groups, and command items. Follow the steps below to add the .NET MAUI Ribbon control to a project.
+This section provides a quick overview of how to get started with the .NET MAUI Ribbon ([`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html)) and a walkthrough to build a basic ribbon with tabs, groups, and command items. Follow the steps below to add the .NET MAUI Ribbon control to a project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -130,7 +130,7 @@ using Syncfusion.Maui.Ribbon;
 
 ## Step 5: Add the Ribbon control
 
-Initialize `SfRibbon` and add tabs (`SfRibbonTab`), groups (`SfRibbonGroup`), and command items such as `SfRibbonButton` and `SfRibbonToggleButton`. Place the ribbon in the first row of a `Grid` so that the page content fills the remaining space below it.
+Initialize [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html) and add tabs ([`SfRibbonTab`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonTab.html)), groups ([`SfRibbonGroup`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html)), and command items such as [`SfRibbonButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html) and [`SfRibbonToggleButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html). Place the ribbon in the first row of a `Grid` so that the page content fills the remaining space below it.
 
 {% tabs %}
 {% highlight XAML %}

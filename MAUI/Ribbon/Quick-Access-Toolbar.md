@@ -10,13 +10,13 @@ keywords: .net maui ribbon, maui ribbon quick access toolbar, sfribbonquickacces
 
 # Quick Access Toolbar in .NET MAUI Ribbon
 
-The Quick Access Toolbar (QAT) holds copies of the ribbon items that are used most often, so users can run them with one click. It is shown above or below the ribbon. In the .NET MAUI Ribbon, the QAT is defined by using the `SfRibbonQuickAccessToolbar` class.
+The Quick Access Toolbar (QAT) holds copies of the ribbon items that are used most often, so users can run them with one click. It is shown above or below the ribbon. In the .NET MAUI Ribbon, the QAT is defined by using the [`SfRibbonQuickAccessToolbar`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html) class.
 
 N> The Quick Access Toolbar is supported only on desktop platforms (Windows and MacCatalyst). It is not supported on Android and iOS.
 
 ## Add the Quick Access Toolbar to the Ribbon
 
-The `QuickAccessToolbar` property of the `SfRibbon` always holds a toolbar, which has no items by default. Set the property to an `SfRibbonQuickAccessToolbar` object to configure it. A toolbar without items is not displayed.
+The [`QuickAccessToolbar`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_QuickAccessToolbar) property of the [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html) always holds a toolbar, which has no items by default. Set the property to an [`SfRibbonQuickAccessToolbar`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html) object to configure it. A toolbar without items is not displayed.
 
 {% tabs %}
 {% highlight XAML %}
@@ -48,11 +48,11 @@ Items can be added to the Quick Access Toolbar in the following ways:
 * Pinning ribbon items through code.
 * Pinning ribbon items through the user interface at run time.
 
-N> The `SfRibbonGallery`, `SfRibbonItemHost`, `SfRibbonItemsHost`, and `SfRibbonComboBox` items are not supported in the Quick Access Toolbar.
+N> The [`SfRibbonGallery`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html), [`SfRibbonItemHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html), [`SfRibbonItemsHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html), and [`SfRibbonComboBox`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html) items are not supported in the Quick Access Toolbar.
 
 ### Add items of the SfRibbonItemsHost
 
-The items inside an `SfRibbonItemsHost` must be added to the Quick Access Toolbar manually, by adding them to the `Items` collection of the toolbar as shown in the previous section. Note the following behavior:
+The items inside an [`SfRibbonItemsHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html) must be added to the Quick Access Toolbar manually, by adding them to the `Items` collection of the toolbar as shown in the previous section. Note the following behavior:
 
 * These items are not listed in the customize menu of the toolbar, so they cannot be selected there.
 * These items are available in the **Customize quick access toolbar** dialog.
@@ -109,7 +109,7 @@ SfRibbon ribbon = new SfRibbon
 
 ### Pin and unpin items through code
 
-Use the following methods of the `SfRibbonQuickAccessToolbar` to manage the items that already exist in the ribbon tabs:
+Use the following methods of the [`SfRibbonQuickAccessToolbar`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html) to manage the items that already exist in the ribbon tabs:
 
 * **Pin**: Adds a copy of the ribbon item to the end of the toolbar. Returns `true` if the copy is added.
 * **Unpin**: Removes the copy of the ribbon item from the toolbar. Returns `true` if the copy is removed.
@@ -134,7 +134,7 @@ bool isUnpinned = ribbon.QuickAccessToolbar.Unpin(pasteButton);
 {% endhighlight %}
 {% endtabs %}
 
-The copy uses the command of the source item. It also stays in sync with the `Text`, `Icon`, and `IsEnabled` values of the source item. For a toggle button, the `IsChecked` state is kept in sync in both directions.
+The copy uses the command of the source item. It also stays in sync with the `Text`, `Icon`, and `IsEnabled` values of the source item. For a toggle button, the [`IsChecked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_IsChecked) state is kept in sync in both directions.
 
 N> An item is not pinned when it is already pinned, when its type is not supported, or when its text matches the text of a pinned item (ignoring case). Set the `Text` property on the items to avoid duplicates.
 
@@ -151,11 +151,11 @@ A check mark is shown beside the items that are already pinned.
 The menu can also contain the following entries:
 
 * The items of the `MenuItems` collection, which are shown after the ribbon item entries.
-* The **More Commands** entry, which is shown when the `ShowMoreCommands` property is `true`. This is the default value.
+* The **More Commands** entry, which is shown when the [`ShowMoreCommands`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html#Syncfusion_Maui_Ribbon_SfRibbonQuickAccessToolbar_ShowMoreCommands) property is `true`. This is the default value.
 
 #### Add custom menu items
 
-Add `SfRibbonMenuItem` objects to the `MenuItems` collection to show application-specific entries in the customize menu.
+Add [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) objects to the `MenuItems` collection to show application-specific entries in the customize menu.
 
 {% tabs %}
 {% highlight XAML %}
@@ -184,7 +184,7 @@ quickAccessToolbar.MenuItems.Add(new SfRibbonMenuItem
 
 #### Handle the More Commands entry
 
-When the user selects **More Commands**, the ribbon opens its own **Customize quick access toolbar** dialog. In this dialog, users can choose commands from the ribbon, add or remove them by using the **Add** and **Remove** buttons, change their order by using the **Up** and **Down** buttons, restore the toolbar by using **Reset**, and change the toolbar position and the **Always show command labels** option. The changes are applied when the user selects **OK**. To open your own dialog instead, handle the `MoreCommandsRequested` event. To hide the entry, set the `ShowMoreCommands` property to `false`.
+When the user selects **More Commands**, the ribbon opens its own **Customize quick access toolbar** dialog. In this dialog, users can choose commands from the ribbon, add or remove them by using the **Add** and **Remove** buttons, change their order by using the **Up** and **Down** buttons, restore the toolbar by using **Reset**, and change the toolbar position and the **Always show command labels** option. The changes are applied when the user selects **OK**. To open your own dialog instead, handle the [`MoreCommandsRequested`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html#Syncfusion_Maui_Ribbon_SfRibbonQuickAccessToolbar_MoreCommandsRequested) event. To hide the entry, set the [`ShowMoreCommands`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html#Syncfusion_Maui_Ribbon_SfRibbonQuickAccessToolbar_ShowMoreCommands) property to `false`.
 
 {% tabs %}
 {% highlight XAML %}
@@ -212,7 +212,7 @@ private void OnMoreCommandsRequested(object? sender, EventArgs e)
 
 ## Change the position of the Quick Access Toolbar
 
-Use the `Position` property of the `SfRibbonQuickAccessToolbar` to change where the toolbar is shown. The property is of type `RibbonQatPosition`, which has the following values:
+Use the [`Position`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html#Syncfusion_Maui_Ribbon_SfRibbonQuickAccessToolbar_Position) property of the [`SfRibbonQuickAccessToolbar`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html) to change where the toolbar is shown. The property is of type [`RibbonQatPosition`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonQatPosition.html), which has the following values:
 
 * **AboveRibbon**: Shows the toolbar above the ribbon. This is the default value.
 * **BelowRibbon**: Shows the toolbar below the ribbon.
