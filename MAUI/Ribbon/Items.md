@@ -21,52 +21,52 @@ The following table lists the elements and the platforms that support them.
 <th>Platforms</th>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonTab.html">SfRibbonTab</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonTab.html" aria-label="View SfRibbonTab property in API reference">SfRibbonTab</a></code></td>
 <td>Holds the groups shown when the tab is selected.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html">SfRibbonGroup</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html" aria-label="View SfRibbonGroup property in API reference">SfRibbonGroup</a></code></td>
 <td>Holds related items under a common header.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html">SfRibbonButton</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html" aria-label="View SfRibbonButton property in API reference">SfRibbonButton</a></code></td>
 <td>Performs an action when clicked.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html">SfRibbonToggleButton</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html" aria-label="View SfRibbonToggleButton property in API reference">SfRibbonToggleButton</a></code></td>
 <td>Switches between a checked and an unchecked state.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonSplitButton.html">SfRibbonSplitButton</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonSplitButton.html" aria-label="View SfRibbonSplitButton property in API reference">SfRibbonSplitButton</a></code></td>
 <td>Combines a primary action with a drop-down menu.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonDropDownButton.html">SfRibbonDropDownButton</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonDropDownButton.html" aria-label="View SfRibbonDropDownButton property in API reference">SfRibbonDropDownButton</a></code></td>
 <td>Opens a flyout of menu items or custom content.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html">SfRibbonMenuItem</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html" aria-label="View SfRibbonMenuItem property in API reference">SfRibbonMenuItem</a></code></td>
 <td>An entry in the flyout of a split button or drop-down button.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html">SfRibbonComboBox</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html" aria-label="View SfRibbonComboBox property in API reference">SfRibbonComboBox</a></code></td>
 <td>Selects a value from a list, or accepts typed text.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html">SfRibbonItemHost</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html" aria-label="View SfRibbonItemHost property in API reference">SfRibbonItemHost</a></code></td>
 <td>Places any .NET MAUI control in a group.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html">SfRibbonItemsHost</a></code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html" aria-label="View SfRibbonItemsHost property in API reference">SfRibbonItemsHost</a></code></td>
 <td>Arranges several items in rows, so they share a group column.</td>
 <td>All</td>
 </tr>
