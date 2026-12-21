@@ -21,52 +21,52 @@ The following table lists the elements and the platforms that support them.
 <th>Platforms</th>
 </tr>
 <tr>
-<td><code>SfRibbonTab</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonTab.html">SfRibbonTab</a></code></td>
 <td>Holds the groups shown when the tab is selected.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonGroup</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html">SfRibbonGroup</a></code></td>
 <td>Holds related items under a common header.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonButton</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html">SfRibbonButton</a></code></td>
 <td>Performs an action when clicked.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonToggleButton</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html">SfRibbonToggleButton</a></code></td>
 <td>Switches between a checked and an unchecked state.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonSplitButton</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonSplitButton.html">SfRibbonSplitButton</a></code></td>
 <td>Combines a primary action with a drop-down menu.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonDropDownButton</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonDropDownButton.html">SfRibbonDropDownButton</a></code></td>
 <td>Opens a flyout of menu items or custom content.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonMenuItem</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html">SfRibbonMenuItem</a></code></td>
 <td>An entry in the flyout of a split button or drop-down button.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonComboBox</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html">SfRibbonComboBox</a></code></td>
 <td>Selects a value from a list, or accepts typed text.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonItemHost</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html">SfRibbonItemHost</a></code></td>
 <td>Places any .NET MAUI control in a group.</td>
 <td>All</td>
 </tr>
 <tr>
-<td><code>SfRibbonItemsHost</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemsHost.html">SfRibbonItemsHost</a></code></td>
 <td>Arranges several items in rows, so they share a group column.</td>
 <td>All</td>
 </tr>
@@ -76,7 +76,7 @@ N> The sample code in this topic uses the namespace `xmlns:ribbon="clr-namespace
 
 ## Ribbon tabs
 
-A tab is an [`SfRibbonTab`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonTab.html). Add tabs to the `Tabs` collection of [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html). Each tab shows its own set of groups when the user selects it.
+A tab is an [`SfRibbonTab`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonTab.html). Add tabs to the [Tabs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_Tabs) collection of [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html). Each tab shows its own set of groups when the user selects it.
 
 * **Header**: Specifies the text shown on the tab. The type is `object`, and the default value is `null`.
 * **IsEnabled**: Determines whether the user can select the tab. The default value is `true`.
@@ -114,11 +114,11 @@ ribbon.Tabs.Add(reviewTab);
 {% endhighlight %}
 {% endtabs %}
 
-N> A disabled tab cannot be selected with the pointer or keyboard. You can still select it in code by setting [`SelectedTab`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_SelectedTab) or `SelectedIndex` of [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html).
+N> A disabled tab cannot be selected with the pointer or keyboard. You can still select it in code by setting [`SelectedTab`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_SelectedTab) or [SelectedIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_SelectedIndex) of [`SfRibbon`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html).
 
 N> A group cannot be added to a tab twice, and a group that already belongs to another tab cannot be added to a second tab. The same rule applies to tabs in the ribbon.
 
-To group tabs under a colored header that appears only when needed, such as a picture editing tab, refer to the contextual tab group properties in `API Reference`.
+To group tabs under a colored header that appears only when needed, such as a picture editing tab, refer to the contextual tab group properties in [API Reference](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.html).
 
 ## Ribbon groups
 
@@ -129,7 +129,7 @@ A group is an [`SfRibbonGroup`](https://help.syncfusion.com/cr/maui/Syncfusion.M
 * **ShowLauncherButton**: Determines whether the launcher button of the group is displayed. The default value is `true`.
 * **LauncherButtonCommand** and **LauncherButtonCommandParameter**: Specify the command to run, and its parameter, when the launcher button is clicked.
 * **Priority**: Specifies the order in which groups collapse when the ribbon runs out of space. The default value is `null`, which means no priority. Groups without a priority collapse first, from the end of the tab toward the start.
-* **OverflowItemDisplayMode**: Specifies whether overflow items of the group appear in the overflow flyout of the tab ([`TabLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonOverflowMode.html#Syncfusion_Maui_Ribbon_RibbonOverflowMode_TabLevel)) or in a flyout of the group ([`GroupLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonOverflowMode.html#Syncfusion_Maui_Ribbon_RibbonOverflowMode_GroupLevel)). The default value is `TabLevel`.
+* **OverflowItemDisplayMode**: Specifies whether overflow items of the group appear in the overflow flyout of the tab ([`TabLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonOverflowMode.html#Syncfusion_Maui_Ribbon_RibbonOverflowMode_TabLevel)) or in a flyout of the group ([`GroupLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonOverflowMode.html#Syncfusion_Maui_Ribbon_RibbonOverflowMode_GroupLevel)). The default value is [TabLevel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.RibbonOverflowMode.html#Syncfusion_Maui_Ribbon_RibbonOverflowMode_TabLevel).
 
 The group raises the [`LauncherButtonClick`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_LauncherButtonClick) event when the launcher button is clicked.
 
@@ -173,7 +173,7 @@ All the ribbon items, from [`SfRibbonButton`](https://help.syncfusion.com/cr/mau
 * **Icon**: Specifies the `ImageSource` shown in the item.
 * **IsEnabled**: Determines whether the item can be used. A disabled item cannot be invoked by pointer, keyboard, or key tip. The default value is `true`.
 * **Command** and **CommandParameter**: Specify the command to run when the item is invoked, and its parameter. The command runs only when its `CanExecute` method returns `true`. The quick access toolbar copy of an item runs the same command.
-* **DisplayOptions**: Specifies where the item is shown in the Simplified layout. This property is supported on Windows and MacCatalyst only. Refer to `Layouts` for details.
+* **DisplayOptions**: Specifies where the item is shown in the Simplified layout. This property is supported on Windows and MacCatalyst only. Refer to [Layouts](https://helpstaging.syncfusion.com/maui/ribbon/layouts) for details.
 * **ScreenTip**: Specifies the tooltip popup of the item. This property is supported on Windows and MacCatalyst only. Refer to [`ScreenTip`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_ScreenTip) for details.
 
 ### Item size modes
@@ -217,7 +217,7 @@ N> The Simplified layout does not use the `Large` size mode.
 
 [`SfRibbonButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html) is the basic command item. Use it for actions that run once when clicked, such as **Paste**, **Cut**, or **Save**.
 
-The button raises the `Click` event, and then runs its `Command`. Neither happens when the button is disabled. Use `Click` for code-behind handlers, or `Command` for MVVM.
+The button raises the [Click](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html#Syncfusion_Maui_Ribbon_SfRibbonButton_Click) event, and then runs its [Command](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_Command). Neither happens when the button is disabled. Use [Click](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html#Syncfusion_Maui_Ribbon_SfRibbonButton_Click) for code-behind handlers, or [Command](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_Command) for MVVM.
 
 {% tabs %}
 {% highlight XAML %}
@@ -261,7 +261,7 @@ private void OnPasteClick(object? sender, EventArgs e)
 
 ## SfRibbonToggleButton
 
-[`SfRibbonToggleButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html) is a button that keeps a checked or unchecked state, for example, **Bold** or **Italic**. Each click flips [`IsChecked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_IsChecked) and then runs the `Command`.
+[`SfRibbonToggleButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html) is a button that keeps a checked or unchecked state, for example, **Bold** or **Italic**. Each click flips [`IsChecked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_IsChecked) and then runs the [Command](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_Command).
 
 * **IsChecked**: Gets or sets the checked state. It is a two-way binding, so you can bind it to a view model property. The default value is `false`.
 * **Checked**: Raised whenever [`IsChecked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_IsChecked) changes to `true`, whether by a click or by code.
@@ -301,7 +301,7 @@ private void OnBoldChanged(object? sender, EventArgs e)
 
 [`SfRibbonSplitButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonSplitButton.html) has two parts. The primary part runs a default action, and the secondary part opens a flyout with more related options. For example, **Paste** pastes immediately, and its arrow lists **Paste Special**.
 
-The split button raises `Click` and runs its `Command` when the primary part is clicked. Add [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) objects to `MenuItems` to fill the flyout. For more information, refer to `SfRibbonMenuItem`.
+The split button raises [Click](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonSplitButton.html#Syncfusion_Maui_Ribbon_SfRibbonSplitButton_Click) and runs its [Command](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_Command) when the primary part is clicked. Add [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) objects to [MenuItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuButtonBase.html#Syncfusion_Maui_Ribbon_SfRibbonMenuButtonBase_MenuItems) to fill the flyout. For more information, refer to [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html).
 
 {% tabs %}
 {% highlight XAML %}
@@ -353,7 +353,7 @@ On Android and iOS, a split button is shown as a full-width row in the ribbon sh
 The flyout can show either of the following:
 
 * **MenuItems**: A list of [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) objects.
-* **Content**: A custom `View`, such as a color palette. When `Content` is set, the flyout shows it instead of `MenuItems`. On Android and iOS, the content fills a drill-in page.
+* **Content**: A custom `View`, such as a color palette. When [Content](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuButtonBase.html#Syncfusion_Maui_Ribbon_SfRibbonMenuButtonBase_Content) is set, the flyout shows it instead of [MenuItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuButtonBase.html#Syncfusion_Maui_Ribbon_SfRibbonMenuButtonBase_MenuItems). On Android and iOS, the content fills a drill-in page.
 
 You can open or close the flyout in code with [`IsFlyoutOpen`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuButtonBase.html#Syncfusion_Maui_Ribbon_SfRibbonMenuButtonBase_IsFlyoutOpen). The default value is `false`.
 
@@ -420,7 +420,7 @@ SfRibbonDropDownButton colorButton = new SfRibbonDropDownButton
 * **Command** and **CommandParameter**: Specify the command to run when the entry is clicked, and its parameter. The command runs only when `CanExecute` returns `true`.
 * **Items**: Contains nested [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) objects, which creates a sub-menu.
 
-N> [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) has no `Click` event. Use `Command` to react to a click.
+N> [`SfRibbonMenuItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuItem.html) has no `Click` event. Use [Command](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_Command) to react to a click.
 
 {% tabs %}
 {% highlight XAML %}
@@ -473,7 +473,7 @@ shapesButton.MenuItems.Add(new SfRibbonMenuItem { Text = "Flow Chart", IsEnabled
 {% endhighlight %}
 {% endtabs %}
 
-N> A `null` menu item, a duplicate menu item, or a menu item that already belongs to another parent cannot be added to `MenuItems` or `Items`.
+N> A `null` menu item, a duplicate menu item, or a menu item that already belongs to another parent cannot be added to [MenuItems](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuButtonBase.html#Syncfusion_Maui_Ribbon_SfRibbonMenuButtonBase_MenuItems) or `Items`.
 
 ## SfRibbonComboBox
 
@@ -510,7 +510,7 @@ SfRibbonComboBox fontComboBox = new SfRibbonComboBox
 {% endhighlight %}
 {% endtabs %}
 
-To react to a change, bind `SelectedIndex` or `Text` to a view model property, or read them from code when needed.
+To react to a change, bind [SelectedIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_SelectedIndex) or `Text` to a view model property, or read them from code when needed.
 
 N> [`SfRibbonComboBox`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html) does not derive from [`SfRibbonResizableItem`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonResizableItem.html), so it has no [`AllowedSizeModes`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonResizableItem.html#Syncfusion_Maui_Ribbon_SfRibbonResizableItem_AllowedSizeModes). Use [`Width`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonComboBox.html#Syncfusion_Maui_Ribbon_SfRibbonComboBox_Width) to control its width.
 
@@ -664,7 +664,7 @@ The same item classes work on every platform, but the ribbon presents them diffe
 
 ## See also
 
-* `Gallery in .NET MAUI Ribbon`
-* `ScreenTip in .NET MAUI Ribbon`
-* `Simplified Layout in .NET MAUI Ribbon`
-* `API Reference for .NET MAUI Ribbon`
+* [Gallery in .NET MAUI Ribbon](https://help.syncfusion.com/maui/ribbon/gallery)
+* [ScreenTip in .NET MAUI Ribbon](https://help.syncfusion.com/maui/ribbon/screentip)
+* [Simplified Layout in .NET MAUI Ribbon](https://help.syncfusion.com/maui/ribbon/layouts)
+* [API Reference for .NET MAUI Ribbon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.html)
