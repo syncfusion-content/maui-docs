@@ -208,7 +208,7 @@ this.Content = grid;
 
 ## Step 6: Handle the button clicks
 
-Handle the `Click` event of each button in the code-behind. The `Click` event is raised before the button's `Command` runs.
+Handle the `Click` event of each button in the code-behind. The [Click](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html#Syncfusion_Maui_Ribbon_SfRibbonButton_Click) event is raised before the button's [Command](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_Command) runs.
 
 {% tabs %}
 {% highlight C# %}
