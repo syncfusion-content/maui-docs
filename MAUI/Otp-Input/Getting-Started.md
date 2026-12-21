@@ -30,7 +30,7 @@ Before proceeding, ensure the following are set up:
 ## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI  NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
-2. Search for Syncfusion.Maui.OtpInput and install the latest version.
+2. Search for [Syncfusion.Maui.OtpInput](https://www.nuget.org/packages/Syncfusion.Maui.OtpInput) and install the latest version.
 3. Ensure the necessary dependencies are installed correctly, and the project is restored.
 
 {% endtabcontent %}
@@ -78,7 +78,7 @@ Before proceeding, ensure the following are set up:
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI  NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
-2. Search for Syncfusion.Maui.OtpInput and install the latest version.
+2. Search for [Syncfusion.Maui.OtpInput](https://www.nuget.org/packages/Syncfusion.Maui.OtpInput) and install the latest version.
 3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
 
 {% endtabcontent %}
