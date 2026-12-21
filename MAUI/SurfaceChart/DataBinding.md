@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 We can bind the X, Y, and Z values from direct properties or use complex binding paths to read values from nested objects and collections. Complex paths support nested properties, indexed collection items, or a combination of both. The chart uses the Y value as the height of each point.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 ## How the Chart Maps Data
 
@@ -247,7 +247,7 @@ public class SurfaceViewModel
 
 ## Empty Points
 
-An empty point is a missing, `null`, or `NaN` Y value. A missing combination of an X value and a Z value also becomes an empty point. Use the [EmptyPointMode]() property to choose how the chart draws empty points. The default value is `None`.
+An empty point is a missing, `null`, or `NaN` Y value. A missing combination of an X value and a Z value also becomes an empty point. Use the [EmptyPointMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_EmptyPointMode) property to choose how the chart draws empty points. The default value is `None`.
 
 {% tabs %}
 

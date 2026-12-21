@@ -11,19 +11,19 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Labels in .NET MAUI Surface Chart
 
-Axis labels show values along the X, Y, and Z axes, such as measurements or category values, helping users interpret the chart. The chart generates labels from the axis range and the data values mapped to that axis by the corresponding `XBindingPath`, `YBindingPath`, or `ZBindingPath` property. Use an axis's [LabelStyle]() property to customize the labels' appearance and format. This property accepts a [SurfaceLabelStyle]() object.
+Axis labels show values along the X, Y, and Z axes, such as measurements or category values, helping users interpret the chart. The chart generates labels from the axis range and the data values mapped to that axis by the corresponding `XBindingPath`, `YBindingPath`, or `ZBindingPath` property. Use an axis's [LabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_LabelStyle) property to customize the labels' appearance and format. This property accepts a [SurfaceLabelStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLabelStyle.html) object.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 ## Label Style
 
 Use the following properties of `SurfaceLabelStyle` to change the look of the labels.
 
-* [TextColor](): Gets or sets the color of the label text.
-* [FontSize](): Gets or sets the size of the label text.
-* [FontFamily](): Gets or sets the font family of the label text.
-* [FontAttributes](): Gets or sets the font attributes, such as bold or italic.
-* [Margin](): Gets or sets the space around each label.
+* [TextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLabelStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLabelStyle_TextColor): Gets or sets the color of the label text.
+* [FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLabelStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLabelStyle_FontSize): Gets or sets the size of the label text.
+* [FontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLabelStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLabelStyle_FontFamily): Gets or sets the font family of the label text.
+* [FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLabelStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLabelStyle_FontAttributes): Gets or sets the font attributes, such as bold or italic.
+* [Margin](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLabelStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLabelStyle_Margin): Gets or sets the space around each label.
 
 {% tabs %}
 
@@ -66,7 +66,7 @@ this.Content = surfaceChart;
 
 ## Label Format
 
-The [LabelFormat]() property of `SurfaceLabelStyle` gets or sets a .NET numeric format string for the label text. By default, labels show at most one decimal digit and omit trailing zeros. A custom format replaces this default.
+The [LabelFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLabelStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLabelStyle_LabelFormat) property of `SurfaceLabelStyle` gets or sets a .NET numeric format string for the label text. By default, labels show at most one decimal digit and omit trailing zeros. A custom format replaces this default.
 
 {% tabs %}
 
