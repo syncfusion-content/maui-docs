@@ -701,9 +701,6 @@ The `ConversationItemTappedCommand` runs when the user selects a conversation. I
                            ConversationItemTappedCommand="{Binding ConversationItemTappedCommand}" />
 
 {% endhighlight %}
-{% endtabs %}
-
-{% tabs %}
 {% highlight c# tabtitle="ViewModel.cs" hl_lines="9 12" %}
 
 using System.Windows.Input;
