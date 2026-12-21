@@ -1480,6 +1480,7 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.Usage = new AssistContextUsage("conversation-1", contextTokens: 100000, contextWindow: 128000);
         sfAIAssistView.ContextUsageIndicator.IndicatorTemplate = new DataTemplate(() =>
         {
             Label label = new Label
@@ -1517,6 +1518,7 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.Usage = new AssistContextUsage("conversation-1", contextTokens: 100000, contextWindow: 128000);
         sfAIAssistView.ContextUsageIndicator.PopupTemplate = new DataTemplate(() =>
         {
             VerticalStackLayout stackLayout = new VerticalStackLayout
