@@ -28,7 +28,7 @@ The Syncfusion® .NET MAUI Ribbon ([`SfRibbon`](https://help.syncfusion.com/cr/m
 - **Command items** include buttons, toggle buttons, drop-down buttons, split buttons, combo boxes, and galleries for the most common kinds of actions.
 - **Custom content** hosts any .NET MAUI view, such as a slider or picker, inside a group, and arranges multiple items in up to three rows.
 - **Contextual tab groups** show colored groups of extra tabs only when a matching context applies.
-- **Quick Access Toolbar** keeps frequently used commands one click away, above or below the ribbon, with optional command labels and a More Commands entry.
+- **Quick Access Toolbar** keeps frequently used commands one click away, above or below the ribbon, with optional command labels and a `More Commands` entry.
 - **Backstage view** provides a full-window File menu for app-level tasks such as open, save, and settings.
 - **Layout modes** switch between the multi-row Normal layout and the single-row Simplified layout, and minimize the ribbon to its tab headers.
 - **Responsive items and overflow** resize items from large to small as space shrinks and move overflowing items to a menu at the group or tab level.
@@ -93,7 +93,7 @@ The following table summarizes the globalization support available in this contr
 
 ## See Also
 
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
+- [UI Kit](https://www.syncfusion.com/demos/maui) provides interactive demos and ready‑made UI examples.
 
 ## Resources
 
