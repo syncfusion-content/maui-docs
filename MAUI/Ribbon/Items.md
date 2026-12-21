@@ -163,7 +163,7 @@ private void OnFontLauncherClick(object? sender, SfRibbonLauncherClickedEventArg
 {% endhighlight %}
 {% endtabs %}
 
-N> [`Priority`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_Priority) and [`OverflowItemDisplayMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_OverflowItemDisplayMode) apply to the resizing and Simplified layout behavior of the ribbon on Windows and MacCatalyst. For details, refer to `Layouts`.
+N> [`Priority`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_Priority) and [`OverflowItemDisplayMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_OverflowItemDisplayMode) apply to the resizing and Simplified layout behavior of the ribbon on Windows and MacCatalyst. For details, refer to [Layouts](https://helpstaging.syncfusion.com/maui/ribbon/layouts).
 
 ## Common item properties
 
@@ -516,10 +516,10 @@ N> [`SfRibbonComboBox`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribb
 
 ## SfRibbonItemHost
 
-[`SfRibbonItemHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html) places any .NET MAUI control in a ribbon group. Group `Items` accepts only ribbon items, so use this host for controls such as a color picker, a slider, or an entry.
+[`SfRibbonItemHost`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html) places any .NET MAUI control in a ribbon group. Group [Items](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_Items) accepts only ribbon items, so use this host for controls such as a color picker, a slider, or an entry.
 
-* **Content**: Specifies the hosted content. The value can be a view, or data that is shown with `ItemTemplate`.
-* **ItemTemplate**: Specifies the `DataTemplate` that displays `Content` when `Content` is data and not a view.
+* **Content**: Specifies the hosted content. The value can be a view, or data that is shown with [ItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html#Syncfusion_Maui_Ribbon_SfRibbonItemHost_ItemTemplate).
+* **ItemTemplate**: Specifies the `DataTemplate` that displays [Content](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemHost.html#Syncfusion_Maui_Ribbon_SfRibbonItemHost_Content) when `Content` is data and not a view.
 
 {% tabs %}
 {% highlight XAML %}
@@ -641,19 +641,19 @@ The same item classes work on every platform, but the ribbon presents them diffe
 <td>Items appear as rows in a ribbon sheet.</td>
 </tr>
 <tr>
-<td><code>ScreenTip</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_ScreenTip" aria-label="View ScreenTip property in API reference">ScreenTip</a></code></td>
 <td>Supported.</td>
 <td>Not supported.</td>
 </tr>
 <tr>
-<td><code>DisplayOptions</code>, group <code>Priority</code>, and <code>OverflowItemDisplayMode</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_DisplayOptions" aria-label="View DisplayOptions property in API reference">DisplayOptions</a></code>, group <code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_Priority" aria-label="View Priority property in API reference">Priority</a></code>, and <code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_OverflowItemDisplayMode" aria-label="View OverflowItemDisplayMode property in API reference">OverflowItemDisplayMode</a></code></td>
 <td>Supported.</td>
 <td>Not supported.</td>
 </tr>
 <tr>
-<td><code>SfRibbonSplitButton</code> and <code>SfRibbonDropDownButton</code></td>
+<td><code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonSplitButton.html" aria-label="View SfRibbonSplitButton in API reference">SfRibbonSplitButton</a></code> and <code><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonDropDownButton.html" aria-label="View SfRibbonDropDownButton in API reference">SfRibbonDropDownButton</a></code></td>
 <td>The flyout opens as a popup.</td>
-<td>Shown as full-width rows. The drop-down <code>Content</code> fills a drill-in page.</td>
+<td>Shown as full-width rows. The drop-down <code><a  href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonMenuButtonBase.html#Syncfusion_Maui_Ribbon_SfRibbonMenuButtonBase_Content" aria-label="View Content property in API reference">Content</a></code> fills a drill-in page.</td>
 </tr>
 <tr>
 <td><code>Medium</code> size mode</td>
