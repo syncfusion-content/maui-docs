@@ -9,12 +9,12 @@ documentation: UG
 
 # Styling Modes in .NET MAUI OTP Input
 
-`StylingMode` property specify the visual style variants for input fields in the [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput), allowing you to customize appearances according to your application's design needs.
+[StylingMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.OtpInput.SfOtpInput.html#Syncfusion_Maui_OtpInput_SfOtpInput_StylingMode) property specify the visual style variants for input fields in the [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput), allowing you to customize appearances according to your application's design needs.
 
 
 ## Outline mode
 
-Customize the appearance of input fields with a border around them by setting the `StylingMode` property to `Outlined`. This is the default styling mode for the OTP Input component.
+Customize the appearance of input fields with a border around them by setting the [StylingMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.OtpInput.SfOtpInput.html#Syncfusion_Maui_OtpInput_SfOtpInput_StylingMode) property to `Outlined`. This is the default styling mode for the OTP Input component.
 
 {% tabs %}	
 {% highlight xaml %}
@@ -36,7 +36,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Filled mode
 
-Customize the appearance of input fields by filling them with color by setting the `StylingMode` property to `Filled`.
+Customize the appearance of input fields by filling them with color by setting the [StylingMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.OtpInput.SfOtpInput.html#Syncfusion_Maui_OtpInput_SfOtpInput_StylingMode) property to `Filled`.
 
 {% tabs %}	
 {% highlight xaml %}
@@ -58,7 +58,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Underline mode
 
-Customize the appearance of input fields with an underline by setting the `StylingMode` property to `Underlined`.
+Customize the appearance of input fields with an underline by setting the [StylingMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.OtpInput.SfOtpInput.html#Syncfusion_Maui_OtpInput_SfOtpInput_StylingMode) property to `Underlined`.
 
 {% tabs %}	
 {% highlight xaml %}

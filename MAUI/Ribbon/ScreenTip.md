@@ -10,20 +10,20 @@ keywords: .net maui ribbon, maui ribbon screentip, sfribbonscreentip, ribbon too
 
 # ScreenTip in .NET MAUI Ribbon
 
-A `ScreenTip` is an enhanced tooltip that shows a popup when the pointer rests on a ribbon item. The popup gives a title and a short description of what the item does. In the .NET MAUI Ribbon, a screen tip is defined by using the `SfRibbonScreenTip`class.
+A [`ScreenTip`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_ScreenTip) is an enhanced tooltip that shows a popup when the pointer rests on a ribbon item. The popup gives a title and a short description of what the item does. In the .NET MAUI Ribbon, a screen tip is defined by using the [`SfRibbonScreenTip`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html) class.
 
 N> The ScreenTip is supported only on desktop platforms (Windows and MacCatalyst). It is not supported on Android and iOS.
 
-The `SfRibbonScreenTip` class has the following properties:
+The [`SfRibbonScreenTip`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html) class has the following properties:
 
 * **Title**: Specifies the title of the screen tip. The title is shown in bold by default.
-* **Text**: Specifies the description of the screen tip. The text is also used as the help text of the item for assistive technologies. If `Text` is empty, the `Title` is used instead.
+* **Text**: Specifies the description of the screen tip. The text is also used as the help text of the item for assistive technologies. If `Text` is empty, the [`Title`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html#Syncfusion_Maui_Ribbon_SfRibbonScreenTip_Title) is used instead.
 * **TitleTemplate**: Specifies a custom `DataTemplate` for the title.
 * **TextTemplate**: Specifies a custom `DataTemplate` for the text.
 
 ## Add a ScreenTip to a ribbon item
 
-Set the `ScreenTip` property of a ribbon item, such as `SfRibbonButton` or `SfRibbonToggleButton`, to an `SfRibbonScreenTip` object. The following example shows how to define screen tips for the ribbon items.
+Set the [`ScreenTip`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonItemBase.html#Syncfusion_Maui_Ribbon_SfRibbonItemBase_ScreenTip) property of a ribbon item, such as [`SfRibbonButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonButton.html) or [`SfRibbonToggleButton`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html), to an [`SfRibbonScreenTip`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html) object. The following example shows how to define screen tips for the ribbon items.
 
 {% tabs %}
 {% highlight XAML %}
@@ -90,11 +90,11 @@ Content = ribbon;
 
 ![ScreenTip in .NET MAUI Ribbon control](images/screentip/ribbon-screentip.png)
 
-When the pointer rests on an item for about one second, the screen tip appears below the item. It is hidden when the pointer leaves the item. An item whose screen tip has no `Title` and no `Text` does not show a tip.
+When the pointer rests on an item for about one second, the screen tip appears below the item. It is hidden when the pointer leaves the item. An item whose screen tip has no [`Title`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html#Syncfusion_Maui_Ribbon_SfRibbonScreenTip_Title) and no `Text` does not show a tip.
 
 ## Customize the ScreenTip title and text
 
-The appearance of the title and the text can be customized by using the `TitleTemplate` and `TextTemplate` properties. The binding context of each template is the corresponding `Title` or `Text` string, so bind to it with `{Binding}` in XAML or `Binding.SelfPath` (or `"."`) in code-behind.
+The appearance of the title and the text can be customized by using the [`TitleTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html#Syncfusion_Maui_Ribbon_SfRibbonScreenTip_TitleTemplate) and [`TextTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html#Syncfusion_Maui_Ribbon_SfRibbonScreenTip_TextTemplate) properties. The binding context of each template is the corresponding [`Title`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html#Syncfusion_Maui_Ribbon_SfRibbonScreenTip_Title) or `Text` string, so bind to it with `{Binding}` in XAML or `Binding.SelfPath` (or `"."`) in code-behind.
 
 {% tabs %}
 {% highlight XAML %}
@@ -157,4 +157,4 @@ SfRibbonButton pasteButton = new SfRibbonButton
 {% endhighlight %}
 {% endtabs %}
 
-N> When `TitleTemplate` or `TextTemplate` is not set, the title is shown as bold text and the text is shown as plain text.
+N> When [`TitleTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html#Syncfusion_Maui_Ribbon_SfRibbonScreenTip_TitleTemplate) or [`TextTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonScreenTip.html#Syncfusion_Maui_Ribbon_SfRibbonScreenTip_TextTemplate) is not set, the title is shown as bold text and the text is shown as plain text.
