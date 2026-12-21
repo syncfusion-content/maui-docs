@@ -10,24 +10,7 @@ keywords: .net maui ribbon, maui ribbon events, maui ribbon methods, sfribbon ev
 
 # Events and Methods in .NET MAUI Ribbon
 
-N> **Prerequisite:** Ensure that the `Syncfusion.Maui.Ribbon` NuGet package is installed and the **Ribbon** control is configured in your application. For detailed setup instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/ribbon/getting-started)** guide.
-
 The Ribbon supports the [`SelectedTabChanged`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_SelectedTabChanged), [`LauncherButtonClick`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGroup.html#Syncfusion_Maui_Ribbon_SfRibbonGroup_LauncherButtonClick), `Click`, [`Checked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_Checked), [`Unchecked`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonToggleButton.html#Syncfusion_Maui_Ribbon_SfRibbonToggleButton_Unchecked), `SelectionChanged`, [`ItemPointerEnter`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemPointerEnter), [`ItemPointerExit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonGallery.html#Syncfusion_Maui_Ribbon_SfRibbonGallery_ItemPointerExit), [`MoreCommandsRequested`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonQuickAccessToolbar.html#Syncfusion_Maui_Ribbon_SfRibbonQuickAccessToolbar_MoreCommandsRequested), and [`BackButtonClick`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbonBackstage.html#Syncfusion_Maui_Ribbon_SfRibbonBackstage_BackButtonClick) events to interact with the Ribbon and its elements. It also provides the [`ExportState`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_ExportState), [`ImportState`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_ImportState_Syncfusion_Maui_Ribbon_RibbonState_), `SelectItem`, `Pin`, `Unpin`, and `IsPinned` methods.
-
-The examples in this document use the following namespace declaration.
-
-{% tabs %}
-{% highlight XAML %}
-
-xmlns:ribbon="clr-namespace:Syncfusion.Maui.Ribbon;assembly=Syncfusion.Maui.Ribbon"
-
-{% endhighlight %}
-{% highlight C# %}
-
-using Syncfusion.Maui.Ribbon;
-
-{% endhighlight %}
-{% endtabs %}
 
 ## Events
 
@@ -346,7 +329,6 @@ The `ImportState` method of the [`SfRibbon`](https://help.syncfusion.com/cr/maui
 * The minimized state is restored only when [`AllowMinimize`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_AllowMinimize) is `true`.
 * The quick access toolbar settings are not applied when the [`QuickAccessToolbar`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_QuickAccessToolbar) is set by the application.
 * A `null` state changes nothing.
-* An `ArgumentOutOfRangeException` is thrown when the active layout mode of the state is not allowed by [`LayoutModeOptions`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ribbon.SfRibbon.html#Syncfusion_Maui_Ribbon_SfRibbon_LayoutModeOptions).
 
 The following code sample exports the state of the Ribbon and applies it again.
 
