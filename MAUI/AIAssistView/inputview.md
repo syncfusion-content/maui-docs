@@ -674,7 +674,7 @@ public class ViewModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-#### Selected prompt command
+#### Selecting a prompt command
 
 The [SelectedPromptCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_SelectedPromptCommand) property returns the active command, or `null` when no command is active. The control sets it when the user selects a command, and it stays set until the user edits or deletes that text.
 
@@ -876,7 +876,7 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-### Selected thinking mode
+### Selecting a thinking mode
 
 The [SelectedThinkingMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_SelectedThinkingMode) property holds the option that the user picked. The control sets it when the user selects an option, and your view model can read it or set a default.
 
@@ -1063,6 +1063,7 @@ public partial class MainPage : ContentPage
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
         ViewModel viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
         SfModelPicker? modelPicker = sfAIAssistView.ModelPicker;
         if (modelPicker is not null)
         {
@@ -1111,21 +1112,30 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfModelPicker picker = new SfModelPicker();
-        picker.SelectedModelTemplate = new DataTemplate(() =>
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        var viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        SfModelPicker? picker = sfAIAssistView.ModelPicker;
+        if (picker is not null)
         {
-            Image icon = new Image { HeightRequest = 16 };
-            icon.SetBinding(Image.SourceProperty, "Icon");
+            picker.Models = viewModel.Models;
+            picker.SelectedModel = viewModel.Models[0];
+            picker.SelectedModelTemplate = new DataTemplate(() =>
+            {
+                Image icon = new Image { HeightRequest = 16 };
+                icon.SetBinding(Image.SourceProperty, "Icon");
 
-            Label name = new Label { VerticalOptions = LayoutOptions.Center };
-            name.SetBinding(Label.TextProperty, "DisplayName");
+                Label name = new Label { VerticalOptions = LayoutOptions.Center };
+                name.SetBinding(Label.TextProperty, "DisplayName");
 
-            HorizontalStackLayout layout = new HorizontalStackLayout { Spacing = 6 };
-            layout.Children.Add(icon);
-            layout.Children.Add(name);
-            return layout;
-        });
-        this.Content = picker;
+                HorizontalStackLayout layout = new HorizontalStackLayout { Spacing = 6 };
+                layout.Children.Add(icon);
+                layout.Children.Add(name);
+                return layout;
+            });
+        }
+
+        this.Content = sfAIAssistView;
     }
 }
 
@@ -1148,24 +1158,33 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        SfModelPicker picker = new SfModelPicker();
-        picker.ModelItemTemplate = new DataTemplate(() =>
+        SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        var viewModel = new ViewModel();
+        sfAIAssistView.BindingContext = viewModel;
+        SfModelPicker? picker = sfAIAssistView.ModelPicker;
+        if (picker is not null)
         {
-            Label name = new Label { VerticalOptions = LayoutOptions.Center };
-            name.SetBinding(Label.TextProperty, "DisplayName");
+            picker.Models = viewModel.Models;
+            picker.SelectedModel = viewModel.Models[0];
+            picker.ModelItemTemplate = new DataTemplate(() =>
+            {
+                Label name = new Label { VerticalOptions = LayoutOptions.Center };
+                name.SetBinding(Label.TextProperty, "DisplayName");
 
-            Label consumption = new Label();
-            consumption.SetBinding(Label.TextProperty, "Consumption");
-            Grid.SetColumn(consumption, 1);
+                Label consumption = new Label();
+                consumption.SetBinding(Label.TextProperty, "Consumption");
+                Grid.SetColumn(consumption, 1);
 
-            Grid grid = new Grid { Padding = new Thickness(16, 8) };
-            grid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Star });
-            grid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
-            grid.Children.Add(name);
-            grid.Children.Add(consumption);
-            return grid;
-        });
-        this.Content = picker;
+                Grid grid = new Grid { Padding = new Thickness(16, 8) };
+                grid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Star });
+                grid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
+                grid.Children.Add(name);
+                grid.Children.Add(consumption);
+                return grid;
+            });
+        }
+
+        this.Content = sfAIAssistView;
     }
 }
 
@@ -1178,11 +1197,11 @@ The context usage indicator shows how much of the model's context window the con
 
 The control does not count tokens. Your app supplies the numbers as an [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) value, and the indicator shows it. The [ContextUsageIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ContextUsageIndicator) property returns the indicator that `SfAIAssistView` hosts in its footer.
 
-### Usage
+### Updating context usage
 
 [Usage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_Usage) holds the current value. Assign a new value each time the conversation's usage changes. A value with a context window above zero shows the indicator. Assign `null`, or a value without a context window, to hide it.
 
-### Assist context usage
+### Configuring context usage
 
 [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html) is the value that you pass to `Usage`. Its constructor takes the parameters below. Only `conversationId` is required. Pass `null` for a count that your app does not know, and the indicator omits that value.
 
@@ -1343,7 +1362,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Warning threshold
+#### Setting the warning threshold
 
 [WarningThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_WarningThreshold) sets the occupancy percentage at which the indicator shows a warning. The default value is 80. The value must be above zero and below `CriticalThreshold`. A value outside that range is replaced by the default, and the control writes the rejected value to the debug trace.
 
@@ -1358,6 +1377,7 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.Usage = new AssistContextUsage("conversation-1", contextTokens: 100000, contextWindow: 128000);
         sfAIAssistView.ContextUsageIndicator.WarningThreshold = 70;
         this.Content = sfAIAssistView;
     }
@@ -1366,7 +1386,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Critical threshold
+#### Setting the critical threshold
 
 [CriticalThreshold](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_CriticalThreshold) sets the occupancy percentage at which the indicator shows a critical state. The default is 95. The value must be above `WarningThreshold` and at most 100. A value outside that range is replaced by the default, and the control writes the rejected value to the debug trace.
 
@@ -1381,6 +1401,7 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
+        sfAIAssistView.ContextUsageIndicator.Usage = new AssistContextUsage("conversation-1", contextTokens: 125000, contextWindow: 128000);
         sfAIAssistView.ContextUsageIndicator.CriticalThreshold = 90;
         this.Content = sfAIAssistView;
     }
@@ -1389,7 +1410,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Usage percentage
+#### Calculating context usage percentage
 
 [UsagePercentage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage) returns the occupied share of the context window as a percentage. For example, 2500 tokens in a 128000-token window give about 1.95. The value can exceed 100 when the conversation is larger than the window. It is `null` when the occupied tokens or the window are unknown.
 
@@ -1404,7 +1425,7 @@ public partial class MainPage : ContentPage
     {
         InitializeComponent();
         SfAIAssistView sfAIAssistView = new SfAIAssistView();
-        sfAIAssistView.ContextUsageIndicator.Usage = new AssistContextUsage("conversation-1", contextTokens: 2500, contextWindow: 128000);
+        sfAIAssistView.ContextUsageIndicator.Usage = new AssistContextUsage("conversation-1", contextTokens: 25000, contextWindow: 128000);
         double? percentage = sfAIAssistView.ContextUsageIndicator.UsagePercentage;
         System.Diagnostics.Debug.WriteLine($"Context used: {percentage:F2}%");
         this.Content = sfAIAssistView;
@@ -1414,7 +1435,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-#### Restore usage
+#### Restoring previous context usage
 
 [RestoreUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_RestoreUsage) sets a saved value as the current usage. It closes the details panel. The change is reported as usual, through the `UsageUpdated` event or the `UsageUpdatedCommand`. The control does not save the value, so keep it in your own storage and pass it back when the page loads.
 
@@ -1532,8 +1553,6 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 ## Events and commands
-
-The input view raises the following events and runs the following commands. Events are listed first, followed by commands.
 
 ### Request event
 

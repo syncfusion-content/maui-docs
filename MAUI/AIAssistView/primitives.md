@@ -242,7 +242,7 @@ The following table lists the properties of `SfPromptInputView`. Each property i
 
 Input suggestions help the user while they type. The view offers three kinds: auto suggestions, slash commands, and topic mentions.
 
-#### Auto suggestions
+#### Displaying auto suggestions
 
 Auto suggestions are a list of `PromptSuggestion` items that the overlay shows while the user types. Set the list on the `AutoSuggestions` property of the `PromptAutoSuggestionOverlay`. The overlay appears when the user has typed at least the number of characters set by `MinimumPrefixCharacters`, and the request waits for `SuggestionOpenDelay` milliseconds. Selecting a suggestion runs `ItemSelectedCommand`. When `CancelRequest` is `true`, which is the default, the view places the suggestion text in the editor. When it is `false`, the view sends the suggestion as the prompt.
 
@@ -279,7 +279,7 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-#### Slash commands
+#### Configuring slash commands
 
 A slash command is a `PromptInputCommand`. The command list opens when the user types `/` at the start of the text or after a space or a new line. Set the list on the `PromptInputCommandItemsSource` property. When the user selects a command, the view replaces the typed command text with `/` followed by the `Name` of the command, and it sets `SelectedPromptInputCommand`.
 
@@ -310,7 +310,7 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-#### Topic mentions
+#### Adding topic mentions
 
 A topic mention is a `PromptTopicItem`. The topic list opens when the user types `#`. Set the list on the `PromptTopicItemsSource` property. When the user selects a topic, the view inserts the topic into the prompt in place of the `#` mention, and it raises the `TopicSelected` event.
 
@@ -342,6 +342,10 @@ public class ViewModel
 {% endtabs %}
 
 ### Prompt input view customization
+
+#### Send button template
+
+The `SfPromptInputView` control allows you to fully customize the request button's appearance using the `SendButtonTemplate` property. This property lets you define a custom layout and style for the request button.
 
 #### Stop responding template
 
@@ -820,7 +824,7 @@ The view also has these methods.
 </tr>
 </table>
 
-### Agents
+### Configuring agents
 
 An agent is an `AssistAgent`. The `Agents` property lists the agents that the user can choose from in the drawer. Each agent has these properties:
 
@@ -1208,7 +1212,7 @@ The following table lists the public members of `SfModelPicker`.
 </tr>
 </table>
 
-### Model info
+### Configuring model information
 
 Each [ModelInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ModelInfo.html) has these properties:
 
@@ -1277,52 +1281,6 @@ public partial class MainPage : ContentPage
         picker.Models = viewModel.Models;
         picker.SelectedModel = viewModel.SelectedModel;
         this.Content = picker;
-    }
-}
-
-{% endhighlight %}
-{% endtabs %}
-
-#### Anchor view
-
-[AnchorView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfModelPicker.html#Syncfusion_Maui_AIAssistView_SfModelPicker_AnchorView) sets the view that the popup positions itself against. By default, the popup appears next to the picker's own button. The picker still opens when its button is tapped. Set `AnchorView` to position the popup against another view, such as a label above the picker.
-
-The following example anchors the popup to a label below the picker:
-
-{% tabs %}
-{% highlight xaml hl_lines="8 9" %}
-
-<ContentPage.BindingContext>
-    <local:ViewModel />
-</ContentPage.BindingContext>
-    
-<VerticalStackLayout Spacing="12">
-    <syncfusion:SfModelPicker x:Name="picker"
-                              Models="{Binding Models}"
-                              AnchorView="{x:Reference modelLabel}" />
-    <Label x:Name="modelLabel" Text="Model" />
-</VerticalStackLayout>
-
-{% endhighlight %}
-{% highlight c# hl_lines="13" %}
-
-using Syncfusion.Maui.AIAssistView;
-
-public partial class MainPage : ContentPage
-{
-    public MainPage()
-    {
-        InitializeComponent();
-        Label modelLabel = new Label { Text = "Model" };
-        SfModelPicker picker = new SfModelPicker();
-        ViewModel viewModel = new ViewModel();
-        picker.BindingContext = viewModel;
-        picker.Models = viewModel.Models;
-        picker.AnchorView = modelLabel;
-        VerticalStackLayout layout = new VerticalStackLayout { Spacing = 12 };
-        layout.Children.Add(picker);
-        layout.Children.Add(modelLabel);
-        this.Content = layout;
     }
 }
 
@@ -1538,7 +1496,7 @@ The following table lists the public members of `SfContextUsageIndicator`.
 
 N> `Open` does nothing until the indicator is attached, visible, enabled, and measured. Call it after the page appears, not in the constructor.
 
-### Usage snapshot
+### Configuring context usage
 
 Create the snapshot with [AssistContextUsage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistContextUsage.html). Only `conversationId` is required. Pass `null` for a count that your app does not know. The constructor never throws. It replaces a negative count or a non-positive context window with zero, and it writes each replacement to the debug trace. The parameters are:
 
@@ -1620,7 +1578,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Open and close
+### Opening and closing the panel
 
 `Open` shows the details panel, and `Close` hides it. Both methods are public, and you call them from code-behind. `Close` does not change the usage or any other state, and you can call it more than once.
 
@@ -1668,7 +1626,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Restore usage
+### Restoring previous context usage
 
 `RestoreUsage` replaces the current snapshot with a saved one. It closes the details panel, and it does not announce a threshold crossing. The method still raises the `UsageUpdated` event. The control does not store snapshots, so keep the saved value in your own storage. The method is called from code-behind.
 
@@ -1704,7 +1662,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Usage percentage
+### Calculating context usage percentage
 
 [UsagePercentage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfContextUsageIndicator.html#Syncfusion_Maui_AIAssistView_SfContextUsageIndicator_UsagePercentage) returns the occupied share of the context window as a percentage. The value can exceed `100`. It returns `null` when the occupied tokens or the window are unknown.
 
@@ -1959,15 +1917,13 @@ The [SfCitationViewer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAss
 
 `SfAIAssistView` uses this chip inside its responses. This section covers the standalone chip, which you place in your own layout.
 
-### Sources
+### Managing citation sources
 
 [Sources](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_Sources) is a list of [SourceInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SourceInfo.html) objects. Each source has a `Url` and a `Title`. Use an `ObservableCollection<SourceInfo>` so that the chip updates when you add or remove sources. Setting `Sources` to `null` stores an empty collection.
 
-### Source preview view
+### Displaying source previews
 
 [SourcePreviewView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfCitationViewer.html#Syncfusion_Maui_AIAssistView_SfCitationViewer_SourcePreviewView) is the view that lists the sources. The chip creates the view and keeps it up to date as `Sources` changes. The chip does not place the view in its own layout, so add it to your page to show the list. Tapping a source in the list raises the `Clicked` event with that source.
-
-The XAML and the code-behind each declare a `ContentView` below the chip. XAML cannot assign the view, so the code-behind sets the host content to `SourcePreviewView`.
 
 ### Events
 
@@ -2377,19 +2333,19 @@ The following table lists the public members of `SfAgentTrace`.
 
 The [AssistAgentActivityContainerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html) shows the activity of one agent message: its tool calls, approval requests, and text. Place it in any layout to show agent activity outside `SfAIAssistView`.
 
-### Render activity message
+### Rendering activity messages
 
 [RenderActivityMessage](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_RenderActivityMessage_Syncfusion_Maui_AIAssistView_IAssistItem_System_Action_Syncfusion_Maui_AIAssistView_AssistMessagePartItem_System_String_System_Object__) draws each part of an `IAssistItem` in order. Each part is routed to the view that suits its type. The optional handler receives the part, the name of the action, and a payload when the user interacts with a part.
 
-### Show approval request
+### Displaying tool approval requests
 
 [ShowApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_ShowApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) adds an approval card for a tool call to the container. The `offeredScopes` argument sets the choices the user can pick. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback runs when the user decides.
 
-### Clear
+### Clearing activity views
 
 [Clear](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.AssistAgentActivityContainerView.html#Syncfusion_Maui_AIAssistView_AssistAgentActivityContainerView_Clear) removes all activity views from the container. Call it before the container shows a new run.
 
-### Safe template presenter
+### Template rendering fallback
 
 The [SafeTemplatePresenterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SafeTemplatePresenterView.html) wraps a custom template or dynamic content. When the content fails to render, the view shows its `FallbackContent` in place of the content.
 
@@ -2665,6 +2621,6 @@ The [ToolApprovalCardView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.A
 
 [BindToApprovalRequest](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalCardView.html#Syncfusion_Maui_AIAssistView_ToolApprovalCardView_BindToApprovalRequest_Syncfusion_Maui_AIAssistView_AssistToolCallPartItem_System_Collections_Generic_IReadOnlyList_Syncfusion_Maui_AIAssistView_ApprovalScope__System_Nullable_System_Int32__System_Action_Syncfusion_Maui_AIAssistView_ApprovalResult_Syncfusion_Maui_AIAssistView_ApprovalScope_System_String__) connects the card to a tool call. The `offeredScopes` argument sets the choices. The optional `timeoutSeconds` argument sets how long the request waits for a decision, and it defaults to 20 seconds. The callback receives the result, the scope, and the reason when the user decides.
 
-### Group view
+### Managing multiple tool approvals
 
 The [ToolApprovalGroupView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ToolApprovalGroupView.html) shows several pending tool calls in one card. Its `ItemsSource` takes the tool calls to show, and its `Clear()` method removes them from the card. The card also offers one action to allow all the requests and one action to deny all of them.

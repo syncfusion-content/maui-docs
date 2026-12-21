@@ -81,7 +81,7 @@ The default error view shows only the localized text for the category. Set `Assi
 
 N> To clear an error, set `Error` to `null`.
 
-## Assist error
+## Defining assist errors
 
 An `AssistError` describes one failure. Create it with one defined `AssistErrorCategory` value. Combined flags are not allowed.
 
@@ -337,7 +337,7 @@ To stop automatic retries, cancel the `ItemRetrying` event for the `Automatic` t
 
 Set the [ReAuthenticationHandler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ReAuthenticationHandler) property to a function that refreshes the user's sign-in. The function receives the `AssistError` and a `CancellationToken`, and returns a `Task<bool>`. Return `true` to retry the request once. Return `false`, or let the call exceed `ReAuthenticationTimeout` (default `30` seconds), to keep the error on screen.
 
-## Offline queue
+## Queuing requests while offline
 
 The view tracks connectivity from the `IsOffline` property. It combines platform connectivity signals, the outcome of recent requests, and an optional `ConnectivityProbe`. The view calls `IsServiceReachableAsync` on the probe while it is offline. After a failed check, it waits 2 seconds, then doubles the wait each time, up to 30 seconds.
 
@@ -403,7 +403,7 @@ The `ErrorMessage` property on `AssistItem` and `IAssistItem` is obsolete. Exist
 
 When both properties are set, the view uses `Error` and ignores `ErrorMessage`. An `ErrorMessage` string with no `Error` maps to the `Unknown` category, which allows retries.
 
-## Accessibility
+## Accessible error notifications
 
 The view announces each new error, each retry, and the moment a retry becomes available to screen readers.
 

@@ -754,8 +754,6 @@ public partial class MainPage : ContentPage
 
 ### Events
 
-The view raises three events around the details panel. Each event has its own example.
-
 #### Response log opening event
 
 The [ResponseLogOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ResponseLogOpening) event is raised before the panel opens. The [ResponseLogOpeningEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.ResponseLogOpeningEventArgs.html) provide the `AssistItem` and the `ResponseLog` for the response. Set `Cancel` to `true` to keep the panel closed. The handler runs synchronously, so it cannot wait for asynchronous work. The following example keeps the panel closed for responses without a model name.
