@@ -907,13 +907,13 @@ N> **Interaction**: On desktop (Windows, macOS), hover over a request to reveal 
 By default, a processing indicator is displayed when a request is added to indicate that the response is being generated. To disable it, set the [ShowResponseLoader](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_ShowResponseLoader) property to `false`
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAIAssistView x:Name="sfAIAssistView"
                            ShowResponseLoader="False"/>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+{% highlight c# hl_lines="10" %}
 
 using Microsoft.Maui.Controls;
 using Syncfusion.Maui.AIAssistView;
@@ -969,7 +969,7 @@ public partial class MainPage : ContentPage
 The [LoadingMessages](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html#Syncfusion_Maui_AIAssistView_SfAIAssistView_LoadingMessages) property sets the messages that the `Text` indicator rotates through. The control changes the message at a fixed interval. By default, it uses the localized messages "Understanding request", "Drafting response", and "Almost ready". If the collection is null or empty, the control shows a single built-in message.
 
 {% tabs %}
-{% highlight xaml hl_lines="1 2 3 4 5" %}
+{% highlight xaml hl_lines="2" %}
 
 <syncfusion:SfAIAssistView LoadingIndicatorType="Text">
     <syncfusion:SfAIAssistView.LoadingMessages>
@@ -981,7 +981,7 @@ The [LoadingMessages](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssi
 </syncfusion:SfAIAssistView>
 
 {% endhighlight %}
-{% highlight c# hl_lines="10 11 13 14" %}
+{% highlight c# hl_lines="11" %}
 
 using System.Collections.Generic;
 using Syncfusion.Maui.AIAssistView;
@@ -1429,7 +1429,7 @@ The AI AssistView control allows you to customize the appearance and content of 
 </syncfusion:SfAIAssistView>
 
 {% endhighlight %}
-{% highlight c# hl_lines="12 14 15" %}
+{% highlight c# hl_lines="12" %}
 
 using Microsoft.Maui;
 using Microsoft.Maui.Controls;
