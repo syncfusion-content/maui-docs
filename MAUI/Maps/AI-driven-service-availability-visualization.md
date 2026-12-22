@@ -360,7 +360,7 @@ On a wide screen, the page also shows a summary with the High, Moderate, and Low
 
 ## Output
 
-![AI-Powered Geographic Service Availability Visualization](images/smart-ai-solutions/ai-powered-service-availability-visualization.gif)
+![AI-Powered Geographic Service Availability Visualization](images/smart-ai-solutions/service-availability-visualization.gif)
 
 You can find the complete sample from this [link](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/Maps).
 
