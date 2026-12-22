@@ -374,12 +374,12 @@ public class CustomTreeGridSearchController : TreeGridSearchController
 
 ## Obtain the Search Records
 
-You can get the matched records by using the [GetSearchRecords]() method of the `TreeGridSearchController`. This method returns a `List<TreeGridSearchCellInfo>`. It returns an empty list when the `SearchText` is empty. Each [TreeGridSearchCellInfo]() provides the following properties:
+You can get the matched records by using the [GetSearchRecords](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchController.html#Syncfusion_Maui_TreeGrid_TreeGridSearchController_GetSearchRecords) method of the `TreeGridSearchController`. This method returns a `List<TreeGridSearchCellInfo>`. It returns an empty list when the `SearchText` is empty. Each [TreeGridSearchCellInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchCellInfo.html) provides the following properties:
 
 | Property | Type | Description |
 |---|---|---|
-| [Record]() | `object?` | The data object that is associated with the matched row. |
-| [ColumnCollection]() | `List<TreeGridColumn>` | The columns in the row that match the search text. |
+| [Record](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchCellInfo.html#Syncfusion_Maui_TreeGrid_TreeGridSearchCellInfo_Record) | `object?` | The data object that is associated with the matched row. |
+| [ColumnCollection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridSearchCellInfo.html#Syncfusion_Maui_TreeGrid_TreeGridSearchCellInfo_ColumnCollection) | `List<TreeGridColumn>` | The columns in the row that match the search text. |
 
 {% tabs %}
 {% highlight c# %}
