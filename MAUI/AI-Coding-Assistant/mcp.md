@@ -75,7 +75,7 @@ Create a configuration file in your project folder to install the server for you
 {% endhighlight %}
 {% highlight bash tabtitle="BoldCreate" %}
 
-// Create a `.boldcreate/mcp.json` file in your workspace:
+// For BoldCreate desktop application create a `.boldcreate/mcp.json` file in the root of your workspace:
 
 {
   "servers": {
