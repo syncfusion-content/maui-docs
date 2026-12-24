@@ -20,6 +20,8 @@ N> **Prerequisite:** Ensure that the required NuGet packages are installed, the 
 
 Before proceeding, ensure that Azure OpenAI is configured and integrated with your .NET MAUI application. Refer to the [Azure OpenAI integration prerequisites](https://help.syncfusion.com/maui/smartaisolutions/prerequisites).
 
+To ensure consistent and structured output, the AI model uses a system prompt to process the request and return a JSON response. The response is then used to visualize service availability information on the map.
+
 {% tabs %}
 {% highlight c# %}
 
