@@ -12,7 +12,7 @@ appliesto: UI Component Suite, Chart SDK
 
 ## Polar stacked column chart
 
-To display a stacked column series in a polar chart, instantiate the [PolarStackingColumnSeries]() and include it in the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) collection property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html).
+To display a stacked column series in a polar chart, instantiate the [PolarStackingColumnSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarStackingColumnSeries.html) and include it in the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) collection property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html).
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfPolarChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/polar-charts/getting-started)** guide.
 
@@ -104,9 +104,9 @@ this.Content = chart;
 
 ## Spacing and width
 
-The [Spacing]() property is used to change the spacing between two segments. The default value of the spacing is `0`, and the value ranges from 0 to 1. Here, 1 and 0 correspond to 100% and 0% of the available space, respectively. 
+The [Spacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarColumnSeriesBase.html#Syncfusion_Maui_Charts_PolarColumnSeriesBase_Spacing) property is used to change the spacing between two segments. The default value of the spacing is `0`, and the value ranges from 0 to 1. Here, 1 and 0 correspond to 100% and 0% of the available space, respectively. 
 
-The [Width]() property is used to change the width of the rectangle. The default value of the width is `0.8`, and the value ranges from 0 to 1.
+The [Width](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarColumnSeriesBase.html#Syncfusion_Maui_Charts_PolarColumnSeriesBase_Width) property is used to change the width of the rectangle. The default value of the width is `0.8`, and the value ranges from 0 to 1.
 
 The following code example demonstrates how to apply the `Spacing` and `Width` properties in a polar stacking column series.
 
@@ -202,9 +202,9 @@ this.Content = chart;
 
 Each series in a polar stacked chart with several series may be difficult to compare. To solve that problem, grouping is used.
 
-The [GroupingLabel]() property is used to group the series, which allows users to assign a label to each polar stacked column series. This label identifies the specific group to which the polar stacked column series belongs and can be used to group similar series.
+The [GroupingLabel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarStackingColumnSeries.html#Syncfusion_Maui_Charts_PolarStackingColumnSeries_GroupingLabel) property is used to group the series, which allows users to assign a label to each polar stacked column series. This label identifies the specific group to which the polar stacked column series belongs and can be used to group similar series.
 
-N> If the [GroupingLabel]() is not provided, the polar stacked column will consider all series as a single group.
+N> If the [GroupingLabel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarStackingColumnSeries.html#Syncfusion_Maui_Charts_PolarStackingColumnSeries_GroupingLabel) is not provided, the polar stacked column will consider all series as a single group.
 
 {% tabs %}
 

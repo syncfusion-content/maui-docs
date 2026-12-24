@@ -11,15 +11,15 @@ appliesto: UI Component Suite, Chart SDK
 
 # Axis Line in .NET MAUI Surface Chart
 
-The axis line marks the edge of an axis in the chart area. To customize its appearance, use the [AxisLineStyle]() property of the axis. This property accepts a [SurfaceLineStyle]() object, which lets you customize the line's color, width, and dash pattern.
+The axis line marks the edge of an axis in the chart area. To customize its appearance, use the [AxisLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_AxisLineStyle) property of the axis. This property accepts a [SurfaceLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLineStyle.html) object, which lets you customize the line's color, width, and dash pattern.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 The `SurfaceLineStyle` object has the following properties.
 
-* [Stroke](): Gets or sets the color of the line.
-* [StrokeWidth](): Gets or sets the width of the line. The default value is 2.
-* [StrokeDashArray](): Gets or sets the dash pattern of the line.
+* [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLineStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLineStyle_Stroke): Gets or sets the color of the line.
+* [StrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLineStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLineStyle_StrokeWidth): Gets or sets the width of the line. The default value is 2.
+* [StrokeDashArray](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceLineStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceLineStyle_StrokeDashArray): Gets or sets the dash pattern of the line.
 
 {% tabs %}
 

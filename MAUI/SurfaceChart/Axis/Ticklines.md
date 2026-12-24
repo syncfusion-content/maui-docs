@@ -13,15 +13,15 @@ appliesto: UI Component Suite, Chart SDK
 
 Tick marks are short lines on an axis that indicate label positions. By default, they extend outward from the axis line. Major ticks mark the axis intervals, and minor ticks can appear between them.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 ## Major Tick Style
 
-Use the [MajorTickStyle]() property of an axis to customize the major ticks. The property accepts a [SurfaceTickStyle]() object with the following properties.
+Use the [MajorTickStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_MajorTickStyle) property of an axis to customize the major ticks. The property accepts a [SurfaceTickStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceTickStyle.html) object with the following properties.
 
-* [Stroke](): Gets or sets the color of the tick.
-* [StrokeWidth](): Gets or sets the width of the tick.
-* [TickSize](): Gets or sets the length of the tick. The default value is `8`.
+* [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceTickStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceTickStyle_Stroke): Gets or sets the color of the tick.
+* [StrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceTickStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceTickStyle_StrokeWidth): Gets or sets the width of the tick.
+* [TickSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceTickStyle.html#Syncfusion_Maui_SurfaceChart_SurfaceTickStyle_TickSize): Gets or sets the length of the tick. The default value is `8`.
 
 {% tabs %}
 
@@ -64,7 +64,7 @@ this.Content = surfaceChart;
 
 ## Minor Ticks
 
-Use the [MinorTicksPerInterval]() property to set how many minor ticks appear between each pair of major ticks. Its default value is `0`, so no minor ticks are drawn. Use the [MinorTickStyle]() property to customize their appearance. The default `TickSize` for a minor tick is `3`.
+Use the [MinorTicksPerInterval](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_MinorTicksPerInterval) property to set how many minor ticks appear between each pair of major ticks. Its default value is `0`, so no minor ticks are drawn. Use the [MinorTickStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SurfaceAxis.html#Syncfusion_Maui_SurfaceChart_SurfaceAxis_MinorTickStyle) property to customize their appearance. The default `TickSize` for a minor tick is `3`.
 
 {% tabs %}
 

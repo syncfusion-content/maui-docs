@@ -12,7 +12,7 @@ appliesto: UI Component Suite, Chart SDK
 
 ## Radar column chart
 
-To display an column series in a radar chart, instantiate the [PolarColumnSeries](), set the [GridLineType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_GridLineType) property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html) to `Polygon`, and add the series to the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) collection. The polygon grid lines create the radar chart appearance.
+To display an column series in a radar chart, instantiate the [PolarColumnSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarColumnSeries.html), set the [GridLineType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_GridLineType) property of [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html) to `Polygon`, and add the series to the [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) collection. The polygon grid lines create the radar chart appearance.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfPolarChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/polar-charts/getting-started)** guide.
 
@@ -68,9 +68,9 @@ this.Content = chart;
 
 ## Spacing and width
 
-The [Spacing]() property is used to change the spacing between two segments. The default value of the spacing is `0`, and the value ranges from 0 to 1. Here, 1 and 0 correspond to 100% and 0% of the available space, respectively. 
+The [Spacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarColumnSeriesBase.html#Syncfusion_Maui_Charts_PolarColumnSeriesBase_Spacing) property is used to change the spacing between two segments. The default value of the spacing is `0`, and the value ranges from 0 to 1. Here, 1 and 0 correspond to 100% and 0% of the available space, respectively. 
 
-The [Width]() property is used to change the width of the rectangle. The default value of the width is `0.8`, and the value ranges from 0 to 1.
+The [Width](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarColumnSeriesBase.html#Syncfusion_Maui_Charts_PolarColumnSeriesBase_Width) property is used to change the width of the rectangle. The default value of the width is `0.8`, and the value ranges from 0 to 1.
 
 The following code example demonstrates how to apply the `Spacing` and `Width` properties in a polar column series.
 
@@ -114,7 +114,7 @@ this.Content = chart;
 
 ## Corner radius
 
-The [CornerRadius]() property is used to apply rounded corners to the segments of a [PolarColumnSeries]().
+The [CornerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarColumnSeries.html#Syncfusion_Maui_Charts_PolarColumnSeries_CornerRadius) property is used to apply rounded corners to the segments of a [PolarColumnSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarColumnSeries.html).
 
 The following code example demonstrates how to apply the `CornerRadius` property in a polar column series.
 
