@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Geographic Service Availability Visualization in .NET MAUI Maps
+title: Geographic Service Availability Visualization in .NET MAUI Maps | Syncfusion®
 description: Learn how to use Maps shape layer to color regions by the availability of essential services such as healthcare, sports.
 platform: MAUI
 control: SfMaps
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite
 ---
 
-# Geographic Service Availability Visualization in .NET MAUI Maps | Syncfusion
+# Geographic Service Availability Visualization in .NET MAUI Maps
 
 This document provides a guide to implementing AI-powered geographic service availability visualization with the Syncfusion [.NET MAUI Maps](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html?tabs=tabid-1) control. It demonstrates how to use **Azure OpenAI** to interpret a natural language question and classify each region as High, Moderate, or Low availability. The shape layer then fills each region with the matching color.
 
