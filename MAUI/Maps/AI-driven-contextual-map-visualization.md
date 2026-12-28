@@ -491,6 +491,6 @@ The results list is a `CollectionView` whose `SelectedItem` is two-way bound to 
 {% endhighlight %}
 {% endtabs %}
 
-![AI-Powered Contextual Map Visualization](images/smart-ai-solutions/ai-powered-contextual-map-visualization.gif)
+![AI-Powered Contextual Map Visualization](images/smart-ai-solutions/contextual-map-visualization.gif)
 
 You can find the complete sample from this [link](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/Map).
