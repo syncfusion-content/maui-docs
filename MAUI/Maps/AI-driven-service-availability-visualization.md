@@ -1,16 +1,16 @@
 ---
 layout: post
 title: Geographic Service Availability Visualization in .NET MAUI Maps
-description: Learn how to use Maps shape layer to color regions by the availability of essential services.
+description: Learn how to use Maps shape layer to color regions by the availability of essential services such as healthcare, sports.
 platform: MAUI
 control: SfMaps
 documentation: ug
 appliesto: UI Component Suite
 ---
 
-# Geographic Service Availability Visualization in .NET MAUI Maps
+# Geographic Service Availability Visualization in .NET MAUI Maps | Syncfusion
 
-This document provides a guide to implementing AI-powered geographic service availability visualization with the Syncfusion [.NET MAUI Maps](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html) control. It demonstrates how to use **Azure OpenAI** to interpret a natural language question and classify each region as High, Moderate, or Low availability. The shape layer then fills each region with the matching color.
+This document provides a guide to implementing AI-powered geographic service availability visualization with the Syncfusion [.NET MAUI Maps](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html?tabs=tabid-1) control. It demonstrates how to use **Azure OpenAI** to interpret a natural language question and classify each region as High, Moderate, or Low availability. The shape layer then fills each region with the matching color.
 
 The sample divides Chennai, India, into eight regions and covers four service categories: Health care, Sports, Education, and Public Transport. A user types a question such as *"Show health care availability across Chennai."* Azure OpenAI converts the text into a structured search intent. The application calculates facility density and nearest distance for every region in C#. Azure OpenAI then classifies each region from those metrics and writes a short insight. The model never sees the facility list and never calculates numbers. The application validates every response before it updates the map.
 

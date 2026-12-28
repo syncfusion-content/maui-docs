@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite
 ---
 
-# Contextual Map Visualization in .NET MAUI Maps
+# Contextual Map Visualization in .NET MAUI Maps | Syncfusion
 
 This document provides a guide to implementing AI-powered contextual map visualization with the Syncfusion [.NET MAUI Maps](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html) control. It demonstrates how to use **Azure OpenAI** to interpret a natural language place search, filter and sort a local data set, and render the matches as markers whose color and label change according to what the user asked for.
 
