@@ -70,8 +70,8 @@ The table below outlines the available column types with their respective render
 <td>Display a value from a list of items and edit it using a combo box.</td>
 </tr>
 <tr>
-<td>{{'[TreeGridPickerColumn]()'| markdownify }}</td>
-<td>{{'[TreeGridPickerCellRenderer]()'| markdownify }}</td>
+<td>{{'[TreeGridPickerColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html)'| markdownify }}</td>
+<td>{{'[TreeGridPickerCellRenderer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerCellRenderer.html)'| markdownify }}</td>
 <td>Picker</td>
 <td>Display a value from a list of items and edit it using a picker.</td>
 </tr>
@@ -1224,7 +1224,7 @@ this.Content = treeGrid;
 
 ## TreeGridPickerColumn
 
-The [TreeGridPickerColumn]() inherits all the properties of `TreeGridColumn`. It displays a value from a list of items in the cell and hosts a [SfPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfPicker.html) in edit mode. Header and cell text are aligned to the start by default. The picker opens as a popup relative to the cell on desktop platforms, and as a dialog with **OK** and **Cancel** buttons on mobile platforms. Set `SfTreeGrid.AllowEditing` to `true` to edit the column.
+The [TreeGridPickerColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html) inherits all the properties of `TreeGridColumn`. It displays a value from a list of items in the cell and hosts a [SfPicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfPicker.html) in edit mode. Header and cell text are aligned to the start by default. The picker opens as a popup relative to the cell on desktop platforms, and as a dialog with **OK** and **Cancel** buttons on mobile platforms. Set `SfTreeGrid.AllowEditing` to `true` to edit the column.
 
 You can populate the picker column with data in the following ways:
 
@@ -1235,7 +1235,7 @@ N> On mobile platforms, the value is written back only when **OK** is tapped, an
 
 ### Collection of primitive types
 
-To display a collection of primitive items in the picker, create a [TreeGridPickerColumn]() and bind its [ItemsSource]() property to a simple collection such as `ObservableCollection<string>`.
+To display a collection of primitive items in the picker, create a [TreeGridPickerColumn](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html) and bind its [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeGrid.TreeGridPickerColumn.html#Syncfusion_Maui_TreeGrid_TreeGridPickerColumn_ItemsSource) property to a simple collection such as `ObservableCollection<string>`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
