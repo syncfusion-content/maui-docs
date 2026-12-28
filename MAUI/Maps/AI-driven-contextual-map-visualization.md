@@ -1,14 +1,14 @@
 ---
 layout: post
-title: AI-Powered Contextual Map Visualization in .NET MAUI Maps | Syncfusion®
-description: Learn how to use Azure OpenAI with the Syncfusion® .NET MAUI Maps control to turn natural language place searches into filtered, sorted, and color-coded map markers.
+title: Contextual Map Visualization in .NET MAUI Maps
+description: Learn how to use Maps control to turn natural language place searches into filtered and color-coded map markers.
 platform: MAUI
 control: SfMaps
 documentation: ug
 appliesto: UI Component Suite
 ---
 
-# AI-Powered Contextual Map Visualization in .NET MAUI Maps
+# Contextual Map Visualization in .NET MAUI Maps
 
 This document provides a guide to implementing AI-powered contextual map visualization with the Syncfusion [.NET MAUI Maps](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html) control. It demonstrates how to use **Azure OpenAI** to interpret a natural language place search, filter and sort a local data set, and render the matches as markers whose color and label change according to what the user asked for.
 
@@ -194,7 +194,7 @@ If any rule fails, an `AIServiceException` is raised and its message is shown in
 
 `LocationSearchService` applies a validated intent to the local data. Results always come from your own data, never from the AI.
 
-- **Distance** is calculated with the Haversine formula from a fixed reference point, the Chennai city center.
+- **Distance** is calculated with the Haver sine formula from a fixed reference point, the Chennai city center.
 - **Filters** cover category, food type, minimum rating (exclusive), maximum distance, and price preference.
 - **Sorting** uses a primary sort and an optional secondary sort. Missing values, such as the rating of a petrol station, sort last, and ties are broken by `Id`.
 
@@ -493,4 +493,4 @@ The results list is a `CollectionView` whose `SelectedItem` is two-way bound to 
 
 ![AI-Powered Contextual Map Visualization](images/smart-ai-solutions/ai-powered-contextual-map-visualization.gif)
 
-You can find the complete sample from this [link](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/Maps).
+You can find the complete sample from this [link](https://github.com/syncfusion/maui-ai-usecase-demos/tree/master/AI%20Solutions/Map).
