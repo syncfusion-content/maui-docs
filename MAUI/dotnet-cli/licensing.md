@@ -63,6 +63,8 @@ After signing out, the next license operation prompts you to sign in again. Sign
 
 Run the activation command from the sample's project directory:
 
+> A user can also activate a Syncfusion license with a one-time reference token. Connect to the Syncfusion remote MCP server to obtain the reference token from the appropriate MCP tool, then run `sfdotnet license activate --token <reference>`. The reference token expires after 10 minutes and is valid for a single activation.
+
 {% tabs %}
 {% highlight bash tabtitle="Bash" %}
 sfdotnet license activate
