@@ -16,6 +16,8 @@ AI Coding Assistant:
 * **The SyncfusionMAUIAssistant MCP Server**
   Processes advanced prompts and returns tailored code suggestions via [MCP-compatible clients](https://modelcontextprotocol.io/clients).
 
+The remote HTTPS connection provides `search_docs`, `get_upgrade_versions`, `get_upgrade_guide`, `get_license_key`, `start_trial`, and the `/upgrade_syncfusion` guided prompt. The local STDIO package provides `search_docs`.
+
 
 ## Getting Started
 
