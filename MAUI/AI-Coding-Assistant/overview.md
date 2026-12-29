@@ -13,15 +13,9 @@ The **Syncfusion<sup style="font-size:70%">&reg;</sup> AI Coding Assistant** are
 
 AI Coding Assistant:
 
-* **The Syncfusion MAUI MCP Server**
-  Provides access to Syncfusion MAUI documentation, APIs, code samples, package upgrade guidance, and license management through [MCP-compatible clients](https://modelcontextprotocol.io/clients).
+* **The SyncfusionMAUIAssistant MCP Server**
+  Processes advanced prompts and returns tailored code suggestions via [MCP-compatible clients](https://modelcontextprotocol.io/clients).
 
-The MCP Server supports two connection options:
-
-* **Remote HTTPS:** Connects to the hosted Syncfusion MCP Server through a Streamable HTTP endpoint. Supported MCP clients provide browser-based OAuth sign-in through Google, Microsoft, or Syncfusion Identity.
-* **STDIO:** Runs the platform MCP Server locally. This connection requires the .NET SDK and a Syncfusion API key.
-
-The remote HTTPS connection provides `search_docs`, `get_upgrade_versions`, `get_upgrade_guide`, `get_license_key`, `start_trial`, and the `upgrade_syncfusion` guided prompt. The STDIO connection provides `search_docs`.
 
 ## Getting Started
 
@@ -32,10 +26,8 @@ To use the AI Coding Assistant, you need:
   - [Commercial License](https://www.syncfusion.com/sales/unlimitedlicense)
   - [Free Community License](https://www.syncfusion.com/products/communitylicense)
   - [Free Trial](https://www.syncfusion.com/account/manage-trials/start-trials)
-* An active [Syncfusion API key](https://syncfusion.com/account/api-key) for the STDIO connection
+* An active [API KEY](https://syncfusion.com/account/api-key)
 * A [MAUI application that includes Syncfusion MAUI](https://help.syncfusion.com/maui/introduction/overview)
-
-For remote HTTPS connections, supported MCP clients authenticate through OAuth. A Syncfusion API key is used only for CI or headless agent access.
 
 ## Unlimited Access
 
