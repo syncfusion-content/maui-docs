@@ -271,7 +271,7 @@ The `upgrade_syncfusion` prompt takes no arguments and guides a project upgrade 
 
 The prompt then prepares a migration plan, including the release steps and the relevant code and package changes. It presents the plan for the user's approval and waits. It proceeds with the upgrade only after the user approves; for upgrades spanning multiple major versions, it requests approval one major-version step at a time. Immediately before the first installation, it records the project's build, type-check, and lint baseline, then stops if later checks reveal failures that were not present in the baseline.
 
-### How to use it
+**How to use it**
 
 In an MCP client that supports prompts, run `/upgrade_syncfusion` in the AI chat and describe your upgrade goal. For example:
 
@@ -284,7 +284,7 @@ In an MCP client that supports prompts, run `/upgrade_syncfusion` in the AI chat
 Copy the full prompt below into the AI chat and include your upgrade goal:
 
 {% promptcards %}
-{% promptcard Full Syncfusion Upgrade Prompt %}
+{% promptcard Syncfusion Upgrade Prompt %}
 Syncfusion Upgrade
  
 Read the project's dependencies: package.json for npm, or the .csproj files for NuGet. Call get_upgrade_versions with the Syncfusion dependencies and the platform the user named or confirmed. If the platform is unclear, ask the user. Never guess.
