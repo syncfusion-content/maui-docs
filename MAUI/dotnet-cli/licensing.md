@@ -97,6 +97,16 @@ sfdotnet license activate --file C:\Users\<username>\keys\syncfusion-license.txt
 
 N> When a license key is supplied through `--file`, the CLI skips sign in and download and registers the keys already in the file. The file path must be absolute.
 
+A user can also activate a Syncfusion license with a one-time reference token. Connect to the Syncfusion remote MCP server to obtain the reference token from the appropriate MCP tool, then run:
+
+{% tabs %}
+{% highlight bash tabtitle="Bash" %}
+sfdotnet license activate --token <reference>
+{% endhighlight %}
+{% endtabs %}
+
+N> The reference token expires after 10 minutes and is valid for a single activation.
+
 ## View installed licenses
 
 To see the licenses cached for the current project, run:
