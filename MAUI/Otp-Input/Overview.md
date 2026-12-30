@@ -9,7 +9,7 @@ documentation: UG
 
 # About Syncfusion® .NET MAUI OTP Input Control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput) (`SfOtpInput`) control is used to capture one-time passwords (OTP) in a structured and user-friendly format. It simplifies the process of entering verification codes received through SMS, email, or authentication apps, improving usability and security in .NET MAUI applications.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput) control is used to capture one-time passwords (OTP) in a structured and user-friendly format. It simplifies the process of entering verification codes received through SMS, email, or authentication apps, improving usability and security in .NET MAUI applications.
 
 ![.NET MAUI OTP Input](images/overview.png)
 
@@ -83,10 +83,10 @@ The following table summarizes the globalization support available in this contr
 
 ## See Also
 
-- Getting Started shows a step‑by‑step guide to begin using the OTP Input control.  
-- Input Types explains the different input modes supported.  
-- Customization describes how to adjust appearance and layout behavior.
-- UI Kit provides interactive demos and ready-made UI examples. 
+- [Getting Started](https://help.syncfusion.com/maui/otp-input/getting-started) shows a step‑by‑step guide to begin using the OTP Input control.  
+- [Input Types](https://help.syncfusion.com/maui/otp-input/input-types) explains the different input modes supported.  
+- [Customization](https://help.syncfusion.com/maui/otp-input/otpinput-customization) describes how to adjust appearance and layout behavior.
+- [UI Kit](https://www.syncfusion.com/demos/maui) provides interactive demos and ready-made UI examples. 
 
 ## Resources
 

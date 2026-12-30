@@ -107,14 +107,14 @@ This event is triggered once all components in the `SfTreeGrid` have been initia
 {% highlight xaml tabtitle="MainPage.xaml" %}
 <syncfusion:SfTreeGrid x:Name = "treeGrid"
                        TreeGridLoaded = "treeGrid_TreeGridLoaded"
-                       ItemsSource = "{Binding EmployeeCollection}" 
+                       ItemsSource = "{Binding PersonDetails}" 
                        ChildPropertyName = "Children" />
 {% endhighlight %}
 
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
 SfTreeGrid treeGrid = new SfTreeGrid();
 EmployeeViewModel viewModel = new EmployeeViewModel();
-treeGrid.ItemsSource = viewModel.EmployeeCollection;
+treeGrid.ItemsSource = viewModel.PersonDetails;
 treeGrid.ChildPropertyName = "Children";
 treeGrid.TreeGridLoaded += treeGrid_TreeGridLoaded;
 this.Content = treeGrid;

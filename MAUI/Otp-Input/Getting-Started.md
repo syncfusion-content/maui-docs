@@ -9,7 +9,7 @@ documentation: UG
 
 # Getting Started with .NET MAUI OTP Input
 
-This section provides a detailed guide on how to get started with the OTP Input for .NET MAUI and includes a walkthrough to configure the .NET MAUI OTP Input in a real-time scenario. Follow the steps below to add the .NET MAUI OTP Input to your project.
+This section provides a detailed guide on how to get started with the [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput) and includes a walkthrough to configure the .NET MAUI OTP Input in a real-time scenario. Follow the steps below to add the .NET MAUI OTP Input to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -30,7 +30,7 @@ Before proceeding, ensure the following are set up:
 ## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI  NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
-2. Search for Syncfusion.Maui.OtpInput and install the latest version.
+2. Search for [Syncfusion.Maui.OtpInput](https://www.nuget.org/packages/Syncfusion.Maui.OtpInput) and install the latest version.
 3. Ensure the necessary dependencies are installed correctly, and the project is restored.
 
 {% endtabcontent %}
@@ -78,7 +78,7 @@ Before proceeding, ensure the following are set up:
 ## Step 2: Install the Syncfusion<sup>®</sup> MAUI  NuGet package
 
 1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
-2. Search for Syncfusion.Maui.OtpInput and install the latest version.
+2. Search for [Syncfusion.Maui.OtpInput](https://www.nuget.org/packages/Syncfusion.Maui.OtpInput) and install the latest version.
 3. Ensure the necessary dependencies are installed correctly, and the project is restored. If not, Open the Terminal in Rider and manually run: `dotnet restore`
 
 {% endtabcontent %}
@@ -140,5 +140,3 @@ SfOtpInput otpInput = new SfOtpInput()
 {% endtabs %}
 
 ![Value](images/value.png)
-
-You can download the OTP Input getting started sample from [here]().

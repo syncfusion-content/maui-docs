@@ -117,3 +117,5 @@ public async Task<string> GetResultsFromAI(string userPrompt)
 {% endhighlight %}
 
 {% endtabs %}
+
+> **Note:** The return type and parameters of the `GetResultsFromAI` method can be modified based on the requirements of the specific smart solution use case.

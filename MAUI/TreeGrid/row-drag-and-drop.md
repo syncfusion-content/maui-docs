@@ -102,6 +102,7 @@ Any type of custom view can be loaded inside the `RowDragDropTemplate`. Refer to
     <syncfusion:SfTreeGrid.RowDragDropTemplate>
         <DataTemplate>
             <Label Text = "Drag View"
+                   BackgroundColor = "LightBlue"
                    TextColor = "Black"
                    HorizontalTextAlignment = "Center"
                    VerticalTextAlignment = "Center" />
@@ -120,6 +121,7 @@ treeGrid.RowDragDropTemplate = new DataTemplate(() =>
     return new Label
     {
         Text = "Drag View",
+        BackgroundColor = Colors.LightBlue,
         TextColor = Colors.Black,
         HorizontalTextAlignment = TextAlignment.Center,
         VerticalTextAlignment = TextAlignment.Center
@@ -587,7 +589,7 @@ treeGrid.AllowDraggingRow = true;
 var style = new TreeGridStyle
 {
     RowDraggingIndicatorLineColor = Colors.Blue;
-    RowDragViewBackgroundColor = new SolidColorBrush(Colors.LightCyan);
+    RowDragViewBackgroundColor = Colors.LightCyan;
     RowDragViewBorderColor = Colors.DarkCyan;
     RowDragViewTextColor = Colors.Maroon;
     RowDragViewBadgeBackgroundColor = Colors.Red;

@@ -9,11 +9,11 @@ documentation: UG
 
 # Toggle Methods in .NET MAUI Bottom Sheet
 
-The Bottom Sheet can be toggled using
+The [.NET MAUI Bottom Sheet](https://www.syncfusion.com/maui-controls/maui-bottomsheet) can be toggled using
 
-* IsOpen property
-* Show method
-* Close method
+* `IsOpen` property
+* `Show` method
+* `Close` method
 
 ## Opening and closing the sheet programmatically using property
 

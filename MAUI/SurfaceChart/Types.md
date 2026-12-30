@@ -5,15 +5,15 @@ description: Types in .NET MAUI Surface Chart explains how to render data as a s
 platform: maui
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart types, surface chart wireframe, surface chart contour, sfSurfaceChart type, syncfusion surface chart maui.
+keywords: .net maui surface chart types, surface chart wireframe, surface chart contour, surface chart type, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 
 # Types in .NET MAUI Surface Chart
 
-The .NET MAUI Surface Chart has four types: `Surface`, `WireframeSurface`, `Contour`, and `WireframeContour`. The [Type]() property specifies which type to use, and its default value is `Surface`.
+The .NET MAUI Surface Chart has four types: `Surface`, `WireframeSurface`, `Contour`, and `WireframeContour`. The [Type](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_Type) property specifies which type to use, and its default value is `Surface`.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started]()** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfSurfaceChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/surfacechart/getting-started)** guide.
 
 ## Surface
 
@@ -50,7 +50,7 @@ this.Content = surfaceChart;
 
 ## Wireframe Surface
 
-The wireframe surface type draws the mesh of the surface on top of the filled surface. Use the [WireframeStroke]() and [WireframeStrokeWidth]() properties to style the mesh lines. The default stroke width is 1.
+The wireframe surface type draws the mesh of the surface on top of the filled surface. Use the [WireframeStroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_WireframeStroke) and [WireframeStrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_WireframeStrokeWidth) properties to style the mesh lines. The default stroke width is 1.
 
 {% tabs %}
 
@@ -120,7 +120,7 @@ this.Content = surfaceChart;
 
 ### Contour Lines
 
-Set the [ShowContourLine]() property to `true` to draw lines along the edges of the colored bands. The default value is `false`. The property applies only to the `Contour` and `WireframeContour` types.
+Set the [ShowContourLine](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html#Syncfusion_Maui_SurfaceChart_SfSurfaceChart_ShowContourLine) property to `true` to draw lines along the edges of the colored bands. The default value is `false`. The property applies only to the `Contour` and `WireframeContour` types.
 
 {% tabs %}
 

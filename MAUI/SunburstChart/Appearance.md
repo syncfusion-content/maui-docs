@@ -176,9 +176,9 @@ this.Content = sunburst;
 
 ## Level Based Segment Coloring
 
-The appearance of segments at each hierarchy level can be customized by using the [Fill]() property of the [SunburstHierarchicalLevel](). This property applies the specified brush to all segments generated from the corresponding hierarchy level, allowing each level to have a distinct visual appearance and making it easier to identify the hierarchy depth.
+The appearance of segments at each hierarchy level can be customized by using the [Fill](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstHierarchicalLevel.html#Syncfusion_Maui_SunburstChart_SunburstHierarchicalLevel_Fill) property of the [SunburstHierarchicalLevel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstHierarchicalLevel.html). This property applies the specified brush to all segments generated from the corresponding hierarchy level, allowing each level to have a distinct visual appearance and making it easier to identify the hierarchy depth.
 
-N> When the [Fill]() property is set to `null`, the Sunburst Chart uses the existing palette based color assignment behavior.
+N> When the [Fill](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstHierarchicalLevel.html#Syncfusion_Maui_SunburstChart_SunburstHierarchicalLevel_Fill) property is set to `null`, the Sunburst Chart uses the existing palette based color assignment behavior.
 
 {% tabs %}
 
