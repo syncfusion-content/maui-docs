@@ -14,6 +14,16 @@ This document provides information about the changes and new features included i
 
 ## MCP Server
 
+**December 29, 2026**
+
+**Features**
+
+- Introduced remote HTTPS support for the Syncfusion MCP Server through a Streamable HTTP endpoint.
+- Added browser-based OAuth sign-in for supported MCP clients through Google, Microsoft, and Syncfusion Identity.
+- Added API-key access for CI and headless agents.
+- Added upgrade tools and the guided upgrade prompt for package migration planning, including `get_upgrade_versions`, `get_upgrade_guide`, and `upgrade_syncfusion`.
+- Added license management tools for signed-in users, including `get_license_key` and `start_trial`.
+
 **(v2.0.0) - September 7, 2026**
 
 **Breaking Changes**
